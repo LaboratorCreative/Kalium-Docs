@@ -66,7 +66,7 @@
 ## Post Types
 
 * [Blog](post-types/blog/README.md)
-  * [Blog Page](post-types/blog/blog-page.md)
+  * [Archive Page](post-types/blog/archive-page.md)
   * [Post Page](post-types/blog/post-page.md)
   * [Creating a Blog Page](post-types/blog/creating-a-blog-page.md)
   * [Creating a Blog Post](post-types/blog/creating-a-blog-post.md)
