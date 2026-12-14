@@ -4,71 +4,134 @@ description: How fonts load, and the defaults that apply to all of them.
 
 # Typography Settings
 
-Various settings are available to help you customize the typography on your site. Here’s a look at the options for managing and adjusting your fonts
+These settings decide whether Kalium's fonts load, how they load, and how you move them between sites. They're in **Kalium** -> **Settings** -> **Typography**.
 
-<figure><img src="../.gitbook/assets/typography-settings.jpg" alt=""><figcaption></figcaption></figure>
+Settings on this screen save as soon as you change them. There is no Save button.
 
-### Typography Status
+Font sizes, and which font your body text, headings, buttons and forms use, are set in the Customizer instead:
 
-This setting allows you to enable or disable fonts on the front end of your website. By toggling this option, you can control whether the selected fonts are applied to your site’s design.
+{% content-ref url="../styling/typography.md" %}
+[typography.md](../styling/typography.md)
+{% endcontent-ref %}
 
-### Font Preload
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Typography in Kalium 5, from Typography Extension down to Transfer Fonts.
+{% endhint %}
 
-The Font Preload option helps improve page loading speed and user experience by preloading the fonts. When enabled, it loads the fonts early in the page rendering process, making sure your text displays as soon as possible. It reaches Self-Hosted fonts only, since those are the ones with a font file to point at.
+***
 
-### Pull Google Fonts
+### Typography Extension
 
-When this option is enabled, Kalium will load Google Fonts locally instead of pulling them from Google’s servers. This can help with site performance and privacy by reducing external requests.
+Turns Kalium's fonts on or off. It's on by default.
 
-### Font Import Placement
+When it's off, no font you've added in **Kalium** -> **Typography** loads on your site, including fonts picked in **Appearance** -> **Customize** -> **Styling** -> **Typography**. Text falls back to other fonts. The rest of this screen is hidden, and the **Typography** screen shows a notice that fonts are disabled, with a link back here.
 
-This setting determines where the font import code is placed within your HTML document. You can choose between:
+***
 
-* **Before page renders (Inside `<head>`)**: This option loads fonts before the page content is displayed.
-* **After page renders (Inside `<body>`)**: This option loads fonts after the page content is displayed.
+### Font Loading
 
-### Font Face Rendering
+#### Font Preload
 
-The Font Face Rendering setting lets you choose how to render the font faces for better performance. The available options are:
+Asks the browser to download font files early, so text shows in its font sooner. It's on by default.
 
-* **Swap (default)**: Ensures text is displayed using a fallback font until the custom font is fully loaded.
-* **Auto**: The browser decides the best rendering method.
-* **Block**: Prevents text from being displayed until the custom font is fully loaded.
-* **Fallback**: Uses a fallback font initially, then swaps to the custom font.
-* **Optional**: Similar to fallback, but with less priority on loading the custom font.
+Preloading applies to Google, Premium and Self-Hosted fonts. Adobe, External and System fonts have no files to preload. Each font can override this switch in its own **Advanced Options** area.
 
-### Adobe Fonts API Token
+{% hint style="info" %}
+Only fonts applied with **Apply Font**, custom selectors or Conditional Loading are preloaded. A font used only by a Customizer setting or a builder element still loads, but isn't preloaded.
+{% endhint %}
 
-To use Adobe Fonts with Kalium, you need to provide an Adobe Fonts API token. This token fetches your font projects and integrates them into the theme, allowing you to utilize Adobe’s extensive font library.
+#### Pull Google Fonts
 
-### Default Unit
+Downloads your Google fonts and serves them from your own server, instead of from Google. It's off by default.
 
-This option allows you to set the default unit for font sizes, line heights, and letter spacing. You can choose between units like pixels (px), em, or rem, depending on your design preferences.
+When you turn it on, Kalium downloads every Google font you use straight away, so the change can take a moment to save.
 
-### Font Preview Text
+#### Reinstall Fonts
 
-Here, you can enter custom text that will be displayed as a preview when selecting different font variants. This allows you to see how your chosen fonts will appear with your specific text.
+Shown while **Pull Google Fonts** is on. Click **Reinstall** to download the Google and Premium font files on your site again, including Google's latest versions.
 
-### Font Preview Size
+#### Font Import Placement
 
-This setting lets you specify the font size, in pixels, for the preview text. Adjusting this helps you better visualize how the font will look in different sizes.
+Where the font code goes in your pages. Each font can override it.
 
-### Fonts Directory
+* **Before page renders (Inside &lt;head&gt;)**: the default. Fonts load before the page shows.
+* **After page renders (Inside &lt;body&gt;)**: fonts load after the page content.
 
-The Fonts Directory option shows you where your fonts are stored and managed. The default directory is: `~/wp-content/uploads/typolab-fonts/` This is where your locally stored fonts are kept and where you can manage permissions for font usage.
+#### Font Face Rendering
 
-### Export Fonts
+What the browser shows while a font is still loading:
 
-The Export Fonts section allows you to export various font settings, making it easy to back up or transfer your typography setup. You can choose to export:
+* **Auto**: the browser decides.
+* **Swap (Default)**: text shows in a fallback font straight away, then swaps to your font once it loads.
+* **Block**: text stays hidden for a short time while the font loads.
+* **Fallback**: text is hidden very briefly, then shows in a fallback font. Your font is used only if it loads soon after.
+* **Optional**: like **Fallback**, but the browser may skip your font on a slow connection.
 
-* **Fonts**
-* **Font Sizes**
-* **Font Settings**
+***
 
-Simply click the **Export** button to generate an export string.
+### Adobe Fonts
 
-### Import Fonts
+#### Adobe Fonts API Token
 
-In the Import Fonts section, you can paste an export string from another site or backup to import your font settings. This makes it simple to replicate typography settings across multiple sites.
+Your Adobe Fonts API token. Kalium uses it to fetch your Adobe Fonts projects, so you can add their fonts. Use the **Get your Adobe Fonts API token** link below the field to create one.
 
-These typography settings give you granular control over how fonts are managed, rendered, and displayed on your site, ensuring a consistent and professional appearance.
+{% content-ref url="fonts/how-to-add-a-font/adding-adobe-fonts.md" %}
+[adding-adobe-fonts.md](fonts/how-to-add-a-font/adding-adobe-fonts.md)
+{% endcontent-ref %}
+
+***
+
+### Font Editor
+
+These settings change the screens where you add and edit fonts. They don't change your site.
+
+#### Default Unit
+
+The unit that new size, line height and letter spacing fields start on in a font's **Custom Selectors**: **PX** (the default), **EM**, **REM**, **PT**, **VW** or **%**.
+
+#### Font Preview Text
+
+The sample text shown for each font variant. The default is "Almost before we knew it, we had left the ground."
+
+#### Font Preview Size
+
+The size of that sample text, in pixels. The default is 16.
+
+***
+
+### Storage
+
+#### Fonts Directory
+
+Where downloaded font files are stored, by default `~/wp-content/uploads/typolab-fonts/`. The field shows **Writable** or **Not writable**. If it's not writable, Kalium can't save font files there, and a link below the field explains how to change the folder's permissions.
+
+***
+
+### Transfer Fonts
+
+Move your fonts from one site to another with an export string.
+
+#### Export Fonts
+
+1. Under **Export Fonts**, tick what to export: **Fonts**, **Font Settings**, or both.
+2. Click **Export**.
+3. Copy the export string. Kalium also copies it to your clipboard.
+
+**Fonts** is your font list. **Font Settings** is the settings on this screen.
+
+#### Import Fonts
+
+1. On the other site, go to **Kalium** -> **Settings** -> **Typography**.
+2. Paste the string into the **Import Fonts** field.
+3. Click **Import**.
+4. Wait for **Import finished successfully**.
+
+{% hint style="warning" %}
+Importing fonts deactivates every font already on the site, then adds the imported ones as new fonts. Kalium downloads their files on the new site.
+{% endhint %}
+
+The settings in **Appearance** -> **Customize** -> **Styling** -> **Typography** aren't part of this string. They travel with your Customizer settings instead. A Kalium 4 export string still imports, without its Font Sizes.
+
+{% content-ref url="../troubleshooting/manage-options-in-customizer.md" %}
+[manage-options-in-customizer.md](../troubleshooting/manage-options-in-customizer.md)
+{% endcontent-ref %}
