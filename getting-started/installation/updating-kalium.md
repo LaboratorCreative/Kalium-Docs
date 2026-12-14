@@ -4,7 +4,7 @@ description: Keeping the theme current, and what to check afterwards.
 
 # Updating Kalium
 
-Updating Kalium is a simple process, similar as with any other WordPress theme. By keeping your theme up to date, you ensure you have the latest features, improvements, and security updates. Follow these simple steps to update your theme:
+This page covers updating Kalium, the notices you may see after an update, and how to go back to an earlier version. Kalium updates like any other WordPress theme. Keeping it up to date gives you the latest features, fixes and security updates.
 
 ### 1. Check for Updates:
 
@@ -23,7 +23,24 @@ Make sure your Kalium theme license is active, as it is necessary to download an
 
 ### 3. Verify the Update:
 
-After update completes, check your website to ensure everything is working correctly.
+After the update completes, check your website to make sure everything is working correctly.
+
+### Database Upgrade Required
+
+Some updates need to convert the settings stored in your database. After such an update, a **Database Upgrade Required** notice appears in the WordPress admin.
+
+1. Back up your site.
+2. Click **Review Upgrade Instructions**, if the notice shows it, and read them.
+3. Click **Run Upgrade**.
+4. Wait until the notice reports **Upgrade completed!**
+
+If a step doesn't finish, the notice lists it by name and keeps its button. Click **Run Upgrade** again to retry the steps that failed.
+
+Updating from Kalium 4 to Kalium 5 always shows this notice, and it stays until you run the upgrade. Read [Migrating from Kalium 4 to 5](../migrating-from-kalium-4-to-5/README.md) before you run it. A new Kalium 5 installation never shows the notice.
+
+### The System Status Card
+
+The **System Status** card on **Kalium** -> **Home** shows **Theme version is outdated** when a newer version of Kalium is available. It names the new version and links to **Dashboard** -> **Updates**.
 
 ### Optional: Manual Update
 
@@ -52,11 +69,11 @@ The manual method requires more steps, including downloading the theme and uploa
 
 ### Important Notes & Best Practices
 
-#### Backup the theme
+#### Back up your site
 
-Whenever you update the theme, it’s essential to ensure that you have an up-to-date backup of your website and database, in case of errors or unwanted results.
+Whenever you update the theme, make sure you have an up-to-date backup of your website and database, in case of errors or unwanted results.
 
-Our theme automatically creates a backup of the previous theme version (files only) during the update process. This feature is enabled by default in **Kalium** -> **Settings** -> **Theme Backups**. It needs an active license: without one the backup step is skipped quietly while the update still runs, so take your own copy first if your license has lapsed.
+Kalium doesn't keep copies of earlier theme versions on your server. If an update causes a problem, go to **Kalium** -> **Settings** -> **Version Control** to reinstall any released version of Kalium. It replaces the theme files only: your settings, content and uploads aren't touched. Downloading a version needs an active license, as theme updates do. See [Version Control](../theme-settings/version-control.md).
 
 #### Clear the caches
 
