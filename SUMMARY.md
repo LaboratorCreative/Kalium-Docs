@@ -165,6 +165,7 @@
 
 ## Other
 
+* [Kalium Sidebar](other/kalium-sidebar.md)
 * [Parameters and Options](other/parameters-and-options.md)
 * [Responsive Settings](other/responsive-settings.md)
 * [Page Builders](other/page-builders/README.md)
