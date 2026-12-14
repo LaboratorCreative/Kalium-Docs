@@ -1,72 +1,76 @@
 ---
-description: Using your Adobe Fonts library in Kalium.
+description: Connect your Adobe Fonts account with an API token, then add the fonts of your web projects.
 ---
 
 # Adding Adobe Fonts
 
-The process of adding Adobe Fonts is quite similar to the general font adding process. By following these steps, you’ll be able to seamlessly incorporate Adobe Fonts into your site and enhance your typography.
+Kalium reads the fonts in your Adobe Fonts web projects through an API token. This page creates a web project, connects your account, and adds one of its fonts.
 
-### 1. Go to Adobe Fonts
+***
 
-Start by visiting [Adobe Fonts](https://fonts.adobe.com) and searching for the font you want to use on your site. Adobe Fonts offers a wide selection, so take your time to find the perfect match for your design needs.
+### 1. Add the font to a web project
 
-{% embed url="https://fonts.adobe.com/" %}
+1. Sign in at [Adobe Fonts](https://fonts.adobe.com) and open the font you want.
+2. Click **Add to Web Project**.
+3. Enter a name for a new project, or pick one of your existing projects.
+4. Tick the variants you want, for example Regular and Bold.
+5. Click **Create**.
 
-### 2. Add to Web Project
+<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-1.jpg" alt=""><figcaption><p>Add to Web Project, on the font's page at Adobe Fonts</p></figcaption></figure>
 
-Once you've selected a font, click the **\</> Add to Web Project** button. This will allow you to use the font on your website by linking it to a web project.
+<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-7.jpg" alt=""><figcaption><p>Naming the project and choosing its variants</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-1.jpg" alt=""><figcaption></figcaption></figure>
+The variants you tick here are the ones Kalium loads. To change them later, edit the web project at Adobe Fonts.
 
-### 3. Create a Web Project
+***
 
-A new popup will appear, prompting you to add the name of your project, name the project and choose the desired font variants (e.g., Regular, Bold, Italic) for this project, then click the "**Create**" button to generate your web project.
+### 2. Copy your API token
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-7.jpg" alt=""><figcaption></figcaption></figure>
+1. At Adobe Fonts, click your profile picture, top right.
+2. Click **API Tokens**.
+3. Copy your token. If you have none, create one first.
 
-### 4. Access Your API Token
+<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-5.jpg" alt=""><figcaption><p>API Tokens, in the profile menu</p></figcaption></figure>
 
-Now that you've created your web project, head to the top right area of the Adobe Fonts page. Click on your profile icon, and in the dropdown menu, select "**API Tokens**." This is where you'll find the necessary API token to integrate Adobe Fonts with your site.
+<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-4.jpg" alt=""><figcaption><p>Copying the token</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-5.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-### 5. Copy Your API Token
+### 3. Connect Kalium
 
-On the API Tokens page, locate your token on the left side. Copy this token, as you'll need it to connect Adobe Fonts with your site through Kalium.
+1. Go to **Kalium** -> **Settings** -> **Typography**.
+2. Under **Adobe Fonts**, paste the token into **Adobe Fonts API Token**.
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-4.jpg" alt=""><figcaption></figcaption></figure>
+The setting saves on its own. The **Get your Adobe Fonts API token** link below the field opens Adobe's token page.
 
-### 6. Integrate with Kalium
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Typography, the Adobe Fonts heading with the Adobe Fonts API Token field filled.
+{% endhint %}
 
-To finalize the process, navigate to **Kalium -> Typography -> Settings** in your WordPress dashboard. Paste the API token you copied into the "**Adobe Fonts API Token**" field. This will link your Adobe Fonts to Kalium, allowing you to use them on your site.
+***
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-6.jpg" alt=""><figcaption></figcaption></figure>
+### 4. Add the font in Kalium
 
-### 7. Add a New Font
+1. Go to **Kalium** -> **Typography**.
+2. Click **Add Font**.
+3. Under **Font Source**, choose **Adobe Fonts**.
+4. Click **Continue**.
+5. Under **Select Font**, click the font. Use the **Font Kit** filter to show one web project's fonts.
+6. Optional: under **Apply Font**, tick where the font applies.
+7. Click **Save Changes**.
 
-Navigate to the **Fonts** tab under **Kalium -> Typography**, then click on the "**+ Add Font**" button to start adding a new font.
+{% hint style="warning" %}
+Screenshot needed: Edit Font for an Adobe font, with Select Font on the left and, on the right, its variants with the Kit ID, Kit Name and Last Modified line.
+{% endhint %}
 
-<figure><img src="../../../.gitbook/assets/typography-font-1.jpg" alt=""><figcaption></figcaption></figure>
+The variants on the right come from the web project, and all of them load. Below them are the **Kit ID**, **Kit Name** and **Last Modified** date, and a refresh icon, **Reload Adobe Fonts**. Click it after you change the project at Adobe Fonts.
 
-### 8. Choose the Font Source
+Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
 
-Select the font source from the available options, in this case Adobe Fonts, and click "**Continue ->**".&#x20;
+***
 
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-3.jpg" alt=""><figcaption></figcaption></figure>
+### When no fonts show
 
-### 9. Select Your Font <a href="#id-3.-select-your-font" id="id-3.-select-your-font"></a>
+If the token is missing or wrong, the edit screen shows Adobe's error in a notice, and **Select Font** stays empty. Check the token in **Kalium** -> **Settings** -> **Typography**.
 
-In the left panel, the fonts you've selected and added to your project in Adobe Fonts will show while in the right you will see the variants you've selected.
-
-<figure><img src="../../../.gitbook/assets/typography-adobe-fonts-2.jpg" alt=""><figcaption></figcaption></figure>
-
-
-### 10. Apply the Font
-
-Decide where you want the font to be applied, such as "Sitewide," "Headings," or "Paragraphs." By default, the font will be applied sitewide. If you want to use different fonts for different sections, you can customize the settings to apply one font to headings and another to paragraphs, or adjust as needed.
-
-<figure><img src="../../../.gitbook/assets/typography-font-4.jpg" alt=""><figcaption></figcaption></figure>
-
-### Save Changes
-
-Well done! You’ve successfully added Adobe Fonts to your site. Now, you can start applying these fonts to various elements, ensuring your site’s typography reflects the style you’re aiming for.
+Kalium keeps the list of your web projects for a month. Click **Reload Adobe Fonts** to read it again sooner.
