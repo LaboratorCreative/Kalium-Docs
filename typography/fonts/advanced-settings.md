@@ -1,83 +1,128 @@
 ---
-description: Load a font only where it is needed, and override its defaults.
+description: Where a font loads, Conditional Loading, and the font's preload, placement, status and font display settings.
 ---
 
 # Advanced Settings
 
-Here, you can manage advanced options to customize the font experience, including when to load the font and how to override default font settings. This section is ideal for users who need specific configurations for different parts of their site or want to optimize font loading performance.
+A font's **Advanced Options** decide where it loads and how. This page covers which pages load a font, **Conditional Loading**, the **Other Options** (**Font preload**, **Import font** and **Font status**), and how text shows while a font downloads.
+
+***
+
+### Open the advanced options
+
+1. Go to **Kalium** -> **Typography**.
+2. Click the font's name to open it.
+3. Click **Advanced Options**, below **Custom Selectors**.
+
+**Conditional Loading** opens on the left, and **Other Options** on the right. Change what you need, then click **Save Changes**.
+
+{% hint style="warning" %}
+Screenshot needed: a font's Advanced Options open, with Conditional Loading holding one statement (Page Type, is, Front Page) and Other Options showing Font preload, Import font and Font status.
+{% endhint %}
+
+***
+
+### Where a font loads
+
+An active font loads on a page for any of these reasons:
+
+* **A setting or element uses it.** A font picked in **Appearance** -> **Customize** -> **Styling** -> **Typography**, in a font family token, in a builder element's **Typography**, or in Elementor, loads on every page that setting or element styles.
+* **It applies itself.** A font with a box ticked under **Apply Font**, or with any **Custom Selectors** row, loads on every page.
+* **A Conditional Loading statement matches.** See below.
+
+A font with none of these doesn't load at all. An inactive font never loads.
+
+The Customizer preview and the block and classic editors load every active font, so a font you pick there shows at once.
 
 ***
 
 ### Conditional Loading
 
-Configure when to include the font on specific pages, posts, or other post types. You can also exclude it from certain areas if needed:
+Conditional Loading adds pages where a font loads. **It never removes any.** A font that applies itself through **Apply Font** or **Custom Selectors** loads on every page whatever its statements say.
 
-<figure><img src="../../.gitbook/assets/conditional-font-loading.jpg" alt=""><figcaption></figcaption></figure>
+So Conditional Loading is for a font that doesn't apply itself: one you use in your own CSS, for example a display font in **Appearance** -> **Customize** -> **Additional CSS**, that only a few pages need.
 
-**Every font on a page has to be downloaded before text appears in it.** A font used on one landing page but loaded on all 200 pages of your site is 200 pages paying for something one of them uses.
+#### Add a statement
 
-Conditional Loading fixes that: load the font only where it's needed.
+1. Under **Conditional Loading**, click **Add Conditional Statement**.
+2. In **Include Font When**, choose what to check, for example **Page Type**.
+3. In **Operator**, choose **is** or **is not**.
+4. In **Criteria**, choose the value, for example **Front Page**.
+5. Click **Save Changes**.
 
-#### When it's worth using
+Statements are joined by **OR**: the font loads where any one of them matches. The remove icon at the end of a row deletes that statement.
 
-**A display font used on one page.** A bold decorative font on the home page, loaded nowhere else.
+#### What you can check
 
-**A font for the shop only.** Loaded on product and shop pages, skipped on the blog.
+**Include Font When** lists three groups:
 
-**A font for one language**, on a multilingual site.
+| Group | Entries | Matches |
+| --- | --- | --- |
+| **General** | **Post Type** | That post type's archive and its single pages. |
+| | **Page Type** | **Front Page**, **Blog Page**, **Search Page** or **404 Page**. |
+| | **Page Template** | Pages using that page template. |
+| | **Taxonomy** | Archives of that taxonomy, such as any category archive. |
+| **Single Post** | One entry per post type, such as **Post** or **Page** | That one item's own page. Up to 200 items are listed per post type. |
+| **Taxonomies** | One entry per taxonomy, such as **Categories** or **Tags** | That one term's archive. Only terms in use are listed. |
 
-#### When to leave it alone
+#### "is not" adds every other page
 
-If a font is used across your whole site (your body text, your headings) leave Conditional Loading off. Restricting it just means some pages render with the wrong font until it arrives.
+**is not** matches every page except the one it names, and a match loads the font. So **Page Type** **is not** **Front Page** loads the font on the whole site apart from the front page. It doesn't keep the font off the front page if the font loads there for another reason.
 
-{% hint style="info" %}
-**Your font disappeared from some pages?** Check here first. A Conditional Loading rule that's narrower than you meant is the usual cause.
+{% hint style="warning" %}
+**To keep a font off some pages, don't tick Apply Font and don't add Custom Selectors.** Use the font through your own CSS, and add statements for the pages that need it. A font that applies itself loads everywhere, and the note "No conditional statements. Font will be loaded on all pages." describes only that case.
 {% endhint %}
 
 ***
 
 ### Other Options
 
-Three settings that overwrite, for this font alone, what [Font Preload](../typography-settings.md#font-preload) and [Font Import Placement](../typography-settings.md#font-import-placement) set for every font. Both start on **Inherit from settings**, which is what sends them back to **Kalium -> Settings -> Typography**.
-
 #### Font preload
 
-Tells the browser to start downloading the font immediately rather than waiting until it discovers the text that needs it. **Inherit from settings**, **Yes** or **No**.
+Tells the browser to download the font's files at the start of the page, before it finds the text that uses them. **Inherit from settings** follows **Font Preload** in **Kalium** -> **Settings** -> **Typography**. **Yes** preloads this font even when the setting is off, and **No** never preloads it.
 
-**Worth turning on for the font your visitors see first**\
-Your body text, or your main heading font. Preloading everything defeats the purpose, since the browser then has several things all competing to be first.
+* The row shows for **Google**, **Premium** and **Self-Hosted** fonts. Adobe, External and System fonts have nothing to preload.
+* Kalium preloads one file per variant, the one that covers Latin text, and picks the files when you save the font.
+* Only a font that applies itself (**Apply Font** or **Custom Selectors**) or matches a Conditional Loading statement is preloaded. **A font used only through the Customizer or the builder loads, but isn't preloaded.**
 
-{% hint style="info" %}
-**This row only appears on Self-Hosted fonts.** Preloading needs a font file to point at, so Google, Adobe, External, Premium and System fonts have nothing to preload and the setting is not offered for them.
-{% endhint %}
+Preload the one or two fonts visitors see first, such as your body text font. Preloading every font means none of them comes first.
 
 #### Import font
 
-Where the font's loading instruction is placed in the page: **Inherit from settings**, **Before page renders (Inside `<head>`)** or **After page renders (Inside `<body>`)**. The site-wide default suits most fonts; change it here only when one font needs to load differently from the rest.
+Where the font's loading code goes in the page:
+
+* **Inherit from settings** follows **Font Import Placement** in **Kalium** -> **Settings** -> **Typography**.
+* **Before page renders (Inside &lt;head&gt;)** loads the font with the page's head.
+* **After page renders (Inside &lt;body&gt;)** loads the font, and prints its selectors, at the end of the page.
 
 #### Font status
 
-**Active** or **Inactive**.
-
-Setting a font to Inactive stops it loading without deleting it, useful for testing whether a font is causing a problem, or keeping a font you may want back later.
+**Active** or **Inactive**. An inactive font stops loading everywhere and leaves the **Font Family** lists, without being deleted. Set it back to **Active** to restore it.
 
 {% hint style="info" %}
-**Turning a font off is the quickest way to test it.** If a font isn't behaving, set it Inactive and reload. If the problem goes, you've found it. Nothing is lost, set it back to Active.
+To test whether a font causes a problem, set it to **Inactive** and reload the page. The **Activate** and **Deactivate** actions in the font list do the same.
 {% endhint %}
+
+***
+
+### Font display
+
+**Font Face Rendering**, in **Kalium** -> **Settings** -> **Typography**, decides how text shows while a font downloads: **Auto**, **Swap (Default)**, **Block**, **Fallback** or **Optional**. **Swap** shows the text in a fallback font at once and switches when the font arrives.
+
+* It applies to **Google**, **Premium** and **Self-Hosted** fonts.
+* A Self-Hosted variant can override it with its own **Font Display**, under **Show more options**. See [Adding Self-Hosted Fonts](how-to-add-a-font/adding-self-hosted-fonts.md#more-variant-options).
+* Adobe and External fonts take theirs from the stylesheet they load.
+
+A Premium font, or a Google font while **Pull Google Fonts** is on, keeps the value it had when its files were installed. After changing **Font Face Rendering**, click **Reinstall** on those fonts in the font list.
 
 ***
 
 ### Getting fonts to load faster
 
-If text is slow to appear on your site:
-
-**Reduce the variants you load.** Each weight and style is a separate download. Most sites need Regular and Bold, and nothing else. Loading nine weights when you use two is the most common cause of slow text.
-
-**Turn on Pull Google Fonts** in **Kalium -> Settings -> Typography**. This serves Google Fonts from your own server instead of Google's, which is faster and better for privacy.
-
-**Turn on Font preload** for the self-hosted font used above the fold.
-
-**Consider System Fonts** for body text. They load instantly because they're already on the visitor's device.
+* **Load fewer variants.** Each weight and style is a separate download. Most sites need Regular and Bold.
+* **Preload the font seen first**, and make sure it applies itself or matches a statement, so it can be preloaded.
+* **Turn on Pull Google Fonts** in **Kalium** -> **Settings** -> **Typography** to serve Google fonts from your own server.
+* **Consider System Fonts** for body text. Nothing downloads.
 
 {% content-ref url="../typography-settings.md" %}
 [typography-settings.md](../typography-settings.md)
@@ -87,14 +132,14 @@ If text is slow to appear on your site:
 
 ### Common questions
 
-**My font doesn't appear on some pages.**\
-A Conditional Loading rule is excluding them.
-
 **My font doesn't appear anywhere.**\
-Check its **Status** is Active, that it has at least one selector, and clear your caches.
+Check that it's **Active**, and that a Customizer setting, an element, **Apply Font** or **Custom Selectors** uses it. A font nothing uses loads nowhere. Then clear your caches.
 
-**Preload isn't making any difference.**\
-Preloading applies to Self-Hosted fonts only, so check the font's type first. Beyond that it helps most when applied to one or two fonts: if every font is preloaded, none of them is prioritized.
+**My font still loads on pages I excluded.**\
+Conditional Loading can't exclude. See ["is not" adds every other page](#is-not-adds-every-other-page).
+
+**Preload makes no difference.**\
+Check the font's source first: Adobe, External and System fonts aren't preloaded. A font used only through the Customizer or the builder isn't preloaded either.
 
 {% content-ref url="../../troubleshooting/settings-not-applying.md" %}
 [settings-not-applying.md](../../troubleshooting/settings-not-applying.md)
