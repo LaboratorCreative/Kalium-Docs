@@ -28,6 +28,8 @@
   * [Portfolio Settings](getting-started/theme-settings/portfolio.md)
   * [Version Control](getting-started/theme-settings/version-control.md)
   * [White Label](getting-started/theme-settings/white-label.md)
+* [Migrating from Kalium 4 to 5](getting-started/migrating-from-kalium-4-to-5/README.md)
+  * [What Changes in Kalium 5](getting-started/migrating-from-kalium-4-to-5/what-changes.md)
 * [Migrating from Kalium 3 to 4](getting-started/migrating-from-kalium-3-to-4/README.md)
   * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
   * [Migrating Manually](getting-started/migrating-from-kalium-3-to-4/migrating-manually.md)
