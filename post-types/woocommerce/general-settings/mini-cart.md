@@ -4,7 +4,7 @@ description: The cart drawer, and how it opens.
 
 # Mini Cart
 
-A mini cart is a great feature that lets users quickly view their cart contents without going away from their current page. Located under **Appearance -> Customize -> WooCommerce -> General Settings**, the **Mini Cart** settings enable you to control how this cart preview appears and behaves, providing a seamless shopping experience.
+The mini cart lets customers see their cart without leaving the page they're on. Its settings, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart**, control how it looks and opens.
 
 There are two types of mini cart, and they are:
 
