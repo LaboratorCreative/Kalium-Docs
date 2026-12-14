@@ -24,6 +24,7 @@
 * [Customizer](getting-started/customizer.md)
 * [Theme Settings](getting-started/theme-settings/README.md)
   * [Template Parts Settings](getting-started/theme-settings/template-parts.md)
+  * [Custom Post Types Settings](getting-started/theme-settings/custom-post-types.md)
   * [Portfolio Settings](getting-started/theme-settings/portfolio.md)
   * [Theme Backups](getting-started/theme-settings/theme-backups.md)
   * [White Label](getting-started/theme-settings/white-label.md)
