@@ -1,10 +1,10 @@
 ---
-description: Symptoms that only appear on phones and tablets.
+description: Symptoms that only appear on phones and tablets, and the screen widths Kalium treats as tablet and mobile.
 ---
 
 # Mobile and Responsive Problems
 
-Things that look fine on a computer and wrong on a phone. If you're looking for how to *set* a value per device, that's a different article:
+This page covers things that look fine on a computer and wrong on a phone or tablet. If you're looking for how to *set* a value per device, that's a different article:
 
 {% content-ref url="../other/responsive-settings.md" %}
 [responsive-settings.md](../other/responsive-settings.md)
@@ -24,32 +24,103 @@ If turning optimization off fixes it, re-enable the settings one at a time until
 
 ***
 
+### Which widths count as tablet and mobile
+
+Three different widths decide what a phone or tablet gets. Most "it changes at the wrong width" problems come from mixing them up.
+
+| What | Tablet | Mobile |
+| --- | --- | --- |
+| **Per-device values**, such as a font size, a padding or a column count | 992px wide and narrower | 768px wide and narrower |
+| **Visible On**, on builder elements | 768px to 1199px wide | Narrower than 768px |
+| **The mobile menu** | No tablet step | At and below the header's **Breakpoint**, 768px by default |
+
+So:
+
+* **An element hidden on Tablet** with **Visible On** is also hidden on a small laptop up to 1199px wide, where per-device values still use the **Desktop** value. Only screens 1200px and wider count as **Desktop** for **Visible On**.
+* **A tablet value also reaches phones**, unless you set a mobile one.
+* **Changing the mobile menu's Breakpoint** doesn't move **Visible On** or the per-device values. If you raise it to 1024px, an element hidden on **Mobile** still shows between 768px and 1024px.
+
+{% content-ref url="../builder/element-settings.md" %}
+[element-settings.md](../builder/element-settings.md)
+{% endcontent-ref %}
+
+***
+
+### Something shows on mobile that shouldn't, or the other way round
+
+**Check the element's Visible On**, in its **Content** tab's **Responsive** section. All three devices are on by default. Turn off the device the element shouldn't show on, then click **Publish**.
+
+* **Check the row and column too.** A row hidden on **Mobile** hides everything in it.
+* **The eye** beside an element in the builder hides it on every device, not just one.
+* **Visible On hides with CSS.** The element's markup stays in the page.
+
+For the header's own menu, **On Mobile** in the Menu element's **Responsive** section decides whether it hides at the mobile menu's breakpoint. **Hide** is the default.
+
+***
+
+### The mobile menu appears at the wrong width
+
+**Breakpoint**, in **Appearance** -> **Customize** -> **Header** -> **Global Header** -> **Mobile Menu**, sets the width at and below which the mobile menu replaces the header's navigation. It's 768px by default, from 320 to 1600px.
+
+Raise it if your menu wraps onto two lines on tablets. Lower it if you have few items and want the full menu on smaller screens.
+
+A header you added follows the Global Header's breakpoint while **Inherit from Global Header** is on in its own **Mobile Menu** section.
+
+{% content-ref url="../general/header/mobile-menu.md" %}
+[mobile-menu.md](../general/header/mobile-menu.md)
+{% endcontent-ref %}
+
+***
+
 ### Content is hidden behind the header
 
 Almost always a transparent header without enough spacing on small screens.
 
-**Customize -> Header -> Transparent Header -> Spacing**\
-Click the **mobile** device icon and increase the value.
+1. Go to **Appearance** -> **Customize** -> **Header**.
+2. Click the header that shows on the page, for example **Global Header**.
+3. Click **Transparent Header**.
+4. Click the **mobile** device icon beside **Spacing** and increase the value.
+5. Click **Publish**.
 
 This setting is per device, so your desktop value doesn't apply to phones. That's exactly why the problem shows up on mobile only.
+
+To keep the header from being transparent on phones at all, turn off **Mobile** under **Enable On** in the same settings.
+
+{% content-ref url="../general/header/transparent-header.md" %}
+[transparent-header.md](../general/header/transparent-header.md)
+{% endcontent-ref %}
+
+***
+
+### The sticky header doesn't stick on phones or tablets
+
+**Enable On**, in the header's **Sticky Header** settings, picks the devices it sticks on. Check that the device you're testing on is picked.
+
+A page set to **On** in the Kalium sidebar's **Header** panel still follows **Enable On**.
+
+{% content-ref url="header-and-menus.md" %}
+[header-and-menus.md](header-and-menus.md)
+{% endcontent-ref %}
 
 ***
 
 ### The page scrolls sideways
 
-Something on the page is wider than the screen, usually a fixed width or a negative margin set in a page builder.
+Something on the page is wider than the screen, usually a fixed width or a negative margin.
 
 **To find it:** narrow your browser window to phone width and look for the element extending past the right edge.
 
-**To fix it:** in your page builder, set that element's width as a percentage rather than a pixel value, or give it its own mobile width. Check any custom CSS for fixed pixel widths that should be `max-width` instead.
+**To fix it:** in the builder or your page builder, set that element's width as a percentage rather than a pixel value, or give it its own mobile width. Builder elements set **Width** and **Max Width** per device in the **Advanced** tab's **Size** section. Check any custom CSS for fixed pixel widths that should be `max-width` instead.
 
 ***
 
 ### Hover effects don't work on touch screens
 
-This is expected, phones have no hover. Kalium's portfolio and product hover effects show on tap instead, which means one tap to reveal and a second to follow the link.
+This is expected, phones have no hover. Effects that show on hover show on tap instead, which means one tap to reveal and a second to follow the link.
 
-**If you'd rather the first tap follow the link**, either choose a hover effect that doesn't overlay content, or turn the hover overlay off for mobile in the relevant **Featured Image** settings.
+**On a product card**, each element's **Visibility**, in its **Advanced** tab, is set per device. Set it to **Always** on **Mobile** to show the element without a hover. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+
+Elsewhere, choose a hover effect that doesn't cover the content.
 
 ***
 
@@ -57,9 +128,9 @@ This is expected, phones have no hover. Kalium's portfolio and product hover eff
 
 Parallax scrolling is expensive on phones and often misaligns.
 
-**The fix:** turn parallax off in the row's settings, or set it per device where the element allows.
+**The fix:** turn parallax off in your page builder's row settings, or set it per device where the page builder allows.
 
-Where it doesn't, hide the parallax row on mobile using the row's visibility settings and show a simpler row in its place.
+Where it doesn't, hide the parallax row on mobile with the page builder's visibility settings and show a simpler row in its place.
 
 ***
 
@@ -69,7 +140,7 @@ Slider sizing belongs to the slider plugin, not to Kalium.
 
 Open the slider's own responsive settings and set the height and layer positions per device.
 
-Also check the padding on the builder row the slider sits in, a fixed-width row will clip a responsive slider no matter what the slider is set to.
+Also check the padding on the row the slider sits in. A fixed-width row will clip a responsive slider no matter what the slider is set to.
 
 ***
 
@@ -77,14 +148,17 @@ Also check the padding on the builder row the slider sits in, a fixed-width row 
 
 Font sizes are per device.
 
-1. **Kalium -> Typography**
-2. Open the setting for the element
-3. Switch to the **mobile** icon and set the size there
+1. Go to **Appearance** -> **Customize** -> **Styling** -> **Typography**.
+2. Open the setting, for example **H1**.
+3. Click the **mobile** device icon in the setting's label and set the size there.
+4. Click **Publish**.
 
 Headings are the usual offender. A 56px display heading that looks striking on a desktop overwhelms a phone screen, 28 to 32px is more typical.
 
-{% content-ref url="../typography/font-sizes.md" %}
-[font-sizes.md](../typography/font-sizes.md)
+Text inside the header, the footer and the builder layouts is sized on each element, in its **Typography** setting, which is per device too.
+
+{% content-ref url="../styling/typography.md" %}
+[typography.md](../styling/typography.md)
 {% endcontent-ref %}
 
 ***
@@ -93,7 +167,7 @@ Headings are the usual offender. A 56px display heading that looks striking on a
 
 When a grid reflows to a single column, images of different shapes make the page look untidy.
 
-Set an **Aspect Ratio** in the area's **Featured Image** settings so every image is cropped to the same shape, then regenerate your thumbnails.
+Set an **Aspect Ratio** on the card's **Post Image** element so every image is cropped to the same shape, then regenerate your thumbnails. See [Post Card](../post-types/blog/post-card.md).
 
 {% content-ref url="image-problems.md" %}
 [image-problems.md](image-problems.md)
@@ -117,4 +191,5 @@ The Customizer's device preview buttons are useful while you work, but they're a
 
 * **Open the site on a real phone.** Real devices have different fonts, a browser bar that takes up space, and touch instead of a mouse.
 * **Try both orientations.** Landscape catches layout problems portrait hides.
+* **Check a tablet and a small laptop.** The widths between 768px and 1199px are where the device rules above differ most.
 * **Test on both iPhone and Android** if you can. They render some things differently.
