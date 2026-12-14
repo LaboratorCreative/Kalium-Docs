@@ -24,7 +24,7 @@ You can choose between two layout types: **Default Layout** and **Centered Conte
 
 ### Carousel Items Alignment
 
-The gallery items can have a starting position that can be either **Left** (default) or **Center**:
+The gallery items can have a starting position that can be either **Center** (preselected on a new item) or **Left**, set in **Carousel Start Position**:
 
 <figure><img src="../../../.gitbook/assets/Carousel - Carousel Items Alignment.jpg" alt=""><figcaption></figcaption></figure>
 
