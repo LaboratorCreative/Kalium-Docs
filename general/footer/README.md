@@ -1,79 +1,163 @@
 ---
-description: The footer, its widget areas, and how it is put together.
+description: >-
+  Where the footer is set in the Customizer: the Global Footer and footers of
+  your own, Fixed Footer, the footer templates and hiding the footer on one
+  page.
 ---
 
 # Footer
 
-The Kalium footer is highly flexible and user-friendly, utilizing widget areas for easy customization. With the Block Editor, you can effortlessly add and arrange text, images, menus, and other elements, making it simple to create a footer that fits your design and functional needs.
+The footer is built in the Customizer, with the same builder as the header and the page layouts. This page covers the **Footer** list, what a footer's settings hold, the ready-made footer templates, **Fixed Footer**, and hiding the footer on one page.
 
-To edit footer options and its structure go to **Appearance -> Customize -> Footer**
+***
 
-<figure><img src="../../.gitbook/assets/Footer.jpg" alt=""><figcaption></figcaption></figure>
+### The Footer list
 
-In the **Footer** customizer section, you will find the following settings to design your footer:
+Go to **Appearance** -> **Customize** -> **Footer**. The section lists:
 
-<div align="center"><figure><img src="../../.gitbook/assets/Footer - Options.jpg" alt="" width="317"><figcaption><p>Footer Options</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Footer - Builder.jpg" alt="" width="314"><figcaption><p>Footer Builder with drag and drop interface</p></figcaption></figure></div>
+* **Global Footer**, always first. It shows on every page that no other footer takes.
+* Each footer you add, with its own on/off switch. A footer you add shows where its Display Conditions match.
+* **Add Footer**, the button that adds one.
 
-### Footer Options
+Click a footer's name to open its settings.
 
-Footer options offer straightforward functionalities, such as the ability to completely disable the footer if you use a separate plugin to build it.​
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Footer, listing Global Footer with its switch, one custom footer with its switch, and the Add Footer button.
+{% endhint %}
 
-#### Type
+The **Global Footer** has a switch too. Turn it off and pages that no other footer matches have no footer at all.
 
-The footer type determines its positioning on the page. Setting it to **Normal** will keep it within the document flow, aligning it below the main content. Selecting **Fixed** will position the footer behind the main content wrapper, adding extra scrolling space and allowing for a smooth revealing animation such as _Fade_ or _Slide_.
+Adding footers, choosing where each shows and which one wins are covered here:
 
-#### In Page Footer Options
+{% content-ref url="custom-footers.md" %}
+[custom-footers.md](custom-footers.md)
+{% endcontent-ref %}
 
-To edit footer settings for individual pages or other post types, go to the edit screen of the specific post or page, then scroll to **Parameters and Options -> Page Options -> Footer Options**
+{% hint style="info" %}
+To open the footer a page shows, point at the footer in the Customizer's preview and click the edit button that appears over it.
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/Footer - In Page Options.jpg" alt=""><figcaption><p>In Page Footer options</p></figcaption></figure>
+***
 
-#### Footer Visibility
+### What a footer's settings hold
 
-Overrides the global setting to enable or disable the footer on the current page.​
+Each footer's settings have two tabs.
 
-#### Fixed Footer
+| Tab | Setting | What it does |
+| --- | --- | --- |
+| **General** | **Footer Layout** | The footer's rows, columns and elements, built in the builder under the preview |
+| **General** | **Fixed Footer** | The page scrolls away to reveal the footer behind it, with **Effect** and **Enable On** (see [Fixed Footer](#fixed-footer)) |
+| **General** | **Display Conditions** | Where the footer shows. Footers you add only, since the Global Footer shows wherever no other footer does |
+| **Style** | **Background**, **Text**, **Headings**, **Links** | The colors and background of the whole footer. See [Styling](styling.md) |
 
-Apply a different footer type specifically for the current page.
+{% hint style="warning" %}
+Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing Top Row, Middle Row and Bottom Row.
+{% endhint %}
+
+***
 
 ### Footer Layout
 
-Creating your desired footer layout is straightforward. Click **Add Footer Row** to choose from a range of pre-defined footer row structures as shown below:
+A footer has three rows: **Top Row**, **Middle Row** and **Bottom Row**. They're always there, in that order, and each holds up to 6 columns. A row you leave empty prints nothing, and a footer with nothing in it takes no space on the page.
 
-<figure><img src="../../.gitbook/assets/Footer - Builder Columns.jpg" alt="" width="281"><figcaption><p>Available footer row structures</p></figcaption></figure>
+The builder opens in a dock under the preview whenever you open a footer. Building the footer, the elements you can use and the widget areas are covered here:
 
-You can add as many rows as needed to customize your footer layout.
+{% content-ref url="adding-editing-content.md" %}
+[adding-editing-content.md](adding-editing-content.md)
+{% endcontent-ref %}
 
-### Footer Elements
+***
 
-Similar to the header, the footer also utilizes a drag-and-drop builder for arranging elements. Below is the list of elements that footer supports:
+### Footer templates
 
-#### Row
+Every footer can start from one of seven templates. A new site's footer uses **Standard**.
 
-A row is a flexible container that can include multiple columns. It offers various Flexbox[^1] options to control the arrangement of both the container and its columns.​ You can also set the row width to full width.
+| Template | What it holds |
+| --- | --- |
+| **Standard** | In the Middle Row, the copyright line on one side and Social Icons on the other |
+| **Columns** | In the Middle Row, four columns: the logo with a short text, then three titled columns with a menu, contact details and Social Icons. The copyright line in the Bottom Row |
+| **Centered** | In the Middle Row, the logo, a menu and Social Icons in one column. The copyright line in the Bottom Row |
+| **Minimal** | In the Middle Row, the logo, a menu and Social Icons in three columns |
+| **Call to Action** | A heading and a **Get in Touch** button in the Top Row. The copyright line and Social Icons in the Middle Row |
+| **Widgets** | **Footer Widget Area 1** in the Middle Row, its widgets 4 per row on desktops, 2 on tablets and 1 on phones. The copyright line and Social Icons in the Bottom Row |
+| **Brand** | In the Middle Row, the logo, a short text and Social Icons, then three titled columns, each with a menu. The copyright line in the Bottom Row |
 
-It supports custom backgrounds, link and text colors, and common CSS properties like padding, margin, borders, as well as custom CSS classes.
+**Widgets** is the only template that holds a widget area. The others are built from elements, so you edit their text in the builder, not in **Appearance** -> **Widgets**.
 
-The row element also offers responsive visibility options, allowing you to control when and how it appears based on different device screen sizes.
+To apply a template:
 
-#### Column
+1. Go to **Appearance** -> **Customize** -> **Footer**.
+2. Open the footer, for example **Global Footer**.
+3. Click **Templates**, in the sidebar or in the dock's bar.
+4. Click a template.
+5. Confirm *Replace current builder content?*.
+6. Click **Publish**.
 
-The column element allows you to divide a row into multiple sections, each with customizable width and alignment. It also supports Flexbox and other CSS properties. Additionally, you can assign custom CSS classes for further styling.
+{% hint style="warning" %}
+Screenshot needed: the dock's Templates tab for the Global Footer, showing the seven footer templates.
+{% endhint %}
 
-The column element also includes responsive visibility options, similar to the row element.​
+A template replaces every row, column and element of the footer. The footer's **Fixed Footer** and **Style** settings stay as they are. See [Templates](../../builder/README.md#templates) for how templates work in every builder.
 
-#### Widget Area
+***
 
-After inserting the row and columns, they will automatically include Widget Area elements, which pulls content from the defined sidebar widgets. Currently, there are **6 available widget areas**, which are sufficient for creating a versatile footer structure:
+### Fixed Footer
 
-<figure><img src="../../.gitbook/assets/Footer Widget Areas.jpg" alt="" width="278"><figcaption></figcaption></figure>
+A fixed footer sits behind the page. As a visitor reaches the end of the page, the content scrolls away and uncovers the footer.
 
-Each widget area stacks content vertically by default. To arrange the content in columns, adjust the **Widgets Per Row** option by clicking the three dots in the **Widget Area** element options:
+1. Go to **Appearance** -> **Customize** -> **Footer**.
+2. Open the footer, for example **Global Footer**.
+3. Turn on **Fixed Footer**.
+4. Choose an **Effect**: **None**, **Fade** or **Slide**.
+5. In **Enable On**, choose the devices: **Desktop**, **Tablet** and **Mobile**.
+6. Click **Publish**.
 
-<figure><img src="../../.gitbook/assets/Widgets Per Row.jpg" alt="" width="267"><figcaption><p>Set the number of columns (optional)</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: a footer's General tab with Fixed Footer on, showing Effect and Enable On.
+{% endhint %}
 
-You can hide elements temporarily by toggling the :eye: eye icon next to each one.
+Things to know:
 
-In the following section, you’ll learn how to create the content for footer widgets.
+* **Each footer has its own Fixed Footer.** A footer you add can be fixed while the Global Footer isn't.
+* **Enable On** starts on **Desktop** and **Tablet**, so phones get an ordinary footer until you choose **Mobile**. On a device left out, the footer stays in the page's flow.
+* **A footer taller than the window** can still be scrolled to its last line.
+* **Fade** and **Slide** follow the visitor's reduced motion setting.
+* **The preview reloads** when you change any of these three settings.
 
-[^1]: Flexbox is a CSS layout model that simplifies arranging items within a container with flexible and responsive alignment.
+A Footer template part has its own **Fixed Footer** setting. See [Replace the Footer](../../template-parts/creating-template-parts/replace-the-footer.md).
+
+***
+
+### Hide the footer on one page
+
+A page, post or portfolio item can hide the footer, or show it where the Global Footer is switched off.
+
+1. Edit the page in the block editor.
+2. Click the **Kalium** icon in the editor's top bar to open the Kalium sidebar.
+3. Open the **Footer** panel.
+4. In **Footer**, choose **Inherit**, **Show** or **Hide**.
+5. Click **Save**.
+
+* **Inherit**, the default: the page shows the footer the Customizer picks for it.
+* **Hide**: the page has no Customizer footer. A Footer template part that matches the page still shows.
+* **Show**: the Global Footer shows on the page even while its switch is off. A footer you added whose conditions match the page still takes its place.
+
+{% content-ref url="../../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../../other/kalium-sidebar.md)
+{% endcontent-ref %}
+
+***
+
+### In this section
+
+{% content-ref url="custom-footers.md" %}
+[custom-footers.md](custom-footers.md)
+{% endcontent-ref %}
+
+{% content-ref url="adding-editing-content.md" %}
+[adding-editing-content.md](adding-editing-content.md)
+{% endcontent-ref %}
+
+{% content-ref url="styling.md" %}
+[styling.md](styling.md)
+{% endcontent-ref %}
