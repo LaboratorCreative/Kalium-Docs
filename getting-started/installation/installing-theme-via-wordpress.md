@@ -20,7 +20,7 @@ Installing the Kalium theme via WordPress is the simplest and most efficient met
 ### Step 2: Install the Theme
 
 1. Log in to your **WordPress dashboard**.
-2.  Go to **Appearance -> Themes**\
+2.  Go to **Appearance** -> **Themes**\
     &#x20;
 
     <figure><img src="../../.gitbook/assets/install-step-1.jpg" alt=""><figcaption></figcaption></figure>
