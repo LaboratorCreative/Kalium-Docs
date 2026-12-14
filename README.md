@@ -29,7 +29,7 @@ layout:
 # Introduction
 
 {% hint style="info" %}
-You are viewing the Kalium 4 documentation. Kalium 5 is the current version.
+You are viewing the Kalium 4 documentation. Kalium 5 is the current version: see the [Kalium 5 documentation](https://docs.kaliumtheme.com/).
 {% endhint %}
 
 Thank you for choosing Kalium!  🎉&#x20;
