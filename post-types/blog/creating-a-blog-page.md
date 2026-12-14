@@ -14,7 +14,9 @@ If you don't want your home page to list your posts, create a separate page for 
 2. Enter a title for your blog page, such as **"Blog"**, **"Thoughts"** or **"News"**.
 3. Click **Publish**.
 
-![Creating the Blog Page](../../.gitbook/assets/blog-2.jpg)
+{% hint style="warning" %}
+Screenshot needed: the block editor with a new page titled "Blog", ready to publish, with the Kalium sidebar available.
+{% endhint %}
 
 ### Set it as the posts page
 
@@ -45,7 +47,9 @@ The **Blog Posts** widget lists posts on any page you build with Elementor, in a
 2. Enter a title, for example "Blog" or "Latest News".
 3. Click **Edit with Elementor**.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-elementor-1.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the block editor with a new page titled and the Edit with Elementor button in the toolbar.
+{% endhint %}
 
 #### Add the Blog Posts widget
 
