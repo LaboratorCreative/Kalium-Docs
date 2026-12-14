@@ -1,41 +1,82 @@
 ---
-description: How links look and animate inside your content.
+description: >-
+  Pick how links in your content look and animate, and whether the other links
+  are underlined.
 ---
 
 # Link Styles
 
-Links inside pages, blog posts and other related entry content can have custom link animation / style, which can be edited on **Appearance** -> **Customize** -> **Styling** -> **Links**
+This page covers the two tabs of **Styling** -> **Links**. **Styled** picks an animated style for the links in your content. **Plain** sets whether the other links are underlined.
 
-The default link style is Animated Underline which dates back from very first version of Kalium but you can change them to your preferred style and animation.
+Go to **Appearance** -> **Customize** -> **Styling** -> **Links**.
 
-Every link style has its own set of options which you can set for individual styling.
+{% hint style="warning" %}
+Screenshot needed: Styling -> Links, Styled tab, with the four Link Style thumbnails (Standard, Underline, Swap, Fill) and Underline's Line Options.
+{% endhint %}
 
-### Standard
+Link colors are set by **Links** in **Styling** -> **Colors**. See [Colors](colors.md).
 
-This type of link style is common on all websites. It makes plain links with default underline styling applied by the browser and has no custom options.
+***
 
-### Underline
+### Styled
 
-This type of link style is more advanced in terms of appearance and options.&#x20;
+**Link Style** applies to links in running text: the text of posts, pages, excerpts and comments, and elements that use it, such as a **Text** element with **Apply Link Style** on. Pick a style from its thumbnails:
 
-**Type** makes it Static or Animated. For an animated one, **Animation** sets the direction: Left, Right, Left to Right, Inside Out or Outside In. **Thickness**, **Position** (Bottom or Line-through) and **Line Color** apply to both.
+| Link Style | What it does |
+| --- | --- |
+| **Standard** | No effect. Links change color on hover and follow the **Plain** tab's underline. |
+| **Underline** (the default) | A line under the link, static or animated |
+| **Swap** | On hover, the text slides out and a copy in the hover color slides in |
+| **Fill** | A background or a text color fills the link on hover |
 
-A common option is to make everything go in reverse animation by toggling **Reverse State**, which is available for the Underline and Fill styles.
+Each style except **Standard** has its own options below the thumbnails.
+
+#### Underline
+
+Under **Line Options**:
+
+* **Type**: **Static** or **Animated** (the default).
+* **Animation**: shown for **Animated**. **Left**, **Right** (the default), **Left to Right**, **Inside Out** or **Outside In**.
+* **Thickness**: the line's thickness. Empty, it's 1px.
+* **Position**: **Bottom**, or **Line-through** for a line across the text.
+* **Line Color**: the line's color. Empty, it follows the link color.
 
 <figure><img src="../.gitbook/assets/Link Style - Underline.jpg" alt="" width="348"><figcaption><p>Underline link style options</p></figcaption></figure>
 
-### Swap
+#### Swap
 
-This link style swaps the link in two directions **Top** and **Bottom**.
+Under **Swap Options**, **Direction** sets where the text moves: **Top** or **Bottom**.
 
-### Fill
+{% hint style="info" %}
+Swap doesn't support links that wrap onto more than one line. They may look distorted.
+{% endhint %}
 
-This link style has two types: **Background** and **Text**.&#x20;
+#### Fill
 
-Background type sets the filling animation in specified direction: **top**, **bottom**, **left** and **right**.&#x20;
+Under **Fill Options**, **Type** is **Background** or **Text**:
 
-Text type animates the filling color inside text based horizontal direction **forwards** or **backwards**.
+* **Background** fills the link's background. Its **Direction** is **Top**, **Right**, **Bottom** or **Left**.
+* **Text** fills the text's color. Its **Direction** is **Forwards** or **Backwards**.
 
-With Background type and **Direction** set to **Top**, a **Show Underline** toggle appears, and its own **Thickness** with it.
+With **Background** and **Direction** set to **Top**, **Show Underline** appears. Turn it on to keep a line under the link at rest, and set its **Thickness**.
 
 <figure><img src="../.gitbook/assets/Link Style - Fill.jpg" alt="" width="343"><figcaption><p>Fill link style options</p></figcaption></figure>
+
+#### Reverse State
+
+For **Underline** and **Fill**. Turn it on to run the effect in reverse: the link starts in its hover look and loses it on hover.
+
+***
+
+### Plain
+
+**Text Decoration** sets the underline of every link the Link Style doesn't reach, and of every link while **Link Style** is **Standard**.
+
+* **Normal**: **None** or **Underline** (the default), for the link at rest.
+* **Hover**: **None** or **Underline** (the default), for the link under the pointer.
+
+Set **Normal** to **None** and **Hover** to **Underline** to show the underline on hover only.
+
+{% hint style="info" %}
+Click **Preview Style Guide** in the section's title bar to see your links in the Style Guide, in the preview. See [Style Guide](style-guide.md).
+{% endhint %}
