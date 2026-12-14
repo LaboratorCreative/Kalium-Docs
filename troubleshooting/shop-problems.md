@@ -1,24 +1,32 @@
 ---
-description: Add to cart, the cart drawer, product galleries and pagination.
+description: >-
+  Add to cart, the mini cart, store layouts and their Layout Builder switches,
+  plugin output, columns, product galleries and sticky boxes.
 ---
 
 # Shop Problems
 
-Many shop issues below were fixed in past Kalium releases, so **update to the latest version first**, it resolves a good proportion of them outright.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, and boxes that should stay in view.
+
+Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
 {% hint style="info" %}
-**Payments, shipping, tax and stock are WooCommerce's own settings**, under **WooCommerce -> Settings**. Kalium controls how the shop *looks*, not how it processes orders. If something isn't working about an order, check WooCommerce first.
+**Payments, shipping, tax and stock are WooCommerce's own settings**, under **WooCommerce** -> **Settings**. Kalium controls how the store looks, not how it processes orders. If something about an order isn't working, check WooCommerce first.
 {% endhint %}
 
 ***
 
-### Add to Cart does nothing
+### Add to Cart is missing or does nothing
 
 **Check first, in order:**
 
-1. **Is Catalog Mode on?** **Customize -> WooCommerce -> Product Catalog -> Catalog Mode** turns your shop into a browsable catalog with no buying. If it's on, this is the setting working as intended.
-2. **Are you up to date?** This was fixed for sites with WooCommerce's AJAX add-to-cart disabled, and again for the cart drawer not opening.
-3. **Is there a JavaScript error?** Check your browser console. Usually script combining in an optimization plugin.
+1. **Is Catalog Mode on?** **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog** -> **Catalog Mode** turns the store into a catalog with no buying. It removes every add to cart button and form, and sends the cart and checkout pages to the shop page. If it's on, this is the setting working as intended.
+2. **Does the layout hold the element?** On a product page, the **Add to Cart** element prints WooCommerce's form. On the shop, each product card needs its own **Add to Cart** element. If you removed or hid one, show it again. See [Product Page](../post-types/woocommerce/product-page.md) and [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+3. **Is there a JavaScript error?** Check your browser console. It's usually script combining or delaying in an optimization plugin.
+
+{% content-ref url="../post-types/woocommerce/product-catalog/README.md" %}
+[README.md](../post-types/woocommerce/product-catalog/README.md)
+{% endcontent-ref %}
 
 ***
 
@@ -28,11 +36,17 @@ This isn't a Kalium setting. Check WooCommerce, and any membership or wholesale 
 
 ***
 
-### The cart drawer doesn't open or close
+### The mini cart doesn't open, or opens the wrong way
 
-**Check first:** **Customize -> Header -> Cart -> Click Action**. If it's set to *Go to Cart Page*, there's no drawer at all. That's by design.
+The header's cart icon is the **Cart** element of the header layout. Its **Click** setting decides what a click does:
 
-If it's set to open the drawer and nothing happens, update Kalium. This was fixed for the drawer not opening from a product page, and for it not closing after a quantity change.
+* **Opens the Mini Cart** opens the mini cart.
+* **Goes to the Cart Page** goes to the cart, with no mini cart at all. That's by design.
+
+Whether the mini cart is a drawer or a popup is set once for the store, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart** -> **Type** (**Drawer** or **Popup**). For a popup, the **Cart** element's **Shows On** decides whether it opens on **Click** or on **Hover**.
+
+**The mini cart doesn't open after a product is added.**\
+That's **Add to Cart Behavior** in **WooCommerce** -> **General Settings**. Set it to **Show Mini Cart**.
 
 {% content-ref url="../post-types/woocommerce/general-settings/mini-cart.md" %}
 [mini-cart.md](../post-types/woocommerce/general-settings/mini-cart.md)
@@ -40,19 +54,88 @@ If it's set to open the drawer and nothing happens, update Kalium. This was fixe
 
 ***
 
-### The column switcher doesn't work
+### The cart is missing from the header
 
-Update. This was fixed twice.
-
-{% hint style="info" %}
-**Product Columns** and **Masonry Mode** are hidden when **Columns Switcher** is off, because they depend on it. If those settings have disappeared, that's why.
-{% endhint %}
+1. **Is WooCommerce active?** The **Cart** element needs it.
+2. **Does the header layout hold a Cart element?** Open the header in **Appearance** -> **Customize** -> **Header** and check each device. See [Header Layout](../general/header/header-layout/README.md).
+3. **Is Hide when Empty on?** The **Cart** element then hides while the cart is empty. Add something to the cart to check.
 
 ***
 
-### Grid columns are wrong on mobile
+### My Cart, Checkout or My Account page content doesn't show
 
-**Product Columns is per device.** Click the mobile icon beside the setting and set the value explicitly, the desktop count doesn't carry down.
+While a page's **Layout Builder** switch is on, which it is by default, the page shows its layout in place of its own content. Text, a shortcode or a block added to the page doesn't show. A note below **Layout Builder** tells you when the page holds content of its own.
+
+**Either** move that content into the layout, for example in a **Text** element, **or** turn the switch off:
+
+1. Go to **Appearance** -> **Customize** -> **WooCommerce**.
+2. Open the page, for example **Checkout Page**, or **Cart** -> **Cart Page**.
+3. Turn **Layout Builder** off.
+4. Click **Publish**.
+
+The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have their own switch. The Product Catalog and the Product Page have none.
+
+{% content-ref url="../post-types/woocommerce/cart.md" %}
+[cart.md](../post-types/woocommerce/cart.md)
+{% endcontent-ref %}
+
+***
+
+### The cart or checkout looks like WooCommerce's own, not the layout
+
+That page's **Layout Builder** switch is off, so WooCommerce prints the page its own way, and the layout, its views and the builder are hidden.
+
+On a site updated from Kalium 4, the updater turns a page's switch off where that page didn't hold WooCommerce's classic shortcode: a Cart or Checkout page that held WooCommerce's block or no cart or checkout at all, and a My Account page without the account shortcode. Turn the switch on to use the layout.
+
+{% content-ref url="../post-types/woocommerce/checkout.md" %}
+[checkout.md](../post-types/woocommerce/checkout.md)
+{% endcontent-ref %}
+
+***
+
+### A plugin's button or field is missing from a store page
+
+Many plugins add to WooCommerce's pages through its hooks. In a layout, that output stands beside the element it sat next to, and moves with it. It goes missing when:
+
+* **You removed or hid that element.** Show it again, or add a **WooCommerce Hook** element for the plugin's hook where the output belongs.
+* **The plugin prints where no element stands**, such as before or after the main content, or in WooCommerce's sidebar. Add a **WooCommerce Hook** for that hook.
+* **The plugin uses a page template or child theme template** that the layout prints in place of.
+* **The plugin adds only to WooCommerce's Cart or Checkout block.** The layouts run WooCommerce's classic cart and checkout. Turn that page's **Layout Builder** off and keep the block on the page.
+
+Plugins on Store Pages covers each case and the fixes in order:
+
+{% content-ref url="../post-types/woocommerce/plugins-on-store-pages.md" %}
+[plugins-on-store-pages.md](../post-types/woocommerce/plugins-on-store-pages.md)
+{% endcontent-ref %}
+
+***
+
+### A section I placed on a store page doesn't show
+
+A Section template part placed at a WooCommerce location that a layout prints, such as **Cart Before** or **Product Summary**, doesn't show while the layout is in use. Place it with the **Section** element inside the layout instead.
+
+{% content-ref url="../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md" %}
+[placing-a-section-with-the-builder.md](../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
+{% endcontent-ref %}
+
+***
+
+### The Columns Switcher doesn't show
+
+The **Columns Switcher** is an element of the **Product Catalog** layout, in the toolbar row of both templates.
+
+* **It shows on desktop only.** Tablets and phones use the **Products Loop**'s **Columns** for that device.
+* **It shows nothing on a page that lists no products**, such as an empty category.
+* **Views** sets the choices it offers. With one choice ticked, there's nothing to switch.
+
+***
+
+### The shop shows the wrong number of columns
+
+**Columns** is a setting of the **Products Loop** element in the **Product Catalog** layout, and it's **per device**: 3 on desktop, 2 on tablet and 1 on mobile by default. Click the device icon beside it and set each value. The desktop count doesn't carry down.
+
+**I changed Columns and the shop still shows the old count.**\
+A pick in the **Columns Switcher** overrides **View** and the desktop **Columns**, and it's remembered for that visitor's next visit, yours included. Click the count you want in the switcher, or test in a private browser window.
 
 {% content-ref url="../other/responsive-settings.md" %}
 [responsive-settings.md](../other/responsive-settings.md)
@@ -60,65 +143,78 @@ Update. This was fixed twice.
 
 ***
 
-### Pagination loses my filters, or shows pages that don't exist
+### The shop's sidebar is hidden
 
-Update first. This was fixed for compatibility with Product Filters for WooCommerce, for the mobile pagination layout, and for a hover overlay covering the pagination and blocking clicks.
+The **Filters Toggle** shows and hides the layout's **Widget Area**.
 
-If it persists, filtered pagination depends on your **filter plugin** generating proper page addresses. Check that plugin's own settings.
-
-***
-
-### Product images don't load on the first visit
-
-A timing issue, fixed in a past release. Update.
+* **Default State** sets whether the sidebar starts shown or hidden. A visitor's own toggle is remembered.
+* On tablets and phones the sidebar always opens as a drawer from the toggle.
+* A **Widget Area** without widgets takes no room, and the toggle hides with it. Add widgets to **Shop Archive** under **Appearance** -> **Widgets**.
 
 ***
 
 ### The product gallery looks wrong
 
-**Check first:** which **Shop Single Gallery Type** is selected. Each shows a different set of settings, and most of the screen is hidden when *Simple* is chosen.
+**Check first:** the **Type** of the **Product Gallery** element, in **Appearance** -> **Customize** -> **WooCommerce** -> **Product Page**. Each type shows a different set of options:
 
-Known issues that have since been fixed include vertical gallery thumbnails on mobile and a gap in vertical carousel mode, so update if you see either.
+* **Simple** is a slider without thumbnails.
+* The grids turn into a slider on phones while **Carousel on Mobile** is on, which it is by default.
+* Zoom is **Mouse/Touch Behavior**: **Zoom**, **Lightbox** or **None**.
+
+The sizes the gallery loads come from WooCommerce's **Product Images**, not the element. See [Image Problems](image-problems.md).
 
 {% hint style="info" %}
-**If the product page uses Elementor's page template**, Kalium deliberately hands the gallery over to WooCommerce's own, because Elementor's product widget expects that markup. This is intended. To keep Kalium's gallery, use a Kalium page template for products instead.
+**If a product uses Elementor's full width page template**, Kalium hands the gallery over to WooCommerce's own, because Elementor's product widget expects that markup. This is intended.
 {% endhint %}
 
-{% content-ref url="../post-types/woocommerce/product-images.md" %}
-[product-images.md](../post-types/woocommerce/product-images.md)
+{% content-ref url="../post-types/woocommerce/product-page.md" %}
+[product-page.md](../post-types/woocommerce/product-page.md)
 {% endcontent-ref %}
 
 ***
 
-### Cart totals don't update when the quantity changes
+### Cart Totals doesn't stay in view while the cart scrolls
 
-Fixed in a past release. Update.
+**Cart Totals** has no **Sticky** switch of its own. Give the element a **Sticky** position:
 
-***
+1. Open **Appearance** -> **Customize** -> **WooCommerce** -> **Cart** -> **Cart Page**.
+2. Click **Cart Totals** to open its settings.
+3. Open the **Advanced** tab, then the **Layout** section.
+4. Beside **Position**, click the **Desktop** icon.
+5. Set **Position** to **Sticky**.
+6. Click **Publish**.
 
-### The My Account or password reset form is broken
+**It sticks, but not the way you expect:**
 
-Both were fixed, the reset password layout when the My Account image was enabled, and the login form not being visible by default. Update.
+* **It doesn't move at all.** A sticky element moves only inside its column, so the column must be taller than the box, as it is beside the **Cart Table** in the **Standard** template.
+* **It sticks on tablets and phones too.** Sticky carries down to smaller devices. Click the tablet icon and set **Position** to **Default**.
+* **It sits under the header, or too far below it.** Set the top of **Position Offset**.
 
-{% content-ref url="../post-types/woocommerce/my-account.md" %}
-[my-account.md](../post-types/woocommerce/my-account.md)
+The product page's summary column is sticky the same way in all four Product Page templates. Its **Position Offset** sets the gap below the header.
+
+{% content-ref url="../builder/element-settings.md" %}
+[element-settings.md](../builder/element-settings.md)
 {% endcontent-ref %}
 
 ***
 
-### Product borders look wrong after a WooCommerce update
+### Pagination loses my filters, or shows pages that don't exist
 
-Fixed after WooCommerce 10. Update Kalium.
+Filtered pagination depends on your **filter plugin** generating proper page addresses. Check that plugin's own settings, and update both the plugin and Kalium.
+
+The pagination itself is a part of the **Products Loop**, with the blog's options. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md#pagination).
 
 ***
 
 ### The free shipping bar never appears
 
-It needs three things, and all three must be true:
+All of these must be true:
 
-1. A **free shipping method** set up in WooCommerce
-2. A **minimum order amount** on that method
-3. The current page ticked under **Locations to Show**
+1. A **free shipping method** is set up in WooCommerce, with a **minimum order amount**.
+2. **Free Shipping Bar** is on in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
+3. The page shows a bar: the mini cart drawer shows one by itself, and a store page needs a **Free Shipping Bar** element in its layout. Of the shipped templates, only the Cart Page's **Standard** holds one.
+
+If a customer's shipping address falls in a zone with no free shipping, the bar disappears. That's intended.
 
 {% content-ref url="../post-types/woocommerce/general-settings/free-shipping-bar.md" %}
 [free-shipping-bar.md](../post-types/woocommerce/general-settings/free-shipping-bar.md)
@@ -126,12 +222,16 @@ It needs three things, and all three must be true:
 
 ***
 
-### The WooCommerce options are missing from the Customizer
+### My child theme's WooCommerce templates stopped working
 
-WooCommerce isn't active. It's the only option group that disappears entirely when its plugin is inactive.
+A layout prints in place of the templates it lays out, a child theme's copies included. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**.
+
+{% content-ref url="child-theme-problems.md" %}
+[child-theme-problems.md](child-theme-problems.md)
+{% endcontent-ref %}
 
 ***
 
-### The cart is missing from the header
+### The WooCommerce options are missing from the Customizer
 
-Either WooCommerce isn't active, or **Hide when Empty** is on and your cart is empty. Add something to the cart to check.
+WooCommerce isn't active. **Appearance** -> **Customize** lists **WooCommerce** only while the plugin is active.
