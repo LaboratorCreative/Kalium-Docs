@@ -1,47 +1,50 @@
 ---
-description: A single message shown across the whole store.
+description: A single message shown across the whole store, and what to use when you need more than one line.
 ---
 
 # Store Notice
 
-The Store Notice feature in WooCommerce allows you to display a message across your online store, ideal for announcements or updates.
+The Store Notice is WooCommerce's one-line message shown on every page of your site, the place for something everyone needs to know: a sale, a shipping delay, holiday closing dates. This page covers turning it on, writing it, and placing a section when one line isn't enough.
 
-It's a single bar visible on every page, the right place for something everyone needs to know: a sale, a shipping delay, holiday closing dates.
+***
 
-### How to Use the Store Notice
+### Turn on the Store Notice
 
-Navigate to **Appearance -> Customize -> WooCommerce -> Store Notice** in your WordPress dashboard.
+1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
+2. Click **Store Notice**.
+3. Enter your message in **Store notice**.
+4. Tick **Enable store notice**.
+5. Click **Publish**.
 
-<figure><img src="../../.gitbook/assets/woocommerce-store-notice.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> WooCommerce -> General Settings -> Store Notice, with the Store notice text and Enable store notice ticked, and the notice bar in the preview.
+{% endhint %}
 
-It has the following options:
+The preview shows the notice as you type. Both settings are WooCommerce's own. Kalium opens them from **General Settings**, beside WooCommerce's **Product Images** and **Checkout**.
 
-* **Enable/Disable Notice**: Check the box to show the notice bar on your site. Uncheck to hide it.
-* **Store Notice**: Enter the message you want to display.
+Kalium shows the notice as a bar along the bottom of the window, in your theme's colors, with a close button on the right.
 
-You can preview the notice live as you edit it, making sure it looks just right before going live.
+{% hint style="info" %}
+**Visitors can dismiss the notice**, and it then stays hidden for them. Change the text and it shows again, even to visitors who dismissed the old one. To check it after dismissing it yourself, use a private browsing window.
+{% endhint %}
 
 ***
 
 ### Writing a good notice
 
-**Keep it to one line.** It's a bar, not a paragraph. "Free shipping on orders over $50" works; three sentences about your shipping policy doesn't.
+**Keep it to one line.** It's a bar, not a paragraph. "Free shipping on orders over $50" works; three sentences about your shipping policy don't.
 
 **Say what it means for the customer**, not what happened internally. "Orders placed after 20 December ship in January" beats "Our warehouse is closed for the holidays."
 
-**Turn it off when it's no longer true.** A notice about a sale that ended last month makes a shop look neglected. It's one checkbox, uncheck it.
+**Turn it off when it's no longer true.** A notice about a sale that ended last month makes a shop look neglected. Untick **Enable store notice**.
 
-{% hint style="info" %}
-**Visitors can dismiss the notice**, and once dismissed it stays hidden for them. If you've changed the text and want to check it, use a private browsing window.
-{% endhint %}
+The notice takes simple HTML, such as a link to your sale page.
 
 ***
 
 ### Styling it
 
-The notice is styled to match your theme automatically, so it picks up your colors without any work.
-
-To change how it looks, use a CSS snippet or **Appearance -> Customize -> Additional CSS**. The notice has its own class, so you can target it without affecting anything else.
+To change how the notice looks, add CSS in a snippet or in **Appearance** -> **Customize** -> **Additional CSS**. The notice has its own class, `.woocommerce-store-notice`, so you can style it without affecting anything else.
 
 {% content-ref url="../../other/custom-code.md" %}
 [custom-code.md](../../other/custom-code.md)
@@ -51,17 +54,31 @@ To change how it looks, use a CSS snippet or **Appearance -> Customize -> Additi
 
 ### When you need more than one line
 
-The Store Notice is deliberately simple, one message, everywhere, no formatting. When that isn't enough, a **Template Part** of type *Section* gives you the full editor and much more control:
+The Store Notice is one message, everywhere. When that isn't enough, a Template Part of type **Section** gives you the full editor and more control:
 
-* **Rich content**: images, buttons, several lines, your own layout
-* **Show it on chosen pages only**: the shop but not the blog, the cart but not the checkout
-* **Show it at a chosen time**: a weekend sale banner that appears on Saturday and goes on Sunday night
-* **Show it to some visitors only**: logged-in customers, or first-time visitors
+* **Rich content**: images, buttons, several lines, your own layout.
+* **Chosen pages only**: the shop but not the blog, the cart but not the checkout.
+* **A chosen time**: a weekend sale banner that shows on Saturday and goes on Sunday night.
+* **Some visitors only**: logged-in customers, or first-time visitors.
 
-Place it with a **Header After** location and a display condition for where it belongs.
+Where you place the section depends on where it should show.
 
-{% content-ref url="../../template-parts/creating-template-parts/creating-a-section/" %}
-[creating-a-section](../../template-parts/creating-template-parts/creating-a-section/)
+#### Above every page's content
+
+Place the section at the **Header After** location, with Display Conditions for the pages it belongs on, for example **WooCommerce** -> **Cart Page**. It shows below the header, outside the page's layout, on the store's pages and everywhere else alike.
+
+{% content-ref url="../../template-parts/settings/placement.md" %}
+[placement.md](../../template-parts/settings/placement.md)
+{% endcontent-ref %}
+
+#### Inside a store page
+
+To show the section inside the Product Catalog, a product page, the cart, the checkout or the account, for example right above the cart's table, add a **Section** element to that page's layout and pick the section in it. Turn on **Respect Its Conditions** to let the section's own Display Conditions decide where it shows.
+
+A section placed at a WooCommerce location inside these layouts, such as **Cart Before**, doesn't show while the layout is in use. The **Section** element is the way in.
+
+{% content-ref url="../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md" %}
+[placing-a-section-with-the-builder.md](../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
 {% endcontent-ref %}
 
 For something that needs attention rather than a passing glance, a popup may suit better:
@@ -75,10 +92,13 @@ For something that needs attention rather than a passing glance, a popup may sui
 ### Common questions
 
 **The notice doesn't appear.**\
-Check the box is ticked and the message isn't empty. If you've dismissed it yourself, try a private browsing window.
+Check that **Enable store notice** is ticked. If you dismissed the notice yourself, try a private browsing window. The notice doesn't show on the Maintenance Mode page.
 
-**The whole WooCommerce section is missing from the Customizer.**\
-WooCommerce isn't active. It's the only option group that disappears entirely without its plugin.
+**The notice shows "This is a demo store for testing purposes".**\
+**Store notice** is empty, so WooCommerce shows its default text. Enter your own message.
+
+**The WooCommerce section is missing from the Customizer.**\
+WooCommerce isn't active.
 
 **I want a different notice on different pages.**\
-Store Notice shows one message everywhere. Use a Section template part instead.
+The Store Notice shows one message everywhere. Use a Section template part instead, as described above.
