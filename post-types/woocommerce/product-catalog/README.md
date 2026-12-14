@@ -1,271 +1,268 @@
 ---
-description: The shop grid, its columns, filters and pagination.
+description: >-
+  Lay out the shop page and product archives in the builder: templates,
+  elements, the Products Loop, the sidebar and filters, views, and Catalog
+  Mode.
 ---
 
 # Product Catalog
 
-Customizing the appearance and style of your shop page is essential for creating a visually appealing and user-friendly online store. The Product Catalog settings in WooCommerce allow you to control many aspects of how products are shown on your shop page. You can find these settings under **Appearance -> Customize -> WooCommerce -> Product Catalog**.
+The Product Catalog is the layout of the pages that list your products. This page covers its templates, its elements, how the Products Loop picks and arranges products, the sidebar and its Filters Toggle, catalog views, and **Catalog Mode**.
 
-## Layout
+{% hint style="warning" %}
+Screenshot needed: the Customizer at WooCommerce -> Product Catalog, with the Catalog Layout card, the Cards heading with its three links, the Options heading with Catalog Mode, and the builder docked under the shop preview.
+{% endhint %}
 
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-layout.jpg" alt="" width="338"><figcaption></figcaption></figure>
+***
 
-Choose between two main layout styles for displaying your products:
+### Open the Product Catalog
 
-* Grid
-* List
+1. Go to **Appearance** -> **Customize** -> **WooCommerce**.
+2. Click **Product Catalog**.
 
-#### Products per Page
+The section holds, from top to bottom:
 
-Set the number of products to display per page. It starts at 12 and applies to both layouts.
+* **Catalog Layout**, the builder for the page. It opens in the dock under the preview.
+* **Cards**, a heading with three links: **Grid Product Card**, **List Product Card** and **Category Card**. See [Product Card](product-card.md) and [Category Card](category-card.md).
+* **Options**, a heading with **Catalog Mode** and **Hide Prices**. See [Catalog Mode](#catalog-mode).
+* WooCommerce's own **Shop page display**, **Category display** and **Default product sorting**, below a line.
 
-#### Product Columns
+The preview loads the shop page. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../../builder/README.md).
 
-Adjust the number of columns for the grid layout. This option is responsive, allowing you to configure different column numbers for various device sizes.
+#### Which pages it lays out
 
-#### Gap
+* The shop page you set in **WooCommerce** -> **Settings** -> **Products**.
+* A product search.
+* The archive of every product category, tag, brand and attribute.
 
-The spacing between products in the grid.
+The layout prints in place of WooCommerce's `archive-product.php` and `taxonomy-product-*.php`, a child theme's copy included. A template that a plugin supplies from its own folder still loads.
 
-#### Masonry Mode
+{% hint style="info" %}
+WooCommerce's own columns and rows settings aren't in the Customizer. The **Products Loop** sets the columns, and its **Query** the number of products per page.
+{% endhint %}
 
-Enable this mode to position product blocks based on available vertical space rather than static rows, creating a more dynamic and visually engaging layout.
+***
 
-## Card
+### Templates
 
-A product card is the visual representation of a product in your catalog. It showcases essential details like the product image, title, price, and other optional information you may wish to include. There are two types of product cards available:
+The Product Catalog starts from one of two templates. Both have three rows:
 
-* [**Grid Product Card**](product-card.md#grid-product-card)
-* [**List Product Card**](product-card.md#list-product-card)
+1. A heading: **Breadcrumb**, **Page Title** and **Archive Description**.
+2. A toolbar: **Results Count** on the left, **Columns Switcher** and **Sorting Dropdown** on the right.
+3. The products: a **WooCommerce Hook**, **Notices** and the **Products Loop**.
 
-For a comprehensive guide on each type of product card and detailed customization options, refer to the dedicated article available through the links below.
+| Template | Layout |
+| --- | --- |
+| **Standard** | The default. The products take the full row. |
+| **Sidebar** | Adds a **Filters Toggle** to the toolbar, and a **Widget Area** in a column a quarter of the row wide, beside the products. On mobile, the widgets go below. |
+
+A row that shows nothing takes no room, so a page without a toolbar has its products right below the heading.
+
+To apply a template:
+
+1. Open **WooCommerce** -> **Product Catalog**.
+2. Click **Templates**.
+3. Click a template.
+4. Confirm *Replace current builder content?*.
+5. Click **Publish**.
+
+A template replaces the whole layout. It doesn't change the product cards. See [Templates](../../../builder/README.md#templates).
+
+{% hint style="warning" %}
+Screenshot needed: the Templates tab of WooCommerce -> Product Catalog, showing Standard and Sidebar.
+{% endhint %}
+
+***
+
+### Elements
+
+A catalog layout offers the Core elements, such as **Breadcrumb**, **Heading**, **Text**, **Group** and **Widget Area**, and these **Shop** elements:
+
+| Element | What it shows |
+| --- | --- |
+| **Page Title** | The shop page's title, a category's name or the search made |
+| **Archive Description** | The shop page's content, or the description of the category or tag on show |
+| **Results Count** | WooCommerce's line that counts the products shown |
+| **Sorting Dropdown** | WooCommerce's sorting menu |
+| **Columns Switcher** | Buttons that switch the products between a list and a number of columns |
+| **Filters Toggle** | A button that shows and hides the layout's **Widget Area** |
+| **Notices** | WooCommerce's messages, such as a product added to the cart |
+| **Free Shipping Bar** | The progress bar toward free shipping |
+| **Product Categories** | The product categories, each in the **Category Card** |
+| **Products Loop** | The products, each in a product card. It holds the **Query**, **Product Categories**, **Pagination** and **No Products** |
+| **WooCommerce Hook** | What plugins add to one of the catalog's WooCommerce hooks |
+
+The Core elements are described on [Elements](../../../builder/elements.md). The settings every element shares, such as **Margin**, **Visible On** and **Custom CSS**, are on [Element Settings](../../../builder/element-settings.md).
+
+The catalog has no **Taxonomy Filter**. To filter products, put WooCommerce's filter widgets in the sidebar's widget area (see [The sidebar and the Filters Toggle](#the-sidebar-and-the-filters-toggle)).
+
+{% hint style="info" %}
+An element shows nothing where a plugin removes the WooCommerce output it stands for. For example, a plugin that removes the result count also hides **Results Count**. What plugins add to the page, and the **WooCommerce Hook** element, are covered on [Plugins on Store Pages](../plugins-on-store-pages.md).
+{% endhint %}
+
+#### Page Title and Archive Description
+
+* **Page Title**: **Tag**, **Heading 1** by default, and **Color** on the **Style** tab.
+* **Archive Description**: **Color** on the **Style** tab.
+
+#### Results Count and Sorting Dropdown
+
+Both are WooCommerce's own and have no options. The order the dropdown starts on is the **Query**'s **Order By** (see [Choose which products are listed](#choose-which-products-are-listed)).
+
+#### Columns Switcher
+
+**Views** sets what the switcher offers: **List**, and **2 Columns** to **6 Columns**. **List**, **3 Columns** and **4 Columns** are ticked by default. **List** shows the products in the [List Product Card](product-card.md).
+
+* The switcher shows on desktop only.
+* A customer's pick is remembered for their next visit.
+* It shows nothing on a page that lists no products.
+
+#### Filters Toggle
+
+* **Toggle Action**: **Sidebar** (the default) hides and shows the widget area's column in place. **Off-Canvas** opens the widgets in a drawer. On tablets and phones it's always a drawer.
+* **Off-Canvas Title**: the drawer's heading.
+* **Default State**, for **Sidebar**: **Show Sidebar** (the default) or **Hide Sidebar**.
+* **Animate Sidebar**, for **Sidebar**: on by default. A masonry products grid doesn't animate.
+* **Active Filters Indicator**: on by default. A dot marks the button while the products are filtered.
+* **Show Text** and **Hide Text**: the button's labels, *Show Filters* and *Hide Filters* when empty.
+
+The button shows only where the layout holds a **Widget Area** with widgets in it.
+
+#### Notices and Free Shipping Bar
+
+**Notices** has no options. A layout without it still shows WooCommerce's messages, above the layout.
+
+**Free Shipping Bar** has no options. It shows while **General Settings** -> **Free Shipping Bar** is on and a free shipping method with a minimum amount applies. See [Free Shipping Bar](../general-settings/free-shipping-bar.md).
+
+***
+
+### Products Loop
+
+The **Products Loop** lists the products in the **Grid Product Card**, or in the **List Product Card** for the list view.
+
+In the **Layout** section:
+
+* **View**: **Grid** (the default) or **List**. **List** shows one product per row.
+* **Columns** (per device): 3, 2 and 1 by default.
+* **Gap** (per device): the space between the products, 24px when empty.
+* **Masonry Layout**, with **Layout Mode**: **Masonry** or **Fit Rows**. A list is never masonry.
+
+A pick in the **Columns Switcher** overrides **View** and the desktop **Columns** for that customer.
+
+The loop always holds four parts. You can't remove them, but you can hide all except the **Query** with the eye icon:
+
+* **Query** decides which products are listed.
+* **Product Categories** shows categories as the first items of the grid.
+* **Pagination** links to the next pages.
+* **No Products** shows WooCommerce's message where there is nothing to list.
+
+{% hint style="warning" %}
+Screenshot needed: the Products Loop open in the dock, with its Query, Product Categories, Pagination and No Products listed inside it.
+{% endhint %}
+
+#### Choose which products are listed
+
+Open the **Products Loop** in the dock and click **Query**.
+
+* **Products Per Page**, under **Products**: 12 by default. **-1** shows all.
+* **Offset**: the number of products skipped from the start.
+* **Order By**, under **Order**: **Default**, **Menu Order**, **Popularity**, **Average Rating**, **Latest**, **Price: Low to High** or **Price: High to Low**. **Default** follows WooCommerce's **Default product sorting**, at the end of the **Product Catalog** section.
+
+**Order By** is the order the shop starts in, and the **Sorting Dropdown** shows it selected. A customer's own pick in the dropdown still wins.
+
+#### Product Categories
+
+**Product Categories** shows product categories, each in the [Category Card](category-card.md). It's a part of the Products Loop, and you can also add it anywhere else in the layout.
+
+* **Show**: **Auto** (the default) follows WooCommerce's **Shop page display** and **Category display**. **Always** shows them on the first page of the shop and of each category, never on a search or on filtered products.
+* **Columns** (per device) and **Gap** (per device): only where the element stands outside a Products Loop. Inside one, the categories take the loop's columns and gap.
+
+#### Pagination
+
+Pagination shows only when the products take more than one page. Its options are the blog's: **Type** (**Numbers** or **Load More**), **Display Type**, **Infinite Scroll**, **Loading Effect**, **Alignment**, and the **Numbers** and **Load More Button** sections on the **Style** tab. See [Pagination](../../blog/archive-page.md#pagination) on the blog's Archive Page.
+
+***
+
+### The sidebar and the Filters Toggle
+
+The shop's sidebar is a **Widget Area** element in a column of the layout. The **Sidebar** template has one.
+
+* Left on **Default**, the Widget Area shows the **Shop Archive** widget area. Fill it under **Appearance** -> **Widgets**.
+* Its column's width and place in the row decide where it sits. To show it on the left, drag its column before the products' column. See [Move an element](../../../builder/README.md#move-an-element).
+* A Widget Area without widgets takes no room, and the **Filters Toggle** beside it hides too.
+
+To add a sidebar to the **Standard** template:
+
+1. Open **WooCommerce** -> **Product Catalog**.
+2. Add a column to the row that holds the **Products Loop**.
+3. Add a **Widget Area** to the new column.
+4. Optional: add a **Filters Toggle** to the toolbar row.
+5. Click **Publish**.
+
+{% content-ref url="../../../general/sidebars/widget-areas.md" %}
+[widget-areas.md](../../../general/sidebars/widget-areas.md)
+{% endcontent-ref %}
+
+***
+
+### Catalog Mode
+
+**Catalog Mode** turns the store into a catalog: customers can view products and their images, but can't add them to the cart or check out.
+
+1. Open **WooCommerce** -> **Product Catalog**.
+2. Under **Options**, turn on **Catalog Mode**.
+3. Optional: turn on **Hide Prices**.
+4. Click **Publish**.
+
+While it's on:
+
+* The add to cart buttons and forms are gone, from the product cards and the product page alike.
+* The cart and checkout pages send visitors to the shop page.
+* With **Hide Prices** on, no product shows a price anywhere on the site.
+
+**Hide Prices** shows only while **Catalog Mode** is on.
+
+***
+
+### Catalog views
+
+A catalog view is another layout for some of the catalog's pages, for example one product category. Each view has its own **Catalog Layout** and its own **Grid Product Card**, and shows where its **Display Conditions** match. The **List Product Card**, the **Category Card** and the **Options** are the store's, the same in every view.
+
+1. Open **WooCommerce** -> **Product Catalog**.
+2. Click **Duplicate** (the copy icon) in the section's title bar.
+3. Enter a **Title** and click **Duplicate**.
+4. Set the view's **Display Conditions**. For one product category, pick **Taxonomy** -> **Custom Taxonomy Archive**, then the product categories and the category. **WooCommerce** -> **Product Category Archive** matches every product category.
+5. Change its layout and its **Grid Product Card**.
+6. Click **Publish**.
+
+The section then lists **Default Catalog**, each view with its switch, and **Add Catalog View**. The links to the List Product Card and the Category Card, and the **Options**, stay below that list.
+
+{% hint style="info" %}
+A copy of **Default Catalog** takes the layout but not the Grid Product Card. Its card starts from the default template. Copy a view you added to carry its card along.
+{% endhint %}
+
+How views are added, ordered and matched is covered once, on Views:
+
+{% content-ref url="../../../builder/views.md" %}
+[views.md](../../../builder/views.md)
+{% endcontent-ref %}
+
+***
+
+### Related pages
 
 {% content-ref url="product-card.md" %}
 [product-card.md](product-card.md)
 {% endcontent-ref %}
 
-## Page Heading
-
-Manage what appears in the page heading:
-
-### Breadcrumb
-
-Toggle to show or hide the breadcrumb navigation.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-breadcrumb.jpg" alt=""><figcaption></figcaption></figure>
-
-### Page Title
-
-Toggle to show or hide the page title.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-page-title.jpg" alt=""><figcaption></figcaption></figure>
-
-### Results Count
-
-Toggle to show or hide the number of products found.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-result-count.jpg" alt=""><figcaption></figcaption></figure>
-
-### Columns Switcher
-
-Toggle to enable a switcher that allows users to switch between different views. You can specify which options are available in the switcher:
-
-* List
-* Grid columns 2
-* Grid columns 3
-* Grid columns 4
-* Grid columns 5
-* Grid columns 6
-
-**List**, **Grid columns 3** and **Grid columns 4** are offered by default.
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-column-switcher-1.jpg" alt="" width="375"><figcaption><p>Step 1</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-column-switcher-2.jpg" alt="" width="375"><figcaption><p>Step 2</p></figcaption></figure></div>
-
-### Sorting Dropdown
-
-Toggle to show or hide the sorting dropdown menu for filtering products.
-
-## Options
-
-The "Options" section provides additional customization settings to refine the appearance and functionality of your shop page. This section includes settings for the sidebar, catalog mode, and pagination.
-
-### Sidebar
-
-Configure the visibility and placement of the sidebar on your shop page. You can choose to display or hide the sidebar, or adjust its position to fit your design needs. To turn on the sidebar simply switch the toggle to on and then it will become a section which you can click:
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar-enable.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Shop Sidebar Align
-
-Choose the alignment of the sidebar. **Right** is the default:
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar.jpg" alt="" width="344"><figcaption></figcaption></figure>
-
-* **Left**: Position the sidebar on the left side of the Shop Page.
-* **Right**: Position the sidebar on the right side of the Shop Page.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar-position.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Sidebar Toggle
-
-This feature provides a convenient way to manage the visibility of the sidebar based on user preferences, it will show a toggle button to show and hide the shop sidebar. Ideal for large shops, it allows users to filter products without navigating away from their current page.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar-toggle.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Toggle Action
-
-You can choose how the sidebar should behave when the toggle is activated:
-
-* Sidebar
-* Off-Canvas
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-sidebar.jpg" alt=""><figcaption><p>Sidebar</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-offcanvas.jpg" alt=""><figcaption><p>Off-Canvas</p></figcaption></figure></div>
-
-#### Sidebar Type
-
-This option keeps the sidebar in its default position on the page, with the following settings:
-
-* **Default State**: Determine the sidebar's initial state:
-  * **Hide Sidebar**: The sidebar will be hidden by default.
-  * **Show Sidebar**: The sidebar will be visible by default.
-* **Animate Sidebar**: Enable this toggle to animate the sidebar's visibility when the filter is turned on or off, creating a smooth transition effect.
-
-#### Off Canvas Type
-
-This option moves the sidebar off the main page area, allowing it to slide in and out as needed:
-
-* **Off-Canvas Title**: Set a custom title, such as "Filter Products," for the off-canvas sidebar, providing context to users about what the sidebar contains.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar-toggle-title.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Toggle Button Text
-
-Customize the text for the buttons that control the sidebar toggle:
-
-* **Show**: Input the text that will appear on the button when the sidebar is hidden and the user can click to show it.
-* **Hide**: Input the text that will appear on the button when the sidebar is visible and the user can click to hide it.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-sidebar-toggle-text.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Sidebar Widgets
-
-The easiest and fastest way to manage your sidebar widgets is by clicking the **"Sidebar Widgets"** link within the customization options. This link will redirect you directly to the widget management area, where you can add, remove, or rearrange widgets with ease.
-
-If you’re looking for more detailed instructions on adding widgets to your sidebar, or if you encounter any issues, please check the [adding widgets to the sidebar guide](../../../general/sidebars/troubleshooting-sidebar.md#adding-widgets-to-your-sidebar). This guide provides step-by-step instructions and troubleshooting tips to ensure your sidebar is set up exactly as you need.
-
-{% hint style="info" %}
-For additional styling and customization of the sidebar, you can adjust the global sidebar settings located under **Appearance -> Customize -> Sidebars**. This area allows you to manage the overall look and feel of sidebars across your site, check the [sidebar styling article](../../../general/sidebars/).
-{% endhint %}
-
-### Catalog Mode
-
-Enable catalog mode to transform your shop into a product catalog. When activated, catalog mode hides the cart and checkout functionalities, including the "Add to Cart" buttons. This mode is ideal for sites that wish to display products without facilitating online purchases, offering a streamlined browsing experience focused solely on product showcasing. It has the following options
-
-* **Catalog Mode** - Toggle to turn on or off the catalog mode.
-* **Hide Prices** - When switched on, the prices will hide from the products all over the site.
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-catalog-mode.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-sidebar-toggle-title.jpg" alt=""><figcaption></figcaption></figure></div>
-
-### Pagination
-
-Customize how pagination appears on your shop page. You can choose from different pagination styles and control how many products are shown per page. This setting helps manage the navigation and display of products, making it easier for customers to browse through your catalog.
-
-* [**Numbers**](./#numbers)
-* [**Load More**](./#load-more)
-
-#### Numbers
-
-Display numbered pagination for navigation.
-
-<figure><img src="../../../.gitbook/assets/blog-page-elements-pagination-type-numbers.jpg" alt="" width="333"><figcaption></figcaption></figure>
-
-#### Display Type
-
-* **Numbers**: Show only page numbers.
-* **Numbers + Previous/Next**: Display page numbers along with Previous and Next buttons for easier navigation.
-* **Previous/Next**: Show only Previous and Next buttons.
-
-***
-
-#### Load More
-
-Use a button to load more posts as users scroll down the page.
-
-<figure><img src="../../../.gitbook/assets/blog-page-elements-pagination-type-load-more.jpg" alt="" width="335"><figcaption></figcaption></figure>
-
-* **Infinite Scroll**: Toggle this to enable or disable infinite scrolling, where more posts load automatically as users scroll down the page.
-* **Loading Effect**: Choose a loading effect to display while new posts are being fetched:
-  * **Spinner**: A spinning icon indicating loading.
-  * **Pulsate**: A pulsating effect indicating loading.
-
-***
-
-#### Alignment
-
-Set the alignment of pagination controls for both types:
-
-<figure><img src="../../../.gitbook/assets/blog-page-elements-pagination-alignment.jpg" alt="" width="332"><figcaption></figcaption></figure>
-
-* **Left**: Align pagination controls to the left.
-* **Center**: Center-align pagination controls.
-* **Right**: Align pagination controls to the right.
-* **Space Between**: Distribute space between items. Appears only for the **Numbers** type with a Display Type that includes Previous/Next.
-
-## Category Box
-
-The Category Box settings allow you to manage the appearance of product categories on your shop page. Before configuring these options, ensure you have set up product categories and enabled them on the Shop page under **Shop page display**. The columns of categories is inherited from the Product Columns, for example if you have set 2 product columns per row it will show 2 categories per row also, as seen in the image below.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories.jpg" alt=""><figcaption></figcaption></figure>
-
-### Category Box Types
-
-Choose from six different styles for displaying categories:
-
-* **Type 1**: Title and text inside the image box, bottom left.
-* **Type 2**: Title and text inside the image box, center.
-* **Type 3**: Title and text inside the image box, top left.
-* **Type 4**: Title and text outside the image box, bottom left.
-* **Type 5**: Title and text outside the image box, center.
-* **Type 6**: Title and text inside the image box with a background, center.
-
-This is how they look live in your site:
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-1.jpg" alt="" width="188"><figcaption><p>Type 1</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-2.jpg" alt="" width="188"><figcaption><p>Type 2</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-3.jpg" alt="" width="188"><figcaption><p>Type 3</p></figcaption></figure></div>
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-4.jpg" alt="" width="188"><figcaption><p>Type 4</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-5.jpg" alt="" width="188"><figcaption><p>Type 5</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-6.jpg" alt="" width="188"><figcaption><p>Type 6</p></figcaption></figure></div>
-
-### Additional Options
-
-* **Show Count**: Toggle this option to display the number of products within each category.
-* **Separate Categories**: Shows only when "**Show products & categories**" is selected under [**Shop Page Display**](./#shop-page-display), toggle this option to separate categories from products into different sections, see examples below:
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-1 (1).jpg" alt="" width="375"><figcaption><p>Separate Categories Turned Off<br>By default categories show next to products</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-2 (1).jpg" alt="" width="375"><figcaption><p>Separate Categories Turned On<br>Categories showing in a separate row from products</p></figcaption></figure></div>
-
-#### Shop Page Display
-
-Customize what appears on your main shop page with the following options:
-
-* **Show Products**: Display only products on the shop page.
-* **Show Categories**: Display only product categories.
-* **Show Categories & Products**: Display both product categories and products.
-
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-shop-page-display-1.jpg" alt="" width="375"><figcaption><p>Show Products</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-shop-page-display-2.jpg" alt="" width="375"><figcaption><p>Show Categories</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-categories-shop-page-display-3.jpg" alt="" width="375"><figcaption><p>Show Categories &#x26; Products</p></figcaption></figure></div>
-
-#### Category Display
-
-Manage how product category pages are displayed:
-
-* **Show Products**: Display products within each category.
-* **Show Subcategories**: Display subcategories within each category.
-* **Show Subcategories & Products**: Display both subcategories and products within each category
-
-#### Default Product Sorting
-
-Set the default sorting order for products in the catalog:
-
-* **Default Sorting (Custom Ordering + Name)**: Sort products based on custom ordering and name.
-* **Popularity**: Sort products by popularity.
-* **Average Rating**: Sort products by average rating.
-* **Newest**: Sort products by newest first.
-* **Price (Low to High)**: Sort products by price from lowest to highest.
-* **Price (High to Low)**: Sort products by price from highest to lowest.
+{% content-ref url="category-card.md" %}
+[category-card.md](category-card.md)
+{% endcontent-ref %}
+
+{% content-ref url="../product-page.md" %}
+[product-page.md](../product-page.md)
+{% endcontent-ref %}
+
+{% content-ref url="../plugins-on-store-pages.md" %}
+[plugins-on-store-pages.md](../plugins-on-store-pages.md)
+{% endcontent-ref %}
