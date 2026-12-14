@@ -1,141 +1,153 @@
 ---
-description: Keeping the header on screen as visitors scroll.
+description: >-
+  Keep the header on screen as visitors scroll: which rows stick, how the bar
+  appears, its colors and its logo once stuck.
 ---
 
 # Sticky Header
 
-The Sticky Header feature allows the header to remain fixed at the top of the page while users scroll. This ensures that essential navigation elements and branding are always visible, providing consistent access to menu options and improving the overall browsing experience on longer pages.
-
-To enable the _Sticky Header_, navigate to **Appearance -> Customize -> Header** and activate the **Sticky Header** option. Click on the option to access and adjust its settings.​
+A sticky header stays at the top of the screen as visitors scroll. This page covers turning it on, its **Sticky Header** settings, the sticky look of rows and elements, the sticky logo, and turning it on or off for a single page.
 
 ***
 
-### General
+### Turn on the sticky header
 
-Control how your sticky header behaves when scrolling, customize logo appearance, and set responsive options for different devices.
+1. Go to **Appearance** -> **Customize** -> **Header**.
+2. Click **Global Header**, or a header you added.
+3. In the **General** tab, turn on **Sticky Header**.
+4. Click **Sticky Header** to open its settings.
+5. In **Sticky Rows**, choose the rows that stick.
+6. Set the other options you need (see [Sticky Header settings](#sticky-header-settings)).
+7. Click **Publish**.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/Sticky Behavior.png" alt="Sticky Beavior options" width="351"><figcaption><p>Sticky Behavior Options</p></figcaption></figure></div>
+{% hint style="warning" %}
+Screenshot needed: a header's Sticky Header subsection, showing Sticky Rows, Mode, Effect, Progress with Scroll, Offset and Enable On.
+{% endhint %}
 
-#### Sections
+Each header has its own **Sticky Header**, which starts off. Turning it on for the **Global Header** doesn't turn it on for the headers you add. A header you copy with **Start from** or **Duplicate** takes the sticky settings of the header it copies.
 
-Choose which parts of the header become sticky when scrolling down the page.
-
-**All Rows**\
-Makes all header rows sticky when scrolling.
-
-**Main Row**\
-Only the main header row becomes sticky (default setting).
-
-**Top Row**\
-Only the top header row becomes sticky when scrolling.
-
-***
-
-#### Mode
-
-Select the sticky header behavior mode.
-
-**Standard**\
-The header remains visible at all times when scrolling down the page.
-
-**Auto Hide**\
-The header only appears when users scroll up on the page.
+The sticky settings don't change the preview as you edit. Each change reloads the preview, and you see the result once you scroll it.
 
 ***
 
-#### Effect
+### Sticky Header settings
 
-Choose an animation effect for when the sticky header appears.
+#### Sticky Behavior
 
-**Available Effects**\
-Select from None, Slide, Fade, Slide and Fade, or Slide and Fade Up animations.
+**Sticky Rows**\
+The rows that stick: **Main Row** (the default), **Top Row**, **Bottom Row**, **Top and Main Rows**, **Main and Bottom Rows** or **All Rows**. Only neighboring rows can stick together. A row that doesn't stick scrolls away with the page.
 
-> **Note:** Selecting an effect will disable the Progress with Scroll behavior, since the header will automatically appear in its active state.
+**Mode**\
+**Standard** keeps the bar on screen. **Auto Hide** hides it as visitors scroll down and brings it back as they scroll up.
 
-***
+**Effect**\
+How the bar appears: **None** (the default), **Slide**, **Fade**, **Slide and Fade** or **Slide and Fade Up**. With an effect, the bar appears in its sticky state at once, so **Progress with Scroll** is hidden.
 
-#### Progress with Scroll
+**Progress with Scroll**\
+On by default, and shown while **Effect** is **None**. The bar's change into its sticky look follows the scroll. Turn it off to play the change as an animation instead.
 
-This option links the sticky header animation to your scrolling progress.
+**Duration**\
+The length of the animation, in seconds, from 0 to 10. Left empty, it's 0.3 seconds. It shows while **Progress with Scroll** is off or an **Effect** is set.
 
-When enabled, the sticky header will smoothly follow your scrolling. When disabled, it will use a standard animation that plays instantly. This option is only available when Effect is set to "None".
+**Offset**\
+How far the page scrolls before the header sticks. Enter a number of pixels, for example `50`, or a CSS selector, for example `.site-header__row--top`, to start after that element.
 
-***
+#### Responsive
 
-#### Animation Duration
-
-Set the length of the animation in seconds when the sticky header appears or hides.&#x20;
-
-**Duration Range**\
-You can set values between 0 and 10 seconds. Default is 0.3 seconds.
+**Enable On**\
+The devices the header sticks on: **Desktop**, **Tablet** and **Mobile**. All three are on by default. With none picked, the header doesn't stick.
 
 {% hint style="info" %}
-This option appears when Progress with Scroll is disabled or when an Effect other than "None" is selected.
+If none of the rows in **Sticky Rows** shows on a page, the whole header sticks there.
 {% endhint %}
 
 ***
 
-#### Offset
+### The sticky look
 
-Controls the distance from the top where sticky behavior begins.
+Turning on **Sticky Header** adds a **Sticky Header** section to each row and element of that header. The section sets how the row or element looks once the header sticks. Left empty, a sticky option changes nothing.
 
-**Input Options**\
-You can enter a number in pixels (e.g., 50), or a CSS selector (e.g., .top-header-bar) to set the offset after another element.
+1. Open the header's **Header Layout** in the dock under the preview.
+2. Open a row's settings (**Edit Row**) or an element's settings (three dots).
+3. Open the **Style** tab.
+4. Open **Sticky Header**.
+5. Set the colors you need.
+6. Click **Publish**.
+
+{% hint style="warning" %}
+Screenshot needed: a header row's Style tab with the Sticky Header section open, showing Background Color, Text, Links, Menu Links, Border Bottom, Box Shadow, Padding and Shrink.
+{% endhint %}
+
+Each element has its own options:
+
+| Row or element | Sticky Header options |
+| --- | --- |
+| Rows | **Background Color**, **Text**, **Links**, **Menu Links**, **Border Bottom**, **Box Shadow**, **Padding**, **Shrink** |
+| Logo | **Logo Image** and **Logo Width** in the **Content** tab, **Title Color** and **Tagline Color** in the **Style** tab |
+| Menu, Language Switcher | **Link** |
+| Menu Trigger | **Color** |
+| Search | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
+| Social Icons | **Color**, **Hover Color**, **Label Color**, **Label Hover Color**, **Background**, **Hover Background** |
+| Button | **Background**, **Text** |
+| My Account, Cart | **Icon Color**, **Label Color** |
+| Breadcrumb | **Link Color**, **Current Page Color**, **Separator Color** |
+
+Sticky options take one value for every device.
+
+An element whose sticky color is empty follows its row's sticky **Links** or **Menu Links**, where the row sets them. So set the links once on the row, and change an element only where it should differ.
+
+Sizes and backgrounds move with the scroll as the header sticks: a row's **Background Color**, **Border Bottom**, **Box Shadow**, **Padding** and **Shrink**, and the logo's width. Text, link and icon colors switch once the header has fully stuck.
+
+The elements are covered in [Elements](header-layout/elements.md).
+
+#### Make a row shorter once stuck
+
+**Shrink** takes a share of the row's **Min Height** (under **Advanced** -> **Size**) once the header sticks. For example, 40% makes a 100px row 60px tall. A row with no **Min Height** doesn't shrink, and a row whose content is taller stops at its content.
+
+For a row sized by its padding, set its sticky **Padding** instead. **Top** and **Bottom** replace the row's own padding as the header sticks, and a side left empty keeps the row's.
+
+#### The bar's background
+
+Once stuck, the bar takes the color of the header's **Background**, from its **Style** tab (see [Styling](styling.md)). With no Background set, it takes the **Site Background** from **Styling** -> **Colors**, so the page never shows through. A row's own background, normal or sticky, paints over it.
+
+To let the page show through the stuck bar, set the header's **Background** to a transparent color.
 
 ***
 
-<figure><img src="../../.gitbook/assets/Sticky Logo Options.png" alt="" width="350"><figcaption><p>Logo Option on Sticky State</p></figcaption></figure>
+### Change the logo once the header sticks
 
-#### Sticky Logo
+The sticky logo is set on the header's **Logo** element.
 
-Our sticky header implementation allows resizing the current logo when entering the sticky state, or completely switching the logo to another image.
+1. Open the header's **Header Layout**.
+2. Open the **Logo** element's settings (three dots).
+3. In the **Content** tab, open **Sticky Header**.
+4. Click **Select Logo** under **Logo Image**, and pick an image.
+5. Optional: set **Logo Width**, in pixels.
+6. Click **Publish**.
 
-**Shrink Logo**\
-Adjust how much the logo shrinks when the header becomes sticky (0-100%). The shrinking percentage is relative to the assigned site logo width.
-
-**Custom Logo**\
-To display a different image for the sticky header, enable this option.
-
-**Logo Image**\
-When Custom Logo is enabled, select or upload your preferred sticky logo image.
+The **Sticky Header** section shows while the Logo's **Image** is **Site Logo** or **Custom**. Set only **Logo Width** to shrink the same logo as the header sticks. The Logo element is covered in [Elements](header-layout/elements.md).
 
 ***
 
-<figure><img src="../../.gitbook/assets/Sticky Header - Responsive.jpg" alt="" width="325"><figcaption></figcaption></figure>
+### Sticky and transparent together
 
-#### Responsive
+A header can be both. While it's transparent and hasn't stuck, it shows its **Transparent Header** look. Once it sticks, the transparent look steps aside and the header shows its normal look with its **Sticky Header** changes.
 
-The sticky header also includes responsive options, allowing you to enable or disable it for specific devices.
-
-**Enable On**\
-Select which device types will display the sticky header: Desktop, Tablet, and Mobile. All three are enabled by default.
+On a transparent page, a Logo with a transparent **Logo Image** shows the normal logo again once stuck, unless it has a sticky **Logo Image** of its own. See [Transparent Header](transparent-header.md).
 
 ***
 
-***
+### Turn it on or off for one page
 
-### Styling
+A post, page or portfolio item can decide for itself in the block editor's **Kalium** sidebar, in its **Header** panel:
 
-You can apply custom styling for sticky header when it enters the sticky state. Here are the options and their usage:
+* **Sticky Header**: **Inherit** follows the header. **On** makes the header stick on that page even when its **Sticky Header** is off. **Off** keeps it from sticking.
+* **Sticky Logo** and **Sticky Logo Width** give that page its own sticky logo.
 
-<div><figure><img src="../../.gitbook/assets/Sticky Header - Style Options 1.jpg" alt="" width="325"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Sticky Header - Style Options 2.jpg" alt="" width="320"><figcaption></figcaption></figure></div>
+**On** still follows the header's **Enable On** devices. See [In-Page Options](in-page-options.md).
 
-#### Container
+{% hint style="info" %}
+While an **Off-Canvas Top Menu** whose **Reveal Mode** is **Push** is open, the header stops sticking, then sticks again once the panel closes. With **Over**, it stays stuck. See [Menu Panels](menu-panels.md).
+{% endhint %}
 
-The container supports standard style options like background, border, and shadow. Padding is applied only to the vertical axis.
-
-#### Other Elements
-
-Additional elements in the sticky header support styling on sticky state and they are:
-
-**Links**\
-The colors for the normal, hover, and active states of the menu items.
-
-**Hamburger Menu**\
-The normal, hover and active colors of the menu toggle button.
-
-**Text**\
-The color settings for other text elements within sticky header.
-
-**Pill Background and Color**\
-If pill navigation is enabled, you can apply custom pill background and text colors for each state of the navigation.
+Builder elements in your page layouts can stay in view below a sticky header too, with their **Position** set to **Sticky**. See [Element Settings](../../builder/element-settings.md).
