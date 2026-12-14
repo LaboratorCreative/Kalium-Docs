@@ -54,7 +54,6 @@
   * [Transparent Header](general/header/transparent-header.md)
   * [Mobile Menu](general/header/mobile-menu.md)
   * [Menu Panels](general/header/menu-panels.md)
-  * [Other Options](general/header/other-options.md)
   * [In Page Options](general/header/in-page-options.md)
 * [Footer](general/footer/README.md)
   * [Custom Footers](general/footer/custom-footers.md)
