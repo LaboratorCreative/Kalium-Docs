@@ -1,5 +1,5 @@
 ---
-description: What Kalium adds to WooCommerce, screen by screen.
+description: Set up WooCommerce with Kalium, and find where each part of the store is customized.
 cover: ../../.gitbook/assets/kalium-woocommerce.jpg
 coverY: -9.286821705426357
 layout:
@@ -28,82 +28,90 @@ layout:
 
 # WooCommerce
 
-Kalium’s shopping system is built on WooCommerce, the most popular eCommerce plugin for WordPress. With Kalium, you can easily customize your WooCommerce store to match your brand’s style.
+Kalium's store runs on WooCommerce, the eCommerce plugin for WordPress. This page covers installing WooCommerce, creating and assigning the Shop page, adding products, and where Kalium customizes each part of the store.
 
-Kalium works smoothly with WooCommerce, so you can build the online store you want without hassle. It lets you style your shop, cart, and checkout pages to create a unique shopping experience.&#x20;
+### Installing WooCommerce
 
-In this section, we'll walk you through the basics of setting up WooCommerce, including installation, creating and assigning your shop page, and adding products to your store.
+WooCommerce is a free plugin from the WordPress plugin directory.
 
-## Installing WooCommerce
+1. Go to **Plugins** -> **Add New Plugin** in your WordPress dashboard.
+2. Search for "WooCommerce".
+3. Click **Install Now** on the WooCommerce card.
+4. Click **Activate**.
 
-Getting WooCommerce up and running with Kalium is easy:
+{% hint style="warning" %}
+Screenshot needed: Plugins -> Add New Plugin with "WooCommerce" searched and its Install Now button.
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/woocommerce-install.jpg" alt=""><figcaption></figcaption></figure>
+### Creating the Shop Page
 
-1. Go to **Kalium -> Plugins**: In your WordPress dashboard.
-2. Locate WooCommerce: Find the WooCommerce plugin in the list.
-3. Click the **Install** button, and once the installation is complete it will automatically activate.
+After you activate WooCommerce, it offers its setup guide. The guide creates the store's pages (Shop, Cart, Checkout and My Account) and sets the currency, payments and shipping. Follow it to set everything up at once.
 
-## Creating the Shop Page
+If you skipped the guide, create and assign the Shop page yourself.
 
-After you’ve installed WooCommerce, you’ll be prompted to go through the WooCommerce setup guide. This guide will help you configure essential settings and automatically creates the essential pages and other setup like currency, payment methods, and shipping options. It’s a good idea to follow this guide to ensure everything is set up correctly.
+#### Create the Shop page
 
-However, if you skipped the setup guide or didn’t follow all the steps, you’ll need to manually create and assign your Shop page. Here’s how to do it:
-
-### How to Create the Shop Page
-
-1. Go to **Pages -> Add New Page** in your WordPress dashboard.
-2. Name the page "Shop" (or choose another name if you prefer).
-3. Click **Publish** to make the page live.
+1. Go to **Pages** -> **Add New Page**.
+2. Name the page "Shop", or another name you prefer.
+3. Click **Publish**.
 
 <figure><img src="../../.gitbook/assets/woocommerce-create.jpg" alt=""><figcaption></figcaption></figure>
 
-### Assigning the Shop Page
+#### Assign the Shop page
 
-1. Go to **WooCommerce -> Settings**.
-2. Click on the **Products** tab.
-3. In the **Shop page** section, select the page you just created from the dropdown menu.
-4. Click **Save changes** to confirm.
+1. Go to **WooCommerce** -> **Settings**.
+2. Click the **Products** tab.
+3. In **Shop page**, choose the page you created.
+4. Click **Save changes**.
 
 <figure><img src="../../.gitbook/assets/woocommerce-assign.jpg" alt=""><figcaption></figcaption></figure>
 
-This process ensures that WooCommerce knows which page to use as your main shop page where all your products will be displayed. The same process applies to other essential pages like Cart, Checkout, My Account, and others. You can assign these pages in the WooCommerce settings under their respective sections, ensuring that each page functions correctly within your store.
+WooCommerce now shows your products on that page. The Cart, Checkout and My Account pages are assigned the same way, in **WooCommerce** -> **Settings** -> **Advanced**.
 
-## Adding Products
+### Adding Products
 
-With WooCommerce installed and your Shop page set up, it’s time to start adding products:
+1. Go to **Products** -> **Add New Product**.
+2. Enter the product's details:
+   * **Product name**: a clear, descriptive name.
+   * **Product description**: the full description, in the main content area.
+   * **Product data**: below the content area. Set the product type (simple, grouped, external/affiliate or variable), the price, the inventory, the shipping details and more.
+   * **Product short description**: a brief description shown beside the product images on the product page.
+   * **Product categories** and **Product tags**: help customers find the product.
+   * **Product image** and **Product gallery**: the main image and any extra images.
+3. Click **Publish**.
 
-1. Go to **Products -> Add New**
-2. **Enter Product Details**:
-   * **Product Name**: Give your product a clear, descriptive name.
-   * **Product Description**: Add a detailed description in the main content area.
-   * **Product Data**: Below the content area, you’ll find the "Product Data" box. Here, you can set the product type (e.g., Simple, Grouped, External, Variable), price, inventory details, shipping information, and more.
-   * **Product Short Description**: Add a brief description that will appear next to the product image on the product page.
-   * **Product Categories and Tags**: Assign your product to categories and add relevant tags to make it easier for customers to find.
-   * **Product Image**: Set a main product image and, if needed, add additional gallery images.
-3. Click **Publish**: Once you've filled in all the details, click the "Publish" button. Your product is now live and visible on your Shop page.
-
-For more information on how to add and manage different types of products please refer to the WooCommerce documentation links below:
+For each product type, see WooCommerce's own documentation:
 
 * [Adding a simple product](https://woocommerce.com/document/managing-products/add-product/#adding-a-simple-product)
 * [Adding a Grouped product](https://woocommerce.com/document/managing-products/add-product/#adding-a-grouped-product)
 * [Adding an external/affiliate product](https://woocommerce.com/document/managing-products/add-product/#adding-an-external-affiliate-product)
 * [Adding a variable product](https://woocommerce.com/document/variable-product/)
 
-## Customizing WooCommerce
+### Customizing WooCommerce
 
-To adjust the appearance and style of your WooCommerce store, navigate to **Appearance -> Customize -> WooCommerce**. While the general WooCommerce settings manage functionality and configurations, this section is dedicated to customizing the look and feel of your store. Here, you can fine-tune various design aspects to align with your branding.
+WooCommerce's own settings, in **WooCommerce** -> **Settings**, run the store: payments, shipping, taxes and emails. How the store looks is set in **Appearance** -> **Customize** -> **WooCommerce**, which lists:
 
-<figure><img src="../../.gitbook/assets/woocommerce.jpg" alt=""><figcaption></figcaption></figure>
+* [**General Settings**](general-settings/README.md): store-wide options, the [Mini Cart](general-settings/mini-cart.md), [Product Badge](general-settings/product-badges.md), [Free Shipping Bar](general-settings/free-shipping-bar.md) and [Checkout Steps](general-settings/checkout-steps.md). It also opens WooCommerce's [Product Images](product-images.md), **Checkout** and [Store Notice](store-notice.md).
+* [**Product Catalog**](product-catalog/README.md): the shop page, product search and product archives, laid out in **Catalog Layout**, with the [product cards](product-catalog/product-card.md) and the [Category Card](product-catalog/category-card.md).
+* [**Product Page**](product-page.md): each product's page, laid out in **Product Page Layout**.
+* [**Cart**](cart.md): the **Cart Page**, and the **Empty Cart Page** shown while the cart is empty.
+* [**Checkout Page**](checkout.md): the checkout form and the order review.
+* [**My Account**](my-account.md): the **Login/Register Page**, the **Account Page** and the **Thank You Page**, the order confirmation shown after checkout.
 
-## Helpful Resources
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> WooCommerce, listing General Settings, Product Catalog, Product Page, Cart, Checkout Page and My Account.
+{% endhint %}
 
-If you’re new to WooCommerce or want to learn more, check out these resources:
+Every page in this list except General Settings is a layout you build in the builder, from rows, columns and elements. Each one can have views, so a product category, for example, can have a catalog layout of its own. See [How the Builder Works](../../builder/README.md) and [Views](../../builder/views.md).
 
-* [**WooCommerce – Official Site**](https://woocommerce.com/): Get the latest updates and information about WooCommerce.
-* [**WooCommerce Documentation**](https://docs.woocommerce.com/): Find guides and videos to help you get started.
-* [**WooCommerce Guided Tour Videos**](https://woocommerce.com/guided-tour-videos/): Watch how-to videos made by WooThemes to learn about WooCommerce features.
-* [**WooCommerce Community Forums**](https://wordpress.org/support/plugin/woocommerce/): Join the community to ask questions and get support.
-* [**WooCommerce Built-In Shortcodes**](https://docs.woocommerce.com/document/woocommerce-shortcodes/): See all the shortcodes you can use to customize your store.
+The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch, on by default. Turn it off and WooCommerce prints that page its own way.
 
-With Kalium and WooCommerce, building a great online store is simple and easy.
+What other plugins add to the store's pages is covered in [Plugins on Store Pages](plugins-on-store-pages.md).
+
+### Helpful Resources
+
+* [**WooCommerce**](https://woocommerce.com/): news and updates from WooCommerce.
+* [**WooCommerce Documentation**](https://docs.woocommerce.com/): guides and videos to get started.
+* [**WooCommerce Guided Tour Videos**](https://woocommerce.com/guided-tour-videos/): how-to videos on WooCommerce's features.
+* [**WooCommerce Community Forums**](https://wordpress.org/support/plugin/woocommerce/): ask questions and get help from the community.
+* [**WooCommerce Built-In Shortcodes**](https://docs.woocommerce.com/document/woocommerce-shortcodes/): the shortcodes WooCommerce offers.
