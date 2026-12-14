@@ -14,7 +14,9 @@ You can customize various carousel settings to control the display and behavior 
 
 Here, you can configure the layout options for the carousel, which can be set to either **Default Layout** or **Centered Content Layout**, apart from other project gallery options.
 
-<figure><img src="../../../.gitbook/assets/Carousel - Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options on a portfolio item with the Carousel tab open (Layout Type).
+{% endhint %}
 
 ### Content Alignment
 
@@ -26,7 +28,9 @@ You can choose between two layout types: **Default Layout** and **Centered Conte
 
 The gallery items can have a starting position that can be either **Center** (preselected on a new item) or **Left**, set in **Carousel Start Position**:
 
-<figure><img src="../../../.gitbook/assets/Carousel - Carousel Items Alignment.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Gallery on a Carousel item, showing Carousel Start Position.
+{% endhint %}
 
 The starting position of gallery items determines the placement of the first image relative to the center of the viewport:
 
@@ -49,7 +53,9 @@ The **Project Gallery** for the Carousel item type supports images only. The gal
 * **Infinite Loop Slides**: Loops the slides endlessly.
 * **Auto Play**: Seconds between automatic slide changes. Leave it empty to turn it off.
 
-<figure><img src="../../../.gitbook/assets/Carousel - Project Gallery Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Gallery on a Carousel item (Images Reveal Effect, Image Spacing, Image Captions Position, Gallery Columns Gap, Maximum Image Height, Infinite Loop Slides, Auto Play).
+{% endhint %}
 
 To insert a new carousel item, click **Add New** and select the **Image** type.&#x20;
 
