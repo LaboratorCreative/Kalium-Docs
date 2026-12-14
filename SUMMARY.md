@@ -134,11 +134,11 @@
     * [Adding External Fonts](typography/fonts/how-to-add-a-font/adding-external-fonts.md)
   * [Custom Selectors](typography/fonts/custom-selectors.md)
   * [Advanced Settings](typography/fonts/advanced-settings.md)
-* [Font Sizes](typography/font-sizes.md)
 * [Typography Settings](typography/typography-settings.md)
 
 ## Styling
 
+* [Typography](styling/typography.md)
 * [Brand and Logo](styling/brand-and-logo.md)
 * [Colors](styling/colors.md)
 * [Buttons](styling/buttons.md)
