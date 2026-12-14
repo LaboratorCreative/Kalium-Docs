@@ -1,31 +1,44 @@
 ---
-description: Where template parts live, and the six kinds you can create.
+description: Where template parts live, how the Add New dialog creates one, and how the list is organized.
 ---
 
 # Creating Template Parts
 
-Now that you’ve learned what Template Parts are and how they work, it’s time to start creating one. Whether you’re adding a custom section, replacing your site’s footer, or building a new layout for your 404 page, the process is simple and familiar.
-
-Template Parts are managed from one place in your WordPress admin, and the interface works just like creating a regular post or page, so it’ll feel familiar right away.
-
-To get started, go to **Kalium -> Template Parts** in your dashboard.
-
-<figure><img src="../../.gitbook/assets/tparts.jpg" alt=""><figcaption></figcaption></figure>
+Every template part is created and managed in **Kalium** -> **Template Parts**. This page covers creating one with the **Add New** dialog, the list and its tabs, and where each type is covered in detail.
 
 ***
 
-### Types of Template Parts
+### Create a template part
 
-There are six types of Template Parts you can create:
+1. Go to **Kalium** -> **Template Parts**.
+2. Click **Add New**, next to the page title.
+3. In the **Add New Template Part** dialog, click the type you want, for example **Section**.
+4. Click **Create Section**. The button is named after the type you picked.
+5. Enter a title, build the content and set the part's settings in the editor.
+6. Click **Publish**.
 
-* **Section** – Insert content into specific areas of your site using WordPress and plugin hook locations, like before the header, after the content, or between elements on WooCommerce pages.
-* **Header** – Use a custom header instead of the default site header.
-* **Footer** – Swap out the footer based on the page, user, or even date.
-* **Page** – Replace the layout of pages like 404, search results, category archives, and more.
-* **Popup** – Open content over the page when a trigger you choose fires.
-* **Snippet** – Run a piece of PHP, CSS or JavaScript instead of showing content.
+{% hint style="warning" %}
+Screenshot needed: the Add New Template Part dialog with its six type cards, Section selected, and the Cancel and Create Section buttons.
+{% endhint %}
 
-Each type has a specific purpose, and you can create as many as you need depending on the parts of your site you want to customize.
+The dialog shows the six types as cards, each with a picture and one line on what it does. When you open it from a type's tab, such as **Headers**, that type is already selected. Otherwise **Section** is.
+
+You can change the type later in the editor, in the **Type** setting at the top of the Kalium sidebar.
+
+{% hint style="info" %}
+**New** -> **Template Part** in the admin bar skips the dialog. A part created that way starts as a **Section**.
+{% endhint %}
+
+***
+
+### The six types
+
+* **Section**: content placed at a theme location, or anywhere with a shortcode or the builder's **Section** element.
+* **Header**: replaces the site header wherever its conditions match.
+* **Footer**: replaces the site footer wherever its conditions match.
+* **Page**: replaces the whole page wherever its conditions match, such as the 404 page or a category archive.
+* **Popup**: opens over the page on load, scroll, click, exit intent and more.
+* **Snippet**: runs your own PHP, JavaScript or CSS on the site.
 
 {% content-ref url="../settings/type.md" %}
 [type.md](../settings/type.md)
@@ -33,21 +46,22 @@ Each type has a specific purpose, and you can create as many as you need dependi
 
 ***
 
-### Tabs Overview
+### The Template Parts list
 
-At the top of the Template Parts screen, you’ll see a set of tabs that help you filter, organize and view different types of Template Parts.
+The tabs at the top of the list filter it by type: **All**, **Sections**, **Headers**, **Footers**, **Pages**, **Popups** and **Snippets**, each with its count.
 
-<div align="left"><figure><img src="../../.gitbook/assets/tabs.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
-
-These tabs make it easier to find what you’re working on, especially if you have a lot of Template Parts.
-
-{% hint style="info" %}
-When adding a new Template Part, it’s helpful to switch to the tab that matches what you’re creating (like **Sections**) before clicking **Add New**. The type will be set automatically based on the tab you’re in, but you can still change it later if needed.
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Template Parts on the All tab, showing the type tabs and a few parts with their Type pictures, Conditions and Shortcode.
 {% endhint %}
 
-***
+The columns are:
 
-Now that you’ve seen how Template Parts are organized and where to find them, let’s go ahead and create our first one.
+* **Type**, on **All** only: the type's picture and name. For a section or a snippet, its placement shows below it.
+* **Placement**, on **Sections** and **Snippets**: where the part is placed.
+* **Conditions**: the part's Display Conditions in words, or *No display conditions set*.
+* **Shortcode**, on **All**, **Sections** and **Snippets**: the shortcode that prints the part.
+
+Point at a part to see its actions. **Disable** stops it from showing without deleting it, and its status reads **Disabled**. **Enable** turns it back on. **Duplicate** makes a copy.
 
 ***
 
