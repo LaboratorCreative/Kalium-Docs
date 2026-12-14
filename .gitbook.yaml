@@ -1,0 +1,18 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  general/header/custom-header: general/header/header-layout/README.md
+  general/header/custom-header/elements: general/header/header-layout/elements.md
+  general/header/layouts: general/header/templates.md
+  general/header/top-bar: general/header/header-layout/README.md
+  general/header/other-options: general/header/header-layout/elements.md
+  post-types/blog/blog-page: post-types/blog/archive-page.md
+  post-types/blog/post-page: post-types/blog/single-page.md
+  post-types/search-results: post-types/search-page.md
+  post-types/woocommerce/cart-and-checkout: post-types/woocommerce/cart.md
+  typography/font-sizes: styling/typography.md
+  getting-started/theme-settings/theme-backups: getting-started/theme-settings/version-control.md
