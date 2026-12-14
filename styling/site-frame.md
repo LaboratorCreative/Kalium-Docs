@@ -26,16 +26,22 @@ Site frame is an optional feature that can be added to your site where it adds a
 
 To enable the Site Frame go to **Appearance** -> **Customize** -> **Styling** -> **Site Frame** and click the toggle on the right to enable it:
 
-<figure><img src="../.gitbook/assets/Enable Site Frame.jpg" alt="" width="351"><figcaption><p>Enabling Site Frame</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the Styling panel's list of sections, with the Site Frame switch turned on.
+{% endhint %}
 
-There are variety of options that allow you to customize the look of the frame and the changes are shown on realtime while you edit them:
+There are a variety of options that allow you to customize the look of the frame, and the changes show in the preview while you edit them:
 
 * **Color** - The color of the border.
-* **Width** - The width of the border, responsive value.
+* **Width** - The width of the border, responsive value. It starts at 25px.
 * **Radius** - The radius of the border, responsive value.
-* **Animation** - The entrance animation when the page first loads.
-* **Duration** - The duration of animation (_in seconds_).
-* **Delay** - The time to wait before animation starts (_in seconds_).
+* **Animation** - The entrance animation when the page first loads: **No Animation**, **Fade In** (the default) or **Slide In**.
+* **Duration** - The duration of animation (_in seconds_). Shown while an animation is set.
+* **Delay** - The time to wait before animation starts (_in seconds_). Shown while an animation is set.
 * **Visible On** - Toggle the device viewports where the site frame / border will be shown. Desktop and Tablet are on by default, so the frame is hidden on mobile until you turn it on.
 
-<figure><img src="../.gitbook/assets/Site Frame.jpg" alt=""><figcaption><p>Preview of the site frame while editing it</p></figcaption></figure>
+**Width** can follow a **Border Width** token, and **Radius** a **Radius** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
+
+{% hint style="warning" %}
+Screenshot needed: Styling -> Site Frame with Color, Width, Radius, Animation, Duration, Delay and Visible On, the frame showing in the preview.
+{% endhint %}
