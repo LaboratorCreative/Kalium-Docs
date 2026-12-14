@@ -14,7 +14,9 @@ This layout also supports a centered style where the title and description are t
 
 After selecting the **Columned** item type, a new section will appear in **Parameters and Options** called **Columned**, offering custom **Project Gallery** options for organizing your gallery items into columns.
 
-<figure><img src="../../../.gitbook/assets/Columned Portfolio - Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options on a portfolio item with the Columned tab open (Layout Type, Gallery Position, Share and Like Position, Full-width Gallery, Show Featured Image, Masonry Mode Gallery).
+{% endhint %}
 
 These options are specific to this portfolio type and allow further customization of the layout.
 
@@ -49,7 +51,9 @@ You can customize your Project Gallery with several options, including:
 * **Image Captions Position**: _Use from Theme Options_, _On hover_ or _Below image_.
 * **Gallery Columns Gap**: The gap between items, in pixels.
 
-<figure><img src="../../../.gitbook/assets/Columned Portfolio - Project Gallery.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Gallery on a Columned item (Images Reveal Effect, Image Spacing, Image Captions Position, Gallery Columns Gap, Gallery).
+{% endhint %}
 
 The Project Gallery section lets you add various media types, including:
 
