@@ -1,92 +1,114 @@
 ---
-description: Showing visitors where they are, using Breadcrumb NavXT.
+description: >-
+  Show visitors where they are with the Breadcrumb element: where to place it,
+  its settings, and how Breadcrumb NavXT fits in.
 ---
 
 # Breadcrumbs
 
-Breadcrumbs provide users with a clear path of their navigation history on your site, enhancing the user experience by showing their current location relative to the site structure. In Kalium, breadcrumbs can be customized via the **Appearance -> Customize -> General -> Breadcrumb** section. By default, breadcrumbs are disabled and require the [**Breadcrumb NavXT**](https://wordpress.org/plugins/breadcrumb-navxt/) plugin for functionality. Follow the steps below to set up and configure breadcrumbs:
+A breadcrumb is the trail of links from the home page to the page a visitor is on. Kalium builds the trail itself, and you place it with the **Breadcrumb** builder element. This page covers where to add it, its settings, what the trail holds, and how the Breadcrumb NavXT plugin fits in.
 
-### Setting Up Breadcrumbs
+There is no site-wide breadcrumb bar and no breadcrumb switch in the Customizer. A breadcrumb shows only where a layout holds a **Breadcrumb** element.
 
-<figure><img src="../.gitbook/assets/breadcrumb-1.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-1. **Install Breadcrumb NavXT Plugin:**
-   * Go to **Plugins -> Add New Plugin**.
-   * Search for [**Breadcrumb NavXT**](https://wordpress.org/plugins/breadcrumb-navxt/) plugin.
-   * Click **Install Now**, then **Activate**.
-2. **Enable Breadcrumbs:**
-   * Return to **Appearance -> Customize -> General -> Breadcrumb**.
-   * Toggle the switch to enable breadcrumbs.
+### Add a breadcrumb
 
-<figure><img src="../.gitbook/assets/breadcrumb-6.jpg" alt="" width="346"><figcaption></figcaption></figure>
+The **Breadcrumb** element is a Core element. You can add it to any page layout (pages, the blog, custom post types, the search page and the store), to a header or footer, and to the menu panels.
 
-### Breadcrumb Options
+1. Go to **Appearance** -> **Customize**.
+2. Open the section that holds the layout, for example **Pages**, or **Header** -> **Global Header**.
+3. In the dock, click the **+** in the column where the breadcrumb goes.
+4. Click **Breadcrumb**.
+5. Change its settings.
+6. Click **Publish**.
 
-Once breadcrumbs are enabled, you can customize them using the following options:
-
-#### Breadcrumb Border Type
-
-<figure><img src="../.gitbook/assets/breadcrumb-2.jpg" alt="" width="343"><figcaption></figcaption></figure>
-
-* **Type 1:** Classic breadcrumb without a border.
-* **Type 2:** Classic breadcrumb with borders at the top and bottom.
-* **Type 3:** Modern breadcrumb with enhanced styling options.
-
-#### Text Alignment
-
-Choose the alignment for the breadcrumb text:
-
-* **Left**
-* **Center**
-* **Right**
-
-This alignment option is available for all breadcrumb types.
-
-#### Display
-
-Five toggles decide which pages get breadcrumbs: **Homepage**, **Blog Page**, **Portfolio Page**, **Search Page** and **404 Page**. Blog Page and Portfolio Page are on by default, the other three off. Additionally, breadcrumbs can be added directly to the header as a [header element](../general/header/custom-header/elements.md#breadcrumb).
-
-<figure><img src="../.gitbook/assets/breadcrumb-3.jpg" alt="" width="340"><figcaption></figcaption></figure>
-
-#### Visibility
-
-<figure><img src="../.gitbook/assets/breadcrumb-4.jpg" alt="" width="339"><figcaption></figcaption></figure>
-
-Manage the visibility of breadcrumbs across different devices:
-
-* **Desktop**
-* **Tablet**
-* **Mobile**
-
-Set preferences for each device type to ensure optimal display.
-
-
-### Style
-
-Customize the appearance of breadcrumbs to match your site's design. The following styling options are available:
-
-<figure><img src="../.gitbook/assets/breadcrumb-5.jpg" alt="" width="340"><figcaption></figcaption></figure>
-
-#### Background
-
-Set the background color for the breadcrumb.
-
-#### Separator
-
-Choose the color of the separator. The separator type can be further customized in the Breadcrumb NavXT plugin settings.
-
-#### Border
-
-Define the border color for Type 2 and Type 3 breadcrumbs.
-
-#### Border Radius
-
-Adjust the border radius. Available for all three types.
-
-#### Margin
-
-Set the vertical margin only; side margins are not adjustable.
-
-{% hint style="info" %}
-The Breadcrumb NavXT plugin also offers extensive settings such as choosing where to show the breadcrumbs and selecting the separator type.
+{% hint style="warning" %}
+Screenshot needed: the Breadcrumb element's Content tab in the builder, showing Home, Home Label, Current Page and Separator.
 {% endhint %}
+
+Some built-in templates already hold one:
+
+* The **Hero** and **Hero Image** templates of **Pages**.
+* The built-in **Product Catalog** and **Product Page** templates.
+
+{% content-ref url="../builder/README.md" %}
+[README.md](../builder/README.md)
+{% endcontent-ref %}
+
+***
+
+### Breadcrumb settings
+
+#### Content
+
+* **Home**: starts the trail with the home page. On by default.
+* **Home Label**: the home link's text. Empty, it reads **Home**. It shows while **Home** is on.
+* **Current Page**: ends the trail with the current page, as plain text. On by default.
+* **Separator**: the text between the links, `/` by default. Clear it to show no separator.
+
+#### Style
+
+The **Trail** section:
+
+* **Link Color**: **Normal** and **Hover**. They start on your site's link colors.
+* **Current Page Color**: starts on your text color. It shows while **Current Page** is on.
+* **Separator Color**: starts on a muted text color. It shows while there's a **Separator**.
+* **Gap** (per device): the space between a link and the separator, `0.5em` when empty.
+* **Apply Link Style**: gives the links your site's link style, from **Styling** -> **Links**. Off by default, so the links have no underline.
+
+The **Background** section sets a color, gradient or image behind the trail. With a background set, the element gets some padding of its own, unless you set its **Padding**.
+
+In a header row, the **Style** tab adds **Sticky Header** and **Transparent Header** sections while that header's sticky or transparent header is on. Each has its own **Link Color**, **Current Page Color** and **Separator Color**. In the transparent header they start on white.
+
+#### Alignment
+
+To center the trail or set it to the right, use **Text Align** (per device) in the **Text** section of the **Advanced** tab.
+
+The **Advanced** tab also holds the settings most elements share, such as **Margin**, **Padding** and **Show When**. **Visible On** is in the **Content** tab's **Responsive** section.
+
+{% content-ref url="../builder/element-settings.md" %}
+[element-settings.md](../builder/element-settings.md)
+{% endcontent-ref %}
+
+***
+
+### What the trail holds
+
+Kalium builds the trail from the page being viewed:
+
+* **Home**, unless you turn it off.
+* On a post, the archive its post type is listed on, such as the blog page or the shop, then its category and the category's parents. When a post has several categories, Kalium uses the primary category set in Yoast SEO or Rank Math, or else the deepest one.
+* On a child page, its parent pages.
+* On a category, tag or other term archive, the post type's archive and the term's parents.
+* The current page, unless you turn it off.
+* On page 2 and later of an archive, the page number.
+
+On the front page, the trail is the home page alone.
+
+The store uses the same trail. A product, product category or product tag always includes the shop page.
+
+#### Structured data
+
+Each page that shows a breadcrumb also gets `BreadcrumbList` structured data for search engines, once per page. It always lists the whole trail, even when **Home** or **Current Page** is off.
+
+***
+
+### Breadcrumb NavXT
+
+You don't need a plugin for breadcrumbs. If [Breadcrumb NavXT](https://wordpress.org/plugins/breadcrumb-navxt/) is active, it builds the trail's links instead, and the **Breadcrumb** element still shows them with its own markup and style.
+
+With Breadcrumb NavXT active:
+
+* The plugin decides which links the trail holds.
+* **Home Label** doesn't apply. The home link takes the plugin's title for it.
+* The separator is the element's **Separator**. Only the link titles come from the plugin, not its separator or the text its templates add around them.
+* **Home** and **Current Page** still work.
+
+***
+
+### For developers
+
+* `kalium_breadcrumb( $args )` prints the trail from any template. Its arguments are `home_label`, `show_home`, `show_current`, `separator`, `class`, `structured_data` and `echo`. It's pluggable, so a child theme's own `kalium_breadcrumb()` replaces the trail of every **Breadcrumb** element too.
+* The `kalium_breadcrumb_items` filter edits the finished trail, whoever built it.
+* The `kalium_breadcrumb_providers` filter adds or removes the sources tried before Kalium builds the trail itself. Breadcrumb NavXT is registered as `navxt`.
