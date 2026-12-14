@@ -6,6 +6,10 @@ description: Where to start when something isn't working.
 
 Most problems with a WordPress site come from a small number of causes, and they're the same causes over and over. Working through them in order will resolve the majority of issues before you need to contact anyone.
 
+{% hint style="info" %}
+**Just updated from Kalium 4?** Start with [Problems After Updating](after-an-update.md#after-updating-from-kalium-4-to-5). It covers the database upgrade and what can look different afterwards.
+{% endhint %}
+
 ***
 
 ### Start here: the four checks
@@ -20,15 +24,23 @@ A surprising number of "the theme is broken" reports are a browser or a CDN show
 
 #### 2. Update your plugins
 
-Open **Kalium -> Plugins** and update anything with a newer version available. A theme update often expects newer plugins than you have installed.
+Open **Kalium** -> **Plugins** and update anything with a newer version available. A theme update often expects newer plugins than you have installed.
 
-#### 3. Check Kalium -> Status
+#### 3. Check the System Status card
 
-This screen tells you your PHP version, your memory limit, whether your license is active, and whether your server can reach the internet.
+Go to **Kalium** -> **Home** and look at the **System Status** card. It lists anything on your server that needs attention, such as **Memory limit is too low** or **Theme API server is inaccessible**, or reads **No issues detected**. Each issue links to where you can fix it.
+
+For the full picture, go to **Tools** -> **Site Health** -> **Info** and open the **Kalium Theme** section. It shows your license, the theme's **Database upgrades**, whether Laborator's server is reachable (**API server**), and any **Child theme templates not used**. WordPress's own **Server** section on the same screen lists your PHP version and limits.
 
 Kalium needs **PHP 7.4 or newer** and **at least 128 MB of memory**. Many problems are a server below those numbers.
 
-<figure><img src="../.gitbook/assets/status.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the System Status card on Kalium -> Home, listing one issue.
+{% endhint %}
+
+{% content-ref url="../getting-started/dashboard.md" %}
+[dashboard.md](../getting-started/dashboard.md)
+{% endcontent-ref %}
 
 #### 4. Turn off CSS and JavaScript optimization
 
@@ -117,7 +129,7 @@ Having these ready will get you a useful answer much faster:
 * **What you see**, and on which page, a link helps
 * **What you expected instead**
 * **When it started**, and what changed around then, an update, a new plugin, a migration
-* **A screenshot of Kalium -> Status**
+* **Your site info**: in **Tools** -> **Site Health** -> **Info**, click **Copy site info to clipboard** and paste the result into your ticket
 * **Whether the four checks above changed anything**
 
 {% hint style="info" %}
