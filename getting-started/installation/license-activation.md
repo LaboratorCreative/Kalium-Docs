@@ -1,5 +1,5 @@
 ---
-description: Activating your license to unlock updates, plugins and starter sites.
+description: Activating your license to get updates, plugins and starter sites.
 ---
 
 # License Activation
