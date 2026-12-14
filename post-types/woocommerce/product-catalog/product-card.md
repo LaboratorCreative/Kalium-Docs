@@ -1,260 +1,252 @@
 ---
-description: Design the card that repeats for every product in the grid.
+description: >-
+  Design the card each product shows in: the Grid and List product cards,
+  their templates, the card's elements, Visibility on hover and the Overlay.
 ---
 
 # Product Card
 
-A product card serves as the visual representation of a single product in your catalog. It acts as an individual element designed to be duplicated and displayed in a repeating loop throughout your product listings. Each card typically showcases key information, including the product image, title, price, and any other details you choose to include. There are two distinct types of product cards:
+A product card is how each product looks in a list of products. This page covers the two cards, Grid and List, their templates, making your own, the elements a card can hold, the **Visibility** and **Placement** settings that make parts of a card show on hover, and the Overlay.
 
-<div><figure><img src="../../../.gitbook/assets/woocommerce-catalog-grid-card.jpg" alt="" width="375"><figcaption><p>Grid Product Card</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-catalog-list-card.jpg" alt="" width="375"><figcaption><p>List Product Card</p></figcaption></figure></div>
-
-### Grid Product Card
-
-This layout is used when you select the Grid type in your catalog settings. It organizes products in a neat, grid-like arrangement, making it perfect for showcasing multiple items in an attractive and orderly fashion.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-grid.jpg" alt=""><figcaption></figcaption></figure>
-
-The Grid Product Card offers two distinct tabs for customization:
-
-* **Templates Library**: Choose from a variety of pre-designed grid templates included with the theme, or modify any of them.
-* **User Templates**: Create custom grid layouts or modify existing ones, the modified pre-made templates will show under this list here.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-grid-templates.jpg" alt=""><figcaption><p>Templates tab</p></figcaption></figure>
-
-### List Product Card
-
-Style and design the appearance of product cards in the list view.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-list.jpg" alt=""><figcaption></figcaption></figure>
-
-List Product Card offers two tabs for customization:
-
-* **Templates Library**: Choose from a variety of pre-designed list templates included with the theme, or modify any of them.
-* **User Templates**: Create custom list layouts or modify existing ones, the modified pre-made templates will show under this list here.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-list-templates.jpg" alt=""><figcaption></figcaption></figure>
-
-### Creating a Custom Template
-
-If you want to create your own custom template instead of using any of the pre-made templates, or if you’re editing an existing template, follow these steps. Below, each element available for customization is explained in detail.
-
-#### 1. Access the User Templates Tab
-
-Start by accessing the **User Templates** tab under the Grid Product Card or List Product Card section.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-custom-template-3.jpg" alt=""><figcaption></figcaption></figure>
-
-#### 2. Click + Add Button
-
-Click the **+ Add** button to begin creating your custom template. Each time you want to add a new element, you'll need to click the **+ Add** button again.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-custom-template-4.jpg" alt=""><figcaption></figcaption></figure>
-
-#### 3. Add Elements to Your Template
-
-Select and add elements such as **Row**, **Title**, **Image**, and **Price** to build your template. Remember, once an element is added, it will be automatically hidden from the elements list, as it cannot be added twice (except for rows). You can drag and drop elements to nest them, reorder them, or adjust their layout.
-
-<figure><img src="../../../.gitbook/assets/adding-elements.gif" alt="" width="329"><figcaption></figcaption></figure>
-
-#### 4. Name and Save Template
-
-In this example, we used three simple and crucial elements: **Image**, **Title**, and **Price** to create an effective product card layout. Once you’ve arranged all the elements, provide a name for your template. This will help you easily identify it later. After naming your template, save it to ensure your work is not lost.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-custom-template-1.jpg" alt=""><figcaption></figcaption></figure>
-
-#### 5. Publish Changes
-
-Finally, publish the changes in the customizer to view your new template live on your site.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-custom-template-2.jpg" alt=""><figcaption></figcaption></figure>
-
-Each template has the following options shown as icons
-
-* Duplicate
-* Customize
-* Delete
-
-## Product Card Elements
-
-When customizing your product card, you have a variety of elements to choose from. These elements allow you to tailor the card to suit your design needs. Some elements can be expanded to include additional items, giving you greater flexibility in how you display your products.
-
-#### Elements
-
-* **Row** (Nestable)
-* **Column** (Nestable)
-* **Title**
-* **Image** (Nestable)
-* **Price**
-* **Add to Cart**
-* **Sale Badge**
-* **Description**
-* **Category**
-* **Attribute**
-* **Wishlist**
-* **Swap on Hover** (Nestable)
-* **Hover Block** (Nestable)
-
-#### Element Options
-
-When working with product card elements, each one offers various options to customize and manage your layout. Regardless of the element type, you will encounter three core options:
-
-* **Expand/Collapse** (applicable only to Nestable elements): This option allows you to expand or collapse the element to view or hide its nested content.
-* **Options**: This provides additional settings specific to the element you are working with.
-* **Remove**: Use this to remove any unwanted elements from the template.
-
-<figure><img src="../../../.gitbook/assets/woocommerce-catalog-card-options.jpg" alt=""><figcaption><p>Element Options: <strong>Expand/Collapse</strong>, <strong>Options</strong> and <strong>Remove</strong></p></figcaption></figure>
-
-You can also drag and drop elements to reorder them or add new elements within nested components.
-
-***
-
-### Element Tabs
-
-Each product card element comes with three specific tabs when clicking the options icon <img src="../../../.gitbook/assets/options.jpg" alt="" data-size="line"> in the top right area, with the availability of tabs varying by element type:
-
-* Content
-* Style
-* Advanced
-
-Below is an example of all three tabs of one of the elements:
-
-<div><figure><img src="../../../.gitbook/assets/row-1.jpg" alt="" width="284"><figcaption><p>Content tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/row-2.jpg" alt="" width="284"><figcaption><p>Style tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/row-4.jpg" alt="" width="284"><figcaption><p>Advanced tab</p></figcaption></figure></div>
-
-Here’s a brief overview of what you can expect from each:
-
-#### Content Tab
-
-Allows you to manage the core content of the element. This includes adding or editing text, images, and other media. Explore the options in this tab to customize what appears in each element.
-
-#### Style Tab
-
-Provides options to adjust the visual appearance of the element. You can change fonts, colors, backgrounds, and other stylistic details to match your design preferences. Check out the available styling options for each element below.
-
-#### Advanced Tab
-
-Offers comprehensive customization for fine-tuning the element’s layout and behavior. Here’s a breakdown of the options available:
-
-**Layout**
-
-* **Margin**: Adjust the space around the element.
-* **Padding**: Set the space inside the element’s border.
-* **Position**: Choose between Default, Absolute, or Relative positioning.
-  * **Position Offset**: Available when Absolute is selected; adjust the element’s offset from its position.
-* **Overflow**: Control content overflow with options like Default, Auto, Visible, Scroll, Hidden, Hidden X, or Hidden Y.
-* **CSS Classes**: Add custom CSS classes to the element.
-
-**Visibility**
-
-* **Visibility**: Set to Always, Hover, or Hidden.
-  * **Hover Options**:
-    * **Hover Animation**: Choose from None, Fade, Fade Up, Fade Down, Fade Left, Fade Right, Scale Up, Scale Down, Slide Up, Slide Down, Slide Left, or Slide Right.
-    * **Animation Duration**: Select Normal, Slow, or Fast.
-    * **Animation Delay**: Input delay time in milliseconds (MS).
-
-**Border**
-
-* **Border**: Customize the border color and width.
-* **Border Radius**: Adjust the corner rounding of the border.
-
-**Text**
-
-* **Font Size**: Set the size of the text.
-* **Text Align**: Choose Global, Left, Center, or Right alignment.
-* **Text Transform**: Select from Global, Uppercase, Lowercase, or Capitalized text transformation.
-
-**Dimensions**
-
-* **Width**: Specify the width of the element.
-* **Height**: Specify the height of the element.
-* **Min Width**: Set the minimum width.
-* **Min Height**: Set the minimum height.
-
-**Custom CSS**
-
-* **Custom CSS**: Write your own CSS rules for the element. Use `#self` to target the wrapper element.
-
-Each tab and its options allow you to fully customize and control the appearance and behavior of your product card elements.
-
-***
-
-### Row
-
-Define the structure and spacing of rows in your template. You can add other elements inside the row to organize your layout. Each row contains a single element: **Column**. The column can hold all other elements.
-
-<div><figure><img src="../../../.gitbook/assets/row-1.jpg" alt=""><figcaption><p>Content Tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/row-2.jpg" alt=""><figcaption><p>Style Tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/row.jpg" alt=""><figcaption><p>Row when expanded</p></figcaption></figure></div>
-
-### Title
-
-Display the product title within the card.
-
-<figure><img src="../../../.gitbook/assets/title.jpg" alt="" width="284"><figcaption></figcaption></figure>
-
-### Image
-
-Add the product image to your layout. You can also include additional elements inside the image, similar to how you can customize the row.
-
-<div><figure><img src="../../../.gitbook/assets/image-3.jpg" alt="" width="293"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image.jpg" alt="" width="284"><figcaption></figcaption></figure></div>
-
-### Price
-
-Show the product price in the card.
-
-### Add to Cart
-
-Include an "Add to Cart" button for quick purchasing.
-
-<div><figure><img src="../../../.gitbook/assets/add-to-cart-1.jpg" alt="" width="284"><figcaption><p>Content tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/wishist-2.jpg" alt="" width="284"><figcaption><p>Style tab</p></figcaption></figure></div>
-
-### Sale Badge
-
-Feature a badge to indicate discounted items.
-
-<figure><img src="../../../.gitbook/assets/sale-badge.jpg" alt="" width="284"><figcaption></figcaption></figure>
-
-### Description
-
-Provide a brief product description.
-
-<div><figure><img src="../../../.gitbook/assets/description-1.jpg" alt="" width="284"><figcaption><p>Content tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/description-2.jpg" alt="" width="284"><figcaption><p>Style tab</p></figcaption></figure></div>
-
-### Category
-
-Display the product category within the card.
-
-<figure><img src="../../../.gitbook/assets/category.jpg" alt="" width="284"><figcaption></figcaption></figure>
-
-### Attribute
-
-Show specific product attributes.
-
-<figure><img src="../../../.gitbook/assets/attribute.jpg" alt="" width="284"><figcaption></figcaption></figure>
-
-### Wishlist
-
-Add an option for users to save products to their wishlist.
-
-<div><figure><img src="../../../.gitbook/assets/wishlist-1.jpg" alt="" width="284"><figcaption><p>Content tab</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/wishist-2.jpg" alt="" width="284"><figcaption><p>Style</p></figcaption></figure></div>
-
-{% hint style="info" %}
-This element requires the **YITH Wishlist** plugin to be installed and activated in order to be used in the custom card template.
+{% hint style="warning" %}
+Screenshot needed: WooCommerce -> Product Catalog -> Grid Product Card in the Customizer, showing the Templates and User Templates tabs and the twelve template tiles with London selected.
 {% endhint %}
 
-### Swap on Hover
+***
 
-Enable a feature to swap content when hovering over the card.
+### Grid and List
 
-The suppported elements that can be swapped on hover are:
+The store has two product cards:
 
-* Title
-* Price
-* Add to Cart
-* Category
-* Attribute
+* **Grid Product Card** shows each product in the grid: the **Products Loop** when its **View** is **Grid**, and every products list outside the catalog, such as **Related Products**, **Upsells**, **Cross-sells** and WooCommerce's product shortcodes.
+* **List Product Card** shows each product one per row: the **Products Loop** when its **View** is **List**, or when a customer picks **List** in the **Columns Switcher**.
 
-<div><figure><img src="../../../.gitbook/assets/swap-on-hover-2.jpg" alt="" width="293"><figcaption><p>Swap on Hover when Expanded</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/swap-on-hover-3.jpg" alt="" width="294"><figcaption><p>Available Elements</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/swap-on-hover.jpg" alt="" width="284"><figcaption><p>Content tab</p></figcaption></figure></div>
+Both open from **WooCommerce** -> **Product Catalog**, under the **Cards** heading. The List Product Card's preview shows the shop as a list.
 
-### Hover Block
+Each catalog view has its own **Grid Product Card**, opened from that view's section. Lists outside the catalog use the card of **Default Catalog**. The **List Product Card** is the store's, the same in every view. See [Catalog views](README.md#catalog-views).
 
-Customize the block that appears on hover. It functions similarly to the row, allowing you to add any elements inside it, but includes special effects triggered by hovering.
+How many cards sit in a row is the Products Loop's **Columns**, set in the Catalog Layout. See [Products Loop](README.md#products-loop).
 
-<div><figure><img src="../../../.gitbook/assets/hover-block-3.jpg" alt="" width="293"><figcaption><p>Hover Block when Expanded</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/hover-block.jpg" alt="" width="284"><figcaption><p>Style tab</p></figcaption></figure></div>
+***
+
+### Pick a template
+
+1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog**.
+2. Under **Cards**, click **Grid Product Card** or **List Product Card**.
+3. On the **Templates** tab, click a template.
+4. Click **Publish**.
+
+The Grid Product Card starts from **London**, the List Product Card from **Lisbon**.
+
+#### Grid templates
+
+| Template | What it shows |
+| --- | --- |
+| **London** | The image with the wishlist button (on hover) and the sale badge on it, then the title, category and price. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
+| **Paris** | The image with **Add to Cart** and the wishlist button on it on hover, then the title, price and sale badge. The description shows on hover. |
+| **Berlin** | The image with the sale badge, title, price and **Add to Cart** on it on hover. |
+| **Madrid** | The image with the title, category and sale badge on its top, and the price and an **Add to Cart** link on its bottom on hover. |
+| **Rome** | The image, then the title, price, sale badge and **Add to Cart**. |
+| **Istanbul** | The image, showing the second image on hover, with the sale badge. Below, the title and price beside an **Add to Cart** link. |
+| **Brussels** | The image with the sale badge, then the title and category, and the price that turns into an **Add to Cart** link on hover. |
+| **Vienna** | The image, showing the second image on hover, with **Add to Cart** and wishlist links on it on hover. Below, the title and price. |
+| **Stockholm** | The image with the title, category, price and an **Add to Cart** link on it on hover. |
+| **Prague** | The image with the wishlist button and **Add to Cart** on it on hover, and the sale badge. Below, the title, category and price. |
+| **Copenhagen** | The image with the title on it, and the price that turns into an **Add to Cart** link on hover. |
+| **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist button on hover. Below, the title and category beside the price. |
+
+#### List templates
+
+| Template | What it shows |
+| --- | --- |
+| **Lisbon** | The image with the sale badge and the wishlist button (on hover), beside the title, category, description, price, an attribute and **Add to Cart**. |
+| **Oslo** | The image beside the title, category, description, price, **Add to Cart** with a wishlist link, and the sale badge. |
+| **Helsinki** | The image beside the sale badge, title, category, description and **Add to Cart**. |
+| **Tallinn** | The sale badge, title, category, description, price and **Add to Cart**, with the image on the right. |
+| **Pristina** | The image, showing the second image on hover, beside the title, category, an attribute, the sale badge, and the price that turns into an **Add to Cart** link on hover. |
+
+What shows on hover on desktop shows all the time on tablets and phones.
+
+{% hint style="warning" %}
+Screenshot needed: the shop with the default Grid Product Card (London), one card hovered.
+{% endhint %}
+
+***
+
+### Edit a template or make your own
+
+The product cards are edited the way the blog's Post Card is:
+
+* **Edit a template:** click the settings icon beside a template's name, change the card under **Template Layout**, enter a name under **Save Template**, click **Save**, then **Publish**. The copy is added to the **User Templates** tab and becomes the card. The built-in template stays as it was.
+* **Make your own:** on the **User Templates** tab, click **Add**, add elements under **Template Layout**, name the template, click **Save**, then **Publish**.
+* **Manage your templates:** each one on **User Templates** has **Duplicate**, **Edit** and **Delete**.
+
+The steps, with the prompts you see along the way, are on Post Card:
+
+{% content-ref url="../../blog/post-card.md" %}
+[post-card.md](../../blog/post-card.md)
+{% endcontent-ref %}
+
+Changes to a template reach your site when you click **Publish**.
+
+***
+
+### How a card is built
+
+A card is a list of elements, from top to bottom. To put elements side by side, use a **Row** with **Columns**, or a **Group** with its **Direction** set to **Row**. Elements can also sit inside the **Image**, the **Hover Block** and **Swap on Hover**.
+
+| Element | What it shows |
+| --- | --- |
+| **Row** and **Column** | Columns side by side |
+| **Group** | Elements together, in a stack or a row |
+| **Text** | Free text. **Grid Product Card** only |
+| **Overlay** | One part of the card laid over another (see [The Overlay](#the-overlay)) |
+| **Image** | The product's image, a second image on hover, or a gallery of its images. It can hold other elements, which sit on the image |
+| **Title** | The product's name |
+| **Price** | The product's price |
+| **Add to Cart** | The add to cart button or link |
+| **Sale Badge** | The product's badge |
+| **Description** | The product's short description |
+| **Category** | The product's categories or tags |
+| **Attribute** | One of the product's attributes |
+| **Wishlist** | An add to wishlist button or link. It needs the YITH WooCommerce Wishlist plugin, and is grayed out without it |
+| **Swap on Hover** | Two elements, the second taking the first's place on hover |
+| **Hover Block** | Elements with a layer that appears behind them on hover |
+
+The settings every element shares, such as **Margin**, **Padding** and **Custom CSS**, are on [Element Settings](../../../builder/element-settings.md). **Group**, **Text** and **Overlay** are described on [Elements](../../../builder/elements.md#core-elements).
+
+***
+
+### Card elements
+
+The options below are the main ones each element has today.
+
+#### Image
+
+* **Gallery Type**: **Featured Image**, **Second Image on Hover** or **Product Gallery**. **Product Gallery** adds **Max. Images**, 5 by default.
+* **Gallery Settings**, for **Product Gallery**: **Navigation Type** (**Slider** or **Hover**), **Navigation Arrows**, **Gallery Pagination**, **Effect** (**Slide** or **Fade**) and **Loop**.
+* **Link to Product**: on by default.
+* On the **Style** tab, the look of the gallery's arrows and pagination.
+
+The image is WooCommerce's **Thumbnail** size. See [Product Images](../product-images.md).
+
+#### Title
+
+* **HTML Tag**: **H1** to **H4**, or **Span**. **H3** by default.
+* **Link to Product**: on by default.
+
+#### Price
+
+No options of its own. It shows nothing while **Hide Prices** is on. See [Catalog Mode](README.md#catalog-mode).
+
+#### Add to Cart
+
+* **Display Type**: **Button** or **Link**.
+* **Structure**: **Icon and Text**, **Icon Only** or **Text Only**.
+* **Tooltip on Hover** and **Tooltip Placement**, for **Icon Only**.
+* **Full Width Button**, and the button's colors and **Border Radius**.
+
+It shows nothing in **Catalog Mode**.
+
+#### Sale Badge
+
+**Badge Style**: **Default**, **Regular**, **Circle** or **Triangle**. **Default** follows **General Settings** -> **Product Badge**. The other styles add the size, outline and shape options of that style. See [Product Badges](../general-settings/product-badges.md).
+
+#### Description
+
+* **Max. Words**, and **Read More**, the text added where it's cut.
+* **Max. Lines**, 3 by default, with a **Style** of **Fade Out** or **Button**.
+
+#### Category
+
+* **Taxonomy**: **Categories** or **Tags**.
+* **Separator**, **Text Before** and **Text After**.
+
+#### Attribute
+
+* **Product Attribute**: one of the store's attributes, or **Custom Attribute** by name.
+* **Show Label**: on by default.
+
+#### Wishlist
+
+The same options as **Add to Cart**, for the wishlist button.
+
+#### Swap on Hover
+
+Holds two of **Title**, **Category**, **Price**, **Add to Cart** and **Attribute**. The first shows, and the second takes its place on hover.
+
+* **Swap On**: **Product Hover** (anywhere on the card) or **Element Hover** (on the element itself).
+* **Swap Animation**: **Swap** or **Fade**.
+
+#### Hover Block
+
+Holds the elements you put in it. On hover, a layer appears behind them, reaching a little past their edges. A card holds one, at its top level. In the **Layer Container** section of the **Style** tab: **Background Color** (white by default), **Box Shadow**, **Spacing**, **Border Radius** and **Animation** (**None**, **Fade** or **Slide and Scale**, **Fade** by default).
+
+TODO(verify): recheck every product card element label after the theme's WooCommerce builder options pass (family 7).
+
+***
+
+### Visibility and Placement
+
+The elements of a product card, its rows, columns and groups included, have two settings that other cards don't.
+
+#### Visibility
+
+On the **Advanced** tab, the **Visibility** section:
+
+* **Visibility** (per device): **Always**, **Hover** or **Hidden**. **Hover** shows the element only while the pointer is over the card. **Hidden** hides it on that device.
+* **Hover Animation**, for **Hover**: **None**, **Fade**, **Fade Up**, **Fade Down**, **Fade Left**, **Fade Right**, **Scale Up**, **Scale Down**, **Slide Up**, **Slide Down**, **Slide Left** or **Slide Right**.
+* **Animation Duration**, for **Hover**: **Slow**, **Normal** (the default) or **Fast**.
+* **Animation Delay**, for **Hover**: in milliseconds.
+
+Set **Hover** on desktop and **Always** on tablet, as the templates do, so phones and tablets, which have no pointer, show the element.
+
+To show **Add to Cart** only on hover:
+
+1. Open the card's template under **Template Layout**.
+2. Click **Add to Cart**.
+3. Open the **Advanced** tab.
+4. In **Visibility**, pick the desktop device and choose **Hover**.
+5. Pick the tablet device and choose **Always**.
+6. Optional: choose a **Hover Animation**.
+7. Save the template and click **Publish**.
+
+{% hint style="warning" %}
+Screenshot needed: a product card element's Advanced tab, Visibility section, with Hover picked on desktop and Hover Animation shown.
+{% endhint %}
+
+#### Placement
+
+An element inside the **Image** has **Placement** in its **Content** section: **Auto**, **Top Left**, **Top Right**, **Bottom Left** or **Bottom Right**. It sets the corner of the image the element sits in. An element whose **Position** is **Absolute** or **Relative** ignores it.
+
+***
+
+### The Overlay
+
+**Overlay** lays a **Layer** over its **Content**: usually the **Image** in **Content**, and the title, price or **Add to Cart** in **Layer**. The Layer can show on hover, always, or until hover, and the image under it can zoom, blur or turn gray. Its **Link** is **Click Through** or **Post**, which links the whole Layer to the product.
+
+To build one:
+
+1. Add an **Overlay** to the card.
+2. Drag the **Image** into its **Content**.
+3. Drag the elements to show over it into its **Layer**.
+4. Click the **Overlay** and set **Show Layer**, **Hover On** and **Animation**.
+5. Click **Layer** to set its **Link**, **Position** and **Background**.
+
+Every Overlay option is described here:
+
+{% content-ref url="../../../builder/elements.md" %}
+[elements.md](../../../builder/elements.md)
+{% endcontent-ref %}
+
+***
+
+### Related pages
+
+{% content-ref url="README.md" %}
+[README.md](README.md)
+{% endcontent-ref %}
+
+{% content-ref url="category-card.md" %}
+[category-card.md](category-card.md)
+{% endcontent-ref %}
