@@ -8,7 +8,7 @@ description: >-
 
 Snippets are built on the assumption that code sometimes breaks. Kalium has several layers of protection, and knowing them means you never have to panic about a bad snippet.
 
-**Start here:** in almost every case, the fix is to open **Kalium -> Template Parts -> Snippets** and set the offending snippet to **Disabled**. Nothing is deleted and your site returns to normal immediately.
+**Start here:** in almost every case, the fix is to open **Kalium** -> **Template Parts**, switch to the **Snippets** tab and click **Disable** under the offending snippet. Nothing is deleted and your site returns to normal immediately.
 
 ***
 
@@ -30,13 +30,15 @@ You don't have to do anything to get these. They're always on.
 
 Sometimes a snippet doesn't crash the site but breaks something in a way you need to investigate, and you'd rather stop all snippets while you work out which one it is.
 
-**Kalium -> Settings -> Template Parts -> Snippets Safe Mode** stops **every** snippet from running, without disabling any of them. Your snippets stay exactly as they are; they simply don't run while it's on.
+**Snippets Safe Mode**, at **Kalium** -> **Settings** -> **Template Parts**, stops **every** snippet from running, without disabling any of them. Your snippets stay exactly as they are; they simply don't run while it's on.
 
-A yellow notice appears on the Template Parts screens to remind you.
+A yellow notice appears on the Template Parts screens to remind you, with an **Open settings** link.
 
-<figure><img src="../../../.gitbook/assets/snippet-wrong.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Template Parts with Snippets Safe Mode switched on, below Template Parts Extension and Snippet Files.
+{% endhint %}
 
-Turn it on, confirm the problem goes away, then re-enable your snippets one at a time until it returns. The last one you enabled is the culprit.
+Turn it on and confirm the problem goes away. Then disable your snippets in the list, turn Safe Mode off, and enable them one at a time until the problem returns. The last one you enabled is the culprit.
 
 ***
 
@@ -56,7 +58,7 @@ define( 'KALIUM_SNIPPETS_SAFE_MODE', true );
 Every snippet stops running and your admin is reachable again. Fix or disable the snippet that caused it, then **remove the line** to bring your other snippets back.
 
 {% hint style="warning" %}
-While that line is in `wp-config.php`, the Safe Mode switch in **Kalium -> Settings** cannot turn snippets back on, the file wins. Remember to take the line out once you're done.
+While that line is in `wp-config.php`, the Safe Mode switch in **Kalium** -> **Settings** cannot turn snippets back on: the file wins, and the setting says it's forced on by the `KALIUM_SNIPPETS_SAFE_MODE` constant. Remember to take the line out once you're done.
 {% endhint %}
 
 {% content-ref url="../../../getting-started/installation/child-theme.md" %}
@@ -98,7 +100,7 @@ Check whether the address is written out in full in your code. Placeholders like
 
 #### I don't see Enqueue as File
 
-**Snippet Files** is off, or the folder `wp-content/uploads/kalium-snippets/` isn't writable. **Kalium -> Settings -> Template Parts** shows which, the line under the setting reports whether the folder can be written to. Snippets still work either way; they just run from the database.
+**Snippet Files** is off, or the folder `wp-content/uploads/kalium-snippets/` isn't writable. **Kalium** -> **Settings** -> **Template Parts** shows which: the line under the setting reports whether the folder is **Writable** or **Not writable**. Snippets still work either way; they just run from the database.
 
 #### I can't choose PHP or JavaScript
 
