@@ -44,11 +44,11 @@
 ## General
 
 * [Header](general/header/README.md)
-  * [Layouts](general/header/layouts.md)
-  * [Custom Header](general/header/custom-header/README.md)
+  * [Custom Headers](general/header/custom-headers.md)
+  * [Templates](general/header/templates.md)
+  * [Header Layout](general/header/header-layout/README.md)
     * [Elements](general/header/custom-header/elements.md)
   * [Styling](general/header/styling.md)
-  * [Top Bar](general/header/top-bar.md)
   * [Sticky Header](general/header/sticky-header.md)
   * [Transparent Header](general/header/transparent-header.md)
   * [Mobile Menu](general/header/mobile-menu.md)
