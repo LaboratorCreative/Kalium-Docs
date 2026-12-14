@@ -59,6 +59,7 @@
   * [Adding and Editing Content](general/footer/adding-editing-content.md)
   * [Styling](general/footer/styling.md)
 * [Sidebars](general/sidebars/README.md)
+  * [Sidebar Styles](general/sidebars/sidebar-styles.md)
   * [Troubleshooting Sidebar](general/sidebars/troubleshooting-sidebar.md)
 
 ## Post Types
