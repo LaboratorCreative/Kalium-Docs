@@ -6,29 +6,32 @@ description: >-
 
 # Template Parts Settings
 
-**Kalium -> Settings -> Template Parts** holds three switches. The first decides whether the whole Template Parts system exists; the other two are about Snippets.
+**Kalium** -> **Settings** -> **Template Parts** holds three switches. The first decides whether the whole Template Parts system exists; the other two are about Snippets and only show while it is on.
 
-<figure><img src="../../.gitbook/assets/template-parts-settings.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Template Parts showing Template Parts Extension, Snippet Files with its folder path, and Snippets Safe Mode.
+{% endhint %}
 
 ***
 
-### Template Parts
+### Template Parts Extension
 
 **On by default.**
 
-This enables the system that lets you create custom sections, replace headers, footers and whole pages, build popups, and run code snippets.
+This enables the system that lets you build sections, headers, footers, pages, popups and code snippets, and choose where each one appears.
 
 Turning it **off**:
 
-* Removes the **Kalium -> Template Parts** menu
+* Removes the **Kalium** -> **Template Parts** menu
 * Stops every template part from being applied
 * Stops every snippet from running
-* Removes the **Content Section** element from Elementor and the block editor
+* Removes the **Content Section** element from Elementor, WPBakery and the block editor, and the **Snippet** block
+* Disables the builder's **Section** element
 
 **Nothing is deleted.** Your template parts stay in the database exactly as they were and come back the moment you switch it on again.
 
 {% hint style="info" %}
-If the **Kalium -> Template Parts** menu is missing from your dashboard, this setting is the first place to look. The second is **Hide Template Parts** under [White Label](white-label.md).
+If the **Kalium** -> **Template Parts** menu is missing from your dashboard, this setting is the first place to look. The second is **Hide Template Parts** under [White Label](white-label.md).
 {% endhint %}
 
 {% content-ref url="../../template-parts/what-are-template-parts.md" %}
@@ -70,7 +73,7 @@ While it's on, a yellow notice appears on the Template Parts screens so you don'
 define( 'KALIUM_SNIPPETS_SAFE_MODE', true );
 ```
 
-Remove it once you're done, while it's there, the switch on this screen cannot turn snippets back on.
+Remove it once you're done. While it's there, the switch on this screen cannot turn snippets back on, and a line under the switch says Safe Mode is forced on by the constant.
 {% endhint %}
 
 {% content-ref url="../../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md" %}
