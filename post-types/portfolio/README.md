@@ -4,31 +4,45 @@ description: Showcasing your work, and giving other post types the same layouts.
 
 # Portfolio
 
-The Portfolio has been an integral part of the Kalium theme since its inception, starting from version 1. It’s not just a feature, it’s a source of pride for the theme.&#x20;
-
-Designed with flexibility and creativity in mind, the Portfolio section allows you to showcase your work in a visually stunning and highly customizable manner, making it a favorite among users.
+Kalium's portfolio module lists your projects in a filterable grid and gives each project one of seven page layouts. This page covers turning it on, what it needs, and where its settings live.
 
 <figure><img src="../../.gitbook/assets/Portfolio Home.jpg" alt=""><figcaption></figcaption></figure>
 
-## How To Enable Portfolio
+***
 
-To enable the Portfolio feature in Kalium, follow these steps:
+### Turn on the portfolio
 
-1. Navigate to **Kalium -> Settings** from your WordPress dashboard.
-2. Click on the **Portfolio** tab to access the Portfolio settings.
-3. Turn the **Portfolio Extension** toggle to **On**.
+The portfolio is off on a fresh install.
 
-This will activate the Portfolio feature on your site, allowing you to create and manage your portfolio projects within Kalium.
+1. Go to **Kalium** -> **Settings**.
+2. Click the **Portfolio** tab.
+3. Turn on **Portfolio Extension**.
 
-<figure><img src="../../.gitbook/assets/kalium-portfolio-extension.jpg" alt=""><figcaption></figcaption></figure>
+The change saves on its own. A **Portfolio** menu appears in the WordPress sidebar, and a **Portfolio** section appears in the Customizer.
+
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Portfolio with Portfolio Extension on.
+{% endhint %}
+
+Turn it on before you import projects with **Tools** -> **Import** -> **WordPress**. The importer skips portfolio items while the extension is off.
+
+{% content-ref url="../../getting-started/theme-settings/portfolio.md" %}
+[portfolio.md](../../getting-started/theme-settings/portfolio.md)
+{% endcontent-ref %}
 
 ***
 
-## It isn't only for portfolios
+### What it needs
 
-**The portfolio module isn't tied to the Portfolio post type.** On the same settings screen, **Portfolio Post Types** lets you hand the entire module (the project layouts, galleries, filters and hover effects) to any other post type on your site.
+The project settings are Advanced Custom Fields fields, so the portfolio needs the **ACF Pro** plugin. Install it from **Kalium** -> **Plugins**.
 
-That's how a **Case Studies**, **Services** or **Projects** section gets Kalium's project layouts while keeping its own name everywhere your visitors see it. Each post type gets its own complete set of Portfolio options, independent of the others.
+***
+
+### It isn't only for portfolios
+
+The module isn't tied to the Portfolio post type. On the same settings screen, **Portfolio Post Types** gives the whole module (project layouts, galleries, filters and hover effects) to any other public post type on your site.
+
+That's how a **Case Studies**, **Services** or **Projects** section gets Kalium's project layouts and keeps its own name everywhere your visitors see it. Each post type gets its own set of Portfolio options, separate from the others.
 
 {% content-ref url="portfolio-post-types.md" %}
 [portfolio-post-types.md](portfolio-post-types.md)
@@ -36,23 +50,27 @@ That's how a **Case Studies**, **Services** or **Projects** section gets Kalium'
 
 ***
 
-## Where the settings live
-
-The portfolio has settings in three places, and knowing which is which saves a lot of searching:
+### Where the settings live
 
 | Where | What it controls |
 | --- | --- |
-| **Kalium -> Settings -> Portfolio** | Whether the module is on, and which post types use it |
-| **Appearance -> Customize -> Portfolio** | How listings and project pages look site-wide |
-| **Parameters and Options**, on a page using the Portfolio template | One particular listing |
-| **Parameters and Options**, on a project | One particular project, its layout and gallery |
+| **Kalium** -> **Settings** -> **Portfolio** | Whether the module is on, which post types use it, and each one's **Preselected Item Type** and **Default Archive Page** |
+| **Appearance** -> **Customize** -> **Content** -> **Portfolio** | How listings (**Portfolio Page**) and projects (**Project Page**) look site-wide |
+| **Parameters and Options**, on a page using the **Portfolio Page** template | That one listing |
+| **Parameters and Options**, on a project | That project's layout, gallery, links and hover colors |
+| The **Kalium** sidebar, in the block editor on a project | That project's **Layout**, **Header**, **Footer** and **Custom CSS** |
 
-{% content-ref url="../../getting-started/theme-settings/portfolio.md" %}
-[portfolio.md](../../getting-started/theme-settings/portfolio.md)
+The **Kalium** sidebar opens from the editor's toolbar. On a project it has the same panels as posts and pages:
+
+* **Layout**: **Custom Container Width** (with **Container Width** and **Max Container Width**) and **Custom Block Spacing**.
+* **Header**: **Header** (show or hide it), **Transparent Header**, **Sticky Header**, and a **Custom Logo** and **Sticky Logo** for this project.
+* **Footer**: **Footer** (show or hide it) on this project.
+* **Custom CSS**: CSS that loads only on this project.
+
+{% content-ref url="../../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../../other/kalium-sidebar.md)
 {% endcontent-ref %}
 
 {% hint style="info" %}
-**Portfolio pages showing a critical error?** That's almost always Advanced Custom Fields Pro being inactive, the project fields are ACF fields. Install it from **Kalium -> Plugins**.
-
-**Project links returning 404?** Go to **Settings -> Permalinks** and save once.
+**Project links returning a 404 error?** Go to **Settings** -> **Permalinks** and click **Save Changes** once.
 {% endhint %}
