@@ -1,121 +1,109 @@
 ---
-description: Point a font at exactly the part of the site you want it on.
+description: Apply a font to the parts of the page you name, with its own sizes per device.
 ---
 
 # Custom Selectors
 
-In this section, you can apply the font to specific areas of your site by choosing from the list of pre-defined selectors or by entering a relevant CSS class or ID. This feature gives you precise control over where the font appears on your site.
-
-For example, if you want all blockquotes to be bold and use a specific font, you can select this option from the pre-defined templates. This way, every blockquote across your site will automatically adopt the font settings you've chosen, such as making it bold. This granular control helps you ensure that the font is used exactly where and how you need it.
-
-<figure><img src="../../.gitbook/assets/typography-font-3.jpg" alt=""><figcaption></figcaption></figure>
-
-Keep in mind that if you change the font size here, it will override the default "Font Sizes" settings. For those new to CSS, it's advisable to first review the "Font Sizes" tab to understand the basics.
-
-***
-
-### The pre-defined selectors
-
-You don't need to know any CSS to use these. Each one covers a common part of a page:
-
-**:root**\
-Everything, through the document root. This is the base font, and every other selector overrides it where it applies.
-
-**Paragraphs**\
-Body text.
-
-**Headings**\
-All headings, H1 to H6 together. For individual heading levels, use **Font Appearance** instead.
-
-**Bold**\
-Anything emphasized in bold.
-
-**Blockquotes**\
-Quoted passages.
-
-**Form Inputs**\
-Text fields, dropdowns and buttons in forms.
-
-***
-
-### How fonts stack
-
-**Fonts are applied in the order they appear in your list**, so later fonts win where they overlap.
-
-A font set to **:root** is the base for everything. A second font set to **Headings** overrides it there and leaves the rest alone. That's the normal setup for most sites: one font for reading, one for headings.
-
-**To change which font wins**, reorder them in the list. The order in the list is the order they're applied.
+**Custom Selectors**, on a font's edit screen, apply the font to the parts of the page you name: a predefined entry or a CSS selector of your own. Each row can also set text transform, size, line height and letter spacing, per device. This page covers adding rows, the predefined entries, and which style wins when a font and a Customizer setting meet.
 
 {% hint style="info" %}
-**Your font isn't applying anywhere?** It probably has no selector at all. A font with no selector is loaded but never used.
+For most text you don't need a custom selector. **Appearance** -> **Customize** -> **Styling** -> **Typography** sets the site's base font, headings, buttons and form text, and each builder element has its own **Typography**. Use custom selectors for anything those don't reach.
 {% endhint %}
 
 ***
 
-### Writing your own selector
+### Add a custom selector
 
-When none of the pre-defined options covers what you want, type a CSS selector yourself.
-
-Some that come up often:
-
-| To target | Type |
-| --- | --- |
-| A class you've added | `.my-class` |
-| A specific element by ID | `#my-element` |
-| A particular heading level | `h2` |
-| Everything inside the footer | `.site-footer` |
-| Links inside body text | `.entry-content a` |
-
-**To find the right selector**, right-click the text on your site and choose **Inspect**. Your browser shows the element's classes, and you can use one of those.
+1. Go to **Kalium** -> **Typography**.
+2. Click the font's name to open it.
+3. Under **Custom Selectors**, click **Add New Selector**.
+4. Click the **CSS Selector** field of the new row.
+5. Choose a predefined entry from the list, or type a CSS selector, such as `.my-class`, and press Enter.
+6. In **Font Variant**, choose the variant to apply.
+7. Optional: set **Text Transform**, **Font Size**, **Line Height** and **Letter Spacing**.
+8. Click **Save Changes**.
 
 {% hint style="warning" %}
-A selector that's too broad can catch more than you intended, `div` or `span` will apply your font almost everywhere. Start specific and widen only if you need to.
+Screenshot needed: Custom Selectors on a font's edit screen, one row with a predefined entry and a typed selector in CSS Selector, a variant chosen, a Font Size set, and the device buttons above the table.
+{% endhint %}
+
+One row can hold several selectors. A row whose **CSS Selector** is empty is dropped when you save.
+
+#### The row's fields
+
+* **CSS Selector**: predefined entries and your own selectors. A comma-separated list you type is split into one selector each.
+* **Font Variant**: the variant the row applies. **- Inherit -** applies no font: the row then sets only its sizes and transform, and the text keeps the font it already had.
+* **Text Transform**: **TT** (Uppercase), **Tt** (Capitalize) or **tt** (Lowercase). Click the selected one again to clear it.
+* **Font Size**, **Line Height** and **Letter Spacing**: a number and a unit, **PX**, **EM**, **REM**, **PT**, **VW** or **%**. New fields start on the **Default Unit** set in **Kalium** -> **Settings** -> **Typography**.
+
+Drag a row by its handle to change its order. Rows print in that order, so a later row wins over an earlier one where both style the same thing.
+
+#### Sizes per device
+
+The device buttons above the table switch between **General**, **Tablet** and **Mobile**. **Text Transform**, **Font Size**, **Line Height** and **Letter Spacing** keep one value per device:
+
+* **General** applies everywhere.
+* **Tablet** applies at 992px wide and below. An empty field takes the General value.
+* **Mobile** applies at 768px wide and below. An empty field takes the Tablet value.
+
+***
+
+### Predefined entries
+
+The **CSS Selector** list offers named entries, so you don't need to know the theme's markup:
+
+| Entries | What they cover |
+| --- | --- |
+| **:root**, **Paragraphs**, **Headings**, **Bold**, **Blockquotes**, **Form Inputs** | General page parts. **Headings** is H1 to H6 together. |
+| **Base Font**, **Headings - H1** to **Headings - H6** | The page body, and one heading level each. |
+| **Button - Standard**, **Button - Extra Small**, **Button - Small**, **Button - Large**, **Button - Extra Large** | Theme buttons, all sizes or one. |
+| **Sidebars - Widgets Title**, **Sidebars - Widgets Content** | Widgets in the page sidebar. |
+| **Page Title - Page Title**, **Page Title - Page Description**, **Page Title - Breadcrumbs** | Page titles, their descriptions, and breadcrumb trails. |
+| **Search Results - Title**, **Search Results - Description** | The search results page's cards. |
+| **Blog Page - Card Title**, **- Card Excerpt**, **- Card Meta** | Blog post cards. |
+| **Post Page - Title**, **- Meta**, **- Author Info Title**, **- Author Info Description**, **- Related Posts Title**, **- Post Navigation**, **- Comments Title**, **- Commenter Name** | Parts of a single post. |
+| **Shop Page - Card Title**, **- Card Price**, **- Card Description**, **- Category Title** | Product and category cards. |
+| **Product Page - Title**, **- Price**, **- Related Title**, **- Tabs**, **- Tabs Titles** | Parts of a single product. |
+| **Portfolio Page - Card Title**, **- Card Subtitle**, **- Category Filter** | Portfolio cards and filters. |
+| **Project Page - Title**, **- Subtitle**, **- Description**, **- Checklist Title**, **- Navigation** | Parts of a single project. |
+
+**:root** sets values on the page root. Body text doesn't take its font from there, since the page body sets its own. For the site's main font, use **Base Font** in the Customizer, or **Sitewide** under **Apply Font**.
+
+{% hint style="info" %}
+**Entries marked "(removed)".** Nineteen header and footer entries, such as **Header - Menu (removed)** and **Footer - Widgets Title (removed)**, name parts of the old header and footer, which Kalium 5 no longer prints. They apply to nothing. They're listed only on a row that already uses one, so you can see what the row used to style. Style the header and footer with their elements' **Typography** instead. See [Element Settings](../../builder/element-settings.md).
 {% endhint %}
 
 ***
 
-### Selectors vs. Font Appearance
+### How fonts and Customizer settings meet
 
-There are two ways to say where a font goes, and they're easy to confuse.
+Your fonts' styles print first. The settings in **Appearance** -> **Customize** -> **Styling** -> **Typography** print after them, so where both style the same selector, the setting wins once it holds a value of its own:
 
-**Custom Selectors**\
-On the font itself. Best for broad, structural choices: all headings, all body text, all quotes.
+* A **Sitewide** font gives way to **Base Font**.
+* A **Headings** font, or a row on **Headings**, gives way to **Headings Font**.
+* A row on **Headings - H2** or `h2` gives way to **H2**, and the same for the other levels.
 
-**Font Appearance**\
-A separate screen listing **66 named places** in the theme, grouped by area: individual heading levels, the header menu, the mini cart, the footer, the product page, buttons. Best when you want to change one specific thing without writing a selector.
+**A setting left at its default prints nothing, so your font wins there.** For example, a font on **Headings** shows its own weight over the theme's default heading weight, and a row on `h2` shows its own size over the default H2 size.
 
-If you're trying to change the font on the mobile menu or the product title, Font Appearance almost certainly has it listed by name.
+**The first change to a setting takes over all of it.** Change only **Headings Font**'s letter spacing, and the Customizer saves that setting whole, with its default weight and line height. From then on those print too, over the font's own. Check the preview as you change a setting.
 
-{% content-ref url="../typography-settings.md" %}
-[typography-settings.md](../typography-settings.md)
-{% endcontent-ref %}
+**A row on Button - Standard wins whatever the order.** It also sets the values the theme's buttons read, on the buttons themselves, so the **Buttons** setting reaches only what the row leaves unset.
 
-***
+Between two of your fonts, the one printed later wins. Fonts print in order of source (Google, Premium, Adobe, Self-Hosted, External, then System fonts), then by name. A font placed **After page renders (Inside &lt;body&gt;)** prints after the rest.
 
-### Sizes set here override Font Sizes
-
-Setting a size on a selector beats what you've set under **Font Sizes**.
-
-That's useful when you want a font to carry its own size wherever it's used. It's also the most common reason a Font Sizes change appears to do nothing.
-
-**If your size settings are being ignored**, check whether a custom selector is setting a size for the same thing.
-
-{% content-ref url="../font-sizes.md" %}
-[font-sizes.md](../font-sizes.md)
+{% content-ref url="../../styling/typography.md" %}
+[typography.md](../../styling/typography.md)
 {% endcontent-ref %}
 
 ***
 
 ### Common questions
 
-**My font doesn't appear on the site.**\
-Check it has at least one selector, that its status is Active, and clear your caches.
+**My font doesn't show.**\
+Check that the font is **Active**, that the row's **Font Variant** isn't **- Inherit -**, and that a Customizer setting isn't styling the same text. Then clear your caches.
 
-**Two fonts are fighting.**\
-Reorder them in the list, the later one wins.
-
-**The size is ignored.**\
-Something more specific is winning: a Font Appearance element, another font's custom selector, or a page builder's own typography settings on that element.
+**My size is ignored.**\
+A Customizer setting you changed, another row, or an element's own **Typography** is styling the same text after it. An element's **Typography** in the builder is the simpler place to change that element.
 
 **Mobile sizes don't apply.**\
-Set them on the **Mobile** breakpoint. An empty breakpoint inherits from General.
+Switch to **Mobile** with the device buttons and set the value there. An empty Mobile field takes the Tablet value, and an empty Tablet field the General one.
