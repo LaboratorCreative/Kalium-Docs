@@ -4,13 +4,15 @@ description: What changed in Kalium 4, and how to move a site across.
 
 # Migrating from Kalium 3 to 4
 
-Upgrading from **Kalium 3** to **Kalium 4** is more than just a simple update. It’s a significant leap forward.
+Upgrading from **Kalium 3** is more than a simple update. Kalium 4 moved your settings to a new format, and Kalium 5 converts Kalium 4's settings in turn, so a Kalium 3 site's settings are converted in two steps.
 
-Kalium 4 brings many exciting updates that make building your website easier and more powerful. It has faster performance, better customization options, and a simpler, more user-friendly design, making it feel like a brand-new tool that meets today’s web design trends.
+With Kalium 4, we also moved from the ThemeForest marketplace to our own platform, so a Kalium 3 license from ThemeForest has to be transferred before you can update. For the reasons behind this change, you can [read more here](https://kaliumtheme.com/platform-change).
 
-With this major upgrade, we’ve also moved from the ThemeForest marketplace to our own dedicated platform. This shift allows us to offer you more pricing options, exclusive deals, and a better user experience. By bringing everything under one roof, we can provide better support and a more personalized approach to your needs. For the reasons behind this change, you can [read more here](https://kaliumtheme.com/platform-change).
+This page covers creating a staging site, transferring your license, and running the database upgrades.
 
-In this article, you’ll find step-by-step instructions on how to creata a staging site, migrate your license, access new features, and make the most of Kalium 4.
+{% hint style="info" %}
+**Upgrading to Kalium 5 from Kalium 3?** Kalium 5 runs both upgrades: first the Kalium 4 database upgrade, then the Kalium 5 one. See [Database upgrades on Kalium 5](#database-upgrades-on-kalium-5) below.
+{% endhint %}
 
 ## 1. Create a Staging Website
 
@@ -112,11 +114,11 @@ And that’s it! Your staging site should now be up and running with the copied 
 {% endtab %}
 {% endtabs %}
 
-## 2. Migrate to Kalim 4
+## 2. Migrate from Kalium 3
 
-Migrating from Kalium 3 to Kalium 4 is designed to be as smooth and straightforward as possible, there are two methods of migrating and updating to Kalium 4: automatic and manual migration.
+There are two ways to transfer your license and update the theme: automatic and manual migration.
 
-**Automatic Migration** provides a streamlined process directly within your WordPress dashboard. This method is ideal if you prefer a hassle-free upgrade experience. By following the step-by-step instructions, you can transfer your license and update your theme with just a few clicks.&#x20;
+**Automatic Migration** runs from your WordPress dashboard. You transfer your license and update your theme in a few clicks.&#x20;
 
 On the other hand, **Manual Migration** offers a more hands-on approach for those who may need or prefer to handle the upgrade process manually. This method involves several steps, including transferring your license and updating the theme manually.&#x20;
 
@@ -127,6 +129,27 @@ On the other hand, **Manual Migration** offers a more hands-on approach for thos
 {% content-ref url="migrating-manually.md" %}
 [migrating-manually.md](migrating-manually.md)
 {% endcontent-ref %}
+
+### Database upgrades on Kalium 5
+
+When a Kalium 3 site is updated to Kalium 5, it needs two database upgrades, and Kalium 5 runs both:
+
+1. The Kalium 4 upgrade, which converts your Kalium 3 settings.
+2. The Kalium 5 upgrade, which converts the result to Kalium 5.
+
+Each one shows its own **Database Upgrade Required** notice with a **Run Upgrade** button. The notices appear one at a time: the Kalium 5 notice shows only after the Kalium 4 upgrade has completed. Run them in that order, on your staging site first.
+
+You can check both results under **Tools** -> **Site Health** -> **Info** -> **Kalium Theme** -> **Database upgrades**.
+
+Before you run the Kalium 5 upgrade, read what it converts and what to check afterwards:
+
+{% content-ref url="../migrating-from-kalium-4-to-5/README.md" %}
+[README.md](../migrating-from-kalium-4-to-5/README.md)
+{% endcontent-ref %}
+
+### Extra support after the transfer
+
+TODO(verify): whether the 3-month support offer below still applies to license transfers made today.
 
 After transferring your license, you will receive an additional 3 months of support.&#x20;
 
