@@ -16,7 +16,7 @@ If you prefer or need to use FTP to install the Kalium theme, this method involv
 2. Go to the "**Downloads"** tab.&#x20;
 3. Click “**Download**” button next to the Kalium theme to download the **kalium.zip** file.
 
-<figure><img src="../../.gitbook/assets/download-kalium.jpg" alt="Download Kalium from My Account page"><figcaption><p>My acount page with the Downloads tab active</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/download-kalium.jpg" alt="Download Kalium from My Account page"><figcaption><p>My account page with the Downloads tab active</p></figcaption></figure>
 
 
 ### Step 2: Set Up or Use an FTP Client
@@ -36,7 +36,7 @@ To start, you’ll need an FTP client. Popular options include [FileZilla](https
 ### Step 4: Activate the Theme
 
 1. Login to your WordPress admin panel.
-2. Go to **Appearances > Themes**.
+2. Go to **Appearance** -> **Themes**.
 3. Locate Kalium theme and click **Activate** to enable it on your site.
 
 <figure><img src="../../.gitbook/assets/activate-kalium.jpg" alt=""><figcaption></figcaption></figure>
