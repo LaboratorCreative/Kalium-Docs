@@ -140,6 +140,7 @@
 
 ## Styling
 
+* [Style Tokens](styling/style-tokens/README.md)
 * [Typography](styling/typography.md)
 * [Brand and Logo](styling/brand-and-logo.md)
 * [Colors](styling/colors.md)
