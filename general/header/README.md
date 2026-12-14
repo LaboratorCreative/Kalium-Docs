@@ -1,33 +1,67 @@
 ---
-description: The five header types, the three rows, and where the logo sits.
+description: >-
+  The Header section of the Customizer: the Global Header, custom headers, and
+  what each header's settings hold.
 ---
 
 # Header
 
-{% embed url="https://www.youtube.com/watch?v=RczSrKJCzqA&feature=youtu.be" %}
+Every header in Kalium is built in the Customizer with the builder. This page shows how the **Header** section is organized and points you to the page for each part of it.
 
-The header is a versatile and integral part Kalium, offering a range of customization options to suit any design preference. It serves as the primary navigation and branding area, and with its extensive layout possibilities, you can create a header that complements your site’s overall aesthetics.
+To open it, go to **Appearance** -> **Customize** -> **Header**.
 
-This flexible structure allows you to create a header that seamlessly integrates with your site’s design and enhances its functionality.
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Header, listing the Global Header switch, one custom header switch and the Add Header button.
+{% endhint %}
 
-To customize the header go to **Appearance -> Customize -> Header**
+***
 
-You can choose between pre-defined header types (or layouts): **Standard**, **Fullscreen**, **Off-Canvas Side**, **Off-Canvas Top** or build your own layout with **Custom** header type. The upcoming sections will guide you through the process of creating each header type.
+### The list of headers
 
-<figure><img src="../../.gitbook/assets/Header Layouts.jpg" alt="" width="319"><figcaption><p>Available header types</p></figcaption></figure>
+The **Header** section is a list:
 
-### Structure of Header
+* **Global Header**, always first. It shows on every page that no other header takes.
+* **Custom headers** you add, each with its own switch. A custom header shows only where its Display Conditions match.
+* **Add Header**, at the end, which creates a new custom header.
 
-The header can be organized into three distinct rows, each serving a unique purpose:
+Click a header's name to open its settings. Each header has its own layout, sticky and transparent behavior, mobile menu, menu panels and style, so two headers can look and behave differently.
 
-* Top Row (Top Bar)
-* Main Row
-* Bottom Row
+{% content-ref url="custom-headers.md" %}
+[custom-headers.md](custom-headers.md)
+{% endcontent-ref %}
 
-Each row can be customized to align with your design preferences.
+***
 
-### Logo Placement
+### Inside a header
 
-The logo is placed in the _**main row**_ of the header, with a default alignment to the left (or right for RTL sites).&#x20;
+A header's settings have two tabs, **General** and **Style**.
 
-It will appear as configured in your settings under [**Appearance -> Customize -> Styling -> Brand**](../../styling/brand-and-logo.md).
+#### General
+
+* **Header Layout**: the header's rows, columns and elements, edited in the builder along the bottom of the preview. See [Header Layout](header-layout/README.md).
+* **Templates**: ready-made layouts to start from, in the **Templates** tab beside **Builder**. See [Templates](templates.md).
+* **Sticky Header**: keeps the header on screen as the page scrolls. See [Sticky Header](sticky-header.md).
+* **Transparent Header**: lays the header over the top of the page's content. See [Transparent Header](transparent-header.md).
+* **Mobile Menu**: what the header shows at and below its mobile breakpoint. See [Mobile Menu](mobile-menu.md).
+* **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu**, under **Off-Canvas**: the panels a **Menu Trigger** opens. Each one is listed only while the header's layout holds a Menu Trigger that opens it. See [Menu Panels](menu-panels.md).
+* **Display Conditions**, on custom headers only: where the header shows. See [Custom Headers](custom-headers.md).
+
+#### Style
+
+The **Style** tab styles the header as a whole: **Background**, **Text**, **Links**, **Border**, **Box Shadow** and **Margin Bottom**. Rows and elements have style settings of their own. See [Styling](styling.md).
+
+***
+
+### The logo
+
+The logo is the **Logo** element in **Header Layout**. It shows the logo set in **Appearance** -> **Customize** -> **General** -> **Brand**, or an image of its own. See [Brand and Logo](../../styling/brand-and-logo.md) and [Elements](header-layout/elements.md).
+
+***
+
+### Per-page settings
+
+Each page, post and portfolio item can hide the header or show the Global Header, and change its transparent and sticky behavior and its logo. These settings are in the **Header** panel of the Kalium sidebar in the block editor. See [In-Page Options](in-page-options.md).
+
+{% hint style="info" %}
+Updating from Kalium 4? The update rebuilds your Kalium 4 header as the **Global Header**. See [What Changes](../../getting-started/migrating-from-kalium-4-to-5/what-changes.md).
+{% endhint %}
