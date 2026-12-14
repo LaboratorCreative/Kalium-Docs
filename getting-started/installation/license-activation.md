@@ -28,4 +28,6 @@ Navigate to your WordPress admin dashboard and on the left side click **Kalium**
 
 Once you complete the activation you should see the Kalium Dashboard page with a welcome message, you're all set. The license has been successfully activated and you have access to all theme features, updates and premium plugins.&#x20;
 
-<figure><img src="../../.gitbook/assets/license-3.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the Kalium 5 dashboard (Kalium -> Dashboard) right after license activation, with the welcome message.
+{% endhint %}
