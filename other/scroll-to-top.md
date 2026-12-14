@@ -4,23 +4,55 @@ description: The button that returns visitors to the top of a long page.
 
 # Scroll to Top
 
-The **Scroll To Top** button allows users to quickly return to the top of a webpage with a single click. This feature enhances the browsing experience on sites with longer content by saving time and reducing the effort required to manually scroll back up.
+The **Scroll to Top** button takes visitors back to the top of a page with one click. This page covers turning it on, when it appears, and its icon and style.
 
-To show it on your site go to **Appearance** -> **Customize** -> **General** -> **Scroll to Top** and enable it first.
+To show it on your site:
 
-<figure><img src="../.gitbook/assets/Enable Scroll to Top.png" alt="" width="345"><figcaption><p>How to enable <strong>Scroll to Top</strong> on your site</p></figcaption></figure>
+1. Go to **Appearance** -> **Customize** -> **General**.
+2. Turn on **Scroll to Top**.
+3. Click the arrow beside the switch to open its settings.
+4. Click **Publish**.
 
-After you enable it, it will be visible on entire site whenever the defined conditions for showing the button are met.&#x20;
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> General in Kalium 5, with the Scroll to Top switch turned on.
+{% endhint %}
+
+Once it's on, the button shows across the whole site whenever its trigger is met.
+
+***
+
+### Trigger
 
 Two settings decide when it appears:
 
-1. **Show on Footer**, on by default, waits until the visitor reaches the footer
-2. Turn that off and **Scroll Position** takes over, in either `%` of the page or `px` scrolled. It starts at `50%`
+1. **Show on Footer**, on by default, waits until the visitor reaches the footer.
+2. Turn that off and **Scroll Position** takes over, in either `%` of the page or `px` scrolled. It starts at `50%`.
 
 <figure><img src="../.gitbook/assets/Scroll to Top Trigger.jpg" alt="" width="327"><figcaption><p>When to show the <strong>Scroll to Top</strong> button</p></figcaption></figure>
 
-You can set the button’s position on the screen and apply custom spacing as well. It can be rounded, square or any radius as well as your preferred colors:
+***
 
-<figure><img src="../.gitbook/assets/Scroll to Top Style.jpg" alt="" width="333"><figcaption><p>The style of button</p></figcaption></figure>
+### Position and icon
 
-There are additional options you can set, such as visibility on devices and preferred icon.
+* **Position**: **Bottom Right** (the default), **Bottom Left**, **Bottom Center**, **Top Right**, **Top Left** or **Top Center**.
+* **Icon**: opens the icon picker. It starts on an up arrow. Pick any icon, or **Custom** for an SVG from your Media Library.
+* **Visible On**, in the **Responsive** section: **Desktop**, **Tablet** and **Mobile**, all on by default.
+
+***
+
+### Style
+
+The **Style** tab groups the button's look into four sections:
+
+* **Color**: **Icon** and **Background**, each with a **Normal** and a **Hover** color.
+* **Size & Spacing** (per device): **Size** of the button, 40px by default. **Icon Size**, **Auto** by default, which is 45% of the button. **Spacing**, the distance from the edges of the screen, which starts on the **M** spacing token.
+* **Border**: **Border** and **Border Radius**. The radius starts on the **Circle** token, 50%, so the button is round.
+* **Box Shadow**: **Normal** and **Hover**. A **Normal** shadow stays on hover until **Hover** sets its own.
+
+{% hint style="warning" %}
+Screenshot needed: General -> Scroll to Top, Style tab, showing the Color, Size & Spacing, Border and Box Shadow sections.
+{% endhint %}
+
+{% content-ref url="../styling/style-tokens/README.md" %}
+[README.md](../styling/style-tokens/README.md)
+{% endcontent-ref %}
