@@ -10,4 +10,4 @@ This method enables you to craft a unique and tailored presentation for each por
 
 Unlike other item types, this layout does not come with predefined configuration options in Parameters and Options. Instead, you manage all aspects of the item’s design and functionality through the page builder itself.&#x20;
 
-This approach provides a seamless integration with your chosen builder, allowing you to customize the layout, add content, and apply styles without being constrained by additional settings outside the builder environment.
+This approach works directly with your chosen builder, allowing you to customize the layout, add content, and apply styles without being constrained by additional settings outside the builder environment.
