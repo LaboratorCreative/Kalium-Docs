@@ -4,16 +4,20 @@ description: Add PHP, CSS or JavaScript to your site without touching a single t
 
 # Code Snippets
 
+This page covers what snippets are, how to create one, and the settings that apply to every snippet: Execute Conditions, placeholders, the shortcode, the list screen, and the **Snippet Files** and **Snippets Safe Mode** settings.
+
 Sooner or later, someone tells you to "add this to your functions.php file." It's common advice, and it's a bad idea: theme files are replaced when the theme updates, taking your changes with them, and one typo in that file can take the whole site offline.
 
-**Snippets** are Kalium's answer. A Snippet is a Template Part that holds code instead of layout, a few lines of PHP, a stylesheet, or a script. It lives in your database rather than a theme file, which means:
+**Snippets** are Kalium's answer. A Snippet is a Template Part that holds code instead of layout: a few lines of PHP, a stylesheet, or a script. It lives in your database rather than a theme file, which means:
 
 * **Updates don't touch it.** Update Kalium as often as you like.
 * **You can switch it off** from a list, without editing anything.
 * **It switches itself off if it breaks**, so a bad snippet cannot take your site down.
 * **You don't need a child theme** for small additions.
 
-<figure><img src="../../../.gitbook/assets/snippets.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Template Parts on the Snippets tab, with a PHP, a CSS and a JavaScript snippet listed (Placement, Conditions and Shortcode columns, one row marked Disabled).
+{% endhint %}
 
 ***
 
@@ -23,10 +27,10 @@ Snippets run real code on your site. That is the point of them, and it is also t
 
 * **Only add code you understand or trust.** Code from a support reply or the Kalium documentation is fine. Code from a random forum thread deserves more caution.
 * **Add one snippet at a time** and check your site after each. If something breaks, you know which one did it.
-* **Writing PHP and JavaScript requires an administrator account.** Other users who can edit Template Parts see those options grayed out and can write CSS only. This is deliberate.
+* **Writing PHP and JavaScript requires an administrator account** (the `manage_options` capability). Other users who can edit Template Parts see those options grayed out and can write CSS only. This is deliberate.
 
 {% hint style="info" %}
-Snippets are part of the Template Parts system, so they need it switched on at **Kalium -> Settings -> Template Parts**. If the **Kalium -> Template Parts** menu is missing entirely, that's the place to look.
+Snippets are part of the Template Parts system, so they need **Template Parts Extension** switched on at **Kalium** -> **Settings** -> **Template Parts**. If the **Kalium** -> **Template Parts** menu is missing entirely, that's the place to look.
 {% endhint %}
 
 ***
@@ -35,9 +39,12 @@ Snippets are part of the Template Parts system, so they need it switched on at *
 
 #### 1. Go to Template Parts
 
-In your WordPress dashboard, go to **Kalium -> Template Parts**, switch to the **Snippets** tab, and click **Add New**.
+1. In your WordPress dashboard, go to **Kalium** -> **Template Parts**.
+2. Switch to the **Snippets** tab.
+3. Click **Add New**.
+4. In the **Add New Template Part** dialog, **Snippet** is already selected. Click **Create Snippet**.
 
-The editor opens differently from other Template Parts: instead of a blank canvas, you get a single code block with a **Snippet** header and a language badge on the right. Nothing else can be added, a snippet holds code and only code.
+The editor opens differently from other Template Parts: instead of a blank canvas, you get a single code block with a header that names the language, such as **PHP Snippet**, and a language badge on the right. Nothing else can be added. A snippet holds code and only code.
 
 <figure><img src="../../../.gitbook/assets/snippet-1.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -54,8 +61,8 @@ Give it a name that describes what the code does, not what it is. **Hide prices 
 Open the Template Part Settings panel with the **Kalium icon** in the top-right corner. Directly under **Type** you'll find **Snippet Type**, offering:
 
 * **PHP**: changes how WordPress behaves
-* **CSS**: changes how the site looks
 * **JavaScript**: adds behavior in the browser
+* **CSS**: changes how the site looks
 
 You can also click the badge on the code block itself to switch. Your code is kept when you change language.
 
@@ -71,7 +78,11 @@ Type or paste your code into the block. The editor highlights it for the languag
 
 **For PHP, do not type `<?php`.** The opening tag is shown for you on the first line. If you paste code that begins with it, Kalium removes it for you.
 
-**Format code**, in the bar under the editor, tidies your code to WordPress coding standards. It's optional, and it downloads on first use so it needs an internet connection. If your code has a syntax error, the message appears next to this button with the line number.
+The bar under the editor shows the snippet's file name, built from its slug and ID, such as `hide-prices-for-logged-out-visitors-123.php`. It also has three buttons:
+
+* **Copy** copies the code.
+* **Placeholders** lists the values you can insert (see [Placeholders](#placeholders)).
+* **Format code** tidies your code to WordPress coding standards. It's optional, and it downloads on first use, so it needs an internet connection. If your code has a syntax error, the message appears next to this button with the line number.
 
 <figure><img src="../../../.gitbook/assets/snippet-3.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -95,7 +106,7 @@ This step depends on the language, and it's the part that most often goes wrong.
 
 Click **Publish**.
 
-For PHP snippets, Kalium runs a safety check first: it quietly loads a page of your site in the background with the new code active. If the site loads, the snippet is published. **If it doesn't, the snippet stays switched off and you're shown the error and the line number**, your site is never left broken.
+For PHP snippets, Kalium runs a safety check first: it quietly loads a page of your site in the background with the new code active. If the site loads, the snippet is published. **If it doesn't, the snippet stays switched off and you're shown the error and the line number.** Your site is never left broken.
 
 ***
 
@@ -105,7 +116,7 @@ Every Template Part has Display Conditions. On a Snippet they're called **Execut
 
 **An empty condition list means "no restriction", not "never".** A Section with no conditions never shows. A Snippet with no conditions runs everywhere it's allowed to.
 
-Add conditions when a snippet should only run in some places, a script that belongs on the checkout page, styles that only apply to blog posts.
+Add conditions when a snippet should only run in some places: a script that belongs on the checkout page, styles that only apply to blog posts. As the panel says, conditions apply on the front end only.
 
 {% content-ref url="../../settings/display-conditions.md" %}
 [display-conditions.md](../../settings/display-conditions.md)
@@ -147,11 +158,29 @@ Drop it into any post or page to run the snippet at that spot. PHP output is pri
 
 ### Managing snippets
 
-The Template Parts list is where you work day to day:
+The Template Parts list is where you work day to day. On the **Snippets** tab, the **Placement** column shows where each snippet runs. A PHP snippet with no placement shows its **Execution Scope** there instead, such as **Frontend**.
 
-* **Enable / Disable**: switch a snippet off without deleting it. The first thing to try when something goes wrong.
+* **Enable / Disable**: switch a snippet off without deleting it. The first thing to try when something goes wrong. Enabling a PHP snippet runs the same safety check as publishing.
 * **Duplicate**: copy a snippet before experimenting. The copy is created as Disabled with "(Copy)" in the title, keeping all its settings.
 * **State**: a switched-off snippet is labeled **Disabled** next to its title, and one whose code failed is labeled **Error**. Hover an Error for the message and line number.
+
+On the **All** tab, the Type column shows the snippet's language next to its type, for example **Snippet** **PHP**.
+
+***
+
+### Snippet settings in Kalium -> Settings
+
+Two settings at **Kalium** -> **Settings** -> **Template Parts** apply to every snippet. Both appear only while **Template Parts Extension** is on.
+
+**Snippet Files**\
+On by default. Kalium stores each snippet as a file in `wp-content/uploads/kalium-snippets/` instead of running it from the database. PHP caches the files, and a failing snippet doesn't put the theme into WordPress's Recovery Mode. Under the switch, the folder is shown with **Writable** or **Not writable**. CSS and JavaScript snippets need it, and a writable folder, for **Enqueue as File**. With it off, or with the folder not writable, snippets still run, from the database.
+
+**Snippets Safe Mode**\
+Off by default. Turn it on to stop every snippet from running without disabling any of them, for example while you track down a snippet that breaks the site. A notice on the Template Parts screens reminds you while it's on. If you can't reach your admin, the `KALIUM_SNIPPETS_SAFE_MODE` constant in `wp-config.php` turns it on from outside, and the setting then says it's forced on by that constant.
+
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Template Parts with the Template Parts Extension, Snippet Files (with its folder and Writable label) and Snippets Safe Mode switches.
+{% endhint %}
 
 ***
 
