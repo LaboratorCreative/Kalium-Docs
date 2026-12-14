@@ -1,43 +1,79 @@
 ---
-description: Adding a font and choosing where it applies.
+description: Add a Google, Premium or System font at Kalium -> Typography, then pick it in the Customizer.
 ---
 
 # How to Add a Font
 
-This guide will show you how to easily add and manage fonts on your site. The steps are simple and straightforward, so you can quickly choose and apply fonts to get the look you want for your site.&#x20;
-
-Let's add a new font, navigate to **Kalium -> Typography** from the WordPress admin dashboard.
+This page adds a Google, Premium or System font and then uses it on your site. Adobe, Self-Hosted and External fonts have their own pages.
 
 {% hint style="info" %}
-This guide covers Google Fonts, Premium Fonts, and System Fonts. For information on [Adobe Fonts](adding-adobe-fonts.md), [External Fonts](adding-external-fonts.md), and [Self-Hosted Fonts](adding-self-hosted-fonts.md), please refer to the other articles.
+For the other sources, see [Adding Adobe Fonts](adding-adobe-fonts.md), [Adding Self-Hosted Fonts](adding-self-hosted-fonts.md) and [Adding External Fonts](adding-external-fonts.md).
 {% endhint %}
 
-### 1. Add a New Font
+***
 
-Click on the "**+ Add Font**" button to start adding a new font.
+### Add the font
 
-<figure><img src="../../../.gitbook/assets/typography-font-1.jpg" alt=""><figcaption></figcaption></figure>
+1. Go to **Kalium** -> **Typography**.
+2. Click **Add Font**, next to the page title.
+3. Under **Font Source**, choose **Google Fonts**, **Premium Fonts** or **System Fonts**.
+4. Click **Continue**. The **Edit Font** screen opens.
+5. Under **Select Font**, find the font. Type in **Search fonts...**, or, for Google and Premium fonts, narrow the list with the **Category** filter.
+6. Click the font. Its variants appear under **Select Variants**, on the right.
+7. Tick each variant you need, for example Regular and Bold.
+8. Click **Save Changes**.
 
-### 2. Choose the Font Source
+{% hint style="warning" %}
+Screenshot needed: Add New Font, the Font Source list with Google Fonts selected and its description under Selected Font Source.
+{% endhint %}
 
-Select the font source from the available options, such as Google Fonts, Premium Fonts, Adobe Fonts, Self Hosted Fonts, External Fonts, or System Fonts. The options you see will depend on the font source you choose.
+{% hint style="warning" %}
+Screenshot needed: Edit Font for a Google font, with Select Font on the left and Select Variants on the right, two variants ticked.
+{% endhint %}
 
-<figure><img src="../../../.gitbook/assets/typography-font-5.jpg" alt=""><figcaption></figcaption></figure>
+The page reloads with the notice "Font updated." A Premium font, or a Google font while **Pull Google Fonts** is on, downloads its files to your server when you save.
 
-### 3. Select Your Font
+**Select only the variants you use.** Each variant is a separate download for your visitors. Most sites need Regular and Bold.
 
-In the left panel, browse through the available fonts or use the search option to find a specific font. You can also filter fonts by categories such as serif or sans-serif. Once you find the font you want, select it.
+For a System font, the variants are fixed and can't be unticked.
 
-<figure><img src="../../../.gitbook/assets/typography-font-2.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-### 4. Select Variants
+### Use the font on your site
 
-On the right side, you’ll see the variant selector. Choose the specific variant of the font you wish to use, such as Regular, Bold, or Italic. If you don’t need a particular variant, it’s best not to select it, as unnecessary variants can impact your site’s performance.
+1. Go to **Appearance** -> **Customize** -> **Styling** -> **Typography**.
+2. Open a setting, for example **Base Font** or **Headings Font**.
+3. In **Font Family**, choose your font under **Theme Fonts**.
+4. Click **Publish**.
 
-### 5. Apply the Font
+The font loads on every page that setting styles. You can also pick it in any builder element's **Typography**.
 
-Decide where you want the font to be applied, such as "Sitewide," "Headings," or "Paragraphs." By default, the font will be applied sitewide. If you want to use different fonts for different sections, you can customize the settings to apply one font to headings and another to paragraphs, or adjust as needed.
+{% content-ref url="../../../styling/typography.md" %}
+[typography.md](../../../styling/typography.md)
+{% endcontent-ref %}
 
-<figure><img src="../../../.gitbook/assets/typography-font-4.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-That’s all for the basic font setup. Be sure to save your changes by clicking the **Save Changes** button. The additional options available, Conditional Loading and Other Options, are more advanced and not necessary for loading a font but can be explored if you need more control over font management.
+### Apply Font
+
+**Apply Font**, below the font picker on the edit screen, applies the font straight from here. It's optional, and every box starts unticked.
+
+* **Sitewide**: the default font for the page.
+* **Headings**: H1 to H6.
+* **Paragraphs**: paragraphs and plain text.
+
+Tick a box, then choose the variant it uses from the list in that box. Click **Save Changes**.
+
+A Sitewide or Headings font gives way to **Base Font** or **Headings Font** in the Customizer once you change that setting. See [How fonts and Customizer settings meet](../custom-selectors.md#how-fonts-and-customizer-settings-meet).
+
+{% hint style="warning" %}
+Screenshot needed: Apply Font on a font's edit screen, with its "Optional" subtitle and the Sitewide, Headings and Paragraphs boxes unticked.
+{% endhint %}
+
+***
+
+### Other settings on the edit screen
+
+* **Custom Selectors** applies the font to parts of the page you name, with sizes per device. See [Custom Selectors](../custom-selectors.md).
+* **Advanced Options**, at the bottom, holds **Conditional Loading**, **Font preload**, **Import font** and **Font status**. See [Advanced Settings](../advanced-settings.md).
+* **Change Source**, beside the font's source under the title, switches the font to another source. Nothing changes until you click **Save Changes**.
