@@ -14,7 +14,9 @@ This item type offers similar options to the [Side Portfolio](side-portfolio.md)
 
 After selecting the **Zig Zag** item type, a new section will appear in **Parameters and Options** called **Zig Zag**, offering custom **Project Gallery** options and layout configurations for this particular item type.
 
-<figure><img src="../../../.gitbook/assets/Zig Zag - Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options on a portfolio item with the Zig Zag tab open (Layout Type, Share and Like Position).
+{% endhint %}
 
 ### Content Alignment
 
@@ -30,7 +32,9 @@ You can customize your Project Gallery with several options, including:
 * **Image Spacing:** _Default spacing_ or _No spacing (merged)_.
 * **Image Captions Position:** _Use from Theme Options_, _On hover_ or _Below image_.
 
-<figure><img src="../../../.gitbook/assets/Zig Zag - Project Gallery Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Gallery on a Zig Zag item (Images Reveal Effect, Image Spacing, Image Captions Position, Gallery).
+{% endhint %}
 
 The Project Gallery section supports various media types:
 
