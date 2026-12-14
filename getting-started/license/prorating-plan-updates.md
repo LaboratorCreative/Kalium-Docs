@@ -41,8 +41,8 @@ proration_discount = max(0, remaining_period x old_plan_last_payment )
 
 **Examples:**
 
-* If a user purchased a single-site monthly pro package for $10 per month and after 2 months and 15 days upgrades to the annual billing cycle of the same single-site pro plan for $100 per year – the customer will have already paid $10, and will have used half of their current billing cycle. Therefore, the initial _prorated_ amount will be $95 ($100 – $10 / 2).
-* If a user subscribed to a single-site annual pro license for $100 per year and after 3 months decides to downgrade to a single-site annual starter plan for $80 per year – the customer will already have paid $100, and have used only a quarter of the current billing cycle. Therefore, the _proration_ discount for the remaining period will be $75, and the initial price for the single-site annual starter plan will be $5 ($80 – $75). The first renewal payment will be scheduled for a year from the downgrade date and will cost $80.
+* If a user purchased a single-site monthly pro package for $10 per month and after 2 months and 15 days upgrades to the annual billing cycle of the same single-site pro plan for $100 per year, the customer will have already paid $10, and will have used half of their current billing cycle. Therefore, the initial _prorated_ amount will be $95 ($100 - $10 / 2).
+* If a user subscribed to a single-site annual pro license for $100 per year and after 3 months decides to downgrade to a single-site annual starter plan for $80 per year, the customer will already have paid $100, and have used only a quarter of the current billing cycle. Therefore, the _proration_ discount for the remaining period will be $75, and the initial price for the single-site annual starter plan will be $5 ($80 - $75). The first renewal payment will be scheduled for a year from the downgrade date and will cost $80.
 
 ### Proration with Coupons <a href="#proration_with_coupons" id="proration_with_coupons"></a>
 
