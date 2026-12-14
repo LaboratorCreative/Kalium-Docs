@@ -1,59 +1,73 @@
 ---
-description: One place to set how every button on the site looks.
+description: >-
+  Set the colors, shadows, padding, corners and border of every button on the
+  site, per state.
 ---
 
 # Buttons
 
-Globally manage the appearance of buttons across your site to have a consistency in design. Customize the button styles under **Appearance** -> **Customize** -> **Styling** -> **Buttons**. Each button style can be set for three states:&#x20;
+These settings style every theme button on the site: buttons in forms, the block editor's **Button** block, Elementor buttons and the buttons of Kalium's own elements. This page covers each setting and the Style Tokens they can follow.
 
-* Normal
-* Hover
-* Active
+Go to **Appearance** -> **Customize** -> **Styling** -> **Buttons**.
 
-<figure><img src="../.gitbook/assets/buttons.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Styling -> Buttons with Color, Box Shadow (Normal, Hover, Active and Focus) and Padding & Border, the Style Guide's buttons in the preview.
+{% endhint %}
 
-This means that you can define how buttons look by default, how they change when hovered over, and their appearance when actively clicked or pressed. All options related to colors apply to these three states.
+The font of buttons is set in **Styling** -> **Typography** -> **Buttons**. See [Typography](typography.md).
 
 ***
 
 ### Color
 
-<figure><img src="../.gitbook/assets/button-color.jpg" alt="" width="340"><figcaption></figcaption></figure>
+**Text** and **Background** each have three states:
 
-#### Text
+| State | When it shows | Starts on |
+| --- | --- | --- |
+| **Normal** | The button at rest | **Text**: the **Site Background** color. **Background**: the **Links** Normal color. |
+| **Hover** | The pointer is over the button | **Text**: Normal's color. **Background**: the **Links** Hover color. |
+| **Active** | The button is being pressed | **Text**: Hover's color. **Background**: a shade of Hover's color. |
 
-Set the color of the text on your buttons. Make sure there is enough contrast with the background color to help users with different abilities read the text easily.
-
-#### Background
-
-Choose the background color for your buttons. Ensure it contrasts well with the text color to make it easy to see.
+**Site Background** and **Links** are in **Styling** -> **Colors**. Until you change a state, it follows the color it starts on, so changing that color changes the button too. Make sure the text and background contrast well, so the label stays readable.
 
 ***
 
 ### Box Shadow
 
-<figure><img src="../.gitbook/assets/button-box-shadow.jpg" alt="" width="340"><figcaption></figcaption></figure>
+Four shadows, one per state: **Normal**, **Hover**, **Active** and **Focus**. Each sets a color, X and Y offset, blur and spread.
 
-#### Box Shadow
+* **Normal** has no shadow until you set one.
+* **Hover** starts from Normal's shadow, and **Active** from Hover's. Set Normal alone to give every state the same shadow.
+* **Focus** shows when the button is reached with the keyboard. It starts as a ring: a 4px spread in the button's Normal background color at 10% opacity.
 
-Add a shadow effect to your buttons. You can adjust the shadow’s color, blur, spread, and position to give the button a 3D look and make it stand out.
+Each shadow can follow a **Shadows** token instead of typed values.
 
 ***
 
 ### Padding & Border
 
-<figure><img src="../.gitbook/assets/button-padding-border.jpg" alt="" width="343"><figcaption></figcaption></figure>
+**Padding**\
+The space around the button's label, per device. It starts at 6px above and below and 12px left and right. The four sides are linked: click the link icon to set each side on its own. Each side can follow a **Spacing** token.
 
-#### Padding
+**Border Radius**\
+How rounded the corners are, per device. It starts on the **Base** radius token, so changing **Base** in Style Tokens rounds your buttons too. Unlink the four corners the same way as **Padding**. A corner left empty beside a set one keeps the **Base** radius.
 
-Adjust the space around the button text to change its size and spacing. This setting applies to all buttons and doesn’t change with different states. To set a different value per side, click the link icon (🔗) to unlink the four values.
+**Border**\
+The border's width, style and color. One border applies to all four sides.
 
-#### Border Radius
+**Border Hover** and **Border Active**\
+The border color for those two states. They show once **Border** has a width. **Border Active** starts on **Border Hover**'s color.
 
-Set how rounded the corners of the buttons are. This lets you create buttons with either square or rounded edges. It unlinks per corner the same way.
+***
 
-#### Border
+### Settings that follow a token
 
-Customize the border color, style, and width of your buttons. One width, style and color applies to all four sides.
+**Box Shadow**, **Padding** and **Border Radius** can follow a Style Token. Click **Use a token**, the hexagon button beside the setting's label, then pick a token. The setting then follows the token: change the token in **Styling** -> **Style Tokens** and every button changes with it. Click **Use a value** to type a value again.
 
-**Border Hover** and **Border Active** set the border color for those two states. They appear only once **Border** has a value, so give the border a width first.
+{% content-ref url="style-tokens/settings-that-follow-a-token.md" %}
+[settings-that-follow-a-token.md](style-tokens/settings-that-follow-a-token.md)
+{% endcontent-ref %}
+
+{% hint style="info" %}
+Click **Preview Style Guide** in the section's title bar to see every button variant and state in the preview. See [Style Guide](style-guide.md).
+{% endhint %}
