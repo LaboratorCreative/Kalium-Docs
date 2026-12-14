@@ -6,7 +6,7 @@ description: The overlay that opens images and video, and how to style it.
 
 Kalium has a built-in lightbox, which enhances the visual experience by allowing contents of all types to be displayed in an overlay on several sections, including the Blog, Portfolio, and WooCommerce product page. It is fast and responsive, allowing a smooth experience while viewing images or videos.
 
-To edit lightbox options go to **Appearance** -> **Customize** -> **General** -> **Lightbox Settings**
+To edit lightbox options go to **Appearance** -> **Customize** -> **General** -> **Lightbox**.
 
 Settings that lightbox supports are:
 
@@ -27,4 +27,6 @@ Settings that lightbox supports are:
 * **Thumbnail** - Image size for the thumbnails.
 * **Autoplay Videos** - Starts a video as soon as its slide opens. On by default.
 
-<figure><img src="../.gitbook/assets/Lightbox Settings.jpg" alt="" width="343"><figcaption><p>Global lightbox settings</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: General -> Lightbox in Kalium 5, from Color Scheme and Blurred Backdrop Image down to Main Image.
+{% endhint %}
