@@ -37,7 +37,7 @@ Kalium adds two:
 [starter-sites.md](starter-sites.md)
 {% endcontent-ref %}
 
-Import, list and remove starter sites. Useful for setting up a new site in one step, or rebuilding a staging site from scratch.
+List, check, install, verify and remove starter sites. Useful for setting up a new site in one step, or rebuilding a staging site from scratch.
 
 {% content-ref url="license-management.md" %}
 [license-management.md](license-management.md)
@@ -58,7 +58,7 @@ wp help kalium
 That lists everything Kalium adds. For a specific command:
 
 ```bash
-wp help kalium starter-site import
+wp help kalium starter-site install
 ```
 
 ***
@@ -66,15 +66,15 @@ wp help kalium starter-site import
 ### A note on safety
 
 {% hint style="warning" %}
-**Command-line changes are immediate and there's no confirmation step.** A command that imports a starter site will do so straight away.
+**Command-line changes are immediate and there's no confirmation step.** A command that installs a starter site does so straight away, and first removes any starter site already installed.
 
 **Take a backup before running anything that changes content**, and try commands on a staging site first.
 {% endhint %}
 
-Kalium's own theme backups are only taken when the theme updates, so they won't protect you here.
+Kalium doesn't back up your site. **Version Control** reinstalls the theme's files at another version, and leaves your content and settings as they are, so it can't undo a command. Use a backup plugin or your host's backup tool. A starter site you installed can be removed with `uninstall`, which puts back the settings it changed. See [Starter Sites](starter-sites.md#uninstall-a-starter-site).
 
-{% content-ref url="../getting-started/theme-settings/theme-backups.md" %}
-[theme-backups.md](../getting-started/theme-settings/theme-backups.md)
+{% content-ref url="../getting-started/theme-settings/version-control.md" %}
+[version-control.md](../getting-started/theme-settings/version-control.md)
 {% endcontent-ref %}
 
 ***
@@ -97,8 +97,8 @@ WP-CLI isn't installed, or isn't on your path. Check with your host.
 **`'kalium' is not a registered wp command`**\
 The Kalium theme isn't active on that site, or you're running the command from outside the WordPress installation. Change to the site's root folder first.
 
-**A command fails with a license error**\
-Starter site commands need an active license, exactly as the admin screens do.
+**A command fails with "Please register the theme in order to download starter site files!"**\
+Starter site files download only for a registered theme. Activate the license first, from the admin or with `wp kalium license activate`.
 
 {% content-ref url="../troubleshooting/license-and-activation.md" %}
 [license-and-activation.md](../troubleshooting/license-and-activation.md)
