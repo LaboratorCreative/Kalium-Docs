@@ -4,325 +4,326 @@ description: The project grid, its columns, filters and hover effects.
 
 # Portfolio Page
 
-The **Portfolio Page** (or, in WordPress terms, the _Portfolio Archive_) allows you to customize the general layout of all the projects that are listed. To customize the Portfolio page, navigate to **Appearance -> Customize -> Portfolio -> Portfolio Page**.
+The Portfolio Page settings control how your projects are listed: the card layout, the grid, the filters, the heading and pagination. They apply to the portfolio archive and to every page using the **Portfolio Page** template.
 
-<figure><img src="../../.gitbook/assets/Portfolio Page.jpg" alt=""><figcaption></figcaption></figure>
+To open them, go to **Appearance** -> **Customize** -> **Content** -> **Portfolio** -> **Portfolio Page**. The screen has a **General** tab and a **Style** tab.
+
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Content -> Portfolio -> Portfolio Page, General tab, with the portfolio preview beside it.
+{% endhint %}
+
+{% hint style="info" %}
+A post type you added under **Portfolio Post Types** has its own copy of these settings, in a Customizer section named after it. See [Portfolio Post Types](portfolio-post-types.md).
+{% endhint %}
 
 ***
 
-## Layout
+### Layout
 
-On the Portfolio page, you can select between two layout options:
+Choose how each project card shows its title:
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout.jpg" alt="" width="325"><figcaption></figcaption></figure>
 
-### Type 1
+#### Type 1
 
-This layout aligns the image and content in a vertical flow, with the image positioned above the title and category.
+The title and subtitle sit below the image.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout Type 1.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-### Type 2
+#### Type 2
 
-This layout displays the portfolio title and details as an overlay on top of the featured image, which becomes visible when the user hovers over the image.
+The title and subtitle show on top of the image when the visitor hovers over it.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout Type 2.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ***
 
-## Grid Options
+### Grid Options
 
-Grid options allow you to customize the layout of portfolio items, including the number of columns, spacing between items, and more.
+{% hint style="warning" %}
+Screenshot needed: the Grid Options group of Portfolio Page (Items per Page, Columns, Columns Gap with its style token toggle, Layout Mode).
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/Portfolio Page - Grid Options.jpg" alt="" width="329"><figcaption></figcaption></figure>
+* **Items per Page:** How many projects load per page. It starts at 12. Set it to `-1` to show all projects.
+* **Columns:** Projects per row, set per device. It starts at 4 on desktop, 2 on tablet and 1 on mobile.
+* **Columns Gap:** The space between projects, per device. It starts at 30px. You can also pick a style token with the toggle beside the label.
+* **Layout Mode:** **Masonry** or **Fit Rows**.
 
-* **Items per Page:** Defines the total number of items to fetch from the database and display per page. It starts at 12.
-* **Columns:** Defines the number of columns per row for displaying portfolio items across different viewports.
-* **Columns Gap:** Sets the spacing between portfolio items in the grid layout.
-* **Layout Mode:** A special alignment feature that uses masonry for item placement, allowing for a dynamic, staggered grid layout.
+#### Masonry
 
-### Masonry Layout
-
-A grid layout where items are arranged in a staggered, column-based manner, optimizing space usage and visual appeal. It uses the **Isotope** library to make this alignment possible, as current CSS specification does not support native masonry layout.
+Projects pack together in columns, so images of different heights leave no gaps.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout - Masonry.jpg" alt=""><figcaption></figcaption></figure>
 
-### Fit Rows Layout
+#### Fit Rows
 
-A layout option where items are arranged in rows with uniform height, filling the available space. Unlike Masonry, which adjusts item placement based on height, Fit Rows ensures consistent row heights.
+Projects line up in rows, and each row starts below the tallest card of the row above.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout - Fit Rows.jpg" alt=""><figcaption></figcaption></figure>
 
 ***
 
-## Card Options
-
-You can customize the appearance of each entry using the following options:​
+### Card Options
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options.jpg" alt="" width="336"><figcaption></figcaption></figure>
 
-***
+#### Featured Image
 
-### Featured Image
+Opens the image settings of the card. This screen has its own **General** and **Style** tabs.
 
-The Featured Image settings let you control the display of the featured image on each post card. This section offers several additional configuration options:
+{% hint style="warning" %}
+Screenshot needed: Portfolio Page -> Featured Image, General tab (Hover Overlay, Offset with its style token toggle, Icon, Eye Icon, Image Size, Aspect Ratio).
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Featured Image (1).jpg" alt="" width="329"><figcaption></figcaption></figure>
+On the **General** tab:
 
-* **Hover Overlay:** You can toggle the hover overlay on or off, which appears over the image when enabled.
-* **Offset:** The offset of the hover overlay layer, which sets the distance from the edges of the image.
-* **Icon:** The icon displayed in the center of the hover overlay can be a pre-defined icon, such as the **Animated Eye** Icon or **Static Eye** Icon, or you can upload your own image to be shown within the overlay.
+* **Hover Overlay:** Turns the colored layer shown on hover on or off.
+* **Offset:** The distance between the overlay and the edges of the image, per device. It can take a style token.
+* **Icon:** The icon in the middle of the overlay: **None**, **Eye Icon** or **Custom Icon**. Shown for layout **Type 1**.
+* **Eye Icon:** **Static** or **Animated**, when Icon is **Eye Icon**.
+* **Custom Icon** and **Icon Width:** Your own image and its width, when Icon is **Custom Icon**.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Hover Overlay Custom Icon.jpg" alt="" width="331"><figcaption></figcaption></figure>
 
-You can select an image as the Custom Icon and adjust its width accordingly.
-
-#### Image Size
-
-Control the dimensions of the featured image:
+* **Image Size:** A registered image size, or a custom size.
+* **Aspect Ratio:** A predefined ratio, or a custom one.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Featured Image Size.jpg" alt="" width="329"><figcaption></figcaption></figure>
 
-* **Image Size**: Select from predefined sizes or define a custom size for the featured image.
-* **Aspect Ratio**: Choose from predefined aspect ratios or set a custom ratio, with options for responsive adjustments.
+On the **Style** tab:
 
-#### Style
+{% hint style="warning" %}
+Screenshot needed: Portfolio Page -> Featured Image, Style tab (Border Radius with its style token toggle, Hover Overlay Background, Background Color, Text Color).
+{% endhint %}
 
-The Style tab contains settings to customize the overall appearance of the featured image on the card.
-
-<figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Featured Image Style.jpg" alt="" width="325"><figcaption></figcaption></figure>
-
-* **Border Radius**: Set how rounded the corners of the featured image should be.
+* **Border Radius:** How rounded the image corners are, per device. It can take a style token.
 * **Hover Overlay**
-  * **Background:** The background type can be a _solid color_ or the _dominant color_ extracted from the image.
-  * **Background Color:** Visible when the background is set to Color, this option applies a solid color to the background, with adjustable opacity.
-  * **Color Opacity:** Visible when the background is set to Dominant Color, this option adjusts the opacity of the dominant color.
+  * **Background:** **Color**, or **Dominant Color**, the main color of each image.
+  * **Background Color:** The overlay color, when Background is **Color**.
+  * **Color Opacity:** The opacity of the dominant color, when Background is **Dominant Color**.
+  * **Text Color:** **Auto**, or **Custom Color** with a **Custom Text Color** field.
 
 ***
 
-### Like Feature
+#### Like Feature
 
-When enabled, the like feature will be active across all items in the portfolio module.
+When on, each card shows a like button with its count, and visitors can like a project. It's on by default.
 
-Displays the number of likes on portfolio items. Users can click the like icon to add a like, which updates the total count for each item.
-
-Optionally, you can change the icon for the like button:
+Click the arrow beside the toggle to choose the **Icon**: **Heart**, **Thumb** or **Star**.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Like Icon.jpg" alt="" width="327"><figcaption></figcaption></figure>
 
+Likes are a Kalium feature shared with other post types. See [Post Likes](../custom-post-types/post-likes.md).
+
 ***
 
-### Subtitle
+#### Subtitle
 
-Optionally, you can display a subtitle under the item title on portfolio items, with options to show categories, parent categories, tags, or a custom subtitle.
+Shows a line of text under the title of each card. It's on by default.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Subtitle.jpg" alt="" width="324"><figcaption></figcaption></figure>
 
-* **Subtitle Content:** The content type to show under the title.
-  * Categories&#x20;
-  * Parent Categories&#x20;
-  * Tags&#x20;
-  * Subtitle
-* **Separator:** The separator for categories and tags. It does not appear when Subtitle Content is set to **Subtitle**.
+* **Subtitle Content:** What the line shows:
+  * Categories
+  * Parent Categories
+  * Tags
+  * Subtitle (the project's own **Sub Title** field)
+* **Separator:** The text between categories or tags. It isn't used when Subtitle Content is **Subtitle**.
 
 ***
 
-### Reveal Effect
+#### Reveal Effect
 
-The Reveal Effect applies animations to portfolio items as they come into view within the viewport. **None** turns it off, and there are three animations:
+The animation projects play as they scroll into view:
 
+* None
 * Fade
-* Slide and Fade
+* Slide and Fade (the default)
 * Zoom In
 
-Each has a **(one by one)** variant, which staggers the items so they animate in sequence rather than together. **Slide and Fade** is the default.
+Each animation also has a **(one by one)** variant, which animates the projects in sequence instead of together.
 
 ***
 
-### Content Alignment
+#### Content Alignment
 
-Available only for layout **Type 2**, this option lets you set the alignment of the _title_ and _subtitle_ within the featured image.
+Where the title and subtitle sit on the image: **Top Left**, **Top Right**, **Center**, **Bottom Left** (the default) or **Bottom Right**. Shown for layout **Type 2**.
 
 ***
 
-## Page Elements
-
-The Page Elements section lets you customize additional components of your Portfolio Page. Here are the available options:
+### Page Elements
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Page Elements.jpg" alt="" width="329"><figcaption></figcaption></figure>
 
 ***
 
-### Title & Description
+#### Title & Description
 
-You can set the heading for the portfolio items, including the title and description, and adjust their alignment in relation to the filters if enabled.
+The heading above the projects. Turn it off to hide it. Click the arrow beside the toggle for its settings, on a **General** and a **Style** tab.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description View.jpg" alt=""><figcaption></figcaption></figure>
 
-You can adjust the layout of the heading after going inside the section:
+{% hint style="warning" %}
+Screenshot needed: Portfolio Page -> Title & Description, General tab (Portfolio Title, Portfolio Description, Heading and Filter Layout).
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description.jpg" alt="" width="329"><figcaption></figcaption></figure>
+On the **General** tab:
 
-* **Heading and Filter Layout:** Adjusts the alignment of the title and description in relation to the filters, if enabled.
-* **Portfolio Title:** Sets the heading title for the portfolio items.
-* **Portfolio Description:** Provides the description displayed with the portfolio items.
+* **Portfolio Title:** The heading text. It starts as "Portfolio".
+* **Portfolio Description:** The text under the heading.
+* **Heading and Filter Layout:** How the heading and the filters line up: **Align Left**, **Align Center** or **Space Between**.
 
-#### Heading Layouts
+<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 1.jpg" alt=""><figcaption><p>Align Left</p></figcaption></figure>
 
-Depending on the layout you choose, the title and description will appear as follows:​
+<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 2.jpg" alt=""><figcaption><p>Align Center</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 1.jpg" alt=""><figcaption><p>Left</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 3.jpg" alt=""><figcaption><p>Space Between</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 2.jpg" alt=""><figcaption><p>Center</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description - Alignment 3.jpg" alt=""><figcaption><p>Space between</p></figcaption></figure>
+On the **Style** tab, **Typography** -> **Title** sets the heading's font, per device.
 
 ***
 
-### Filters
+#### Filters
 
-Filters are a crucial part of the portfolio experience. They enable users to interactively sort and view items based on their selected criteria. Additionally, filters support browser history, allowing selections to be retained even without refreshing the page.
-
-Previously, Kalium supported only one filter type. Now, you can add two filter types to enhance the user experience, allowing for a more detailed lookup of your portfolio catalog.
+Filter links above the grid let visitors narrow the projects by category or tag. The grid rearranges in place, and the address bar can follow the selection (see [Link Format](#link-format)).
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Filters.jpg" alt="" width="321"><figcaption></figcaption></figure>
 
-You can choose to use either one or both filter types.
+* **Filters:** The taxonomies to filter by. Tick one or both. Each one you tick shows its own row of links.
 
-#### Show All / Reset
+#### Show All
 
-This option adds a **Show All** link as the first filter, which resets the current filters. If two filter types are active, it will reset the selection for the current term only.
+Adds a link before the filter terms that clears the selection. With two filter rows, it clears that row only. **Show All Text** sets its text, "All" by default.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Filters - Reset.jpg" alt="" width="326"><figcaption></figcaption></figure>
 
-You can use custom text for reset, default is _All_.
+#### Show Count
 
-#### Count
-
-Displays the number of items containing each filter term, shown beside the filter link. This count helps users understand how many items match each specific filter.​
-
-Two styles are available for the count display, with support for both prefix and suffix.
+Shows how many projects each term holds, beside its link.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Filters - Count.jpg" alt="" width="330"><figcaption></figcaption></figure>
 
-* **Show Count:** Enables or disables the counter.
-* **Style:** The style of the counter.
-  * **Style 1:** Inline text&#x20;
-  * **Style 2:** Sup text
-* **Before:** Text to display before the count number.
-* **After:** Text to display after the count number.
+* **Style:** **Style 1** (inline text) or **Style 2** (superscript).
+* **Before:** Text before the number, "(" by default.
+* **After:** Text after the number, ")" by default.
 
 #### Subcategories
 
-By default, this feature is enabled. For category hierarchies, when a term with sub-terms is selected, it will filter to show only the sub-terms, hiding the current row of filters and displaying the relevant sub-term row.
-
-This helps narrow down the results more effectively.
+On by default. When a visitor picks a category that has subcategories, the row switches to those subcategories.
 
 #### Dynamic Heading
 
-This feature helps users see active filters and additional information. When enabled, it updates the heading title with the current category or tag name, the heading description with the category or tag description, or both.
+Changes the heading when a visitor picks a filter. Shown while **Title & Description** is on.
 
-Available options:
-
-* Disable (_default_)
-* Change title&#x20;
-* Change description
+* Disable (the default)
+* Change title: shows the term name.
+* Change description: shows the term description.
 * Change title and description
 
 #### Link Format
 
-Link format determines how filter links appear in the browser’s address bar. You can choose between three options:
+How filter selections show in the browser's address bar:
 
-* **None:** Disables link history completely.
-* **Hash:** Appends a hash to the URL, showing current filter information.
-* **Absolute Link:** Updates the URL to include the term archive link.
+* **None:** The address doesn't change.
+* **Hash (appended in the end of URL):** Adds the selection to the end of the address after a `#`.
+* **Absolute Link:** Changes the address to the term's archive link.
 
-#### Default Category & Tag
+#### Default Category and Default Tag
 
-You can set a default selected category or tag by choosing the desired term from the list:
+The term selected when the page loads. Each taxonomy you tick under **Filters** gets its own setting, under a heading named after it (**Categories**, **Tags**).
 
 <div><figure><img src="../../.gitbook/assets/Portfolio Page - Filters - Categories.jpg" alt="" width="326"><figcaption><p>Category options</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Portfolio Page - Filters - Tags.jpg" alt="" width="324"><figcaption><p>Tag options</p></figcaption></figure></div>
 
 #### Filter Label
 
-The filter label adds a text prefix before the filters to explain their purpose. You can leave this field empty if you prefer not to display any label.
+Text shown before a row of filters. Leave it empty to show no label. Each taxonomy has its own.
 
 ***
 
-### Full Width Container
+#### Full Width Container
 
-This option allows you to expand the container’s width to span the entire viewport, overriding the default content width. This setting is useful for creating wide layouts or for elements that need to stretch across the entire screen, such as banners or full-width sections.
+Stretches the portfolio across the whole width of the window instead of the site's container.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Full Width Container.jpg" alt=""><figcaption><p>Full width portfolio container</p></figcaption></figure>
 
-After activating the **Full Width Container** option, additional settings will appear, allowing you to fine-tune the layout for better control over the design:
+Click the arrow beside the toggle for two more settings:
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Full Width Container - Options.jpg" alt="" width="324"><figcaption></figcaption></figure>
 
-* **Portfolio Heading:** Decide if the heading should extend across the full width of the container or remain within its standard width.
-* **Stretch Items to the Edge:** This option extends the portfolio items to align with the container’s edges, creating a more immersive layout. By default, container spacing is applied if this option deactivated.
+* **Portfolio Heading:** **Container** keeps the heading at the normal width. **Full Width** stretches it too.
+* **Stretch Items to the Edge:** Takes the side spacing off, so the projects touch the window edges. Set per device.
 
 {% hint style="info" %}
-If your settings aren’t taking effect, you might be using a _**Page Template**_ or _**Page Builder Element**_ to display the portfolio, which has its own standalone options and should be configured inside their respective options interface.
+If a setting here has no effect, the page may use the **Portfolio Page** template or a page builder element, which have their own options. See [Creating a Portfolio Page](creating-a-portfolio-page.md).
 {% endhint %}
 
 ***
 
-### Pagination
+#### Pagination
 
-Configure how portfolio items are divided across multiple pages to manage navigation. You can choose between two types of pagination:
+How projects split across pages. Choose a **Type**:
 
-* [**Numbers**](portfolio-page.md#numbers)
-* [**Load More**](portfolio-page.md#load-more)
+* [**Numbers**](#numbers)
+* [**Load More**](#load-more)
 
 #### Numbers
 
-Display numbered pagination for navigation.
+Numbered page links.
 
 <figure><img src="../../.gitbook/assets/blog-page-elements-pagination-type-numbers.jpg" alt="" width="333"><figcaption></figcaption></figure>
 
-#### Display Type
+**Display Type**:
 
-* **Numbers**: Show only page numbers.
-* **Numbers + Previous/Next**: Display page numbers along with Previous and Next buttons for easier navigation.
-* **Previous/Next**: Show only Previous and Next buttons.
-
-***
+* **Numbers**: Page numbers only.
+* **Numbers + Previous/Next**: Page numbers with Previous and Next links. This is the default.
+* **Previous/Next**: Previous and Next links only.
 
 #### Load More
 
-Use a button to load more posts as users scroll down the page.
+A button that loads the next projects onto the same page.
 
 <figure><img src="../../.gitbook/assets/blog-page-elements-pagination-type-load-more.jpg" alt="" width="335"><figcaption></figcaption></figure>
 
-* **Infinite Scroll**: Toggle this to enable or disable infinite scrolling, where more posts load automatically as users scroll down the page.
-* **Loading Effect**: Choose a loading effect to display while new posts are being fetched:
-  * **Spinner**: A spinning icon indicating loading.
-  * **Pulsate**: A pulsating effect indicating loading.
-
-***
+* **Infinite Scroll**: Loads more projects automatically as the visitor scrolls, without a click.
+* **Loading Effect**: What shows while projects load, **Spinner** or **Pulsate**.
 
 #### Alignment
 
-Set the alignment of pagination controls for both types:
+Where the pagination sits, for both types:
 
 <figure><img src="../../.gitbook/assets/blog-page-elements-pagination-alignment.jpg" alt="" width="332"><figcaption></figcaption></figure>
 
-* **Left**: Align pagination controls to the left.
-* **Center**: Center-align pagination controls.
-* **Right**: Align pagination controls to the right.
-* **Space Between**:  Distribute space between items. Appears only for the **Numbers** type with a Display Type that includes Previous/Next.
+* **Left**
+* **Center** (the default)
+* **Right**
+* **Space Between**: Spreads the links across the row. Shown for **Numbers** with a Display Type that includes Previous/Next.
 
 ***
 
-### Lightbox Type
+#### Lightbox Type
 
-In this section, you can customize the options specific to **Lightbox** for portfolio item types.
+Settings for projects that use the [Lightbox](creating-a-portfolio-item/lightbox.md) item type, which open in a lightbox from the grid.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Lightbox Type.jpg" alt="" width="323"><figcaption></figcaption></figure>
 
-* **Browse Mode:** If set to **Linked** mode, the lightbox’s previous and next arrows will navigate through all the projects displayed in the list.
-* **Link Format:** Determines how the links appear in the browser’s address bar.
-  * **None:** Disables link history completely.
-  * **Hash:** Appends a hash to the URL, showing current lightbox information.
-  * **Absolute Link:** Updates the URL to include the item single page link.&#x20;
+* **Browse Mode:** **Single** or **Linked**. With **Linked**, the lightbox arrows move through all the projects shown in the list.
+* **Link Format:** How an open lightbox shows in the address bar:
+  * **None:** The address doesn't change.
+  * **Hash (appended in the end of URL):** Adds the project to the end of the address after a `#`. This is the default.
+  * **Absolute Link:** Changes the address to the project's own link.
+
+***
+
+### Style tab
+
+The **Style** tab of Portfolio Page holds **Typography** for three parts of the listing, each with its own font, size and spacing per device:
+
+* **Filters:** The filter links. Shown while **Filters** is on.
+* **Card Title:** The project titles.
+* **Card Subtitle:** The line under the titles. Shown while **Subtitle** is on.
+
+{% hint style="warning" %}
+Screenshot needed: Portfolio Page, Style tab, showing Typography with Filters, Card Title and Card Subtitle.
+{% endhint %}
+
+These settings apply to this post type's portfolios only. See [Typography](../../styling/typography.md) for the site-wide fonts.
