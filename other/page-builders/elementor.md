@@ -1,37 +1,39 @@
 ---
-description: What Kalium adds to Elementor, and how the two work together.
+description: >-
+  The three widgets Kalium adds to Elementor, and how your Kalium fonts and
+  colors reach Elementor's pickers.
 ---
 
 # Elementor
 
-Elementor is a visual page builder, you drag elements onto the page and see the result as you work. Kalium supports it fully and adds three of its own widgets, plus a few connections that make the theme and the builder agree with each other.
+Elementor is a visual page builder: you drag widgets onto the page and see the result as you work. This page covers the widgets Kalium adds, how your Kalium fonts and colors show in Elementor, template parts built with Elementor, and Elementor Pro's Theme Builder.
 
-Install it from **Kalium -> Plugins** so you get the version Kalium was tested against.
+To install Elementor, go to **Plugins** -> **Add New Plugin** and search for Elementor. It isn't listed in **Kalium** -> **Plugins**.
 
 ***
 
 ### Kalium's widgets
 
-Open the widget panel in Elementor and search for these:
+Open the widget panel in Elementor and look for the **Kalium** category, or search for the widget's name.
 
 **Portfolio Items**\
-A grid of projects with the same layout, column and filtering choices as a portfolio page. Only appears when the portfolio module is enabled under **Kalium -> Settings -> Portfolio**.
+A grid of portfolio items, with the layout, column and filter choices of a portfolio page. It's offered only while **Portfolio Extension** is on, in **Kalium** -> **Settings** -> **Portfolio**.
 
 **Blog Posts**\
-A listing of posts, with control over how many appear, which categories they come from, and how they're laid out.
+A grid of posts. Pick which posts show, the columns, and a **Card Template**: **Same as Blog Archive**, a built-in Post Card template, or one of your own under **User Templates**. See [Post Card](../../post-types/blog/post-card.md).
 
 **Content Section**\
-Places a Kalium Template Part of type _Section_ into the page. Only appears while Template Parts is enabled.
+Places a template part of type **Section**. Choose it in **Display Section**, and turn on **Check Display Conditions** to show it only where its Display Conditions match. It's offered only while **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts**.
 
 <figure><img src="../../.gitbook/assets/elementor-elements.jpg" alt=""><figcaption></figcaption></figure>
 
+The category takes the theme's name, so a white-labeled site shows the name set in **White Label**.
+
 ***
 
-### Your Kalium fonts appear in Elementor
+### Your Kalium fonts in Elementor
 
-Any font you've added under **Kalium -> Typography** shows up in Elementor's own font picker, in a **Theme Fonts** group at the top of the list.
-
-That means you set a font up once, in one place, and use it in both. You don't need to add it again for Elementor.
+Every active font in **Kalium** -> **Typography** shows in Elementor's font picker, in a **Theme Fonts** group at the top of the list. Set a font up once and use it in both.
 
 {% content-ref url="../../typography/fonts/" %}
 [fonts](../../typography/fonts/)
@@ -39,11 +41,18 @@ That means you set a font up once, in one place, and use it in both. You don't n
 
 ***
 
-### Your Kalium colors appear in Elementor
+### Your Kalium colors in Elementor
 
-The palette you set under **Appearance -> Customize -> Styling -> Colors** is available in Elementor as global colors.
+Your colors are in Elementor's **Global Colors** when you pick a color in a widget:
 
-Pick a color from the palette rather than typing a hex value, and changing the palette later updates everything at once.
+* **Theme Color 1** to **Theme Color 8**, and any color you added, from **Appearance** -> **Customize** -> **Styling** -> **Style Tokens** -> **Colors**.
+* The heading colors you changed in **Appearance** -> **Customize** -> **Styling** -> **Colors**, such as **Theme Headings (H1 - H6)**.
+
+Pick a global color in place of a hex value. When you change the token later, every widget that uses it changes too, with no sync step.
+
+{% content-ref url="../../styling/style-tokens/README.md" %}
+[Style Tokens](../../styling/style-tokens/README.md)
+{% endcontent-ref %}
 
 {% content-ref url="../../styling/colors.md" %}
 [colors.md](../../styling/colors.md)
@@ -51,11 +60,11 @@ Pick a color from the palette rather than typing a hex value, and changing the p
 
 ***
 
-### Building Template Parts with Elementor
+### Building template parts with Elementor
 
-Kalium's Template Parts can be built with Elementor, sections, headers, footers, popups and page replacements all open in Elementor's full editor, the same as a normal page.
+Template parts of type **Section**, **Header**, **Footer**, **Popup** and **Page** open in Elementor's editor, like a normal page.
 
-The one exception is **Snippets**, which hold code rather than layout. Elementor isn't offered for those.
+A **Snippet** holds code, not layout, so Elementor isn't offered for it.
 
 {% content-ref url="../../template-parts/creating-template-parts/creating-a-section/creating-a-section-with-elementor.md" %}
 [creating-a-section-with-elementor.md](../../template-parts/creating-template-parts/creating-a-section/creating-a-section-with-elementor.md)
@@ -65,12 +74,12 @@ The one exception is **Snippets**, which hold code rather than layout. Elementor
 
 ### Elementor Pro's Theme Builder
 
-If you have Elementor Pro, you have two ways to replace a header, footer or archive template, Elementor's Theme Builder, and Kalium's Template Parts. Both work.
+With Elementor Pro, you have two ways to replace a header, footer or archive: Elementor's Theme Builder, or Kalium's own header, footer and template parts. Pick one for each part of the page.
 
-**Pick one and stick to it.** Using both to replace the same thing is where problems start: two headers on a page almost always means one of each is active.
+When no Theme Builder header or footer matches a page, Kalium shows its own header and footer there.
 
 {% hint style="info" %}
-**A Kalium setting stopped working after building with Elementor Pro's Theme Builder.** An Elementor template is replacing that part of the page, so the Customizer no longer governs it. Same as with Kalium's own Template Parts, whichever replaces the header owns the header.
+**A Kalium setting stopped working after you built with the Theme Builder.** An Elementor template replaces that part of the page, so the Customizer no longer controls it.
 {% endhint %}
 
 ***
@@ -78,16 +87,16 @@ If you have Elementor Pro, you have two ways to replace a header, footer or arch
 ### Common questions
 
 **A Kalium widget is missing from the panel.**\
-Portfolio Items needs the portfolio module enabled; Content Section needs Template Parts enabled. Both are under **Kalium -> Settings**.
+**Portfolio Items** needs **Portfolio Extension** on, and **Content Section** needs **Template Parts Extension** on. Both are in **Kalium** -> **Settings**.
 
-**My theme fonts don't appear in Elementor's picker.**\
-Only fonts that are **active** in **Kalium -> Typography** are passed across. Check the font is saved and active, then reload the editor.
+**My theme fonts aren't in Elementor's picker.**\
+Only fonts that are active in **Kalium** -> **Typography** are passed to Elementor, and only while **Typography Extension** is on in **Kalium** -> **Settings** -> **Typography**. Check both, then reload the editor.
 
 **The page looks different in the editor than on the site.**\
-Usually caching. Clear your caching plugin and reload.
+This is usually caching. Clear your caching plugin and reload.
 
 **I can't edit a portfolio archive with Elementor.**\
-Archives aren't normal pages, so a builder can't open them directly. Use a Template Part of type _Page_ instead.
+An archive isn't a normal page, so a builder can't open it. Use a template part of type **Page**.
 
 {% content-ref url="../../template-parts/creating-template-parts/replace-a-page.md" %}
 [replace-a-page.md](../../template-parts/creating-template-parts/replace-a-page.md)
