@@ -1,13 +1,12 @@
 ---
-description: Setting up a blog and choosing how it looks.
+description: Set up your blog, then lay out its archive, its posts and its post card in the builder.
 ---
 
 # Blog
 
-Creating a blog is a fantastic way to connect with your audience, share your thoughts, and build a community around your passions. Whether you're starting a personal diary, a professional blog, or a niche site dedicated to a specific topic, WordPress provides the tools to set up and customize your blog page to fit your needs.
+This section covers setting up a blog page and writing posts, then laying out how the blog looks. Kalium lays out the blog with the builder, in **Appearance** -> **Customize** -> **Blog**.
 
-
-### Creating a Blog Page and Blog Post
+### Setting up the blog
 
 {% content-ref url="creating-a-blog-page.md" %}
 [creating-a-blog-page.md](creating-a-blog-page.md)
@@ -17,12 +16,29 @@ Creating a blog is a fantastic way to connect with your audience, share your tho
 [creating-a-blog-post.md](creating-a-blog-post.md)
 {% endcontent-ref %}
 
-### Customizing the Blog Page and Blog Post
+***
 
-{% content-ref url="blog-page.md" %}
-[blog-page.md](blog-page.md)
+### Laying out the blog
+
+**Appearance** -> **Customize** -> **Blog** holds two pages:
+
+* **Archive Page**, the layout of the posts page and the category, tag, author and date archives. Under its **Posts Loop** heading, **Post Card** opens the card each post shows in.
+* **Single Page**, the layout of each post.
+
+{% content-ref url="archive-page.md" %}
+[archive-page.md](archive-page.md)
 {% endcontent-ref %}
 
-{% content-ref url="post-page.md" %}
-[post-page.md](post-page.md)
+{% content-ref url="post-card.md" %}
+[post-card.md](post-card.md)
 {% endcontent-ref %}
+
+{% content-ref url="taxonomy-filter.md" %}
+[taxonomy-filter.md](taxonomy-filter.md)
+{% endcontent-ref %}
+
+{% content-ref url="single-page.md" %}
+[single-page.md](single-page.md)
+{% endcontent-ref %}
+
+Both pages can have more than one layout, each shown where its Display Conditions match. See [Views](../../builder/views.md). For how the builder works, see [How the Builder Works](../../builder/README.md).
