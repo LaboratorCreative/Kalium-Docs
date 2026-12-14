@@ -95,7 +95,7 @@
   * [Cart & Checkout](post-types/woocommerce/cart-and-checkout.md)
   * [My Account](post-types/woocommerce/my-account.md)
   * [Store Notice](post-types/woocommerce/store-notice.md)
-* [Search Results](post-types/search-results.md)
+* [Search Page](post-types/search-page.md)
 
 ## Template Parts
 
