@@ -1,84 +1,127 @@
 ---
-description: The two layers of a footer, structure in the builder and content in widgets.
+description: >-
+  Build a footer from its Top, Middle and Bottom rows, add columns and
+  elements, edit the copyright line, and fill widget areas from the Widgets
+  screen.
 ---
 
-# Adding/Editing Content
+# Adding and Editing Content
 
-Your footer is built in two layers, and knowing which one you need saves a lot of clicking.
+A footer is built in its **Footer Layout**, from rows, columns and elements. This page covers the footer's three rows, adding columns and elements, the elements a footer offers, the copyright line, and the widget areas you fill from **Appearance** -> **Widgets**.
 
-**The Footer Builder**, at **Appearance -> Customize -> Footer**, defines the footer's **structure**: how many rows there are, how they're divided into columns, and which widget area goes where.
-
-**Widgets**, at **Appearance -> Widgets**, fill that structure with **content**: your text, links, images and forms.
-
-Set the structure up once in the builder, then edit the content in Widgets whenever you like without going back to the Customizer.
+The builder works the same way in every layout. [How the Builder Works](../../builder/README.md) covers the dock, moving and hiding elements, saving and per-device editing.
 
 ***
 
-## The Footer Builder
+### Open the footer's layout
 
-Open **Appearance -> Customize -> Footer** and click **Footer Content**.
+1. Go to **Appearance** -> **Customize** -> **Footer**.
+2. Click **Global Footer**, or a footer you added.
 
-Unlike the header, the footer has no fixed regions. **You add rows yourself** with **Add Footer Row**, and build each one up from columns and elements.
+The builder opens in a dock under the preview, showing the footer's three rows. **Hide Builder**, in the sidebar, folds the dock down when you need more of the preview.
 
-<figure><img src="../../.gitbook/assets/adding-footer.jpg" alt=""><figcaption></figcaption></figure>
-
-### Building a footer
-
-#### 1. Add a row
-
-Click **Add Footer Row**. Each row is a horizontal band across the footer. Most footers have two: a wide one for the columns of links, and a narrow one underneath for the copyright line.
-
-#### 2. Add columns to the row
-
-Inside a row, add **Column** elements. Each column has a **Width** setting with 18 options, **set per device**, so four columns on a desktop can become two on a tablet and one on a phone.
-
-#### 3. Put a Widget Area in each column
-
-A column holds **Widget Area** elements and nothing else. There are six, **Widget Area 1** to **Widget Area 6**, one per footer widget area, and each can be used once. Each is already bound to its own widget area, so it has no sidebar chooser, just a **Widgets Per Row** setting for splitting its widgets into columns.
-
-That binding is the point: once a Widget Area is placed, everything inside it is edited from the Widgets screen rather than from the Customizer.
-
-#### 4. Publish
-
-The preview updates as you work, but nothing saves until you click **Publish**.
-
-***
-
-### Row settings
-
-Click a row to open its settings:
-
-**Horizontal Gap** and **Vertical Gap** set the space between columns, per device.
-
-**Full Width**\
-The row runs edge to edge instead of sitting inside the content container.
-
-**Text**, **Headings** and **Links** set color overrides for that row, with **Links** having separate normal and hover colors. This is handy for making a bottom copyright row quieter than the row above it.
-
-**Background** gives the row its own background: a color, or an image with position, repeat and size controls.
-
-{% hint style="info" %}
-To set a background behind the whole footer rather than one row, use **Appearance -> Customize -> Styling -> Colors -> Footer**.
+{% hint style="warning" %}
+Screenshot needed: the Global Footer open, with the docked builder showing Top Row, Middle Row and Bottom Row and the Standard template's two columns in the Middle Row.
 {% endhint %}
+
+***
+
+### The rows
+
+A footer has three rows, in this order:
+
+* **Top Row**
+* **Middle Row**
+* **Bottom Row**
+
+You can't add, remove or reorder them, and each holds up to 6 columns. A row with nothing in it prints nothing, so leave a row empty when you don't need it. Each row that holds something gets some space above and below it, which its own **Padding** replaces.
+
+To hide a whole row without emptying it, click the eye on the row (**Hide Row**).
+
+***
+
+### Add a column
+
+1. On the row, click the **+** at its right (**Add Column**). On an empty row, you can click the row itself.
+2. Repeat for each column you need.
+3. Click **Publish**.
+
+Columns sit side by side and share the row's width. Each is headed in the dock by its **Width**. To set it:
+
+1. Click the column's settings (the three dots in its heading).
+2. In **Width**, choose a value for the device you're previewing.
+3. Click **Publish**.
+
+| Width | The column |
+| --- | --- |
+| **Auto** | Shares the room left in the row with the other Auto columns. The default |
+| **Content Fit** | Is as wide as what it holds. The dock calls it **Fit** |
+| **1/12** to **12/12** | Spans that many twelfths of the row |
+| **Custom** | Is as wide as **Custom Width**, a percent of the row's content width |
+
+Click **Auto** or **Fit** in a column's heading to swap the two for the device you're previewing.
+
+A column takes any element except another column. To split a column, add a **Row** inside it, which holds columns of its own.
+
+***
+
+### Add an element
+
+1. Click the **+** at the top of a column, or click an empty column.
+2. Optional: type in the **Search...** field to filter the list.
+3. Click the element. It's added at the end of the column, and its settings open.
+4. Change its settings.
+5. Click **Publish**.
+
+{% hint style="warning" %}
+Screenshot needed: the add list open on a footer column, showing the Core, Site and Shop groups.
+{% endhint %}
+
+A column stacks its elements from top to bottom. To lay them side by side, set the column's **Direction** to **Row**, or put them in a **Group**.
+
+#### Elements in the footer
+
+| Group | Elements |
+| --- | --- |
+| **Core** | **Row**, **Group**, **Heading**, **Text**, **Image**, **Button**, **Breadcrumb**, **Social Icons**, **Search**, **Section**, **Widget Area**, **Date** |
+| **Site** | **Logo**, **Menu**, **Language Switcher** |
+| **Shop** | **My Account**, **Cart Totals**, **Cart** |
+
+* **Menu Trigger** isn't offered in the footer. The menu panels open from the header.
+* **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active, and the **Shop** elements until WooCommerce is.
+* **Section** places a Section template part, and is grayed out while Template Parts is off.
+
+The Core elements are described on [Elements](../../builder/elements.md), the Site and Shop elements on [Header Elements](../header/header-layout/elements.md), and **Menu** in depth on [Menu](../header/header-layout/menu.md). The settings every element shares, such as **Margin**, **Padding**, **Visible On** and **Custom CSS**, are on [Element Settings](../../builder/element-settings.md).
+
+***
+
+### Start from a template
+
+Instead of building the footer up yourself, you can apply one of the seven footer templates and change it. Applying a template replaces the whole layout. See [Footer templates](README.md#footer-templates).
 
 ***
 
 ### The copyright line
 
-Kalium's default footer puts two shortcodes into widgets, one in **Widget Area 1** and one in **Widget Area 2**:
+Most footer templates print the copyright line with a **Text** element whose **Content** is this shortcode:
 
 ```
 [kalium_site_info]
-[kalium_social_icons]
 ```
 
-So you change the wording, including **removing the theme credit**, from **Appearance -> Widgets** rather than from the footer builder:
+It prints the copyright sign, the current year, your site's title and the theme credit. To change the wording, or to remove the theme credit:
 
-```
-[kalium_site_info display="{copyright} {year} {site_title}. All rights reserved."]
-```
+1. Open the footer.
+2. In the dock, click the **Text** element's settings (the three dots).
+3. In **Content**, give the shortcode a `display` of your own, for example:
 
-The year updates itself, so you never have to edit it again.
+   ```
+   [kalium_site_info display="{copyright} {year} {site_title}. All rights reserved."]
+   ```
+
+4. Click **Publish**.
+
+`{copyright}`, `{year}`, `{site_title}` and `{theme_credits}` are replaced with their values. The year updates itself. You can also replace the shortcode with plain text.
 
 {% content-ref url="../../other/shortcodes.md" %}
 [shortcodes.md](../../other/shortcodes.md)
@@ -86,74 +129,64 @@ The year updates itself, so you never have to edit it again.
 
 ***
 
-## Widgets
+### Widgets in the footer
 
-The footer content can be edited in two places:
+A **Widget Area** element prints the widgets of one of the site's widget areas. Use it to fill part of the footer from **Appearance** -> **Widgets**, with blocks, images, forms and anything else the block editor or a plugin offers.
 
-1. **Appearance -> Widgets**
-2. **Appearance -> Customize -> Widgets**
+#### Place a widget area
 
-If you need guidance on adding widgets, [this article](../sidebars/troubleshooting-sidebar.md#adding-widgets-to-your-sidebar) provides a detailed explanation.
+1. Open the footer.
+2. Click the **+** at the top of a column.
+3. Click **Widget Area**.
+4. In **Widget Area**, choose the area, for example **Footer Widget Area 1**.
+5. Optional: set **Widgets Per Row** for each device, from 1 to 6.
+6. Click **Publish**.
 
-Once you’ve defined the footer structure and assigned widget areas, you can easily make edits directly in **Widgets** page without needing to go to the **Customizer** to save changes.
-
-### Footer Widget Areas
-
-Widgets locations that you can use in the footer are **Footer Widget Area 1** to **Footer Widget Area 6**:
-
-<figure><img src="../../.gitbook/assets/Footer Widgets Sidebars.jpg" alt=""><figcaption><p>Footer Widget Areas that can be used in the footer</p></figcaption></figure>
-
-The content formatting and everything Block Editor offers can be constructed here.
-
-With this approach, you can add any type of element to the footer, including images, maps, contact forms, and other content supported by the _Block Editor_ and the plugins that extend it.
-
-{% hint style="info" %}
-When editing multiple widget locations, make sure to click the **Update** button after each widget location edit. WordPress only saves changes for the current widget area, so if you edit multiple areas without saving, your work may be lost.
+{% hint style="warning" %}
+Screenshot needed: a Widget Area element's settings in a footer, with the Widget Area list open and Widgets Per Row.
 {% endhint %}
 
-### Multi-Column Widget Area
+Pick an area in **Widget Area**: its **Default** choice is a page layout's own widget area, which a footer doesn't have, so it prints nothing here. In the dock, the element is named by the area it shows.
 
-The widget content flows vertically by default, but you can still organize it into columns for a more structured layout.
+Kalium registers six areas for the footer, **Footer Widget Area 1** to **Footer Widget Area 6**. A Widget Area element can show any of the site's widget areas, those six included.
 
-You can add as many groups as needed in the widget area, and in the Customizer’s **Footer** section, you can configure these widgets to split into columns.
-
-This setup supports varying column numbers on different responsive viewports.​
-
-<figure><img src="../../.gitbook/assets/Footer Widget Multi Column.jpg" alt=""><figcaption><p>Footer Widget Area 3 example</p></figcaption></figure>
-
-Then in the **Appearance -> Customize -> Footer** section, set the number of **Widgets per Row** for **Footer Widget Area 3**:
-
-<figure><img src="../../.gitbook/assets/Footer Widget Multi Column Customizer.jpg" alt=""><figcaption><p>Splited widget columns</p></figcaption></figure>
-
-Do not confuse the _**Column**_ element with _widget columns_, as it is mainly used for structuring the footer layout.
-
-***
-
-### Turning the footer off
-
-**Appearance -> Customize -> Footer -> Enable Footer** removes the footer from the whole site. Everything else on the screen disappears while it's off, which is worth knowing if the Footer Content builder seems to have vanished.
-
-To hide the footer on **one** page instead, use that page's **Parameters and Options -> Page Options -> Footer Visibility**.
-
-{% content-ref url="../../other/parameters-and-options.md" %}
-[parameters-and-options.md](../../other/parameters-and-options.md)
+{% content-ref url="../sidebars/widget-areas.md" %}
+[widget-areas.md](../sidebars/widget-areas.md)
 {% endcontent-ref %}
+
+#### Add the widgets
+
+1. Go to **Appearance** -> **Widgets**.
+2. Open the widget area, for example **Footer Widget Area 1**.
+3. Add blocks to it.
+4. Click **Update**.
+
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Widgets with Footer Widget Area 1 open and a few blocks inside it.
+{% endhint %}
+
+You can also edit widgets in **Appearance** -> **Customize** -> **Widgets**. Once a widget area is placed in the footer, its content changes from the Widgets screen alone, with no change to the footer's layout.
+
+If you need help adding widgets, see [Adding widgets to your sidebar](../sidebars/troubleshooting-sidebar.md#adding-widgets-to-your-sidebar).
+
+#### Widgets in columns
+
+A widget area stacks its widgets by default. **Widgets Per Row** lays them out in columns instead, a separate number for each device. For example, a widget area holding four **Group** blocks with **Widgets Per Row** at 4 on desktops shows them side by side, then two per row on tablets with a value of 2.
+
+Don't confuse these with the footer's **Column** elements. Columns divide a row of the footer, while **Widgets Per Row** arranges the widgets inside one widget area.
 
 ***
 
 ### Common questions
 
 **My footer is empty.**\
-The structure exists but the widget areas have nothing in them. Go to **Appearance -> Widgets** and fill them.
+A row prints nothing until a column in it holds an element. If the footer uses a **Widget Area**, check that the area has widgets in **Appearance** -> **Widgets**, and that the element has an area chosen in **Widget Area**.
 
 **My footer doesn't appear at all.**\
-Check **Enable Footer** is on. Then check whether a Footer template part is replacing it on those pages.
+Check that the **Global Footer**'s switch is on, or that a footer you added matches the page. Then check the page's own **Footer** setting in the Kalium sidebar, and whether a Footer template part replaces the footer there. See [Which footer shows](custom-footers.md#which-footer-shows).
 
-**My footer content shows on some pages but not others.**\
-A Footer template part is matching those pages and replacing the Customizer footer.
-
-**A row's background color isn't applying.**\
-Check whether **Styling -> Colors -> Footer** is setting a background behind the whole footer. A row background sits on top of it, so a solid footer color can hide a subtle row color.
+**My changes show on some pages but not others.**\
+Another footer is winning on those pages: a footer you added whose conditions match, or a Footer template part. See [Custom Footers](custom-footers.md).
 
 {% content-ref url="../../template-parts/creating-template-parts/replace-the-footer.md" %}
 [replace-the-footer.md](../../template-parts/creating-template-parts/replace-the-footer.md)
