@@ -65,6 +65,7 @@
 
 ## Post Types
 
+* [Pages](post-types/pages.md)
 * [Blog](post-types/blog/README.md)
   * [Archive Page](post-types/blog/archive-page.md)
   * [Post Card](post-types/blog/post-card.md)
