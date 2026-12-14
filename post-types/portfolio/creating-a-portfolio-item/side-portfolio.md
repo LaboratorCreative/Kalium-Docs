@@ -12,7 +12,9 @@ This layout features a horizontal separation between the gallery and the content
 
 After selecting the **Side Portfolio** item type, a new section will appear in **Parameters and Options** called **Side Portfolio**, along with custom **Project Gallery** options:
 
-<figure><img src="../../../.gitbook/assets/Side Portfolio - Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options on a portfolio item with the Side Portfolio tab open (Item Description Alignment, Item Description Width, Gallery Type, Sticky Description, Masonry Mode Gallery).
+{% endhint %}
 
 These options are specific to this portfolio type and allow further customization of the layout.
 
@@ -59,7 +61,9 @@ You can customize your Project Gallery with several options, including:
 * **Image Captions Position**: _Use from Theme Options_, _On hover_ or _Below image_.
 * **Gallery Columns Gap**: The gap between items, in pixels.
 
-<figure><img src="../../../.gitbook/assets/Side Portfolio - Project Gallery Options.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Gallery on a Side Portfolio item (Images Reveal Effect, Image Spacing, Image Captions Position, Gallery Columns Gap, Gallery).
+{% endhint %}
 
 The Project Gallery section lets you add various media types, including:
 
