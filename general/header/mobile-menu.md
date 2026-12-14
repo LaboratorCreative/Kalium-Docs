@@ -1,142 +1,176 @@
 ---
-description: The menu small screens get, from its content to its breakpoint.
+description: >-
+  The menu small screens get: its layout and templates, its type, the
+  breakpoint, where its toggle appears, and its styling.
 ---
 
 # Mobile Menu
 
-The Mobile Menu provides a streamlined navigation experience for smaller screens. It features a collapsible, touch-friendly interface with a hamburger icon that toggles the menu at the defined mobile menu breakpoint.
-
-You can edit the Mobile Menu by going to **Appearance -> Customize -> Header -> Mobile Menu**.​
-
-The menu content is divided into two sections: _Main Content_ and _Footer Content_. This structure allows you to add items to the end of the mobile menu container, making them easily accessible while on mobile devices.
-
-Like other header sections, the mobile menu uses a drag-and-drop interface to organize and structure the menu elements.
-
-The mobile menu offers a shorter list of elements than the header does: **Menu**, **Search Field**, **Social Icons**, **Text**, **Button**, **Cart Totals** and **Language Switcher**. None of them has a **Visible On** setting, since the mobile menu only appears below the breakpoint anyway.​
-
-<figure><img src="../../.gitbook/assets/Mobile Menu Elements.jpg" alt="" width="268"><figcaption><p>Mobile menu elements</p></figcaption></figure>
-
-To add elements simply click :heavy\_plus\_sign: **Add** link in one of content containers and the list of elements will show up.
+At and below a set screen width, the header hands its navigation over to the mobile menu, a panel that opens from a toggle. This page covers building the mobile menu, its type and options, the breakpoint, where the toggle appears, and its styling.
 
 ***
 
-### Building the menu
+### Open the Mobile Menu section
 
-The builder here works exactly as it does for the header, so if you've built a custom header you already know it.
+1. Go to **Appearance** -> **Customize** -> **Header** -> **Global Header**.
+2. Click **Mobile Menu**, after **Sticky Header** and **Transparent Header**.
 
-#### 1. Add an element
+The preview switches to the mobile device and opens the mobile menu, so you see your changes as you make them. Leaving the section closes it and restores the device.
 
-Click **Add** in **Main Content** or **Footer Content** and pick from the list.
+{% hint style="warning" %}
+Screenshot needed: the Global Header's Mobile Menu section, General tab, with the Layout builder in the sidebar and the Type choices below it, beside the open mobile menu in the preview.
+{% endhint %}
 
-**Main Content** is the body of the menu, your navigation, a search field, anything visitors need first. **Footer Content** sits at the bottom of the panel, which is where social icons, a phone number or a language switcher belong.
+#### On a header you added
 
-#### 2. Reorder by dragging
+A header you add has a **Mobile Menu** section too, with **Inherit from Global Header** at the top. It's on by default: the header uses the Global Header's mobile menu, with its layout, its options and its **Breakpoint**, and the section shows only the switch.
 
-Drag elements within a section, or from one section to the other.
-
-#### 3. Configure an element
-
-Click it, and its settings open beside the canvas.
-
-#### 4. Hide without deleting
-
-Click the :eye: eye icon to switch an element off while keeping it configured.
-
-#### 5. Publish
-
-Changes preview live but aren't saved until you click **Publish** in the Customizer.
-
-{% content-ref url="custom-header/README.md" %}
-[README.md](custom-header/README.md)
-{% endcontent-ref %}
+Turn it off to give the header a mobile menu of its own. The section then shows the same options as the Global Header's. See [Custom Headers](custom-headers.md).
 
 ***
 
-### Vertical Align
+### Build the mobile menu
 
-Sets where the Main Content sits within the panel: **Top**, **Center** or **Bottom**.
+The **Layout**, at the top of the **General** tab, is the mobile menu's content, built with the builder in the Customizer sidebar. See [How the Builder Works](../../builder/README.md).
 
-**Top** is the usual choice for a menu with several items. **Center** looks better with a short menu on a full-screen layout, where a few links floating in the middle of the screen reads as deliberate rather than unfinished.
+* **At its root, the layout holds groups.** Click **Add** under the layout to add one.
+* **Inside a group** you can add the header's elements, except **Menu Trigger**, plus **Widget Area**. See [Elements](header-layout/elements.md#the-same-elements-in-the-footer-and-the-panels).
+* **A Menu added here** starts vertical, with its submenus as an accordion and an arrow caret. The Language Switcher starts on the **List** design. See [Menu](header-layout/menu.md).
+* **Adding an element leaves its settings closed.** Click it to open them.
+
+The starting layout is one group holding a Menu set to the **Mobile Menu (location)**. Assign a menu to that location in **Appearance** -> **Menus**. To show the header's menu instead, set the Menu to **Main Menu (location)**.
+
+#### Templates
+
+Click **Templates** to start from a ready layout. Applying one replaces the layout.
+
+* **Standard**: the Menu alone. This is the starting layout.
+* **Search**: a full width search field above the Menu.
+* **Social Icons**: Social Icons under the Menu.
+* **Centered**: the Menu and its content centered.
+* **Contact**: the Menu above phone and email lines.
+* **Call to Action**: the Menu above a full width *Get Started* button.
+
+#### Groups and the bottom of the panel
+
+In a **Fullscreen** or **Off-Canvas** menu, or a **Dropdown** of **Full** height, each group at the root grows to share the panel's height. In a group stacked from top to bottom, **Horizontal Alignment** works vertically:
+
+* **Space Between** puts the group's last element at the bottom of the panel, for example social icons or a language switcher under the menu. The templates do it this way.
+* **A second group at the root** starts partway down the panel, since the two share the height. To pin items to the bottom, put them in the same group as the Menu and use **Space Between**. Wrap several bottom items in a nested group with **Direction** **Stack**.
+
+On a site updated from Kalium 4, the old Main Content and Footer Content are two root groups, so the second one starts about halfway down.
 
 ***
 
-### Menu Options
+### Type
 
-You can adjust the behavior and style of the mobile menu by accessing the options in the Mobile Menu section. Scroll down to the **Menu Options** section to make your changes.:
+**Type** sets how the mobile menu opens. Each type shows its own options below it.
 
-<figure><img src="../../.gitbook/assets/Mobile Menu Options.jpg" alt="" width="325"><figcaption><p>Menu Options</p></figcaption></figure>
+| Type | Opens | Its options |
+| --- | --- | --- |
+| **Dropdown** | Under the header | **Reveal Mode** and, for **Over**, **Height** |
+| **Fullscreen** | Over the whole page | |
+| **Off-Canvas** (the default) | From the side, over a dimmed page | **Side**, **Width** and **Shift Wrapper** |
 
-**Type**\
-The **Slide Menu** provides a standard mobile menu animation, while the **Full Screen** option offers an alternative way to display the menu across the entire screen.
+**Dropdown**:
 
-**Slide Direction**\
-This option applies only to the **Slide Menu** type. Choose **Slide Right** or **Slide Left** to set the side the menu slides in from.
+* **Reveal Mode**: **Over** (the default) opens the menu on top of the page. **Push** opens it in the page, moving the content down.
+* **Height**: for **Over**, **Content** (the default) is as tall as the menu, and **Full** reaches the bottom of the screen whatever the menu holds.
 
-**Close Button**\
-Adds a close (:x:) button to the menu, and sets where it sits: **None**, **Left** or **Right**. **None** is the default, visitors close the menu by tapping the overlay or the hamburger icon again.
+The dropdown follows a sticky or transparent header, and leaves the header usable while it's open.
 
-Adding one is worth it on a full-screen menu, where there's no visible overlay to tap.
+**Off-Canvas**:
 
-**Breakpoint**\
-The breakpoint at which all menu types become hidden and the mobile toggle button appears, ensuring that only the mobile menu is visible at that viewport and smaller sizes. The default is 768.
-
-Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
+* **Side**: **Left** (the default) or **Right**.
+* **Width**: 280px by default, from 240 to 600px or from 50 to 100%. On a smaller screen the panel stays within the window.
+* **Shift Wrapper**: how far the page moves aside, as a share of the panel's width, 30% by default. It's hidden while **Open Effect** is **None** or **Fade**. Set it to 0 to keep the page still.
 
 ***
 
-### Style Options
+### Animation
 
-Like other header parts, the mobile menu also supports custom styling, offering extensive options for configuring its appearance and design.
+* **Open Effect**: how the menu itself opens: **None**, **Fade**, and by type **Wipe** and **Slide** for **Dropdown**, **Slide** for **Off-Canvas** and **Scale** for **Fullscreen**. The default is each type's own effect: **Wipe** for **Dropdown**, **Slide** for **Off-Canvas** and **Fade** for **Fullscreen**.
+* **Items Effect**: how the close button, the elements and the menu items come in: **None** (the default), **Fade**, **Fade and Slide from Left**, **Fade and Slide from Right**, **Fade and Slide from Top**, **Fade and Slide from Bottom** or **Fade and Scale**.
+* **Stagger** and **Delay**: the delay between items and the wait before the first one, shown once **Items Effect** isn't **None**. **Delay** starts at the **Base** Duration token, 300ms.
 
-<div><figure><img src="../../.gitbook/assets/Mobile Menu Styling - Container.jpg" alt="" width="324"><figcaption><p>Overlay and content container style</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Mobile Menu Styling - Slide Menu Type.jpg" alt="" width="324"><figcaption><p>Slide Menu type style options</p></figcaption></figure></div>
+They work as a menu panel's Animation does. See [Menu Panels](menu-panels.md#animation).
 
-**Overlay**\
-The overlay color that covers the screen when the mobile menu is active.
+***
 
-**Overlay Blur**\
-Blurs the page behind the overlay. A small amount separates the menu from the page underneath and makes the text easier to read, particularly useful when your overlay color is semi-transparent.
+### Close Button
 
-**Content Background**\
-Applicable only to the Slide Menu type, this option sets the background color of the menu content container.
+For the **Off-Canvas** and **Fullscreen** types.
 
-**Links**\
-The colors for the _normal_, _hover_, and _active_ states of the menu items.
+* **Close Button**: off by default. Without it, visitors close the menu with the toggle or the Escape key, or by tapping the overlay of an **Off-Canvas** menu.
+* **Position**: for **Off-Canvas**, **Inside** the panel or **Outside** it (the default), on the page beside the panel.
+* **Alignment**: **Left** or **Right** (the default), for **Fullscreen**, or **Off-Canvas** with **Position** **Inside**.
 
-**Text** \
-Any text that is not a link inside the menu will be colored with this option.
+Its color and size are on the Style tab.
 
-**Close Button**\
-The close button's color, in its _normal_ and _hover_ states. Only appears when **Close Button** is set to Left or Right.
+***
 
-#### Slide Menu Type Options
+### Breakpoint
 
-**Content Max Width**\
-The maximum width of the menu container on the screen, ideally set between 50% and 80% of the window width.​
+**Breakpoint**, last on the **General** tab, is the screen width at and below which the header hands over to the mobile menu. It's 768px by default, from 320 to 1600px.
 
-**Item Spacing**\
-The spacing between header elements and root-level menu items.​
+At and below the breakpoint:
 
-**Padding**\
-Padding applied within the menu container.​
+* **Header Menus hide**, unless their **On Mobile** is **Keep**.
+* **Menu Triggers set to Mobile Menu show.** Above the breakpoint they're hidden.
+* **Every Menu Trigger opens the mobile menu**, whatever its **Opens** says.
+* **Menus whose submenus open on Hover, Click on Mobile** open them on click.
+
+Raise it if your menu wraps onto two lines on tablets. Lower it if your menu is short and should stay in the header on smaller screens.
+
+{% hint style="info" %}
+**Visible On** uses its own device widths, which match the breakpoint only at the default 768px. If you change **Breakpoint**, an element hidden on **Mobile** doesn't follow it.
+{% endhint %}
+
+***
+
+### Where the toggle appears
+
+The mobile menu opens from a toggle in the header, the hamburger icon:
+
+* **A Menu Trigger set to Mobile Menu** is the toggle, wherever you place it. It shows only at and below the breakpoint. The **Top Bar**, **Shop** and **Call to Action** header templates put one last in the right column, after Search, Cart and the Button.
+* **Any other Menu Trigger** opens the mobile menu too, below the breakpoint. A header with a Fullscreen Menu trigger needs no second toggle.
+* **A header with no Menu Trigger** still gets a toggle: below the breakpoint, one of its Menus turns into the toggle, in the same place, drawn in the Menu's link colors. It's the last Menu of the **Main Row**, or the last in the header if the main row has none, counting only Menus that are visible, set to **Hide** on mobile and visible on **Mobile**.
+
+To put the toggle somewhere else:
+
+1. Open the header's Header Layout.
+2. Add a **Menu Trigger** where the toggle should be, for example at the end of the Main Row's last column.
+3. Set its **Opens** to **Mobile Menu**.
+4. Click **Publish**.
+
+The trigger's **Label**, **Bars** and colors are on [Elements](header-layout/elements.md#menu-trigger).
+
+***
+
+### Style
+
+The **Style** tab of the Mobile Menu section:
+
+* **Overlay**: the color over the page, for **Off-Canvas** and a **Dropdown** that opens **Over**. The theme's **Overlay** color by default.
+* **Overlay Blur**: blurs the page under the overlay, from 0 to 10px.
+* **Background**: empty, each type keeps its own: the Site Background, or Color 1 at 90% for **Fullscreen**.
+* **Padding** (per device): empty, each type keeps its own: the **M** Spacing token, or **L** for **Fullscreen**.
+* **Text**: the color of text and headings in the menu.
+* **Links**: **Normal**, **Hover** and **Active**. It also colors the Menus inside, while their own **Link** colors are left at their defaults.
+* **Close Button**: **Color** (**Normal** and **Hover**) and **Size** (per device), 23px, or 25px for **Fullscreen**.
 
 ***
 
 ### Common questions
 
-**The menu doesn't open, or closes immediately.**\
-Usually a caching plugin combining or deferring JavaScript. Switch off **combine JavaScript** and **delay JavaScript execution**, clear caches, and test on a real phone.
+**The menu shows at the wrong screen width.**\
+Change **Breakpoint** in the header's Mobile Menu section. On a header you added, check **Inherit from Global Header**: while it's on, the Global Header's breakpoint applies.
 
-**The menu appears at the wrong screen width.**\
-That's **Breakpoint**.
+**There's no toggle on mobile.**\
+Check that the header holds a Menu Trigger, or a Menu set to **Hide** on mobile and visible on **Mobile**. A header switched off, or no header at all on a page, means no mobile menu either.
 
-**Slide Direction does nothing.**\
-It only applies to the **Slide Menu** type. A full-screen menu has no direction to slide from.
-
-**The colors are wrong.**\
-Each color control has separate normal, hover and active states, changing only Normal leaves the others as they were.
-
-**The mini cart sits below the hamburger instead of beside it.**\
-Try turning **Hamburger Icon Label** off. The label changes how the header flows on narrow screens.
+**The bottom items sit in the middle of the panel.**\
+They're in a second root group. Move them into the Menu's group and set its **Horizontal Alignment** to **Space Between**.
 
 {% content-ref url="../../troubleshooting/header-and-menus.md" %}
 [header-and-menus.md](../../troubleshooting/header-and-menus.md)
