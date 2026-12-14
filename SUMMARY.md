@@ -47,7 +47,7 @@
   * [Custom Headers](general/header/custom-headers.md)
   * [Templates](general/header/templates.md)
   * [Header Layout](general/header/header-layout/README.md)
-    * [Elements](general/header/custom-header/elements.md)
+    * [Elements](general/header/header-layout/elements.md)
   * [Styling](general/header/styling.md)
   * [Sticky Header](general/header/sticky-header.md)
   * [Transparent Header](general/header/transparent-header.md)
