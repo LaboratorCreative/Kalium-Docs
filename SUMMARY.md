@@ -146,6 +146,7 @@
 * [Layout](styling/layout.md)
 * [Link Styles](styling/link-styles.md)
 * [Site Frame](styling/site-frame.md)
+* [Style Guide](styling/style-guide.md)
 
 ## Translation
 
