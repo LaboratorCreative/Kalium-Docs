@@ -34,6 +34,10 @@
   * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
   * [Migrating Manually](getting-started/migrating-from-kalium-3-to-4/migrating-manually.md)
 
+## Builder
+
+* [How the Builder Works](builder/README.md)
+
 ## General
 
 * [Header](general/header/README.md)
