@@ -4,9 +4,13 @@ description: The Sale, Featured, Out of Stock and Backorder labels on your produ
 
 # Product Badges
 
-Customize these badges to fit your store's design and effectively draw attention to important product details. You can find these settings under **Appearance -> Customize -> WooCommerce -> General Settings -> Product Badge**, the options are explained below.
+Customize these badges to fit your store's design and effectively draw attention to important product details. You can find these settings under **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Product Badge**. The options are explained below.
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-1.jpg" alt=""><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+On the product page, the **Product Gallery** element's **Badge** has a **Badge Style** of its own. Its default, **Default**, follows the style set here. See [Product Page](../product-page.md).
+{% endhint %}
 
 ## Badge Style
 
