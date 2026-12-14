@@ -1,44 +1,98 @@
 ---
-description: Container width and the spacing between blocks.
+description: >-
+  Set the site's container width, the space beside it, the spacing between
+  blocks, and their values for one page.
 ---
 
 # Layout
 
-Layout options allow you to set the container size for the entire site and adjust block spacing.
+This page covers the site's container width, the space between the container and the window's edge, and the spacing between blocks. It also covers how rows and single pages change them, and the space that ends every page above the footer.
 
-To edit the layout options go to **Appearance** -> **Customize** -> **Styling** -> **Layout**
+Go to **Appearance** -> **Customize** -> **Styling** -> **Layout**.
+
+{% hint style="warning" %}
+Screenshot needed: Styling -> Layout with the Container Width bar (Full Width, L, M, S, Custom), Container Spacing, and Block Editor with Block Spacing.
+{% endhint %}
+
+***
 
 ### Container Width
 
-There are three predefined widths, plus a custom one:&#x20;
+How wide the site's content runs. Pick one choice in the bar:
 
-* **Large** - _Default_, maximum width is 1296 pixels.
-* **Medium** - Maximum width is 1116 pixels.
-* **Small** - Maximum width is 936 pixels.
-* **Custom** - User defined maximum width
+| Choice | Maximum width |
+| --- | --- |
+| **Full Width** | The full width of the window, keeping the container's side spacing |
+| **L** (the default) | 1296px |
+| **M** | 1116px |
+| **S** | 936px |
+| **Custom** | The value of **Max Container Width**, from 600 to 2600px |
 
-<figure><img src="../.gitbook/assets/Container Width.jpg" alt="" width="333"><figcaption><p>Container size controls</p></figcaption></figure>
+Hover a size to see its width. **Max Container Width** shows only for **Custom**. Left empty, it uses 1296px.
 
-If you want to set a full width for the container check the above option **Full Width Container** toggle. While it is on, **Container Width** is hidden.
+#### Rows in the builder
 
-### Minimum Spacing and Maximum Spacing
+Each row in the builder has its own **Container Width**. Its **Default** follows the choice here. A row can also take **Full Width**, a size of its own, or **Edge to Edge**, which drops the side spacing so an image or a video in the row meets the window's edges. **Edge to Edge** is a row choice only.
 
-These two set the padding between the container and the browser edge. The actual spacing scales smoothly between them as the screen widens, so narrow screens get the minimum and wide ones the maximum.
+{% content-ref url="../builder/README.md" %}
+[README.md](../builder/README.md)
+{% endcontent-ref %}
 
-### Block Spacing
+***
 
-Block Spacing controls the space between two blocks. It is especially useful for nested blocks, like images within a Gallery block. Setting the Block Spacing to zero removes the gap between blocks, while leaving it empty uses the default spacing.
+### Container Spacing
 
-You can choose between **8 predefined block spacings** but also set your preferred spacing value which is responsive friendly:
+The space between the container and the window's edge, on each side.
 
-<figure><img src="../.gitbook/assets/Block Spacing.jpg" alt="" width="331"><figcaption></figcaption></figure>
+* **Minimum Spacing**: the space on small screens. It starts at 16px.
+* **Maximum Spacing**: the space on large screens. It starts at 64px.
 
-### Container Width on Single Page
+The space between scales smoothly with the screen's width. These two are site-wide only, and take typed values, not Style Tokens.
 
-If you want custom container size on page level (not entire site) you can do this by clicking **Edit Page** or  **Edit Post** (whatever single page):
+***
 
-Go to **Parameters and Options** -> **Page Options** -> **Other Options**
+### Block Editor
 
-<figure><img src="../.gitbook/assets/Container Size for Single Item.jpg" alt=""><figcaption><p>Setting custom container width for current page/post</p></figcaption></figure>
+**Block Spacing**\
+The space between the blocks of your content, such as paragraphs, or images in a Gallery block. Drag the slider to one of its steps: **No Spacing**, **XX Small**, **X Small**, **Small**, **Medium** (the default), **Large**, **X Large**, **XX Large** or **Custom**. **No Spacing** removes the gap.
 
-The container width settings from the Customizer are repeated here. Minimum and Maximum Spacing are site-wide only.
+**Custom Block Spacing**\
+Shown for **Custom**. Your own spacing, per device, in the unit you choose. It can follow a **Spacing** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
+
+{% hint style="info" %}
+Click **Preview Style Guide** in the section's title bar to see the block spacing in the Style Guide, in the preview. See [Style Guide](style-guide.md).
+{% endhint %}
+
+***
+
+### Container width and block spacing for one page
+
+A post or page can use its own container width and block spacing:
+
+1. Open the post or page in the block editor.
+2. Open the **Kalium** sidebar.
+3. Open the **Layout** panel.
+4. Turn on **Custom Container Width**.
+5. Pick a **Container Width**. For **Custom**, set **Max Container Width**.
+6. Optional: turn on **Custom Block Spacing** and pick a **Block Spacing**. For **Custom**, set **Custom Spacing** per device.
+7. Save the post or page.
+
+{% hint style="warning" %}
+Screenshot needed: the block editor's Kalium sidebar with the Layout panel open, Custom Container Width on with the Container Width bar, and Custom Block Spacing on with Block Spacing.
+{% endhint %}
+
+The choices are the same as in **Styling** -> **Layout**, and each size shows its width when you hover it. **Container Width** starts on **L** once you turn on **Custom Container Width**. **Minimum Spacing** and **Maximum Spacing** are site-wide only.
+
+{% content-ref url="../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../other/kalium-sidebar.md)
+{% endcontent-ref %}
+
+***
+
+### Space above the footer
+
+Every page ends its content the same distance above the footer: 40px, the **XL** step of the **Spacing** tokens. A sticky sidebar ends there too. Change **XL** in **Styling** -> **Style Tokens** and the space changes on every page. To change it on one layout only, set a bottom **Margin** on the layout's last row (see [Element Settings](../builder/element-settings.md)).
+
+{% content-ref url="style-tokens/README.md" %}
+[README.md](style-tokens/README.md)
+{% endcontent-ref %}
