@@ -99,7 +99,7 @@
     * [Product Card](post-types/woocommerce/product-catalog/product-card.md)
   * [Product Page](post-types/woocommerce/product-page.md)
   * [Product Images](post-types/woocommerce/product-images.md)
-  * [Cart & Checkout](post-types/woocommerce/cart-and-checkout.md)
+  * [Cart](post-types/woocommerce/cart.md)
   * [My Account](post-types/woocommerce/my-account.md)
   * [Store Notice](post-types/woocommerce/store-notice.md)
 * [Search Page](post-types/search-page.md)
