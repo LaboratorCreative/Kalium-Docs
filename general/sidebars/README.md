@@ -1,89 +1,84 @@
 ---
-description: Turning sidebars on, styling them, and making them follow the page.
+description: >-
+  How a sidebar is put together in Kalium: a widget area, a Widget Area element
+  in a layout's column, and a sidebar style from Customize -> Sidebars.
 ---
 
 # Sidebars
 
-{% embed url="https://www.youtube.com/watch?v=rXa6J4VpmA0" %}
-
-Kalium offers extensive options to customize the sidebars on your website, allowing you to create the perfect layout for your content. The sidebar settings can be accessed by navigating to **Appearance -> Customize -> Sidebars** in your WordPress dashboard. Below is a detailed guide to the different customization options available for sidebars in Kalium.
-
-### Sidebar Types
-
-Kalium provides two distinct types of sidebars, each offering different design capabilities:
-
-<figure><img src="../../.gitbook/assets/sidebars-1.jpg" alt="" width="321"><figcaption></figcaption></figure>
-
-* **Type 1:** This is a traditional sidebar without any background or border. It's ideal for a clean, minimalist look.
-* **Type 2:** This type allows you to add more design elements, such as a background, border, border radius, and shadow, giving you greater control over the appearance of your sidebar.
-
-### Sidebar Options
-
-<figure><img src="../../.gitbook/assets/sidebars-2.jpg" alt="" width="334"><figcaption></figcaption></figure>
-
-#### Sidebar Width
-
-You can set the width of the sidebar as a percentage of the overall page width. This allows you to control how much space the sidebar occupies relative to the main content area.
-
-#### Sidebar Gap
-
-This setting controls the gap between the sidebar and the main content. Adjusting this can help to create a more balanced layout.
-
-#### Inner Spacing _(Type 2)_
-
-Allows you to define the inner spacing (padding) within the sidebar or widget if they are separated. It’s useful for ensuring that your sidebar content has enough breathing room.
-
-#### Widgets Vertical Spacing
-
-This option sets the gap between individual widgets within the sidebar. It helps maintain consistent spacing and a clean look.
-
-#### Separate Widgets _(Type 2)_
-
-Allows you to separate each widget within the sidebar, giving them a distinct appearance.
-
-#### Mobile Position
-
-This setting lets you choose whether the sidebar should appear at the top or bottom of the page when viewed on mobile devices.
-
-### Sticky Sidebar
-
-Kalium offers a sticky sidebar feature that keeps the sidebar visible as the user scrolls down the page. You can toggle this feature on or off and customize it with the following options:
-
-<figure><img src="../../.gitbook/assets/sidebars-3.jpg" alt="" width="329"><figcaption></figcaption></figure>
-
-* **Sticky Behavior:**&#x20;
-  * Entire Sidebar: The entire sidebar remains sticky.
-  * Widget&#x73;**:** Only the last widgets stay sticky. Choosing this reveals **Last Widgets**, the number of bottom widgets to keep, which starts at 1.
-* **Offset From Top:** This setting controls the distance from the top of the page when the sidebar becomes sticky.
-
-### Visible On
-
-You can control whether the sidebar is visible on different devices by toggling the respective options:
-
-* Desktop
-* Tablet
-* Mobile
-
-<figure><img src="../../.gitbook/assets/sidebars-4.jpg" alt="" width="330"><figcaption></figcaption></figure>
+A sidebar in Kalium is a **Widget Area** element placed in a column of a page layout, styled by **Sidebars** in the Customizer. This page covers how the parts fit together, where a sidebar can go, and what the Sidebars section controls.
 
 ***
 
-### Style
+### How a sidebar works
 
-The Style tab provides a range of customization options that allow you to style the sidebar's text and container to match your website's design.
+A sidebar takes three things:
 
-#### Text
+1. **A widget area with widgets.** You fill it in **Appearance** -> **Widgets**, for example **Blog Archive** or **Single Product**. See [Widget Areas](widget-areas.md).
+2. **A Widget Area element in the layout.** It sits in a column beside the content, in the layout of the page that shows it, for example **Blog** -> **Archive Page**. The column decides where the sidebar sits and how wide it is.
+3. **A sidebar style.** It sets the sidebar's look and sticky behavior, in **Appearance** -> **Customize** -> **Sidebars**. See [Sidebar Styles](sidebar-styles.md).
 
-* **Title & Text:** Customize the color of the sidebar titles and text.
-* **Links:** Set the color for links in their normal and hover states.
+Without the first two, no sidebar shows, whatever the style says.
 
-<figure><img src="../../.gitbook/assets/sidebars-5.jpg" alt="" width="331"><figcaption></figcaption></figure>
+{% hint style="info" %}
+**The layout sets the sidebar's size and place.** Its width is its column's **Width**, its gap from the content is the row's **Horizontal Gap**, its place on phones is the columns' order, and the devices it shows on are set with **Visible On**. See [How the Builder Works](../../builder/README.md) and [Element Settings](../../builder/element-settings.md).
+{% endhint %}
 
-#### Container _(Type 2)_
+***
 
-* **Background Color:** Choose a background color for your sidebar container.
-* **Border Width, Type, and Color:** Define the border's width, style, and color for the sidebar or widgets if separated option is on.
-* **Shadow:** Add a shadow effect to the sidebar for a more dynamic look.
-* **Border Radius:** Customize the corner rounding (radius) of the sidebar’s border.
+### Where a sidebar can go
 
-<figure><img src="../../.gitbook/assets/sidebars-6.jpg" alt="" width="323"><figcaption></figcaption></figure>
+A **Widget Area** element can go in any page layout. Left on **Default**, it shows the page's own widget area:
+
+| Layout | Default widget area | Templates with a sidebar |
+| --- | --- | --- |
+| **Blog** -> **Archive Page** | **Blog Archive** | **Sidebar** |
+| **Blog** -> **Single Page** | **Single Post** | **Sidebar**, **Boxed + Sidebar**, **Wide + Sidebar**, **Full Width + Sidebar** and **No Image + Sidebar** |
+| **Search Page** | **Blog Archive** | **Sidebar** |
+| A custom post type's **Archive Page** and **Single Page** | Its own, once you switch it on (see [Widget Areas](widget-areas.md#custom-post-type-widget-areas)) | The same as the blog's |
+| **WooCommerce** -> **Product Catalog** | **Shop Archive** | **Sidebar** |
+| **WooCommerce** -> **Product Page** | **Single Product** | **Sidebar** |
+| **Pages**, and the store's Cart, Checkout and My Account pages | None, so pick a widget area in the element | None |
+
+The quickest way to add a sidebar is to apply one of these templates to the layout. To add one to a layout you've already built, see [Place a widget area in a layout](widget-areas.md#place-a-widget-area-in-a-layout).
+
+The footer and the menu panels take a **Widget Area** element too, but it isn't styled as a sidebar there. The header doesn't offer one.
+
+***
+
+### The Sidebars section
+
+Go to **Appearance** -> **Customize** -> **Sidebars**, in the **General Options** group.
+
+With one sidebar style, the section shows that style's options directly, on two tabs:
+
+* **General**: **Type**, **Inner Spacing**, **Widgets Vertical Spacing**, **Separate Widgets**, and **Sticky Sidebar** with **Sticky Behavior**, **Last Widgets** and **Offset From Top**.
+* **Style**: the **Text** colors, the **Typography** of the widgets' titles and content, and the **Container**'s **Background**, **Border**, **Shadow** and **Border Radius**.
+
+Once you add a second style, the section lists **Global Sidebar Style**, the styles you added, and **Add Sidebar Style**. Each added style applies where its Display Conditions match, and **Global Sidebar Style** everywhere else.
+
+Every option, and the steps to add a style, are on [Sidebar Styles](sidebar-styles.md).
+
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Sidebars with only the global style, General tab, showing the Duplicate icon in the title bar, Type, Widgets Vertical Spacing and Sticky Sidebar.
+{% endhint %}
+
+{% hint style="info" %}
+To open the style a sidebar uses, point at the sidebar in the Customizer preview and click its edit button, for example **Edit Sidebars**.
+{% endhint %}
+
+***
+
+### In this section
+
+{% content-ref url="sidebar-styles.md" %}
+[sidebar-styles.md](sidebar-styles.md)
+{% endcontent-ref %}
+
+{% content-ref url="widget-areas.md" %}
+[widget-areas.md](widget-areas.md)
+{% endcontent-ref %}
+
+{% content-ref url="troubleshooting-sidebar.md" %}
+[troubleshooting-sidebar.md](troubleshooting-sidebar.md)
+{% endcontent-ref %}
