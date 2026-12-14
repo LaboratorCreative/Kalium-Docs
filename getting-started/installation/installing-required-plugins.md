@@ -1,55 +1,75 @@
 ---
-description: The plugins Kalium bundles, and installing them from one screen.
+description: The premium plugins bundled with Kalium, and installing or updating them from one screen.
 ---
 
-# Installing Required Plugins
+# Installing Bundled Plugins
 
-Installing required plugins for Kalium is straightforward and simple process, typically involving just a few clicks. Each plugin has a brief description of its functionality, version, and action buttons such as Install, Update, or Activate.
-
-To maintain optimal site performance, it’s crucial to install only the plugins you need. While some plugins are marked as required and essential for the theme’s functionality, others are optional and should only be installed if necessary.&#x20;
-
-Avoid installing extra plugins that are not needed, as they can impact your site’s speed and overall performance. Keeping your plugin list streamlined ensures that your site runs efficiently and provides the best user experience.
+This page covers the premium plugins that come with Kalium: which ones they are, how to install and update them, and how to switch to Slider Revolution 7. Kalium doesn't need any of them to run. Install only the plugins you use, since every extra plugin adds weight to your site.
 
 {% hint style="info" %}
-If you are importing a [Starter Site](importing-a-starter-site.md), there is no need to install plugins manually. The **Starter Site Import** process will automatically handle the installation and activation of required plugins for you.
+If you're installing a [starter site](importing-a-starter-site.md), you don't need to install plugins first. The install dialog installs and activates the plugins the starter site needs.
 {% endhint %}
 
-### Required Plugins
+### The Bundled Plugins
 
-**Advanced Custom Fields PRO** is the only required plugin for Kalium, necessary for the Parameters and Options area.
+**Kalium** -> **Plugins** lists four premium plugins, each with a **Premium** badge:
 
-For some starter sites, additional plugins may also be needed. These plugins are not required for the core functionality of Kalium but are necessary for the full import and functionality of specific starter sites. They will be automatically installed when you import any of these starter sites.
+| Plugin | When you need it |
+| --- | --- |
+| **ACF Pro** | For the Portfolio extension, and for starter sites that use it |
+| **WPB Page Builder** | To build pages with WPBakery Page Builder |
+| **Slider Revolution** | To create sliders with Slider Revolution |
+| **Layer Slider** | To create sliders with LayerSlider |
 
-### Installing Plugins
+Each card shows the version Kalium offers, the plugin's author and a button for what you can do next: **Install**, **Activate**, **Update** or **Active**. Installing and updating these plugins needs an active license. See [License](../license/README.md).
 
-1. Login to **WordPress Admin** Dashboard
-2.  Go to **Kalium -> Plugins**<br>
+Some starter sites need other plugins too, such as Elementor or WooCommerce. The starter site's install dialog installs them for you.
 
-    <figure><img src="../../.gitbook/assets/Theme Plugins.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Plugins (Bundled Plugins), showing the four plugin cards with their Premium badges.
+{% endhint %}
 
+### Installing a Plugin
 
-3. Click **Install** button
-4. The plugin will be installed and activated automatically
+1. Log in to your **WordPress Admin** dashboard.
+2. Go to **Kalium** -> **Plugins**.
+3. Click **Install** on the plugin's card.
 
-### Updating Plugins
+The plugin is installed and activated. If a plugin is installed but not active, its button reads **Activate** instead.
 
-1. Login to **WordPress Admin** Dashboard
-2. Go to **Kalium -> Plugins**
-3.  Plugins that have update are shown clearly with new version information<br>
+On a multisite network, only network administrators can install and update plugins.
 
-    <figure><img src="../../.gitbook/assets/Plugin Update.jpg" alt=""><figcaption></figcaption></figure>
+### Updating a Plugin
 
+1. Log in to your **WordPress Admin** dashboard.
+2. Go to **Kalium** -> **Plugins**.
+3. Find the card that shows **New version available** with the version number.
+4. Click **Update**.
 
-4. Click **Update** button
-5. The plugin will be updated and activated again
+The plugin is updated and stays active.
+
+{% hint style="info" %}
+With your license active, you can also install a bundled plugin with WP-CLI by its slug, for example `wp plugin install advanced-custom-fields-pro --activate`. The slugs are `advanced-custom-fields-pro`, `js_composer`, `revslider` and `LayerSlider`.
+{% endhint %}
+
+### Switching to Slider Revolution 7
+
+Kalium bundles Slider Revolution 6 by default. You can opt in to version 7:
+
+1. Back up your site. Sliders made in version 6 may not display correctly in version 7.
+2. Go to **Kalium** -> **Settings** -> **Integrations**.
+3. Turn on **Slider Revolution 7**. The setting saves as soon as you switch it.
+4. Go to **Kalium** -> **Plugins**.
+5. Click **Update** on the **Slider Revolution** card.
+
+Turning the switch off again doesn't downgrade the plugin. Once version 7 is installed, Kalium no longer offers version 6 as an update.
+
+***
 
 ## Premium Bundled Plugins
 
-When you buy Kalium, it comes with premium plugins like Slider Revolution, Advanced Custom Fields, WPBakery Page Builder, and LayerSlider included for free. We have paid for an extended license that lets us bundle these plugins with the theme at no extra cost to you.
+When you buy Kalium, it comes with premium plugins like Slider Revolution, ACF Pro, WPBakery Page Builder and LayerSlider at no extra cost. We have paid for an extended license that lets us bundle these plugins with the theme.
 
-Over time, the plugin authors have added extra features that we’re not allowed to include in our theme. Some of these plugins might ask you to enter a license key for those additional features or for direct support. You don’t need a separate license to use the core features included with Kalium.
+Over time, the plugin authors have added extra features that we're not allowed to include in our theme. Some of these plugins might ask you to enter a license key for those additional features or for direct support. You don't need a separate license to use the core features included with Kalium.
 
-You’ll always have access to the latest versions of these plugins with your Kalium theme, so you can enjoy their main functions without any extra charge. If you want to unlock advanced features or get support directly from the plugin creators, you would need to purchase a separate license.
-
-\
-<br>
+You'll always have access to the latest versions of these plugins with your Kalium license, so you can use their main features without any extra charge. For the plugin authors' extra features or their direct support, you need to buy a separate license from them.

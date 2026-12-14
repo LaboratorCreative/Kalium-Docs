@@ -13,7 +13,7 @@
   * [Installing theme via FTP](getting-started/installation/installing-theme-via-ftp.md)
   * [License Activation](getting-started/installation/license-activation.md)
   * [Installing a Starter Site](getting-started/installation/importing-a-starter-site.md)
-  * [Installing Required Plugins](getting-started/installation/installing-required-plugins.md)
+  * [Installing Bundled Plugins](getting-started/installation/installing-required-plugins.md)
   * [Child Theme](getting-started/installation/child-theme.md)
   * [Updating Kalium](getting-started/installation/updating-kalium.md)
 * [License](getting-started/license/README.md)
