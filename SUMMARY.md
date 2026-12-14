@@ -37,6 +37,7 @@
 ## Builder
 
 * [How the Builder Works](builder/README.md)
+* [Element Settings](builder/element-settings.md)
 * [Views](builder/views.md)
 
 ## General
