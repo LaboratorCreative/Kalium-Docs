@@ -37,6 +37,7 @@
 ## Builder
 
 * [How the Builder Works](builder/README.md)
+* [Views](builder/views.md)
 
 ## General
 
