@@ -114,6 +114,7 @@
   * [Creating a Section](template-parts/creating-template-parts/creating-a-section/README.md)
     * [Creating a Section with Elementor](template-parts/creating-template-parts/creating-a-section/creating-a-section-with-elementor.md)
     * [Creating a Section with WPBakery](template-parts/creating-template-parts/creating-a-section/creating-a-section-with-wpbakery.md)
+    * [Placing a Section with the Builder](template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
   * [Replace the Header](template-parts/creating-template-parts/replace-the-header.md)
   * [Replace the Footer](template-parts/creating-template-parts/replace-the-footer.md)
   * [Replace a Page](template-parts/creating-template-parts/replace-a-page.md)
