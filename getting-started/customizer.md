@@ -59,7 +59,7 @@ The buttons cover the header and footer, the menu panels (**Mobile Menu**, **Ful
 
 The buttons hide while the Customizer controls are collapsed. They show only in the preview, never on your live site.
 
-The **Styling** sections and **General** -> **Brand** also have a **Preview Style Guide** button in their title bar. It loads the Style Guide into the preview, so you can see your colors, type, buttons and forms on one page while you change them.
+Most **Styling** sections (all but **Site Frame**) and **General** -> **Brand** also have a **Preview Style Guide** button in their title bar. It loads the Style Guide into the preview, so you can see your colors, type, buttons and forms on one page while you change them.
 
 {% content-ref url="../styling/style-guide.md" %}
 [style-guide.md](../styling/style-guide.md)
