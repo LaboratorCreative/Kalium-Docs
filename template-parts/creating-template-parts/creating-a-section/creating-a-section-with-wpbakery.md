@@ -1,89 +1,57 @@
 ---
-description: Building a section with WPBakery, which is bundled with the theme.
+description: Build a section with WPBakery Page Builder and insert it with the Content Section element.
 ---
 
 # Creating a Section with WPBakery
 
-{% embed url="https://www.youtube.com/watch?v=Y6zofiX8ZoI" %}
-
-Template Parts work seamlessly with **WPBakery Page Builder**, allowing you to visually build custom sections and place them anywhere on your site, without needing extra plugins or complex configuration. It’s a theme-builder-like experience built right into Kalium.
-
-In this example, we’ll walk through how to create a **Section** using WPBakery.&#x20;
+WPBakery Page Builder, bundled with Kalium, can build template parts. This page covers building a section with it and inserting the section with the **Content Section** element.
 
 ***
 
-### 1. Create the Section
+### Build the section
 
-To begin:
-
-1. Go to **Kalium -> Template Parts**
-2. Click **Add New**
-3. Add a title for your section (e.g. `Summer Sale - 20% Off`)
-4. Click **Publish**
-
-{% hint style="info" %}
-You can configure **Display Conditions**, **Placement**, and **Container Settings** now or later, the process is the same regardless of the builder you use.
-{% endhint %}
+1. Go to **Kalium** -> **Template Parts**.
+2. Click **Add New**.
+3. Click **Section**, then **Create Section**.
+4. Enter a title, for example *Summer Sale - 20% Off*.
+5. Click **Publish**.
+6. Click **WPBakery Page Builder** to switch the section to WPBakery.
+7. Build the section.
+8. Click **Update**.
 
 <figure><img src="../../../.gitbook/assets/wpb.jpg" alt=""><figcaption></figcaption></figure>
 
-***
+<figure><img src="../../../.gitbook/assets/wpb2.jpg" alt=""><figcaption></figcaption></figure>
 
-### 2. Edit with WPBakery
+**Display Conditions**, **Placement** and **Container Settings** work the same as for a section built in the block editor. See [Creating a Section](README.md).
 
-After publishing, click the **Edit with WPBakery Page Builder** button to open the section in the visual editor.
-
-{% hint style="warning" %}
-If the **Edit with WPBakery** button doesn’t appear, go to **WPBakery -> Role Manager**, and make sure Template Parts are enabled under **Post Types**.
+{% hint style="info" %}
+Template parts are among WPBakery's default post types. If the WPBakery button doesn't show, go to **WPBakery** -> **Role Manager** and make sure template parts are allowed under **Post Types**.
 {% endhint %}
 
 ***
 
-### 3. Add Your Content
+### Insert the section with the Content Section element
 
-Now you're inside the WPBakery editor.
+The **Content Section** element places a section in a WPBakery page, with no Placement needed.
 
-1. Add your content, for this example we’ve used a banner with a call-to-action
-2. Design the layout and styling as needed
-3. When you're done, click **Update**
+1. Edit a page with WPBakery.
+2. Click **Add Element**.
+3. Open the **Laborator** tab, or search for **Content Section**, and click it.
+4. In **Display Section**, choose the section.
+5. Optional: check **Check Display Conditions**.
+6. Click **Save Changes**.
+7. Click **Update**.
 
-<figure><img src="../../../.gitbook/assets/wpb2.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: WPBakery's Add Element dialog on the Laborator tab, with the Content Section element visible.
+{% endhint %}
 
-That’s it, you’ve successfully created a reusable Template Part section using WPBakery. It can now be displayed automatically using placement and display conditions, or inserted manually anywhere on your site.
+<figure><img src="../../../.gitbook/assets/wpb-1.jpg" alt=""><figcaption></figcaption></figure>
 
-***
+The element's settings:
 
-### Optional: Add the Section Manually
+* **Display Section**: the section to show.
+* **Check Display Conditions**: *Check if this section should be visible based on its Display Conditions.* Off by default, so the section shows wherever you place it. Checked, the section's own conditions decide, so a section with no conditions shows nowhere.
 
-The **Content Section** element in WPBakery lets you insert any Template Part section directly into your layout, without needing to set up display conditions or placement rules.
-
-#### Why use this?
-
-* **Visual placement** – Drop the section exactly where you want on the page
-* **Simple selection** – Choose from your existing Template Part sections
-* **No display logic required** – Skip conditions and hook settings for full manual control
-
-
-**To insert a Section manually:**
-
-1.  Edit the page using WPBakery.<br>
-
-    <figure><img src="../../../.gitbook/assets/wpbb.jpg" alt=""><figcaption></figcaption></figure>
-2.  Click **Add Element** and search for **Content Section** under **Laborator** tab.<br>
-
-    <figure><img src="../../../.gitbook/assets/wpb-2.jpg" alt=""><figcaption></figcaption></figure>
-3.  Select the section you want to display using the **Display Section** dropdown.<br>
-
-    <figure><img src="../../../.gitbook/assets/wpb-1.jpg" alt=""><figcaption></figcaption></figure>
-4.  Enable **Check Display Conditions** if you want the section to respect its defined visibility rules.
-
-    > _Check if this section should be visible based on its Display Conditions._
-
-    Left off, the section always appears where you placed it. Turned on, the section’s own conditions decide, so a section with no conditions set is hidden.
-
-
-5. Save the changes and click **Update**
-
-You can place this element anywhere in your layout, below you can see how it looks live:
-
-<figure><img src="../../../.gitbook/assets/wpblive.jpg" alt=""><figcaption><p>Live preview of the section we just added</p></figcaption></figure>
+To place a section in a Kalium builder layout instead, such as a store page, see [Placing a Section with the Builder](placing-a-section-with-the-builder.md).
