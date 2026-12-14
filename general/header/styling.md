@@ -1,141 +1,83 @@
 ---
-description: Colors, spacing and alignment for every part of the header.
+description: >-
+  Set a header's background, text and link colors, border, shadow and the
+  space below it, in the header's Style tab.
 ---
 
 # Styling
 
-In this section, we explore how to style your header to match your site’s design. Header styling options allow you to customize various aspects of the header, including colors, spacing, and alignment of header elements.
-
-To customize the look and feel of header go to **Appearance -> Customize -> Header -> Style (tab)**
+Each header has a **Style** tab that styles the header as a whole: its background, its text and link colors, its border and shadow, and the space below it. This page covers those options, and where the rest of the header's look is set.
 
 ***
 
-### Header Container
+### Style a header
 
-The first set of options pertains to the header container style. Here, you can customize the header’s background, border, padding, and bottom spacing.
+1. Go to **Appearance** -> **Customize** -> **Header**.
+2. Click **Global Header**, or a header you added.
+3. Click the **Style** tab.
+4. Change the options you need.
+5. Click **Publish**.
 
-<figure><img src="../../.gitbook/assets/Header Style - Container.jpg" alt="" width="326"><figcaption><p>Header container style options</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the Global Header's Style tab, showing Background, Text, Links, Border, Box Shadow and Margin Bottom.
+{% endhint %}
+
+Every header has its own Style tab: the **Global Header** and each header you add. A header you copy with **Start from** or **Duplicate** takes the Style options of the header it copies. See [Custom Headers](custom-headers.md).
+
+***
+
+### The Style tab
+
+None of these options has a default. A header whose Style tab you leave untouched prints no styles of its own. The preview follows each change as you make it.
 
 **Background**\
-Set the background color for the header container to define its overall appearance.
+The header's background: a color, an image or a gradient. It sits behind the rows, so a row's own background paints over it.
+
+**Text**\
+The color of text in the header, headings included.
+
+**Links**\
+The link colors, for **Normal**, **Hover** and **Active**. They also reach a Menu and a Menu Trigger left at their default colors.
 
 **Border**\
-Customize the border around the header container, including its width, style, and color.
+A border around the header. Each side takes its own width, style and color, and you can set it per device.
 
-**Padding**\
-Adjust the vertical padding inside the header container to control the space between the header’s edge and its content, affecting its internal layout.
+**Box Shadow**\
+A shadow under the header.
 
 **Margin Bottom**\
-Modify the space below the header container to create distance between it and the content that follows, ensuring a clear separation on the page.
+The space between the header and the content below it, per device.
+
+{% hint style="info" %}
+The header's **Background** color is also the color of the bar once the header sticks. With no Background set, the stuck bar takes the **Site Background** from **Styling** -> **Colors**. See [Sticky Header](sticky-header.md).
+{% endhint %}
 
 ***
 
-### Menu
+### How the Style tab works with rows and elements
 
-The default style and spacing for root-level menu links.
+The Style tab styles the header box. Rows and elements set their own looks inside it, and theirs win:
 
-<figure><img src="../../.gitbook/assets/Header - Standard - Style.jpg" alt="" width="323"><figcaption><p>Root level menu items style options</p></figcaption></figure>
+* A row's **Background** and colors win over the header's inside that row.
+* An element's own colors win over the row's and the header's.
 
-**Links**\
-The colors for the normal, hover, and active states of the menu items.
-
-**Hamburger Menu**\
-Colors for each state of the toggle, it will inherit colors from Links by default.
-
-**Text**\
-Any text that is not a link inside the menu will be colored with this option.
-
-**Menu Item Spacing**\
-The spacing between root-level menu items.
+While the header is transparent, its **Background**, **Border** and **Box Shadow** step aside, and **Margin Bottom** moves nothing, since the header lies over the content. Transparent colors are set on the rows and elements. See [Transparent Header](transparent-header.md).
 
 ***
 
-### Submenu
+### Where the rest of the header's look is set
 
-<figure><img src="../../.gitbook/assets/Header - Standard - Submenu.jpg" alt="" width="325"><figcaption><p>Submenu style options</p></figcaption></figure>
+Several looks are set on a row, an element or a panel, not in the Style tab:
 
-**Links**\
-The colors for the normal, hover, and active states of the menu items.
+| Look | Where to set it |
+| --- | --- |
+| The header's padding and height | Each row's **Padding**, and its **Min Height** under **Advanced** -> **Size** |
+| A full width header | Each row's **Container Width** |
+| Menu links, submenus and pill buttons | The **Menu** element's own settings |
+| The menu button's colors | The **Menu Trigger** element's settings |
+| **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu** | Each panel's own **Style** tab |
+| **Mobile Menu** | The Mobile Menu's own **Style** tab |
+| Colors once the header sticks | Each row and element's **Sticky Header** section |
+| Colors while the header is transparent | Each row and element's **Transparent Header** section |
 
-**Background**, **Border**, **Padding**, **Border Radius** and **Shadow**\
-The style settings for the submenu container.
-
-**Pill Background**\
-The pill background for submenu items, in their normal, hover and active states. Only when **Pill Navigation** is on.
-
-***
-
-### Pill Navigation
-
-Provides an alternative styling option for header elements like menu items, buttons, and icons (e.g., Cart & Search) to achieve a pill-like appearance.
-
-<figure><img src="../../.gitbook/assets/Header Style - Pills.jpg" alt="" width="326"><figcaption><p>Pill navigation style options</p></figcaption></figure>
-
-**Pill Navigation**\
-Enable this option to style root-level menu items as buttons.
-
-**Background**\
-Sets the background color for the pill-style elements.
-
-**Color**\
-Determines the text color for the pill-style elements in three states: _**normal**_, _**hover**_, and _**active**_.
-
-**Padding**\
-Controls the space inside the pill-style elements, around the text.
-
-**Border Radius**\
-Defines the roundness of the corners for the pill-style elements.
-
-***
-
-### Fullscreen Menu
-
-An overlay menu that covers the entire screen, providing a full-page navigation experience.
-
-<div><figure><img src="../../.gitbook/assets/Header Style - Fullscreen.jpg" alt="" width="332"><figcaption><p>Fullscreen menu style options</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Header Style - Fullscreen Background.jpg" alt="" width="324"><figcaption><p>Fullscreen menu background style options</p></figcaption></figure></div>
-
-**Custom Background**\
-A toggle that opens its own screen, holding **Color**, **Image**, **Position**, **Repeat**, **Size** (_Cover_, _Contain_ or _Custom_) and **Custom Size** for when Size is Custom.
-
-**Links**\
-Colors for link states: **normal**, _**hover**_ and _**active**_.
-
-**Text**\
-The color set here will be applied to text elements within the fullscreen menu.
-
-***
-
-### Off-Canvas Side
-
-The drawer like container with overlay.
-
-<figure><img src="../../.gitbook/assets/Header Style - Off Canvas Side.jpg" alt="" width="323"><figcaption><p>Off-Canvas Side style options</p></figcaption></figure>
-
-**Overlay**\
-The background that covers the entire screen behind the menu.
-
-**Background**\
-The background color of the menu container / drawer.
-
-**Links** \
-The color settings for the menu links in their different states: _**normal**_, _**hover**_, and **active**.
-
-**Text** \
-The color settings for other text elements within the menu container.
-
-***
-
-### Off-Canvas Top
-
-A menu type that pulls down from the top of the screen.​
-
-<figure><img src="../../.gitbook/assets/Header Style - Off Canvas Top.jpg" alt="" width="324"><figcaption><p>Off-Canvas Top style options</p></figcaption></figure>
-
-**Background**\
-The background color of the menu container.
-
-**Links** \
-The color settings for the menu links in their different states: _**normal**_, _**hover**_, and **active**.
-
-**Text** \
-The color settings for other text elements within the menu container.
+The settings every row and element shares, such as Margin, Padding, Size, Border and Effects, are covered in [Element Settings](../../builder/element-settings.md). The header's rows and elements are covered in [Header Layout](header-layout/README.md) and [Elements](header-layout/elements.md), the Menu in [Menu](header-layout/menu.md), and the panels in [Menu Panels](menu-panels.md) and [Mobile Menu](mobile-menu.md).
