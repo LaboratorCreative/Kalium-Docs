@@ -103,6 +103,7 @@
   * [Checkout](post-types/woocommerce/checkout.md)
   * [My Account](post-types/woocommerce/my-account.md)
   * [Store Notice](post-types/woocommerce/store-notice.md)
+  * [Plugins on Store Pages](post-types/woocommerce/plugins-on-store-pages.md)
 * [Search Page](post-types/search-page.md)
 
 ## Template Parts
