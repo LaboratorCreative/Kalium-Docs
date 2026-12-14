@@ -69,4 +69,4 @@ After completing your purchase, check your email to confirm that your transactio
 
 <figure><img src="../../.gitbook/assets/email.jpg" alt=""><figcaption></figcaption></figure>
 
-Thank you for choosing Kalium! Enjoy exploring all the powerful features and capabilities of your new theme. We’re excited to see what you create!
+Thank you for choosing Kalium! Enjoy exploring the features of your new theme. We’re excited to see what you create!
