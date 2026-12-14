@@ -1,51 +1,54 @@
 ---
-description: Serving font files from your own server, which also helps with GDPR.
+description: Upload your own font files and serve them from your site.
 ---
 
 # Adding Self-Hosted Fonts
 
-The process of adding Self-Hosted Fonts is quite similar to the general font-adding process. This method also ensures compliance with GDPR regulations by hosting the font directly on your website rather than fetching it from external sources.
+A Self-Hosted font is one you upload. Its files are served from your own site, so visitors' browsers don't contact a font service. This page names the font, uploads a file for each variant, and saves it.
 
-By following these steps, you’ll be able to seamlessly incorporate your own fonts into your site and enhance your typography.
+***
 
-### 1. Add a New Font
+### Add the font
 
-Navigate to the **Fonts** tab under **Kalium -> Typography**, then click on the "**+ Add Font**" button to start adding a new font.
+1. Go to **Kalium** -> **Typography**.
+2. Click **Add Font**.
+3. Under **Font Source**, choose **Self-Hosted Fonts**.
+4. Click **Continue**.
+5. In **Font Face Name:**, enter the family name, for example "Inter".
+6. Click **Add font variant**.
+7. In **Font Style:**, choose **Normal** or **Italic**.
+8. In **Font Weight:**, choose the weight of the file you upload, for example **Normal (400)**.
+9. Next to **WOFF2 Font File:**, click **Browse**, then upload the file or choose it from the Media Library.
+10. Repeat steps 6 to 9 for each variant, for example Bold.
+11. Optional: under **Apply Font**, tick where the font applies.
+12. Click **Save Changes**.
 
-<figure><img src="../../../.gitbook/assets/typography-font-1.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Edit Font for a Self-Hosted font, with Font Face Name filled, one Font Variant box open showing Font Style, Font Weight and the WOFF2 and WOFF fields, and the preview on the right.
+{% endhint %}
 
-### 2. Choose the Font Source
+The preview on the right shows the variants you add.
 
-Select the font source, in this case **Self-Hosted Fonts** and click "**Continue ->**".&#x20;
+Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
 
-<figure><img src="../../../.gitbook/assets/typography-self-hosted.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-### 3. Name Your Font&#x20;
+### Font files
 
-Once you’re on the self-hosted font page, start by naming the font face you will be adding. For instance, if you are uploading the "Inter" font, you will name it "Inter."&#x20;
+A WOFF2 file is all a current browser needs. The other fields are optional:
 
-### 4. Upload and Set Up Self-Hosted Font and Variants
+* **WOFF Font File:** not needed when WOFF2 is set.
+* **Show more options**, at the bottom of a variant's box, adds **TTF Font File:**, **SVG Font File:** and **EOT Font File:**, under **Legacy Browser Support**, for old browsers.
 
-Now you can set up the font style, weight, and upload the font files. You can also preview the font on the right side of the page. Here’s what you need to do:
+Each variant is one weight and style, so a Regular and a Bold are two variants with a file each.
 
-* **Font Style**: Choose between Normal or Italic.
-* **Font Weight**: Select the appropriate font weight for the variant you are uploading.
-* **Font Files**: Upload the WOFF2 font file or choose it from the media library. WOFF2 is the only necessary font file; the others are optional for older browser support but not required.
+**Remove**, in a box's title bar, deletes that variant. Drag the boxes to change their order.
 
-<figure><img src="../../../.gitbook/assets/typography-self-hosted-1.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-The “**Show more options**” button is designed for advanced use only. If you click it, you’ll have the option to upload various web font formats, including WOFF, TTF, EOT, and SVG, in addition to WOFF2.
+### More variant options
 
-If you have additional font variants, such as Bold, you can create them by clicking the "**+ Add Font Variant**" button, the variants will show on the right area of the page where you can preview the font you've added. Once you’ve set up the font variants, click "**Save Changes**."
+**Show more options** also adds two settings per variant:
 
-### 5. Apply the Font
-
-Decide where you want the font to be applied, such as "Sitewide," "Headings," or "Paragraphs." By default, the font will be applied sitewide. If you want to use different fonts for different sections, you can customize the settings to apply one font to headings and another to paragraphs, or adjust as needed.
-
-<figure><img src="../../../.gitbook/assets/typography-font-4.jpg" alt=""><figcaption></figcaption></figure>
-
-### 6. Save Changes
-
-Finally, save your changes to apply the font to your website. Your self-hosted font is now ready to use.
-
-Well done! You’ve successfully added a self-hosted font to your site. Now, you can start applying these fonts to various elements, ensuring your site’s typography reflects the style you’re aiming for.
+* **Font Display**: how the browser shows text while the file downloads. **Inherit** follows **Font Face Rendering** in **Kalium** -> **Settings** -> **Typography**. See [Advanced Settings](../advanced-settings.md#font-display).
+* **Unicode Range**: the characters this file covers, as comma-separated hex values or ranges, for example `0100-024F,2020,20AD-20CF,2113`. Leave it empty for a file that covers everything it holds.
