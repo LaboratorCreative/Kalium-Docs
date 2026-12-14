@@ -1,138 +1,169 @@
 ---
-description: Writing a post, and the options Kalium adds to it.
+description: Writing a post, the post formats Kalium shows, and the settings a post has in the Kalium sidebar.
 ---
 
 # Creating a Blog Post
 
-Now that your [Blog page](creating-a-blog-page.md) is set up, it's time to dive into creating engaging content. Whether you're sharing personal stories, news updates, or insights on your favorite topics, WordPress makes it easy to publish and manage your blog posts.
+This page covers writing a post, the post formats Kalium shows and the media each one uses, and the settings a post has in the Kalium sidebar of the block editor.
 
-Follow these steps to create your first blog post and make the most out of the available post formats:
+### Create a post
 
-## Creating Your First Blog Post
+1. Go to **Posts** -> **Add New Post**.
+2. Enter a title.
+3. Write the post's content.
+4. In the editor's **Post** sidebar, click **Set featured image** and choose an image.
+5. Optional: set the post's **Format**.
+6. Assign at least one category.
+7. Add tags, if you use them.
+8. Click **Publish**.
 
-Before getting started, let's start creating the first blog post, you can do so by navigating to the WordPress sidebar, go to **Posts** **->** **Add New**.
-
-<figure><img src="../../.gitbook/assets/blog-post-create.jpg" alt=""><figcaption></figcaption></figure>
-
-1. Enter a  title for your blog post that captures the essence of your content.
-2. Write the main content of your post in the **Content** area. Here, you can add text, images, and other media.
-3. Set a featured image to visually represent your post. This image will appear prominently on your blog and in previews.
-4. Choose the appropriate format for your post from the **Format** section on the right.&#x20;
-5. Assign at least one category to organize your post. Categories help readers find related content.
-6. Add any tag if you wish to the post.
-7. Click **Publish** to make your post live or **Update** to save changes to an existing post.
-
-## Blog Post Formats
-
-WordPress supports various post formats, each designed to display different types of content. Kalium enhances this by providing custom post layouts for each format, ensuring that your posts look beautiful and engaging no matter the format you choose.
-
-These are the supported blog post formats:
-
-* [Audio](creating-a-blog-post.md#audio-format)
-* [Gallery](creating-a-blog-post.md#gallery-format)
-* [Image](creating-a-blog-post.md#image-format)
-* [Link](creating-a-blog-post.md#link-format)
-* [Quote](creating-a-blog-post.md#quote-format)
-* [Standard](creating-a-blog-post.md#standard-format)
-* [Video](creating-a-blog-post.md#video-format)
-
-Additionally, Kalium automatically detects the relevant content within your post and displays it in the featured area. For example, if you include an audio file in an audio post format, Kalium will automatically pick the first audio file in the post and use it as the featured content, displaying it in the featured image area.
-
-To choose a specific post format when creating or editing a post, on the right sidebar under **Format** click the **Standard** link, then from the format popup choose the type:
-
-<figure><img src="../../.gitbook/assets/post-format.jpg" alt=""><figcaption><p>Instructions on how to choose a post format</p></figcaption></figure>
-
-Below, we’ll explain each format and how Kalium optimizes the layout for them.
-
-### Standard Format
-
-The Standard format is the default and most commonly used format. It displays your post content with a featured image. It’s perfect for general posts.
-
-### Video Format
-
-Use the Video format to feature videos directly in your post. You can embed videos from YouTube, Vimeo, or upload a self-hosted video.
-
-<figure><img src="../../.gitbook/assets/post-format-video.jpg" alt=""><figcaption><p>Video post format preview</p></figcaption></figure>
-
-To use the Video format in Kalium, follow these steps:
-
-1. Ensure you have chosen **Video** in the Format section on the right side of the editor.
-2. Add a **Video** block using the Gutenberg editor. You can use a self-hosted video or any video from YouTube or Vimeo. Kalium will automatically use the first video in your post as the featured video.
-
-In the Parameters and Options area under "**Video Post Settings**", you can set options such as **Video Resolution** and **Auto Play Video:**
-
-<figure><img src="../../.gitbook/assets/post-format-options-video.jpg" alt=""><figcaption></figcaption></figure>
-
-### Quote Format
-
-The Quote format is designed to highlight quotes. Use it to feature a quote prominently at the top of your post.
-
-<figure><img src="../../.gitbook/assets/post-format-quote.jpg" alt=""><figcaption><p>This is how Quote post looks like</p></figcaption></figure>
-
-### Image Format
-
-The Image format is basically the same as the Standard Format but if you forget to add a featured image to your post, it will automatically take the first image that you have in the post (if you have any).
-
-### Link Format
-
-The Link post format is specifically designed for sharing external links. This format allows you to direct readers to another website or resource without needing extensive content within the post itself. Steps to use the link format are as follows:
-
-1. When creating or editing your post, choose **Link** in the **Format** section on the right.
-2. In the post editor, enter the URL of the external site you want to link to.
-
-### Gallery Format
-
-The Gallery format is used when you want to add an image slider.
-
-<figure><img src="../../.gitbook/assets/post-format-gallery.jpg" alt=""><figcaption><p>A preview of a Gallery post, notice the gallery arrows</p></figcaption></figure>
-
-To create a Gallery post, make sure that you have selected **Gallery** on the **Format** section on the right.
-
-Then in the **Parameters and Options** -> **Post Slider Images**, you can add images to populate the slider.
-
-<figure><img src="../../.gitbook/assets/post-format-options-gallery.jpg" alt=""><figcaption></figcaption></figure>
-
-On the frontend, the **Featured Image** will show first, followed by the images you have added in **Post Slider Images** based on your order.
-
-### Audio Format
-
-<figure><img src="../../.gitbook/assets/post-format-audio.jpg" alt=""><figcaption><p>Audio post format preview with a featured image</p></figcaption></figure>
-
-To use the Audio format in Kalium, follow these steps:
-
-1. Make sure you have chosen **Audio** in the Format section on the right side of the editor.
-2. To include an audio in your post, use the Gutenberg editor to add an **Audio** block to your content. Kalium will automatically detect the first audio block within the post and use it as the featured content, showing it prominently in the featured image area.
-
-In the **Parameters and Options** area under **Audio Post Settings**, you can select the option **Auto Play Audio** to play the audio automatically, as explained below:
-
-<figure><img src="../../.gitbook/assets/post-format-options-audio (1).jpg" alt=""><figcaption></figcaption></figure>
-
-
-## Post Settings
-
-When creating or editing a blog post in Kalium, you can use Post Settings to customize options specific to that post. These settings allow you to override the global options set in the [Post Page](post-page.md) section of the Customizer, giving you more control over how each post appears. Access the post settings by scrolling down to **Parameters and Options** **->** **Post Settings**.
-
-<figure><img src="../../.gitbook/assets/post-settings.jpg" alt=""><figcaption></figcaption></figure>
-
-{% hint style="info" %}
-For other options under **Parameters and Options**, please check the [In Page Options](../../general/header/in-page-options.md) article for more details.
+{% hint style="warning" %}
+Screenshot needed: the block editor with a new post, its Post sidebar showing Set featured image, Format, Categories and Tags.
 {% endhint %}
 
-#### Post Settings
+How the post looks is set by the blog's **Single Page** layout, not by the post. See [Single Page](single-page.md).
 
-* **Featured Image Placing:** Choose how the featured image is displayed in your post.&#x20;
-  * [Use from Theme Options](post-page.md#featured-image)&#x20;
-  * Boxed
-  * Wide
-  * Full Width
-  * Hide Featured Image
-* **Image Size:** Adjust the size of the featured image. Hidden while the image is set to be hidden.
-  * [Use from Theme Options](post-page.md#image-size)&#x20;
-  * Default Thumbnail Size
-  * Original Image Size
-* **Show Related Posts:** Configure whether related posts are displayed or not, or inherit the options.
-  * [Inherit from Theme Options](post-page.md#related-posts)&#x20;
-  * Show Related Products
-  * Hide Related Products
+***
 
-The last two read "Products" on screen. On a blog post they control related **posts**, a wording slip in the theme rather than a sign you are in the wrong place.
+### Blog post formats
+
+Kalium supports these formats:
+
+* [Standard](creating-a-blog-post.md#standard-and-image)
+* [Image](creating-a-blog-post.md#standard-and-image)
+* [Video](creating-a-blog-post.md#video)
+* [Audio](creating-a-blog-post.md#audio)
+* [Gallery](creating-a-blog-post.md#gallery)
+* [Quote](creating-a-blog-post.md#quote)
+* [Link](creating-a-blog-post.md#link)
+
+To set a post's format:
+
+1. Open the post in the editor.
+2. In the **Post** sidebar, click the value beside **Format**.
+3. Choose the format.
+4. Click **Save** or **Update**.
+
+A video, audio, gallery or quote post shows its media or quote where the featured image would be. That happens wherever a **Post Image** element has **Post Format Content** on. It's on in every **Single Page** template. In a post card, it depends on the card's **Post Image**. See [Post Card](post-card.md).
+
+Once a format is picked, the Kalium sidebar shows that format's panel, if it has one: **Video**, **Audio**, **Post Gallery**, **Quote** or **Link**. A value you set there comes first. Left empty, Kalium looks in the post's content.
+
+#### Standard and Image
+
+The post shows its featured image. The **Image** format shows the same, and changes only the icon the **Post Format Icon** shows in a card.
+
+#### Video
+
+<figure><img src="../../.gitbook/assets/post-format-video.jpg" alt=""><figcaption><p>A Video post on its single page</p></figcaption></figure>
+
+1. Set the post's **Format** to **Video**.
+2. Open the Kalium sidebar's **Video** panel.
+3. Click **Select Video** and choose a video file, or leave **Video File** empty and add the video to the content.
+4. Optional: set **Video Resolution** and turn on **Auto Play Video**.
+5. Click **Update**.
+
+* **Video File**: a video from the Media Library. It's shown in place of a video in the content.
+* **Video Resolution**: the video's aspect ratio, as `16:9`, or its size, as `300x240`. `16:9` by default.
+* **Auto Play Video**: starts playing when the post opens. It has no effect in cards.
+
+Without a **Video File**, Kalium uses the first video in the content: a **Video** block, an **Embed** block with a YouTube or Vimeo link, a `[video]` shortcode, or a link to a video file. The featured image becomes the video's poster. On the post's own page, the video is taken out of the content, so it shows once.
+
+#### Audio
+
+<figure><img src="../../.gitbook/assets/post-format-audio.jpg" alt=""><figcaption><p>An Audio post on its single page</p></figcaption></figure>
+
+1. Set the post's **Format** to **Audio**.
+2. Open the Kalium sidebar's **Audio** panel.
+3. Click **Select Audio** and choose an audio file, or leave **Audio File** empty and add the audio to the content.
+4. Optional: turn on **Auto Play Audio**.
+5. Click **Update**.
+
+* **Audio File**: an audio file from the Media Library. It's shown in place of audio in the content.
+* **Auto Play Audio**: starts playing when the post opens. It has no effect in cards.
+
+Without an **Audio File**, Kalium uses the first audio in the content: an **Audio** block, an `[audio]` shortcode, or a link to an audio file. On the post's own page, the audio is taken out of the content, so it shows once.
+
+#### Gallery
+
+<figure><img src="../../.gitbook/assets/post-format-gallery.jpg" alt=""><figcaption><p>A Gallery post, with the slider's arrows</p></figcaption></figure>
+
+1. Set the post's **Format** to **Gallery**.
+2. Open the Kalium sidebar's **Post Gallery** panel.
+3. Click **Add Images** and choose the slider's images.
+4. Drag the images into the order you want.
+5. Click **Update**.
+
+* **Post Slider Images**: the images of the slider.
+* **Include Featured Image**: shows the featured image as the first slide. On by default.
+
+The slider takes its images from **Post Slider Images** only. A **Gallery** block in the content stays part of the content. To make the slides change on their own, set **Gallery Auto Play** on the layout's **Post Image** element.
+
+{% hint style="warning" %}
+Screenshot needed: the Kalium sidebar's Post Gallery panel with three images in Post Slider Images and Include Featured Image on.
+{% endhint %}
+
+#### Quote
+
+<figure><img src="../../.gitbook/assets/post-format-quote.jpg" alt=""><figcaption><p>A Quote post</p></figcaption></figure>
+
+1. Set the post's **Format** to **Quote**.
+2. Open the Kalium sidebar's **Quote** panel.
+3. Enter the **Quote**.
+4. Enter its **Author**.
+5. Click **Update**.
+
+* **Quote**: shown in place of a quote in the content.
+* **Author**: the quote's author. Shown once a quote is set.
+
+Without a **Quote**, Kalium uses the first **Pullquote** block in the content, or else the first quote in the content, with its citation as the author.
+
+#### Link
+
+A Link post sends readers to another site.
+
+1. Set the post's **Format** to **Link**.
+2. Open the Kalium sidebar's **Link** panel.
+3. Enter the **Link URL**.
+4. Optional: turn on **Open in New Tab**.
+5. Click **Update**.
+
+* **Link URL**: where the post leads. Without one, the post leads to the first link in its content.
+* **Open in New Tab**: opens the link in a new tab, wherever the post is linked.
+
+The post's title and image link to that URL in lists, and opening the post's own page redirects there.
+
+***
+
+### Post settings in the Kalium sidebar
+
+Each post has a **Kalium** sidebar in the block editor, with settings for that post alone. To open it, click the Kalium icon in the editor's top bar, or choose it from the editor's options menu (⋮).
+
+{% hint style="warning" %}
+Screenshot needed: the block editor with the Kalium sidebar open on a Video post, showing the Layout, Header, Footer, Custom CSS and Video panels.
+{% endhint %}
+
+A post has these panels:
+
+| Panel | Settings |
+| --- | --- |
+| **Layout** | **Custom Container Width**, which reveals **Container Width** (**Full Width**, **L**, **M**, **S** or **Custom**) and **Max Container Width**. **Custom Block Spacing**, which reveals **Block Spacing** (**No Spacing** to **XX Large**, or **Custom**) and **Custom Spacing**. |
+| **Header** | **Header** (**Inherit**, **Show** or **Hide**), **Transparent Header** with its **Spacing**, **Sticky Header**, and **Custom Logo**, **Logo Width**, **Sticky Logo** and **Sticky Logo Width**. |
+| **Footer** | **Footer**: **Inherit**, **Show** or **Hide**. |
+| **Custom CSS** | **Custom CSS**: CSS for this post alone, without style tags. |
+| **Video**, **Audio**, **Post Gallery**, **Quote** or **Link** | The settings of the post's format, described above. Only the panel of the current format shows. |
+
+{% content-ref url="../../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../../other/kalium-sidebar.md)
+{% endcontent-ref %}
+
+{% hint style="info" %}
+The Kalium sidebar is part of the block editor. A post edited in the classic editor keeps its saved settings, but has no controls for them.
+{% endhint %}
+
+#### Give one post a different layout
+
+A post has no layout settings of its own. To lay out some posts differently, for example a category, a format or a single post, add a single view with Display Conditions that match them. See [Single views](single-page.md#single-views).
+
+#### Parameters and Options
+
+Kalium adds no fields of its own to **Parameters and Options** on a blog post, unless a developer has turned on the legacy page heading, which adds its own fields there. Every post setting is in the Kalium sidebar. See [Parameters and Options](../../other/parameters-and-options.md).
