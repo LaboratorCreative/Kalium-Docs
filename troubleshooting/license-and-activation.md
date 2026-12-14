@@ -41,7 +41,7 @@ Common when going from staging to production.
 
 ### All my license slots are in use
 
-Each license covers a fixed number of sites, and staging or development copies use a slot too.
+Each license covers a fixed number of sites. Staging and development copies on a recognized address, such as `*.local`, `*.test` or `staging.*`, don't use a slot, but a copy on any other address does.
 
 1. Review your activations in your account
 2. Deactivate any site you no longer use
