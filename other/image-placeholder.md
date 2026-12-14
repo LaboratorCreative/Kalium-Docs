@@ -1,40 +1,65 @@
 ---
-description: What visitors see while an image is still loading.
+description: >-
+  What visitors see while an image is still loading: a color, a loading
+  animation or your own icon, over a custom, dominant color or blurred
+  background.
 ---
 
 # Image Placeholder
 
-Images are crucial to your website’s user experience, and how they’re presented can significantly impact it.
+Kalium wraps images in a placeholder that shows until the image loads. This page covers the placeholder's three types, its background choices, including **Blurred Preview**, and how to use your own icon.
 
-Kalium wraps images in a placeholder container that can have custom style, which is visible before the image is loaded. This is an indicator that _something is loading_ and you can use your own creativity to make the loading state of images as better as possible.&#x20;
+The settings are in **Appearance** -> **Customize** -> **General** -> **Image Placeholder**. While this section is open, the preview holds every placeholder in its loading state, so you can see your changes. Most of them update without a reload.
 
-Optionally, you can add your own brand logo or custom icon as loading indicator.
+***
 
-To edit these options go to **Appearance** -> **Customize** -> **General** -> **Image Placeholder**
+### Type
 
-There you can choose between three types of loading types, the default is **Plain Color**:
+The **General** tab starts with **Type**. **Plain Color** is the default.
 
-<figure><img src="../.gitbook/assets/Image Placeholder Types.jpg" alt="" width="338"><figcaption><p>Choose your preferred loading indicator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Image Placeholder Types.jpg" alt="" width="338"><figcaption><p>The three placeholder types</p></figcaption></figure>
 
-Depending on the type of indicator you choose, relative options will be shown and here what they do:
+* **Plain Color**: the background alone.
+* **Loading Animation**: a CSS loading indicator in the placeholder. Pick it in **Loading Animation**: **Modern Circular** (the default), **Ball Scale**, **Line Scale**, **Ball Pulse** or **Semi Circle Spin**. Its color is **Loader Color**, on the **Style** tab.
+* **Custom Icon**: an image of your own, such as your logo, set in **Custom Image/Icon**.
 
-* **Background** - You can set any color, gradient or the dominant color of the image.
-* **Loading Animation** - a CSS loading indicator shown in the middle of image: _Modern Circular_, _Ball Scale_, _Line Scale_, _Ball Pulse_ or _Semi Circle Spin_, with its own **Loader Color**.
-* **Custom Image/Icon** - The image you want to show as a loading indicator.
+**Loading Animation** and **Custom Icon** share three more settings:
 
-Both the animation and the custom icon share **Alignment**, **Animation Icon Size**, and a **Padding** that appears once Alignment is anything but centered.
+* **Alignment**: where the indicator sits in the placeholder. Centered by default.
+* **Padding**: the space between the indicator and the placeholder's edge. It shows once **Alignment** is anything but centered.
+* **Animation Icon Size**: the indicator's size, 35px by default.
 
-### Common Options
+***
 
-Apart from their type, each type of image placeholder will have a background which can be one of the following:
+### Background
 
-* **Plain color** - Just as name explains it.
-* **Gradient** - Choose between two colors and set the angle and the type of gradient.
-* **Dominant Image Color** - This will assign custom color for every image based on their dominant color extracted using PHP to get the main color of the image.
+The **Style** tab's **Background** dropdown sets what fills the placeholder:
 
-### Setting Custom Icon
+* **Custom**: the **Custom Background** below. This is the default.
+* **Dominant Color**: each image's own main color. Kalium works it out from the image's smallest size the first time the image shows, and saves it with the image.
+* **Blurred Preview**: a blurred copy of the image, over the **Custom Background**, until the image fades in.
 
-1. Choose **Custom Icon** from **Image Loading Placeholder Type**
-2. Click **Custom Image/Icon** box and select your loading indicator image
-3. Set the desired **Alignment** inside box
-4. Set **Animation Icon Size** for the image/icon
+**Custom Background** shows for **Custom** and **Blurred Preview**. It takes a color, a gradient or an image. It starts on the **Borders** color of **Styling** -> **Colors**.
+
+#### Blurred Preview
+
+Kalium makes a tiny preview of each image and blurs it in the browser. It adds about 175 bytes of compressed CSS per image on the page.
+
+* A new upload gets its preview when WordPress makes its sizes.
+* An image uploaded earlier, or while another **Background** was set, gets its preview the first time it shows.
+* SVG images, and images that aren't in your Media Library, get no preview. They show the **Custom Background** instead.
+
+{% hint style="warning" %}
+Screenshot needed: General -> Image Placeholder -> Style tab with Background set to Blurred Preview, showing the Background dropdown and Custom Background.
+{% endhint %}
+
+***
+
+### Use your own icon
+
+1. Go to **Appearance** -> **Customize** -> **General** -> **Image Placeholder**.
+2. In **Type**, choose **Custom Icon**.
+3. Click **Custom Image/Icon** and select your image.
+4. Set **Alignment**.
+5. Set **Animation Icon Size**.
+6. Click **Publish**.
