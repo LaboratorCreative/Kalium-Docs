@@ -32,7 +32,7 @@ There's very little reason not to enable this.
 
 **On by default.**
 
-Tells the browser to start downloading fonts immediately, rather than waiting until it finds the text that needs them. It reaches Self-Hosted fonts only.
+Tells the browser to start downloading fonts immediately, rather than waiting until it finds the text that needs them. It applies to Google, Premium and Self-Hosted fonts.
 
 #### Font Face Rendering
 
