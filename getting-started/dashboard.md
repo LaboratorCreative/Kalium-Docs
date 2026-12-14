@@ -1,24 +1,32 @@
 ---
-description: The Kalium menu, screen by screen, and what each one is for.
+description: The Kalium menu, screen by screen, and where to check your site's health.
 ---
 
 # Dashboard
 
-Theme Dashboard is an important section where you can find useful information about the theme, manage your license, access quick links for site editing, find help resources, and explore other features related to Kalium.
+The Kalium dashboard holds your license details, quick links for editing your site, the theme's own settings and the help resources. This page walks through each screen, the **Kalium** menu in the admin bar, and where Kalium reports your server's health.
 
-You will see your currently purchased plan, including the remaining support period and the theme version number. These elements are interactive: they will display when your support is about to expire and notify you of available theme updates without needing to visit the Updates page.
+The top bar shows your current plan and the theme version. The Home screen tells you when an update is available and when something on your server needs attention, so you don't have to visit the Updates page to find out.
 
-<figure><img src="../.gitbook/assets/starter-sites-import.jpg" alt=""><figcaption><p>On overview of the welcome screen on Theme Dashboard</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Home in Kalium 5, with the top bar (Home, Starter Sites, Template Parts, Typography, Plugins, Settings, Changelog), Quick Links and the System Status card.
+{% endhint %}
 
 ***
 
 ### The screens
 
-Everything Kalium adds to your admin lives under the **Kalium** menu.
+Everything Kalium adds to your admin lives under the **Kalium** menu. The top bar of the dashboard lists **Home**, **Starter Sites**, **Template Parts**, **Typography**, **Plugins**, **Settings** and **Changelog**.
 
 #### Home
 
-The welcome screen above, your plan, your support period, your theme version, and quick links to the things you'll need most.
+The first screen of the dashboard. It holds:
+
+* **Quick Links**: direct links to the Customizer sections you'll use most, such as **Site Brand**, **Header**, **Footer**, **Style Tokens**, **Colors**, **Blog Options** and **Custom CSS**, plus the **Style Guide** (see [Style Guide](#style-guide) below).
+* **The update status**: **Kalium is up to date!**, or **New update available** with a link to the Updates page.
+* **System Status**: a short health check of your server (see [System Status and Site Health](#system-status-and-site-health) below).
+* **Theme License**: your plan, subscription term, expiration date, license key, owner and email.
+* **Help links**: **Feature Request**, **Community**, **Documentation** and **Customer Support**.
 
 This is also where you activate your license. If the **Kalium** menu has no sub-items yet, clicking it brings you here to enter your key.
 
@@ -28,7 +36,7 @@ This is also where you activate your license. If the **Kalium** menu has no sub-
 
 #### Starter Sites
 
-Ready-made websites you can import in one step, a complete design with pages, menus and demo content, which you then replace with your own.
+Ready-made websites you can install in a few clicks: a complete design with pages, menus and demo content, which you then replace with your own.
 
 The fastest way to get a site that looks finished.
 
@@ -36,41 +44,9 @@ The fastest way to get a site that looks finished.
 [importing-a-starter-site.md](installation/importing-a-starter-site.md)
 {% endcontent-ref %}
 
-#### Plugins
-
-Where you install and update the plugins Kalium works with, including four premium ones bundled with your license: **ACF Pro**, **WPBakery Page Builder**, **Slider Revolution** and **LayerSlider**.
-
-{% hint style="warning" %}
-**Always install these from here**, not from the WordPress plugin directory. The bundled copies are licensed through Kalium, a copy from elsewhere won't match your license and will be overwritten.
-{% endhint %}
-
-{% content-ref url="installation/installing-required-plugins.md" %}
-[installing-required-plugins.md](installation/installing-required-plugins.md)
-{% endcontent-ref %}
-
-#### Status
-
-Your site's health check, and **the first screen to open when something isn't working**.
-
-It shows your PHP version, memory limit, whether your license is active, and whether your server can reach the internet. Kalium needs **PHP 7.4 or newer** and **at least 128 MB of memory**.
-
-Support will almost always ask for a screenshot of this screen, so it's worth knowing where it is.
-
-<figure><img src="../.gitbook/assets/status.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Settings
-
-Where whole features are switched on and off, Template Parts, the portfolio module, theme backups, white labeling.
-
-Different from the Customizer: **Settings decides whether a feature exists, the Customizer decides how it looks.**
-
-{% content-ref url="theme-settings/" %}
-[theme-settings](theme-settings/)
-{% endcontent-ref %}
-
 #### Template Parts
 
-Reusable pieces of your site you build once and place anywhere, custom sections, replacement headers and footers, popups, and code snippets.
+Reusable pieces of your site you build once and place anywhere: custom sections, replacement headers and footers, popups, and code snippets. This item opens the Template Parts list.
 
 {% content-ref url="../template-parts/what-are-template-parts.md" %}
 [what-are-template-parts.md](../template-parts/what-are-template-parts.md)
@@ -78,15 +54,122 @@ Reusable pieces of your site you build once and place anywhere, custom sections,
 
 #### Typography
 
-Every font on your site, adding them, sizing them, and choosing where each one applies.
+The fonts on your site. Here you add fonts and choose how they load.
+
+Font sizes, and which font the body text, headings, buttons and forms use, are set in **Appearance** -> **Customize** -> **Styling** -> **Typography**, from the fonts you add here.
 
 {% content-ref url="../typography/fonts/" %}
 [fonts](../typography/fonts/)
 {% endcontent-ref %}
 
+{% content-ref url="../styling/typography.md" %}
+[typography.md](../styling/typography.md)
+{% endcontent-ref %}
+
+#### Plugins
+
+Where you install and update the plugins Kalium works with, including four premium plugins bundled with your license: **ACF Pro**, **WPB Page Builder**, **Slider Revolution** and **Layer Slider**.
+
+{% hint style="warning" %}
+**Install and update the bundled plugins from here.** They aren't in the WordPress plugin directory, and their updates need an active license.
+{% endhint %}
+
+{% content-ref url="installation/installing-required-plugins.md" %}
+[installing-required-plugins.md](installation/installing-required-plugins.md)
+{% endcontent-ref %}
+
+#### Settings
+
+Where whole features are switched on and off. **Settings decides whether a feature exists, the Customizer decides how it looks.**
+
+Settings has eight sections:
+
+| Section | What it holds |
+| --- | --- |
+| **Template Parts** | The **Template Parts Extension** switch, **Snippet Files** and **Snippets Safe Mode** |
+| **Custom Post Types** | The **Custom Post Types Extension** switch, and a **Manage Post Type** switch for each custom post type on your site |
+| **Portfolio** | The **Portfolio Extension** switch and **Portfolio Post Types** |
+| **Typography** | The **Typography Extension** switch, how fonts load, and **Import Fonts** and **Export Fonts** |
+| **Performance** | Which theme and WordPress scripts load, and **JPEG Image Quality** |
+| **Integrations** | **Google Maps API Key** and **Slider Revolution 7** |
+| **Version Control** | Reinstall any released version of Kalium |
+| **White Label** | Rebrand the theme and hide parts of the dashboard |
+
+{% content-ref url="theme-settings/" %}
+[theme-settings](theme-settings/)
+{% endcontent-ref %}
+
+{% content-ref url="theme-settings/version-control.md" %}
+[version-control.md](theme-settings/version-control.md)
+{% endcontent-ref %}
+
 #### Changelog
 
 What changed in each release. Worth a look before updating, and again if something behaves differently afterwards.
+
+***
+
+### The Kalium menu in the admin bar
+
+When you view your site while logged in, the site name menu in the admin bar holds a **Kalium** menu. It links to **Dashboard**, **Template Parts**, **Typography**, **Plugins** and **Settings**, so you can reach them straight from the page you're looking at.
+
+The menu shows only on the front end, and only for users who can edit theme options. A screen hidden by White Label is also gone from this menu.
+
+***
+
+### Style Guide
+
+The **Style Guide** quick link on **Home** opens a page that shows your site's styling in one place: colors, headings and body text, links, buttons, a sample form, spacing and the logo. Each part links to the Customizer section that edits it.
+
+Only administrators can open it. Anyone else who loads the same address sees your site as usual.
+
+{% content-ref url="../styling/style-guide.md" %}
+[style-guide.md](../styling/style-guide.md)
+{% endcontent-ref %}
+
+***
+
+### System Status and Site Health
+
+**This is the first place to look when something isn't working.** Kalium reports your server's health in two places: the **System Status** card on **Kalium** -> **Home**, and a **Kalium Theme** section in WordPress's own Site Health screen.
+
+#### The System Status card
+
+The card lists anything that needs your attention, or **No issues detected** when everything passes. It checks for:
+
+| Issue | What it means |
+| --- | --- |
+| **Theme version is outdated** | A newer version of Kalium is available |
+| **Theme API server is inaccessible** | Your server can't reach Kalium's API server |
+| **Memory limit is too low** | PHP has less than 128 MB of memory |
+| **Error messages are shown to visitors** | `WP_DEBUG_DISPLAY` is enabled |
+| **PHP version is too old** | WordPress reports that your PHP version no longer receives security updates |
+| **Child theme templates are not used** | Your child theme has WooCommerce template copies that the store layouts print in place of |
+
+Each issue links to where you can fix it or read more.
+
+{% content-ref url="introduction/before-getting-started/server-requirements.md" %}
+[server-requirements.md](introduction/before-getting-started/server-requirements.md)
+{% endcontent-ref %}
+
+#### Site Health
+
+For the full picture, go to **Tools** -> **Site Health** -> **Info** and open the **Kalium Theme** section. It shows:
+
+* **Previous versions**: the Kalium versions this site ran before the current one.
+* **Subscription term**, **Subscription status** and **Subscription expiration**, or **License**: **Not activated** when no license is active.
+* **Database upgrades**: each theme database upgrade and its result: the date it was applied, how many of its steps succeeded, or **Not run yet**.
+* **Child theme templates not used**: listed only when your child theme has such templates.
+* **API server**: **Reachable**, or **Not reachable** with the reason.
+* **Server IP address**: the address your server's outgoing requests come from, which is the one a firewall would block.
+
+The **Server** section on the same screen shows your PHP version and limits.
+
+When you contact support, click **Copy site info to clipboard** and paste the result into your ticket. The copied report leaves out your server IP address.
+
+{% hint style="info" %}
+On a multisite network, only super admins can open Site Health.
+{% endhint %}
 
 ***
 
@@ -96,7 +179,7 @@ Two things hide Kalium's screens, and neither is a fault:
 
 **Your license isn't active.** The **Kalium** menu shows no sub-items until the theme is registered. Click **Kalium** and enter your key.
 
-**White Label is hiding it.** **Kalium -> Settings -> White Label** can hide the Plugins, Starter Sites, Template Parts, Status, Changelog and Account screens, usually set up by whoever built the site.
+**White Label is hiding it.** **Kalium** -> **Settings** -> **White Label** can hide the Plugins, Starter Sites, Template Parts, Changelog and Account screens, and the **Kalium Theme** section of Site Health. Its **Hide Extras** switch also removes the plan and version from the top bar, and the update status, the System Status card, the license details and the help links from **Home**. Whoever built the site usually sets this up.
 
 {% content-ref url="theme-settings/white-label.md" %}
 [white-label.md](theme-settings/white-label.md)
