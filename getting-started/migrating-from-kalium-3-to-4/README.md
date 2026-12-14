@@ -96,7 +96,7 @@ Step-by-Step Process:
     ```bash
     wp config set DB_NAME my_staging_db
     wp config set DB_USER my_user
-    wp config set DB_PASS my_pass
+    wp config set DB_PASSWORD my_pass
     wp config set DB_HOST localhost
     ```
 7.  Import the Live Site Database into the Staging Database:
