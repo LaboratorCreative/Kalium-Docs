@@ -6,7 +6,9 @@ description: Showcasing your work, and giving other post types the same layouts.
 
 Kalium's portfolio module lists your projects in a filterable grid and gives each project one of seven page layouts. This page covers turning it on, what it needs, and where its settings live.
 
-<figure><img src="../../.gitbook/assets/Portfolio Home.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Content -> Portfolio, with a portfolio listing in the preview.
+{% endhint %}
 
 ***
 
