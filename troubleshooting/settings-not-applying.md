@@ -1,24 +1,63 @@
 ---
 description: >-
-  The setting is right, but something else is overriding it. The five usual
-  culprits.
+  The setting is right, but something else is overriding it: an unpublished
+  change, another view or header, a per-page setting, a hidden element, a
+  token, or a stale cache.
 ---
 
 # A Setting Isn't Working
 
-You've set the option, you've saved, and nothing changed. In almost every case the setting is fine, something else is taking priority over it.
+This page covers settings that seem to change nothing. You've set the option, and nothing changed on the site. In almost every case the setting is fine, and something else is taking priority over it.
 
-Here are the five things that do that, in the order they're worth checking.
+Here are the usual causes, in the order they're worth checking.
 
 ***
 
-### 1. A Template Part has taken over
+### 1. The change isn't published
 
-An active Template Part **replaces** the built-in version on the pages its conditions match. Where a Header part applies, the Customizer's Header screen no longer governs that page at all.
+Changes in **Appearance** -> **Customize** show in the preview at once, but nothing reaches your site until you click **Publish**. That includes every change you make in the builder.
 
-**Check:** open **Kalium -> Template Parts** and look for an active *Header*, *Footer* or *Page* part whose display conditions match the page you're looking at.
+**Check:** open the Customizer. If the button reads **Publish** rather than **Published**, you have changes waiting. Click it.
 
-**The wrong header shows** where more than one Header part matches the page. Only the first match is used, so tighten one part's conditions.
+* **A draft or a schedule.** The arrow beside **Publish** can save the changes as a draft, or schedule them for later. Either way, the live site doesn't change until then.
+* **Some actions save at once**, without **Publish**: adding, duplicating, renaming, deleting and reordering views, headers and footers. The switch and the Display Conditions of a view or header still need **Publish**.
+* **Settings outside the Customizer** save on their own screen. **Kalium** -> **Settings** saves as you change it, and the Kalium sidebar saves with the post.
+
+{% content-ref url="../builder/README.md" %}
+[README.md](../builder/README.md)
+{% endcontent-ref %}
+
+***
+
+### 2. Another view or header is showing
+
+Pages laid out in the builder can have more than one view, and the header and footer can have more than one header and footer. You may be editing one that doesn't show on the page you're looking at.
+
+On each page, **the last view that is switched on and whose Display Conditions match wins**. When none matches, the default view shows. Headers work the same way, with the **Global Header** in the default's place.
+
+**Check:**
+
+1. Open the section you edited, for example **Blog** -> **Archive Page** or **Header**.
+2. Look at the list of views, or of headers. Are there others below the one you edited?
+3. Open each and look at its Display Conditions. Does a lower one match your page?
+
+**The fix:** edit the view that wins, or change the order or the conditions. To see which view a page gets, browse the Customizer preview to that page: it shows the view that wins there.
+
+{% content-ref url="../builder/views.md" %}
+[views.md](../builder/views.md)
+{% endcontent-ref %}
+
+{% content-ref url="../general/header/custom-headers.md" %}
+[custom-headers.md](../general/header/custom-headers.md)
+{% endcontent-ref %}
+
+***
+
+### 3. A Template Part has taken over
+
+An active Template Part **replaces** the built-in version on the pages its conditions match. Where a Header part applies, the headers in **Appearance** -> **Customize** -> **Header** no longer govern that page at all. Footer and Page parts work the same way.
+
+**Check:** open **Kalium** -> **Template Parts** and look for an active *Header*, *Footer* or *Page* part whose display conditions match the page you're looking at.
 
 {% content-ref url="../template-parts/what-are-template-parts.md" %}
 [what-are-template-parts.md](../template-parts/what-are-template-parts.md)
@@ -26,54 +65,106 @@ An active Template Part **replaces** the built-in version on the pages its condi
 
 ***
 
-### 2. A page-builder element has its own settings
+### 4. A per-page setting is overriding the site setting
 
-**Blog Posts**, **Portfolio Items** and product cards placed as a WPBakery element, an Elementor widget or a block carry **their own settings**. They look like the archive, but they don't read the archive's options.
+If **one** post, page or portfolio item behaves differently from the rest, it probably has settings of its own.
 
-**The fix:** edit the element itself. The Blog, Portfolio and Product Catalog screens in the Customizer only govern the theme's own archive pages.
+**Check:** open it in the block editor and click the **Kalium** icon in the toolbar to open the Kalium sidebar. Look at its panels:
 
-{% content-ref url="../other/page-builders/" %}
-[page-builders](../other/page-builders/)
+* **Layout**: **Custom Container Width** and **Custom Block Spacing** replace the site's on this page.
+* **Header**: **Header**, **Transparent Header** and **Sticky Header** replace the header's own choices, and **Custom Logo** replaces the logo.
+* **Footer**: **Footer** can hide the footer, or show the Global Footer.
+* **Custom CSS**: CSS for this page alone, which can override any setting.
+
+A setting on **Inherit**, or a switch left off, follows the site. Set it back to hand control back to the Customizer, then save the page.
+
+Portfolio items also keep their own settings in the **Parameters and Options** box below the editor.
+
+{% content-ref url="../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../other/kalium-sidebar.md)
 {% endcontent-ref %}
 
 ***
 
-### 3. A per-page setting is overriding the site setting
+### 5. The element is hidden
 
-If **one** post, page, product or project behaves differently from the rest, open it and scroll to **Parameters and Options**.
+A builder element can be left out on some pages or devices on purpose. Open the element's settings and check:
 
-Any field set to something other than *Use from Theme Options* wins for that item alone. Set it back to *Use from Theme Options* to hand control back to the Customizer.
+* **Show When**, in the **Advanced** tab's **Display Conditions** section. With rules, the element shows only where they match. An element with rules shows a funnel beside its name in the builder.
+* **Visible On**, in the **Content** tab's **Responsive** section. A device turned off hides the element on that device.
+* **The eye** beside the element in the builder. It hides the element on every device.
 
-{% content-ref url="../other/parameters-and-options.md" %}
-[parameters-and-options.md](../other/parameters-and-options.md)
+Rows and columns have the same settings, so check the row that holds the element too.
+
+{% content-ref url="../builder/element-settings.md" %}
+[element-settings.md](../builder/element-settings.md)
 {% endcontent-ref %}
 
 ***
 
-### 4. A plugin is missing
+### 6. The setting follows a token, or doesn't
 
-Some settings appear whether or not the plugin they need is installed. They simply do nothing without it:
+Many settings can follow a style token, such as a Spacing or Radius token, instead of holding a value of their own.
+
+* **You changed a token and a setting didn't move.** That setting holds a typed value. Layouts built by the Kalium 4 upgrade hold pixel values, for example. Click **Use a token**, the hexagon button beside the setting, and pick the token.
+* **A setting changed when you edited a token.** It follows that token. Click **Use a value** and enter a value of its own.
+* **You switched a setting to a value and it went back to the default.** Switching between a token and a value converts nothing. The field starts empty, and an empty field keeps the theme's default until you enter a value.
+* **A color didn't follow a token.** Pick the token from the first row of swatches in the color picker. A color you pick any other way is a color of its own.
+
+{% content-ref url="../styling/style-tokens/settings-that-follow-a-token.md" %}
+[settings-that-follow-a-token.md](../styling/style-tokens/settings-that-follow-a-token.md)
+{% endcontent-ref %}
+
+***
+
+### 7. The layout's Layout Builder switch is off
+
+The store's **Cart Page**, **Empty Cart Page**, **Checkout Page**, **Login/Register Page**, **Account Page** and **Thank You Page** each have a **Layout Builder** switch. While it's off, WooCommerce prints the page its own way, and the layout, its views and its elements change nothing.
+
+**Check:** open the page's section, for example **Appearance** -> **Customize** -> **WooCommerce** -> **Checkout Page**, and turn on **Layout Builder**.
+
+A site updated from Kalium 4 may have it off on purpose, for a Cart or Checkout page built with WooCommerce's blocks. See [Is a layout in use?](../builder/README.md#is-a-layout-in-use).
+
+***
+
+### 8. A page-builder element has its own settings
+
+**Blog Posts**, **Portfolio Items** and product lists placed as a WPBakery element, an Elementor widget or a block carry **their own settings**. They look like the archive, but they don't read the archive's layout.
+
+**The fix:** edit the element itself. The Blog, Portfolio and WooCommerce sections of the Customizer govern only the theme's own pages.
+
+{% content-ref url="../other/page-builders/README.md" %}
+[README.md](../other/page-builders/README.md)
+{% endcontent-ref %}
+
+***
+
+### 9. A plugin or a feature is missing
+
+Some settings depend on a plugin, or on another setting, and do nothing without it:
 
 | The setting | Needs |
 | --- | --- |
-| **Language Switcher** does nothing | WPML active |
-| **Breadcrumb** can't be enabled | Breadcrumb NavXT installed |
-| The whole **WooCommerce** group is missing | WooCommerce active |
-| The **cart** is missing from the header | WooCommerce active, or **Hide when Empty** is on and the cart is empty |
-| The **free shipping bar** never appears | A free shipping method with a minimum order set up in WooCommerce, and the page ticked under **Locations to Show** |
+| **Language Switcher** is grayed out or shows nothing | WPML, Polylang or TranslatePress active |
+| **Breadcrumb** shows nowhere | A **Breadcrumb** element placed in the header or a layout |
+| The whole **WooCommerce** section is missing | WooCommerce active |
+| The **cart** is missing from the header | WooCommerce active, a **Cart** element in the header, and **Hide when Empty** off or something in the cart |
+| The **free shipping bar** never appears | A free shipping method with a minimum order in WooCommerce, the **Free Shipping Bar** switch on in **WooCommerce** -> **General Settings**, and a **Free Shipping Bar** element in the layout for store pages |
+
+See [Adding a Language Switcher](../translation/adding-a-language-switcher.md), [Breadcrumbs](../other/breadcrumbs.md) and [Free Shipping Bar](../post-types/woocommerce/general-settings/free-shipping-bar.md).
 
 ***
 
-### 5. The page is stale
+### 10. The page is stale
 
-The change is saved. You're just not seeing it.
+The change is published. You're just not seeing it.
 
 1. **Clear every cache**, hosting, plugin and CDN
 2. **Check CSS/JavaScript optimization** isn't serving an older combined file
 3. **Load the page signed out**, or in a private browsing window
 
 {% hint style="info" %}
-**A change shows in the Customizer preview but not on the live site** is nearly always this. The preview bypasses caching; your visitors don't.
+**A change shows in the Customizer preview but not on the live site** is nearly always this, or an unpublished change (see the first section). The preview bypasses caching; your visitors don't.
 {% endhint %}
 
 ***
@@ -84,27 +175,15 @@ The change is saved. You're just not seeing it.
 
 Permalinks need rebuilding after the portfolio slug or its assigned post types change.
 
-Go to **Settings -> Permalinks** and click **Save Changes** once. Nothing needs altering, saving is what rebuilds them.
+Go to **Settings** -> **Permalinks** and click **Save Changes** once. Nothing needs altering, saving is what rebuilds them.
 
-#### Widgets I deleted are still showing
+#### The sidebar doesn't show, or shows the wrong widgets
 
-**Single Post** falls back to **Blog Archive**, and **Single Product** falls back to **Shop Archive**, when the single area is empty. Emptying a widget area doesn't hide the sidebar, it inherits the archive's.
+A layout shows a widget area only where it holds a **Widget Area** element. Check the layout of that page, then the widgets in that widget area.
 
-**The fix:** turn the sidebar off for that area instead of emptying it.
-
-{% content-ref url="../general/sidebars/" %}
-[sidebars](../general/sidebars/)
+{% content-ref url="../general/sidebars/troubleshooting-sidebar.md" %}
+[troubleshooting-sidebar.md](../general/sidebars/troubleshooting-sidebar.md)
 {% endcontent-ref %}
-
-#### Template parts appear in search results
-
-They're a post type, so they're searchable by default.
-
-**Customize -> Search Results -> Exclude Post Types** and tick *Template Parts*.
-
-#### Parts of a post are missing whatever I set
-
-Password-protected posts and attachment pages deliberately hide the featured image, author box, share buttons, tags and previous/next links. No setting brings them back on those pages.
 
 #### An Elementor template replaced my archive
 
@@ -118,10 +197,13 @@ Elementor Pro templates whose conditions match an archive address replace Kalium
 
 ### If a setting has vanished from the screen
 
-That's a different problem. Most Kalium settings are hidden on purpose until a related setting is switched on: **Sticky Effect** only appears once Sticky Header is enabled, and so on.
+That's a different problem. Many settings are hidden until a related setting is switched on. For example, a header row's **Sticky Header** section shows only while that header's **Sticky Header** is on.
 
-Check the setting directly above the one you're looking for. If a whole section is missing, check **Kalium -> Settings**, where entire features can be switched off.
+Check the setting directly above the one you're looking for. If a whole section is missing:
 
-{% content-ref url="../getting-started/theme-settings/" %}
-[theme-settings](../getting-started/theme-settings/)
+* **A feature is switched off** in **Kalium** -> **Settings**. The Template Parts, Custom Post Types, Portfolio and Typography extensions each have a switch there. A custom post type has a Customizer section only while its **Manage Post Type** is on.
+* **The section moved in Kalium 5.** See [Problems After Updating](after-an-update.md#i-cant-find-a-screen-or-setting).
+
+{% content-ref url="../getting-started/theme-settings/README.md" %}
+[README.md](../getting-started/theme-settings/README.md)
 {% endcontent-ref %}
