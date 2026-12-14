@@ -18,7 +18,7 @@ Kalium is designed to be used globally, but not every language is pre-translated
 
 To get started, you'll first need to install the Loco Translate plugin:
 
-1. Navigate to **Plugins** **->** **Add New** in your WordPress dashboard.
+1. Navigate to **Plugins** **->** **Add New Plugin** in your WordPress dashboard.
 2. Search for **Loco Translate**.
 3. Click **Install Now**, then **Activate** the plugin.
 
@@ -30,7 +30,7 @@ Once installed, Loco Translate will appear in your WordPress dashboard menu.
 2. Select **Kalium** from the list of themes.
 3. If your desired language is not listed, click on **New Language**.
    * Choose the language you want to translate Kalium into.
-   * Select the **location** where the translation file will be saved.
+   * Select the **location** where the translation file will be saved. Don't pick the theme's own `languages` folder: a theme update replaces it.
    * Click **Start Translating**.
 4. You’ll see a list of text strings used in Kalium. Click on any string to translate it.
    * Enter the translation in the text box below.
