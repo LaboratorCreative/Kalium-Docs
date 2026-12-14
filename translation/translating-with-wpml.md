@@ -20,7 +20,7 @@ Once WPML is installed on your website, go to **WPML** -> **Setup Wizard** to co
 
 <figure><img src="../.gitbook/assets/image1.png" alt=""><figcaption></figcaption></figure>
 
-Using the context that you provide, [PTC (Private Translation Cloud)](https://ptc.wpml.org/about/) – the most accurate automatic translation in WPML, will produce translations that fit your target audience and industry.
+Using the context that you provide, [PTC (Private Translation Cloud)](https://ptc.wpml.org/about/), the most accurate automatic translation in WPML, will produce translations that fit your target audience and industry.
 
 PTC is like your own team of expert translators with a deep understanding of your content and niche. It’s WPML’s proprietary AI technology, and even includes a translation quality guarantee: If you’re not satisfied with PTC’s translations, you’ll get a full refund.
 
@@ -67,6 +67,27 @@ Simply go to the **Translation Dashboard**, select the content you want to edit,
 Besides content from pages and posts, your website usually includes additional texts coming from your theme and other plugins. These texts are called “strings”, and you can send them for translation from the **Other texts (Strings)** section in **Translation Management**.
 
 <figure><img src="../.gitbook/assets/image3.png" alt=""><figcaption></figcaption></figure>
+
+#### Translating header, footer and layout text
+
+The text you type into Kalium's builder, in the header, the footer, the menu panels and the page, blog and store layouts, is translated in **String Translation**. It covers, for example, a Text element's **Content**, a Heading's **Text**, a Button's **Label** and **Link**, the Logo's text, a Search's **Placeholder**, a Menu Trigger's **Text** and a Language Switcher's **Custom Label**.
+
+WPML lists these strings only after the Customizer is saved:
+
+1. Go to **Appearance** -> **Customize**.
+2. Add or change the text in the builder.
+3. Click **Publish**.
+4. Go to **WPML** -> **String Translation**.
+5. Filter the strings by the `kalium` domain.
+6. Translate the strings you need.
+
+Each **Publish** sends the text of every builder layout to WPML, so a string you change shows up in String Translation after the next one.
+
+{% hint style="info" %}
+Text that didn't come from a Customizer save isn't listed yet. That includes the content of a starter site you just installed and the text Kalium converted from Kalium 4. Make any change in the Customizer and click **Publish** once to list it.
+{% endhint %}
+
+A label left at its default, such as a Menu Trigger's *Menu* and *Close* or My Account's *Login or Register* and *My Account*, isn't listed in String Translation. It prints in the site's language from the theme's own translation, covered in [Translation introduction](translation-introduction.md). Type your own wording into the field to translate it in String Translation instead.
 
 ### **Useful Links**
 
