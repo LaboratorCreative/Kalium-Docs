@@ -1,18 +1,83 @@
 ---
-description: Every font on your site, and where each one applies.
+description: Add fonts at Kalium -> Typography from six sources, then use them in the Customizer, the builder and your own selectors.
 ---
 
 # Fonts
 
-Fonts play a crucial role in shaping the visual identity and readability of your site. They help establish the tone and style of your content, making it more engaging and easier to read. Kalium offers a wide range of font options to ensure that you can find the perfect typeface for your needs.
+**Kalium** -> **Typography** is where you add the fonts your site uses. This page covers the six font sources, the font list, and the places a font you add can be used.
 
-### Types of Fonts
+***
 
-We offer several types of fonts:
+### Adding a font and using it
 
-* [**Google Fonts**](how-to-add-a-font/): A vast collection of free, open-source fonts provided by Google.
-* [**Premium Fonts**](how-to-add-a-font/): High-quality fonts that we have purchased and included for free in the theme. These fonts are available at no additional cost.
-* [**Adobe Fonts**](how-to-add-a-font/adding-adobe-fonts.md): Fonts from Adobe’s extensive library, accessible with an Adobe Creative Cloud subscription.
-* [**Self-Hosted Fonts**](how-to-add-a-font/adding-self-hosted-fonts.md): Fonts that you upload and host yourself on your server.
-* [**External Fonts**](how-to-add-a-font/adding-external-fonts.md): Fonts hosted on third-party services that you can link to from your site.
-* [**System Fonts**](how-to-add-a-font/): Fonts that are pre-installed on users’ devices, ensuring compatibility and faster load times.
+Adding a font makes it available. It doesn't change any text on its own. You then pick it where you want it:
+
+* **In the Customizer.** **Appearance** -> **Customize** -> **Styling** -> **Typography** sets the site's text: **Base Font**, **Headings Font**, **H1** to **H6**, **Buttons**, **Inputs**, **Labels**, **Quote**, **Pullquote** and **Pre & Code**.
+* **In the builder.** Every element's **Typography** setting has a **Font Family** list.
+* **In Style Tokens.** A font family token in **Styling** -> **Style Tokens** can name one of your fonts.
+* **On the font itself.** **Apply Font** and **Custom Selectors**, on the font's own edit screen, apply it to parts of the page you choose.
+
+The **Font Family** lists group fonts as **Theme Fonts** (the active fonts you add here), **WP Fonts** (fonts from **Appearance** -> **Fonts** and the theme's `theme.json`) and **System Fonts**. Elementor's font picker lists your fonts under **Theme Fonts** too.
+
+A font picked in the Customizer, in a token or in a builder element loads on every page that uses it. You don't need to tick anything under **Apply Font** for that.
+
+{% content-ref url="../../styling/typography.md" %}
+[typography.md](../../styling/typography.md)
+{% endcontent-ref %}
+
+***
+
+### Font sources
+
+When you add a font, you first choose its **Font Source**:
+
+| Font Source | What it is |
+| --- | --- |
+| **Google Fonts** | Google's free font catalog. Fonts load from Google, or from your own server when **Pull Google Fonts** is on in **Kalium** -> **Settings** -> **Typography**. |
+| **Premium Fonts** | Fonts Laborator includes with Kalium. Their files download to your server, and installing one needs an active license. |
+| **Adobe Fonts** | Fonts from your Adobe Fonts web projects. Needs your **Adobe Fonts API Token**. |
+| **Self-Hosted Fonts** | Font files you upload to your own site. |
+| **External Fonts** | A font service's stylesheet, added by its URL. |
+| **System Fonts** | Fonts already on the visitor's device. Nothing downloads. |
+
+How to add each one:
+
+* **Google Fonts**, **Premium Fonts** and **System Fonts**: [How to Add a Font](how-to-add-a-font/README.md).
+* **Adobe Fonts**: [Adding Adobe Fonts](how-to-add-a-font/adding-adobe-fonts.md).
+* **Self-Hosted Fonts**: [Adding Self-Hosted Fonts](how-to-add-a-font/adding-self-hosted-fonts.md).
+* **External Fonts**: [Adding External Fonts](how-to-add-a-font/adding-external-fonts.md).
+
+{% hint style="info" %}
+A Premium font can be installed only while your license is active. Without one, the font list shows a lock beside the font's name. See [License Activation](../../getting-started/installation/license-activation.md).
+{% endhint %}
+
+***
+
+### The font list
+
+**Kalium** -> **Typography** lists every font you've added, with its **Name**, **Font Preview**, **Source** and **Status**. Hover a font's name for its actions:
+
+* **Edit** opens the font's edit screen.
+* **Activate** or **Deactivate** turns the font on or off without deleting it.
+* **Reinstall** downloads the font's files again. It shows for Premium fonts, and for Google fonts while **Pull Google Fonts** is on.
+* **Delete** removes the font.
+
+The same four actions are in the **Bulk actions** menu, for the fonts you tick.
+
+Only active fonts load, and only active fonts appear in the **Font Family** lists.
+
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Typography with two or three fonts in the list, showing the Add Font button and the Name, Font Preview, Source and Status columns.
+{% endhint %}
+
+***
+
+### Turning fonts off
+
+**Kalium** -> **Settings** -> **Typography** -> **Typography Extension** turns the whole feature on or off. While it's off, no font you've added loads anywhere, and **Kalium** -> **Typography** shows a notice that fonts are disabled.
+
+The same screen holds the loading settings every font follows, and **Import Fonts** and **Export Fonts** for moving your fonts to another site. Fonts aren't part of the Customizer's export, so move them from there.
+
+{% content-ref url="../typography-settings.md" %}
+[typography-settings.md](../typography-settings.md)
+{% endcontent-ref %}
