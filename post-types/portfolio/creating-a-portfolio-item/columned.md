@@ -26,7 +26,7 @@ You can choose between two layout types: **Default Layout** and **Centered Conte
 
 Setting the **Centered Content Layout** also changes the placement of the _checklists_ and _project link_.
 
-You can adjust the placement of the content to be either above or below the gallery, and position social network links either before or after the gallery. This can be done by setting Gallery Position to any of these values: _Below description_ or _After description_, the same applies for social networks.
+You can adjust the placement of the content to be either above or below the gallery, and position social network links either before or after the gallery. This can be done by setting **Gallery Position** to _Below description_ or _Above description_, and **Share and Like Position** to _Before gallery_ or _After gallery_.
 
 ### Featured Image
 
