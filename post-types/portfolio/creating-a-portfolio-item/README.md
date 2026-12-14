@@ -4,104 +4,148 @@ description: Creating a project and choosing one of the seven layouts.
 
 # Creating a Portfolio Item
 
-Now that your [Portfolio page](../creating-a-portfolio-page.md) is set up, it's time to dive into creating captivating projects. Whether you're showcasing your latest work, highlighting case studies, or presenting your creative portfolio, Kalium makes it easy to publish and manage your portfolio items.
-
-## Adding new Item
-
-To get started, let's create the portfolio item. Navigate to the WordPress sidebar, go to **Portfolio** -> **Add New Item**.
-
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - New Item.jpg" alt=""><figcaption></figcaption></figure>
-
-1. **Enter the Title**: This is the name that will be displayed for your portfolio item.
-2. **Insert Main Content**: Add the primary content for your project. This can include text, images, videos, and other media to showcase your work.
-3. **Select Item Type**: Choose the specific type of portfolio item you are creating (e.g., Side Portfolio, Columned, Carousel). This defines how the content will be displayed.
-4. **Set a Featured Image**: Upload a featured image that will represent your portfolio item across your site. This image is crucial as it will appear in portfolio listings and other sections of your site.
-5. **Select Categories** (optional): Assign your portfolio item to one or more categories to help organize and filter your projects. This is optional but useful for filtering the items.
-6. **Select Tags** (optional): Add relevant tags to your portfolio item to enhance searchability and filter options. Tags are also optional but can be helpful for filtering the items.
-7. **Click Publish**: Once you’ve completed all the necessary fields, click **Publish** to make your portfolio item live on your website.
-
-The **Parameters and Options** tabs contain all the settings for configuring your portfolio item. These settings may vary depending on the portfolio type you choose, as each type has its own set of unique options. However, there are also common options that are shared across all portfolio types.
+A portfolio item is one project: its content, its images and the layout its page uses. This page covers adding an item and the settings every item has, whichever layout you choose.
 
 {% hint style="info" %}
-Creating a portfolio item involves the use of custom fields, which are managed through the **Advanced Custom Fields Pro** plugin. This plugin is essential for customizing and displaying the content of your portfolio items.
+The portfolio has to be on, and the **ACF Pro** plugin active. See [Portfolio](../README.md).
 {% endhint %}
 
-## Common Settings
+***
 
-In this section, we will explain the common settings that are relevant to every portfolio item, no matter which **Project Layout** you choose.
+### Add an item
 
-### Item Details
+1. Go to **Portfolio** -> **Add New Item**.
+2. Enter the title.
+3. Add the project's content in the editor.
+4. In **Parameters and Options**, on the **Project Layout** tab, choose an **Item Type**.
+5. Set a featured image. It's the image your project shows in portfolio listings.
+6. Optional: choose **Portfolio Categories** and **Portfolio Tags**. Visitors filter projects by them.
+7. Click **Publish**.
 
-Here, you can provide general information about the portfolio item.
+{% hint style="warning" %}
+Screenshot needed: the block editor on a new portfolio item, with Parameters and Options open on Project Layout (the Item Type choices) and the Kalium sidebar button in the toolbar.
+{% endhint %}
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Item Details.jpg" alt=""><figcaption></figcaption></figure>
+New items start on the item type set in **Preselected Item Type**, under **Kalium** -> **Settings** -> **Portfolio**.
 
-* **Sub Title:** A brief, one-line title to describe the item (optional).
+When you pick another item type, the tabs of **Parameters and Options** change to that type's settings, without saving first. If they don't change, save the item and reload the page. Switching type on a saved item can overwrite some of its current settings, and the field warns you about it.
 
-### Prev-Next Navigation
+***
 
-Here, you can replace the default links for navigating to the previous or next item in the list, allowing for custom navigation order.
+### Where an item's settings are
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Prev Next Navigation.jpg" alt=""><figcaption></figcaption></figure>
+**Parameters and Options**, below the editor, holds the project's own settings. Its tabs depend on the item type:
 
-* **Custom Prev-Next Links**: Allows you to override the default previous and next navigation links for this item.
-* **Previous Item:** Set the previous item by typing its title from your existing portfolio items.
-* **Next Item:** Set the next item by typing its title from your existing portfolio items.
-* **Custom Archive URL:** Replaces the default link between the prev and next links, which typically directs users to the portfolio archive page defined in the [Project Page](../project-page.md#navigation) settings.
+| Tab | Item types |
+| --- | --- |
+| **Project Layout** | All |
+| The type's own tab, for example **Side Portfolio** | Side Portfolio, Columned, Carousel, Zig Zag, Fullscreen, Lightbox |
+| **General Details** | All |
+| **Project Link** | Side Portfolio, Columned, Carousel, Zig Zag, Fullscreen |
+| **Checklists** | Side Portfolio, Columned, Carousel, Zig Zag, Fullscreen |
+| **Project Gallery** | Side Portfolio, Columned, Carousel, Zig Zag, Fullscreen |
+| **Featured Video** | All |
+| **Other Settings** | All |
+
+The **Kalium** sidebar, opened from the editor's toolbar, holds the settings items share with posts and pages: **Layout**, **Header**, **Footer** and **Custom CSS**. See [Kalium Sidebar](../../../other/kalium-sidebar.md).
+
+The rest of this page covers the tabs every item type shares. Each item type's own tab is on its page, listed at the end.
+
+***
+
+### General Details
+
+#### Item Details
+
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> General Details -> Item Details, with the current tab list.
+{% endhint %}
+
+* **Sub Title:** A one-line description of the project. Optional. Listings can show it under the title (see [Subtitle](../portfolio-page.md#subtitle)).
+
+#### Prev-Next Navigation
+
+Replaces the previous and next links on this project, so you can set your own order.
+
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> General Details -> Prev-Next Navigation with Custom Prev-Next Links on.
+{% endhint %}
+
+* **Custom Prev-Next Links:** Turns on this project's own links.
+* **Previous Item:** The project the previous link goes to. Type to search your projects.
+* **Next item:** The project the next link goes to.
+* **Custom Archive URL:** Replaces the **Back to Archive** link set in [Project Page](../project-page.md#navigation). It only applies while **Custom Prev-Next Links** is on.
+
+***
 
 ### Project Link
 
-Allows you to set a **showcase** link that appears alongside the portfolio content or specify a custom redirect URL, directing users to a different page when they access this item’s single page.
+A link shown with the project's content, such as a link to the live website. You can also send visitors to that link instead of the project's page.
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Project Link.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Project Link.
+{% endhint %}
 
-* **Launch Link Title:** The text displayed for the link, informing users about the destination or action they are about to take.
-* Link URL: The URL users are directed to when clicking the Launch Link. If left empty, the link will not be visible. To disable clicking for this item, enter **#** in this field and select the **Redirect to Link URL (Project URL)** option in **Item Linking**.
-* **Link Target:** Choose whether the link should open in a new tab or window when clicked.
-* **Item Linking:** Instead of directing users to the default portfolio item single page, you can provide an external URL where users will be redirected (optional).
+* **Launch Link Title:** The link text. It starts as "Launch website".
+* **Link URL:** Where the link goes. Leave it empty to hide the link.
+* **Link Target:** Opens the link in a new tab. On by default.
+* **Item Linking:** **Continue on Single Page** opens the project's page as usual. **Redirect to Link URL (Project URL)** sends visitors to the Link URL instead.
+
+To make a project unclickable in listings, enter `#` in **Link URL** and choose **Redirect to Link URL (Project URL)**.
+
+***
 
 ### Checklists
 
-This feature allows you to list works or services associated with the showcase item. It displays entries in specific structure to the **item type** you choose. You can add one or more items, or leave it empty as it is optional. To add a new checklist, click **New Checklist**. A table with three input fields will be displayed:
+Lists of work or services that belong to the project, such as "Branding" or "Web design". Each item type places them in its own way. Optional.
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Checklists.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Checklists with one checklist added.
+{% endhint %}
 
-* **Checklist Title:** The title that is displayed for the checklist.
-* **Checklist:** The works or services listed as names/titles in lines. These are automatically converted into a list format.
-* Column Width: This setting determines the width of the columns for displaying checklists within the container. If multiple checklists are present, this setting applies to all of them.
+1. Click **New Checklist**.
+2. Enter a **Checklist Title**.
+3. In **Checklist**, enter one entry per line.
+4. Choose a **Column Width**: **Full width** or **50% Column**.
 
-To delete a checklist, hover over the checklist you want to remove and click the “**minus**” sign on the right.
+Each checklist has its own Column Width. To delete one, hover over it and click the minus sign on the right.
+
+***
 
 ### Featured Video
 
-You can replace the featured image with a video. If the video is set to autoplay, it will play automatically with overlay information visible. If not, users can start the video manually, which may hide the overlay information. The featured video will be shown only on the **Portfolio Page**, not on the single item page.
+A video that replaces the featured image in portfolio listings. It shows in listings only, not on the project's page.
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Featured Video.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Featured Video with a video added.
+{% endhint %}
 
-* **Featured Video:** Upload the video material by clicking Add Video and then Add File for the video source.
-* **Autoplay:** Automatically starts the video when the portfolio item loads (default).
-* **Mute:** Plays the video silently. Leave this on with Autoplay, because browsers refuse to start an audible video without the visitor asking, for [this particular reason](https://developer.chrome.com/blog/autoplay).
-* **Controls:** Display video controls (play, pause, etc.) for user interaction.
-* **Loop:** Automatically restart the video when it finishes.
+* **Featured Video:** Click **Add Video**, then choose a **Video Source** (MP4, OGG or WEBM).
+* **Autoplay:** Plays the video when it scrolls into view, muted. On by default.
+* **Mute:** Turns off the sound. Shown when Autoplay is off, since an autoplaying video is always muted.
+* **Controls:** Shows the play button, volume and progress bar. With controls on, the hover layer doesn't show.
+* **Loop:** Plays the video again when it ends.
+
+***
 
 ### Other Settings
 
-Allows you to further customize your portfolio items with options to set custom hover colors, select the style of the hover overlay, and define the default state of the overlay, whether it should appear on hover, be hidden on hover, or always be visible.&#x20;
+Hover settings for this project's card in portfolio listings.
 
-These settings apply specifically to the Project Page (portfolio catalog).
+{% hint style="warning" %}
+Screenshot needed: Parameters and Options -> Other Settings.
+{% endhint %}
 
-<figure><img src="../../../.gitbook/assets/Creating a Portfolio Item - Other Settings.jpg" alt=""><figcaption></figcaption></figure>
-
-* **Custom Hover Background Color**: The color to apply to the hover layer.
+* **Custom Hover Background Color**: The color of the hover layer on this project.
 * **Custom Hover Text Color**: The color of the title and subtitle on that layer.
-* **Hover Effect Style**: _Use from Theme Options_, _No hover effect_, _Full background hover_ or _Distanced background hover_.
-* **Hover Layer State**: _Show on Hover_, _Always Show_ or _Hide on Hover_.
+* **Hover Effect Style**: **Use from Theme Options**, **No hover effect**, **Full background hover** or **Distanced background hover**.
+* **Hover Layer State**: **Show on Hover**, **Always Show** or **Hide on Hover**. Shown unless Hover Effect Style is **No hover effect**.
 
-## Setting Up Item Types
+***
 
-With the common settings for portfolio items outlined, we will now explore the detailed settings for each portfolio item type specified in the **Project Layout** tab.
+### Item types
 
-Here are the available item types for the portfolio:
+Each item type is a layout for the project's page. Its own settings are on its page:
 
 * [**Side Portfolio**](side-portfolio.md)
 * [**Columned**](columned.md)
