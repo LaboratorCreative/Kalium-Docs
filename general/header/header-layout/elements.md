@@ -78,7 +78,7 @@ Screenshot needed: the Logo element's settings, Content tab, with Image set to S
 **Sticky Header** section, shown while the header's Sticky Header is on:
 
 * **Logo Image**: a different logo while the header is stuck.
-* **Logo Width** (per device): its width while stuck.
+* **Logo Width** (one value for every device): its width while stuck.
 
 **Transparent Header** section, shown while the header's Transparent Header is on:
 
