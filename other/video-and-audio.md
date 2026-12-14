@@ -8,7 +8,7 @@ description: >-
 
 Kalium replaces WordPress's plain media player with a themed one, so video and audio match the rest of your site rather than looking like a browser default.
 
-The settings are at **Appearance -> Customize -> General -> Media**, and they apply to **every** video and audio on your site at once.
+The settings are at **Appearance** -> **Customize** -> **General** -> **Media**, and they apply to **every** video and audio on your site at once.
 
 <figure><img src="../.gitbook/assets/video-audio.jpg" alt="" width="349"><figcaption></figcaption></figure>
 
@@ -50,7 +50,7 @@ Videos start on page load.
 Videos start when they scroll into view. **This is the one to use** if you want autoplay at all.
 
 {% hint style="warning" %}
-**Browsers block autoplay with sound.** Kalium mutes autoplaying media for you so it will actually start, otherwise browsers would simply refuse.
+**Browsers block autoplay with sound.** Kalium mutes an autoplaying video for you so it will actually start, otherwise browsers would simply refuse. Audio is never muted, since muted audio would play in silence. TODO(verify): whether a video autoplayed by the site-wide **When Visible on Viewport** setting is muted too; the theme mutes **Always** and the `autoplay` attribute.
 
 **Always** frequently doesn't work as expected, because a browser may decline to play a video the visitor hasn't scrolled to yet. **When Visible on Viewport** is far more reliable.
 {% endhint %}
@@ -99,7 +99,7 @@ Kalium adds several attributes WordPress doesn't have, including `playsinline` (
 That's **Autoplay Videos** here, not the individual videos.
 
 **A video won't autoplay.**\
-Browsers block audible autoplay. Kalium mutes autoplaying media so it can start, unless you've set `muted="false"` yourself. Prefer **When Visible on Viewport**.
+Browsers block audible autoplay. Kalium mutes an autoplaying video so it can start, unless the shortcode sets a `muted` attribute of its own. Audio with sound may not autoplay at all. Prefer **When Visible on Viewport**.
 
 **The video looks different in the editor than on the site.**\
 Expected. Kalium deliberately leaves the editor's media preview alone, so you see the plain player there and the themed one on your site. Check the front end.
