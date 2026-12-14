@@ -26,7 +26,7 @@
   * [Template Parts Settings](getting-started/theme-settings/template-parts.md)
   * [Custom Post Types Settings](getting-started/theme-settings/custom-post-types.md)
   * [Portfolio Settings](getting-started/theme-settings/portfolio.md)
-  * [Theme Backups](getting-started/theme-settings/theme-backups.md)
+  * [Version Control](getting-started/theme-settings/version-control.md)
   * [White Label](getting-started/theme-settings/white-label.md)
 * [Migrating from Kalium 3 to 4](getting-started/migrating-from-kalium-3-to-4/README.md)
   * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
