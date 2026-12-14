@@ -103,10 +103,11 @@ Your site stays up. That's the whole design.
 
 Say you want to change the "Add to cart" text on your shop to "Buy now".
 
-1. **Kalium -> Template Parts -> Snippets -> Add New**
-2. Name it **Change add to cart button text**
-3. Set **Snippet Type** to **PHP**
-4. Paste the code, no `<?php`, it's already there:
+1. Go to **Kalium** -> **Template Parts**, open the **Snippets** tab and click **Add New**.
+2. In the dialog, click **Create Snippet**.
+3. Name it **Change add to cart button text**.
+4. Leave **Snippet Type** on **PHP**, the default.
+5. Paste the code. Don't add `<?php`, it's already there:
 
 ```php
 add_filter( 'woocommerce_product_single_add_to_cart_text', function () {
@@ -114,13 +115,13 @@ add_filter( 'woocommerce_product_single_add_to_cart_text', function () {
 } );
 ```
 
-5. Leave **Placement** empty, this registers a filter, so it belongs early
-6. Leave **Execution Scope** on **Frontend**
-7. **Publish**
+6. Leave **Placement** empty. This registers a filter, so it belongs early.
+7. Leave **Execution Scope** on **Frontend**.
+8. Click **Publish**.
 
 Open a product page and the button reads "Buy now".
 
-If you later want the old text back, set the snippet to **Disabled** in the list. Nothing else to undo.
+If you later want the old text back, click **Disable** under the snippet in the list. Nothing else to undo.
 
 ***
 
