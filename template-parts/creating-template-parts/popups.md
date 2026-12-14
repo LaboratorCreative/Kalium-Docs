@@ -4,15 +4,15 @@ description: Content that opens over the page, with triggers and display rules.
 
 # Popups
 
-Popups are a powerful way to capture visitor attention and drive engagement on your website. Whether you're promoting a sale, collecting newsletter subscribers, displaying important announcements, or presenting exit offers, Kalium's popup system gives you complete control over when, where, and how your popups appear.
+This page covers creating a popup and every popup setting: triggers, display frequency, layout, overlay, closing, animation and device visibility. Use popups to promote a sale, collect newsletter sign-ups, show an announcement or make an exit offer.
 
 ### Getting Started
 
 #### Creating a Popup
 
-1. Navigate to **WordPress Admin -> Kalium -> Template Parts**
-2. Click the **Add New** button
-3. Select **Popup** as the template part type
+1. Go to **Kalium** -> **Template Parts**.
+2. Click **Add New**.
+3. In the **Add New Template Part** dialog, choose **Popup** and click **Create Popup**.
 4. Design your popup content using your preferred editor:
    * **Gutenberg** (default) - WordPress block editor
    * **Elementor** - If installed and active
