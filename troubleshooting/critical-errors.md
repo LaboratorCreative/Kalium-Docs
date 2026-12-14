@@ -105,9 +105,7 @@ Disable the matching template part, add the missing element, or reactivate the b
 
 ### Only the portfolio breaks
 
-Check that Advanced Custom Fields Pro is installed and active. The Portfolio extension needs it for its item settings. Install and activate it from **Kalium** -> **Plugins**.
-
-TODO(verify): whether portfolio pages throw a critical error while ACF Pro is inactive. The theme reads portfolio fields without ACF where it can.
+A missing Advanced Custom Fields Pro doesn't cause a critical error on portfolio pages: the theme reads saved portfolio settings without it. It does hide the portfolio item settings in the editor. Install and activate it from **Kalium** -> **Plugins**, then look for another cause in the error message.
 
 {% content-ref url="plugin-conflicts.md" %}
 [plugin-conflicts.md](plugin-conflicts.md)
