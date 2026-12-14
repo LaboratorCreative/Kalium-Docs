@@ -6,7 +6,7 @@ description: >-
 
 # Responsive Settings
 
-Kalium is responsive throughout: your site reflows to fit whatever screen it's viewed on. But "fits the screen" and "looks right on the screen" aren't the same thing, and that's what these settings are for.
+Your site reflows to fit whatever screen it's viewed on, but "fits the screen" and "looks right on the screen" aren't the same thing. This page covers the settings that hold a value per device, and where to change columns, text size, visibility and the mobile menu for phones and tablets.
 
 **Many Kalium settings can hold a different value per device.** A heading that's 48px on a desktop can be 28px on a phone. A grid that's four columns wide can be one.
 
@@ -14,29 +14,53 @@ Kalium is responsive throughout: your site reflows to fit whatever screen it's v
 
 ### Setting a different value per device
 
-Look for the small **device icons** beside a setting's label. Where they appear, the setting is responsive.
+Look for the small **device icon** beside a setting's name. Where it appears, the setting is responsive.
 
-1. Find the setting, spacing, font size, column counts and padding usually are
-2. Click the **device icon** for tablet or mobile
-3. Set the value for that device
+1. Find the setting, for example a font size, a gap or a column count.
+2. Pick the device: click the device icon beside the setting, or a device button at the bottom of the Customizer.
+3. Set the value for that device.
+4. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/responsive.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: a builder element's Columns setting with its device icon open, beside the Customizer's device buttons at the bottom of the panel, with the preview on Mobile.
+{% endhint %}
 
-**A device with no value set inherits from the next size up.** So a value set for desktop applies to tablet and mobile until you give those their own. This is why you only need to change the sizes that actually need changing.
+Picking a device in one place switches it in the other, and in the preview. The devices cover these widths:
+
+* **Desktop** values apply on every screen, unless you set a value for a smaller device.
+* **Tablet** values apply on screens up to 992px wide.
+* **Mobile** values apply on screens up to 768px wide.
+
+**A device with no value set inherits from the next size up.** So a value set for desktop applies to tablet and mobile until you give those their own, and a tablet value also reaches phones. Change only the sizes that need it.
+
+The builder works the same way. See [Responsive editing](../builder/README.md#responsive-editing).
 
 {% hint style="info" %}
-Getting this wrong is the single most common cause of "it looks fine on my computer but broken on my phone". Before assuming something is a bug, check whether the setting has device icons and what the mobile value is.
+Getting this wrong is the most common cause of "it looks fine on my computer but broken on my phone". Before assuming something is a bug, check whether the setting has a device icon and what the mobile value is.
 {% endhint %}
 
 ***
 
 ### Changing the number of columns on mobile
 
-Column settings are responsive. Open the one for the area you're changing, switch to the mobile icon, and set the count:
+Lists of posts and products are laid out in the builder, and their **Columns** setting is on the list's element. It holds a value per device, from 1 to 6.
 
-* **Customize -> Blog -> Blog Page -> Columns**
-* **Customize -> Portfolio -> Portfolio Page -> Columns**
-* **Customize -> WooCommerce -> Product Catalog -> Product Columns**
+**Blog, search and custom post type archives**\
+The **Posts Loop** element of the layout, for example in **Appearance** -> **Customize** -> **Blog** -> **Archive Page**. A new Posts Loop has 3 columns on desktop, 2 on tablet and 1 on mobile. See [Archive Page](../post-types/blog/archive-page.md#posts-loop).
+
+**Shop**\
+The **Products Loop** element in **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog**. If the page has a **Columns Switcher**, a customer's pick there overrides the desktop **Columns** for that customer. See [Products Loop](../post-types/woocommerce/product-catalog/README.md#products-loop).
+
+**Portfolio**\
+**Columns** under **Grid Options** in **Appearance** -> **Customize** -> **Portfolio** -> **Portfolio Page**. See [Portfolio Page](../post-types/portfolio/portfolio-page.md).
+
+To change an element's columns per device:
+
+1. Open the layout, for example **Blog** -> **Archive Page**.
+2. Click the **Posts Loop** in the dock.
+3. Pick **Mobile** with the device icon beside **Columns**.
+4. Set **Columns** to 1.
+5. Click **Publish**.
 
 One column is usually right for phones. Two can work for a product grid if the images are simple.
 
@@ -44,43 +68,44 @@ One column is usually right for phones. Two can work for a product grid if the i
 
 ### Changing text size on mobile
 
-1. Go to **Kalium -> Typography**
-2. Open the font or appearance setting for the element you want to change
-3. Switch to the **mobile** device icon
-4. Set the size there
+1. Go to **Appearance** -> **Customize** -> **Styling** -> **Typography**.
+2. Click the setting's field, for example **H1**.
+3. Pick **Mobile** in the setting's label.
+4. Set the size.
+5. Click **Publish**.
 
 Phones get their own size and your desktop layout is untouched.
 
 Headings are the usual culprit. A 56px display heading that looks striking on a desktop is overwhelming on a phone, 28 to 32px is more typical.
 
-{% content-ref url="../typography/font-sizes.md" %}
-[font-sizes.md](../typography/font-sizes.md)
+{% content-ref url="../styling/typography.md" %}
+[typography.md](../styling/typography.md)
 {% endcontent-ref %}
+
+A builder element's own **Typography** setting holds values per device too. See [Element Settings](../builder/element-settings.md).
 
 ***
 
 ### Hiding something on mobile
 
-Many areas have a **Visible On** or **Enable On** control listing the three devices. Turn off the device where it shouldn't appear:
+Several places list the three devices, so you can turn one off:
 
-* **Customize -> Sidebars -> Visible On**
-* **Customize -> Header -> Sticky Header -> Enable On**
-* Template Part **Container Settings -> Visibility**
-* Builder elements have their own per-device visibility
+* **Builder elements**: **Visible On**, in the **Content** tab's **Responsive** section. See [Element Settings](../builder/element-settings.md).
+* **The sticky header**: **Enable On**, in a header's **Sticky Header** settings. See [Sticky Header](../general/header/sticky-header.md).
+* **The transparent header**: **Enable On**, in a header's **Transparent Header** settings. See [Transparent Header](../general/header/transparent-header.md).
+* **Template parts**: **Visibility**, in a part's Container Settings. See [Container Settings](../template-parts/settings/container-settings.md).
 
 Where no such control exists, a CSS snippet with a media query will do it.
-
-{% content-ref url="../template-parts/settings/container-settings.md" %}
-[container-settings.md](../template-parts/settings/container-settings.md)
-{% endcontent-ref %}
 
 ***
 
 ### When the mobile menu takes over
 
-**Appearance -> Customize -> Header -> Mobile Menu -> Breakpoint** sets the screen width below which the mobile menu replaces the desktop one.
+**Breakpoint**, in **Appearance** -> **Customize** -> **Header** -> **Global Header** -> **Mobile Menu**, sets the screen width at and below which the mobile menu replaces the header. It's 768px by default.
 
 Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
+
+**Visible On** uses the fixed device widths above, not the breakpoint. If you change **Breakpoint**, an element hidden on **Mobile** doesn't follow it.
 
 {% content-ref url="../general/header/mobile-menu.md" %}
 [mobile-menu.md](../general/header/mobile-menu.md)
@@ -92,9 +117,7 @@ Raise it if your menu has many items and starts wrapping on tablets. Lower it if
 
 When a grid reflows to one column, images with different shapes can make the page look untidy, one portrait, one landscape, one square.
 
-Set an **Aspect Ratio** in the area's **Featured Image** settings. Every image is then cropped to the same shape, and the grid stays even at any width.
-
-After changing an aspect ratio, regenerate your thumbnails so existing images are recut.
+Set an **Aspect Ratio** on the card's **Post Image** element. Every image is then shown in the same shape, and the grid stays even at any width. **Aspect Ratio** holds a value per device too. See [Post Card](../post-types/blog/post-card.md).
 
 ***
 
