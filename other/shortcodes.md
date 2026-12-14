@@ -1,16 +1,17 @@
 ---
 description: >-
-  Small tags that drop dynamic content, the copyright line, social icons, a
-  template part, into places that only accept text.
+  Every shortcode Kalium registers, with its attributes: the copyright line,
+  social icons, sections, snippets, like and share buttons, the date, and the
+  video and audio additions.
 ---
 
 # Shortcodes
 
-A shortcode is a short tag in square brackets that WordPress swaps for real content when the page loads. `[date format="Y"]` becomes 2026. `[kalium_social_icons]` becomes your row of social links.
+A shortcode is a short tag in square brackets that WordPress replaces with content when the page loads. This page lists every shortcode Kalium registers, with its attributes and defaults, and what to check when one doesn't work.
 
-They're useful wherever you can type text but can't drop in a proper element, a widget, a text field, the middle of a paragraph.
+`[date format="Y"]` becomes the current year, and `[kalium_social_icons]` becomes your row of social links. Shortcodes help wherever you can type text but can't add an element.
 
-**Two of them are already on your site.** Kalium's default footer puts `[kalium_site_info]` and `[kalium_social_icons]` into its first two widget areas, which is why the copyright year updates itself.
+Kalium's footer templates already use one. Every footer template except **Minimal** prints its copyright line with `[kalium_site_info]` in a **Text** element, which is why the year updates itself.
 
 ***
 
@@ -20,51 +21,63 @@ They're useful wherever you can type text but can't drop in a proper element, a 
 | --- | --- |
 | Post and page content | Yes |
 | The builder's **Text** element | Yes |
-| Text widgets | Yes, Kalium adds this; WordPress doesn't have it |
-| WPBakery text elements | Yes |
-| Theme option text fields | Only where the field says so |
-| Custom JavaScript fields | No |
+| Text widgets | Yes |
+| WPBakery's **Text Block** | Yes |
+| Other builder and Customizer text fields | Only where the field says so |
 
-Fields that accept shortcodes tell you: *"HTML and shortcodes are supported."*
+A field that runs shortcodes says *HTML and shortcodes are supported.* below it, as the builder's **Text** element does.
 
 {% hint style="info" %}
-**A shortcode printing as plain text** means the field you put it in doesn't process shortcodes. Move it to page content, a text widget, or a builder Text element.
+**A shortcode prints as plain text** when the field you put it in doesn't run shortcodes. Move it to page content, a text widget or a builder **Text** element.
 {% endhint %}
 
 ***
 
-## The copyright line
+### All shortcodes
 
-### `[kalium_site_info]`
+| Shortcode | Shows | Registered |
+| --- | --- | --- |
+| `[kalium_site_info]` | The copyright line | Always |
+| `[kalium_social_icons]` | A social icons group | Always |
+| `[lab_social_networks]` | The global social icons, older form | Always |
+| `[kalium_section]` | A **Section** template part | While **Template Parts Extension** is on |
+| `[kalium_snippet]` | A **Snippet** template part | While **Template Parts Extension** is on |
+| `[kalium_ajax_like_button]` | A like button with its count | Always |
+| `[kalium_portfolio_share_buttons]` | A portfolio item's share buttons | Always |
+| `[date]` | Today's date | Unless a plugin already registered `[date]` |
 
-This is what builds the line at the bottom of your site.
+Kalium also adds attributes to WordPress's `[video]` and `[audio]` (see [Video and audio](#video-and-audio)). The WPBakery elements Kalium adds are shortcodes too, such as `[lab_blog_posts]`, but you add those through WPBakery. See [WPBakery](page-builders/wpbakery.md).
+
+***
+
+### The copyright line
+
+#### `[kalium_site_info]`
 
 | Attribute | Default |
 | --- | --- |
-| `display` | `{copyright} {year} {site_title} – {theme_credits}` |
+| `display` | `{copyright} {year} {site_title}`, then a dash and `{theme_credits}` |
 
-Four placeholders are swapped for real values:
+Four placeholders are replaced with real values:
 
 | Placeholder | Becomes |
 | --- | --- |
 | `{copyright}` | © |
 | `{year}` | The current year |
-| `{site_title}` | Your site name from **Settings -> General** |
-| `{theme_credits}` | "WordPress theme by Laborator", linked |
+| `{site_title}` | Your **Site Title** from **Settings** -> **General** |
+| `{theme_credits}` | "WordPress theme by Laborator", with a link |
 
-**To remove the theme credit** while keeping a year that updates itself, use:
+To remove the theme credit and keep a year that updates itself:
 
 ```
 [kalium_site_info display="{copyright} {year} {site_title}"]
 ```
 
-Anything that isn't a placeholder is printed as written, so you can put your own wording around them:
+Anything that isn't a placeholder prints as you wrote it:
 
 ```
 [kalium_site_info display="{copyright} {year} {site_title}. All rights reserved."]
 ```
-
-This is the cleanest way to change the footer branding.
 
 {% content-ref url="../general/footer/adding-editing-content.md" %}
 [adding-editing-content.md](../general/footer/adding-editing-content.md)
@@ -72,52 +85,64 @@ This is the cleanest way to change the footer branding.
 
 ***
 
-## Social icons
+### Social icons
 
-### `[kalium_social_icons]`
+#### `[kalium_social_icons]`
 
-Shows the accounts you've set once under **Appearance -> Customize -> General -> Social Icons**. The shortcode takes the list from there, the attributes only change how it looks.
+Shows the icons of a social icons group from **Appearance** -> **Customize** -> **General** -> **Social Icons**. The attributes change only how they look.
 
 | Attribute | Values | Default |
 | --- | --- | --- |
+| `group` | A group's number, for example `2` | The **Global Social Icons** |
 | `icon` | `yes` / `no` | `yes` |
 | `label` | `yes` / `no` | `no` |
-| `spacing` | a number | theme default |
-| `size` | a number | theme default |
-| `radius` | `rounded`, `square`, or a value | none |
-| `outline` | `yes` / `no` | `no` |
-| `new_tab` | `yes` / `no` | theme default |
-| `no_follow` | `yes` / `no` | theme default |
+| `spacing` | The gap between icons: a number in pixels, or a value with a unit such as `1.5em` | The theme's gap |
+| `size` | The icon size: a number in pixels, or a value with a unit | The theme's size |
+| `radius` | `rounded` (a circle), `square`, or a value such as `8px` for a custom radius | No shape |
+| `outline` | `yes` / `no`, an outlined shape in place of a solid one | `no` |
+| `new_tab` | `yes` / `no` | `yes` |
+| `no_follow` | `yes` / `no` | `no` |
 
-Six color attributes take either `brand`, each network's own color, or any CSS color:
+Six color attributes take `brand`, each icon's **Brand Color**, or any CSS color:
 
-`color` · `color_hover` · `label_color` · `label_hover` · `background` · `background_hover`
+| Attribute | Colors |
+| --- | --- |
+| `color` | The icons |
+| `color_hover` | The icons on hover |
+| `label_color` | The labels |
+| `label_hover` | The labels on hover. TODO(verify): this attribute has no effect in the current code (the shortcode passes `label_hover`, while `kalium_social_networks()` reads `label_hover_color`). |
+| `background` | The shapes |
+| `background_hover` | The shapes on hover. Empty, it follows `background` |
 
 ```
-[kalium_social_icons icon="yes" label="no" radius="rounded" background="brand"]
+[kalium_social_icons group="2" radius="rounded" background="brand"]
 ```
+
+Each group shows its number, and a shortcode example, below its icons in the Customizer. A deleted group's number shows the **Global Social Icons**.
 
 {% hint style="info" %}
-**Nothing appears?** No accounts are set under **Customize -> General -> Social Icons**. The shortcode has no list of its own.
+**Nothing appears?** The group has no icons, or `icon` and `label` are both `no`.
 
-**A color attribute is ignored?** `background` and `outline` need a shape to work with. Set `radius` first.
+**`background` or `outline` is ignored?** They need a shape. Set `radius` first.
 {% endhint %}
 
 {% content-ref url="social-icons.md" %}
 [social-icons.md](social-icons.md)
 {% endcontent-ref %}
 
-### `[lab_social_networks]`
+#### `[lab_social_networks]`
 
-The original social shortcode, kept working for sites built with earlier versions of the theme. **Existing uses keep working**, so there's no need to convert them. Use `[kalium_social_icons]` for anything new.
+The original social shortcode, kept so that older pages keep working. It shows the **Global Social Icons** as labels. Use `[kalium_social_icons]` for anything new.
 
 ***
 
-## Template parts and snippets
+### Template parts and snippets
 
-### `[kalium_section]`
+Both shortcodes are registered only while **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts**. The Template Parts list shows each section's and snippet's tag in its **Shortcode** column.
 
-Drops a Template Part of type **Section** into content, wherever you put the tag.
+#### `[kalium_section]`
+
+Places a template part of type **Section** where you put the tag.
 
 | Attribute | Values | Default |
 | --- | --- | --- |
@@ -128,29 +153,29 @@ Drops a Template Part of type **Section** into content, wherever you put the tag
 [kalium_section id="482"]
 ```
 
-Display conditions are skipped by default. You're placing it deliberately, so it appears where you put it. Set `check_conditions="yes"` to honor them anyway.
+Display Conditions are skipped by default, so the section shows where you put it. Set `check_conditions="yes"` to show it only where its conditions match.
 
 {% hint style="info" %}
-**Nothing renders?** The ID must belong to a template part whose Type is **Section**. A Header, Footer, Page or Popup part returns nothing at all.
+**Nothing renders?** The ID must belong to a template part whose **Type** is **Section**. Any other type shows nothing.
 {% endhint %}
 
-### `[kalium_snippet]`
+#### `[kalium_snippet]`
 
-Runs a Template Part of type **Snippet** inside content. The Template Parts list shows the ready-made tag in its **Shortcode** column.
+Runs a template part of type **Snippet** in place of the tag.
 
 | Attribute | Values | Default |
 | --- | --- | --- |
 | `id` | The snippet's ID | `0` |
 | `check_conditions` | `yes` / `no` | `no` |
-| anything else | Any text value | None |
+| Any other attribute | Any text | None |
 
 ```
 [kalium_snippet id="512" title="Hello" count="3"]
 ```
 
-Any extra attribute you add is handed to the snippet's code, which is how one snippet can produce different output in different places.
+Any other attribute you add is passed to the snippet's code, so one snippet can print different output in different places.
 
-Only a **published** snippet runs. A disabled one returns nothing.
+Only an enabled snippet runs. A disabled one shows nothing.
 
 {% content-ref url="../template-parts/creating-template-parts/code-snippets/" %}
 [code-snippets](../template-parts/creating-template-parts/code-snippets/)
@@ -158,92 +183,99 @@ Only a **published** snippet runs. A disabled one returns nothing.
 
 ***
 
-## Portfolio
+### Likes and sharing
 
-### `[kalium_portfolio_share_buttons]`
+#### `[kalium_ajax_like_button]`
 
-The share buttons from a portfolio project, usable anywhere.
-
-| Attribute | Default |
-| --- | --- |
-| `id` | The current post |
-
-Which networks appear, and whether they show as text or icons, both come from **Customize -> Portfolio -> Project Page -> Social Sharing**.
-
-### `[kalium_ajax_like_button]`
-
-The like button with its count.
+The like button, with its count.
 
 | Attribute | Default |
 | --- | --- |
 | `id` | The current post |
 
-Likes are switched on per area, for the portfolio grid that's **Customize -> Portfolio -> Portfolio Page -> Like Feature**.
+It shows only for a post whose post type has likes:
+
+* A custom post type, with **Post Likes** on in **Kalium** -> **Settings** -> **Custom Post Types**. See [Post Likes](../post-types/custom-post-types/post-likes.md).
+* A portfolio post type, with **Like Feature** on in **Appearance** -> **Customize** -> **Portfolio** -> **Portfolio Page**.
+
+For any other post, it shows nothing.
+
+#### `[kalium_portfolio_share_buttons]`
+
+A portfolio item's share buttons.
+
+| Attribute | Default |
+| --- | --- |
+| `id` | The current post |
+
+The networks come from **Share Networks**, and the look (**Labels** or **Icons**) from **Layout**, both in **Appearance** -> **Customize** -> **Portfolio** -> **Project Page** -> **Social Sharing**. For a post that isn't a portfolio item, the first portfolio post type's settings apply.
 
 ***
 
-## Dates
+### Dates
 
-### `[date]`
+#### `[date]`
 
 Prints today's date.
 
 | Attribute | Default |
 | --- | --- |
-| `format` | Your date format from **Settings -> General** |
+| `format` | Your **Date Format** from **Settings** -> **General** |
 
 ```
 [date format="Y"]
 ```
 
-That prints just the year, handy in a copyright line.
+That prints the year alone.
 
 {% hint style="info" %}
-Kalium only registers `[date]` if no plugin has already claimed it. If the output looks unfamiliar, another plugin owns the tag.
+Kalium registers `[date]` only if no plugin has registered it first. If the output looks unfamiliar, another plugin owns the tag.
 {% endhint %}
 
 ***
 
-## Video and audio
+### Video and audio
 
-Kalium takes over WordPress's own `[video]` and `[audio]` shortcodes to use a better player and accept some extra attributes.
+Kalium adds attributes to WordPress's own `[video]` and `[audio]` shortcodes.
 
 | Attribute | Values | Applies to |
 | --- | --- | --- |
-| `playsinline` | `yes` / `no`, play inline on iPhone instead of going fullscreen | video |
-| `object_fit` | `contain` / `cover`, how the video fills its box | video |
-| `controls` | `yes` / `no`, lets you hide the controls | both |
-| `poster` | An attachment ID as well as a URL | both |
-
-`autoplay` also gains a third value:
-
-**`autoplay="on-viewport"`** starts playback when the video scrolls into view rather than on page load. **This is the one to use**, browsers block most autoplay on load, but allow this.
+| `autoplay` | Also takes `on-viewport`: starts playback when the video scrolls into view | video |
+| `playsinline` | `yes` / `no`: plays inline on iPhone instead of going full screen | video |
+| `object_fit` | `contain` / `cover`: how the video fills its box | video |
+| `controls` | `yes` / `no`: shows or hides the controls | both |
+| `poster` | An attachment ID as well as a URL. On `[audio]`, adds an image | both |
 
 ```
 [video src="film.mp4" autoplay="on-viewport" object_fit="cover" playsinline="yes"]
 ```
 
-**Site-wide settings** live at **Customize -> General -> Media**: which player is used, whether videos autoplay and repeat, and whether YouTube links use YouTube's player or the theme's. An attribute on the shortcode always beats the site-wide setting.
+The site-wide settings are in **Appearance** -> **Customize** -> **General** -> **Media**, among them **Media Player**, **Autoplay Videos**, **Auto Repeat** and **Default YouTube Player**. An attribute on the shortcode wins over the site-wide setting.
 
 {% hint style="info" %}
-**A video won't autoplay.** Browsers block autoplay with sound. Kalium mutes autoplaying video for you, unless you've set `muted="false"` yourself, which stops it starting. Prefer `autoplay="on-viewport"`.
+**A video won't autoplay.** Browsers block autoplay with sound. Kalium mutes an autoplaying `[video]` for you, unless the shortcode sets `muted` itself. `[audio]` is never muted. `autoplay="on-viewport"` is the most reliable choice.
 
-**Every video on the site autoplays.** That's **Customize -> General -> Media -> Autoplay Videos**, not the shortcode.
+**Every video on the site autoplays.** That's **Autoplay Videos** in **General** -> **Media**, not the shortcode.
 
-**The video looks different in the editor than on the site.** Expected, Kalium doesn't theme the editor's preview. Check the front end.
-
-**`[audio]` is tiny.** Without a poster it defaults to a narrow bar. Set a `width`, or give it a `poster` image.
+**`[audio]` is small.** Without a `poster`, it's a narrow bar. Set a `width`, or add a `poster` image.
 {% endhint %}
+
+{% content-ref url="video-and-audio.md" %}
+[video-and-audio.md](video-and-audio.md)
+{% endcontent-ref %}
 
 ***
 
 ### When a shortcode doesn't work
 
 **It prints as plain text.**\
-The field doesn't process shortcodes. Move it to page content, a text widget, or a builder Text element.
+The field doesn't run shortcodes. Move it to page content, a text widget or a builder **Text** element.
 
 **`[acf]` does nothing.**\
-Kalium switches ACF's shortcode off deliberately. Use a builder element or a template part to show a custom field.
+Kalium turns off ACF's shortcode. Use a builder element or a template part to show a custom field.
 
-**Nothing appears where a shortcode should be.**\
-For `[kalium_section]` and `[kalium_snippet]`, check the ID is right and the part is the correct Type and published. A PHP snippet that outputs nothing shows nothing. That's not an error.
+**`[kalium_section]` or `[kalium_snippet]` shows nothing.**\
+Check that **Template Parts Extension** is on, that the ID is right, and that the template part has the right **Type** and is enabled. A PHP snippet that prints nothing shows nothing, and that isn't an error.
+
+**`[kalium_ajax_like_button]` shows nothing.**\
+The post's type has no likes. See [Likes and sharing](#likes-and-sharing).
