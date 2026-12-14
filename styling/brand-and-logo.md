@@ -1,22 +1,87 @@
 ---
-description: Your logo, favicon and the browser colors that go with them.
+description: >-
+  Your site title, tagline, site logo, site icon and tab color in General ->
+  Brand, and where the logo in a header is set.
 ---
 
 # Brand and Logo
 
-In Kalium, setting up your site's branding is quite simple. You can easily manage your branding elements through the **Appearance** -> **Customize** -> **Styling** -> **Brand** section. You have the option to use a logo or not by switching the toggle. This area allows you to customize the following key brand elements:
+This page covers the brand settings in **General** -> **Brand**, and how they reach the logo in your header. The logo a header shows, its width and its sticky and transparent versions are set on the header's **Logo** element.
 
-<figure><img src="../.gitbook/assets/logo-image.jpg" alt=""><figcaption></figcaption></figure>
+***
 
-* **Site Title**\
-  Set the name of your website, which will be displayed in various parts of your site and can enhance your site's identity.
-* **Tagline**\
-  Add a brief description or slogan for your website, giving visitors a quick insight into what your site is about.
-* **Site Logo**\
-  Upload your logo to represent your brand visually across your website. You can choose to enable or disable the display of the logo as needed.
-  * **Logo Width**\
-    Adjust the width of your logo to fit your site's design. Responsive options are available, allowing you to set different logo widths for various devices (desktop, tablet, and mobile) to make sure your logo looks perfect on all screen sizes.
-* **Site Icon**\
-  The Site Icon is the small image you see in browser tabs, bookmark bars, and within the WordPress mobile apps also known as the favicon. It’s an important branding element for a professional appearance. The icon should be square and at least `512 × 512` pixels in size.
-* **Tab Color**\
-  This color applies only on browsers that support the `theme-color` feature. It appears on some browsers that support it, allowing you to match your tab color with your site's branding.
+### Brand settings
+
+Go to **Appearance** -> **Customize** -> **General** -> **Brand**.
+
+{% hint style="warning" %}
+Screenshot needed: General -> Brand with Site Title, Tagline, the Site Logo switch on with an image picked, Logo Width, the note about the header builder, Site Icon and Tab Color.
+{% endhint %}
+
+**Site Title**\
+Your site's name, the WordPress setting of the same name. The **Logo** element shows it when there's no logo image, or beside the image when you turn on its **Site Title**.
+
+**Tagline**\
+A short description or motto of your site, the WordPress setting of the same name. The **Logo** element shows it when you turn on its **Tagline**.
+
+**Site Logo**\
+Turn it on, then click **Select Site Logo** to pick your logo image. This is the image a **Logo** element draws when its **Image** is **Site Logo**, its default. While the switch is off, those Logo elements show the site title instead.
+
+**Logo Width**\
+Shown while **Site Logo** is on. The logo's width in pixels, per device, starting at 150. A **Logo** element uses this width on each device where its own **Logo Width** is empty.
+
+**Site Icon**\
+The small image browsers show in tabs and bookmarks, the WordPress setting of the same name. It should be square and at least `512 × 512` pixels.
+
+**Tab Color**\
+The color of the browser's tab or toolbar, in browsers that support the `theme-color` feature. Other browsers ignore it. It starts on **Color 1** of your Style Tokens.
+
+**General** -> **Brand** has no sticky or transparent logo, and no logo per header. Those are on the **Logo** element.
+
+{% hint style="info" %}
+Click **Preview Style Guide** in the section's title bar to see your logo in the Style Guide, in the preview. See [Style Guide](style-guide.md).
+{% endhint %}
+
+***
+
+### Set the logo of a header
+
+1. Go to **Appearance** -> **Customize** -> **Header**.
+2. Open the header you want to change, for example **Global Header**.
+3. Click the **Logo** element in the builder.
+4. In **Image**, choose **Site Logo**, **Custom** or **None**.
+5. For **Custom**, click **Select Logo** and pick the image.
+6. Optional: set **Logo Width** per device.
+7. Click **Publish**.
+
+**Site Logo** uses the logo from **General** -> **Brand**. **None** shows text only.
+
+The **Logo** element's Content tab also holds:
+
+* **Site Title** and **Tagline**: each shown beside the image when you turn it on, with its own text.
+* **Sticky Header**: a **Logo Image** and **Logo Width** used while the header is stuck. The section shows when the header has **Sticky Header** on.
+* **Transparent Header**: a **Logo Image** and **Logo Width** used while the header is transparent, such as a white logo over a dark image. The section shows when the header has **Transparent Header** on.
+
+A **Logo Width** left empty shows Brand's **Logo Width** as its placeholder, and uses it.
+
+{% content-ref url="../general/header/header-layout/elements.md" %}
+[elements.md](../general/header/header-layout/elements.md)
+{% endcontent-ref %}
+
+***
+
+### A logo for one page
+
+A post or page can show its own logo in the header:
+
+1. Open the post or page in the block editor.
+2. Open the **Kalium** sidebar.
+3. Open the **Header** panel.
+4. Set **Custom Logo**, and **Sticky Logo** if the header sticks.
+5. Save the post or page.
+
+The page's logo takes the place of the image in every header **Logo** element on that page, except one whose **Image** is **None**. Footer logos keep their own.
+
+{% content-ref url="../general/header/in-page-options.md" %}
+[in-page-options.md](../general/header/in-page-options.md)
+{% endcontent-ref %}
