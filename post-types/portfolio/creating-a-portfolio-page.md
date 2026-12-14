@@ -25,7 +25,7 @@ This method is straightforward and requires no extra configuration, making it an
 
 ### Permalinks Structure
 
-The permalinks structure for the **Portfolio** post type is located in **Settings -> Permalinks**:
+The permalinks structure for the **Portfolio** post type is located in **Settings** -> **Permalinks**:
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio - Permalinks.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -49,13 +49,13 @@ Go to your WordPress dashboard and under **Pages** from the left-hand menu, and 
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio Page - Page Template.jpg" alt=""><figcaption></figcaption></figure>
 
-After selecting Portfolio Page template, click on **Parameters and Options -> Portfolio Settings** to override the options that you need:
+After selecting Portfolio Page template, click on **Parameters and Options** -> **Portfolio Settings** to override the options that you need:
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio - Page Template Option 1.jpg" alt=""><figcaption></figcaption></figure>
 
 * **Show Title & Description:** This option allows you to hide or show the portfolio title and description that is [defined here](portfolio-page.md#title-and-description). You can choose to disable this feature if you have custom content that you want to display above the portfolio.
 * **Custom Query:** This option provides a query builder that allows you to select specific items to appear on that page only. It enables you to customize the content displayed on the portfolio page according to your preferences.
-* **Masonry Style Portfolio:** Create a custom pattern for displaying portfolio images. It allows you to design a creative layout with various image formats that will align neatly based on the Masonry layout style. This section is covered **here**.
+* **Masonry Style Portfolio:** Create a custom pattern for displaying portfolio images. It allows you to design a creative layout with various image formats that will align neatly based on the Masonry layout style. Turning it on adds a **Masonry Items** tab, where you build the pattern row by row.
 * **Default Filter Category:** Set a default filter category that will be applied automatically when users visit the portfolio page.
 * **Hide "All" filter link from portfolio:** Drops the **All** entry from the filter row, which pairs with a default filter category.
 
@@ -93,7 +93,7 @@ This option alters the output of portfolio items displayed on the page. It allow
 
 ## Elementor Widget
 
-If you want to enhance your portfolio presentation beyond the default layout, Elementor’s powerful page builder offers a versatile solution. Elementor’s intuitive interface and extensive customization options enable you to create a visually appealing and highly functional portfolio page that aligns with your vision.
+If you want to enhance your portfolio presentation beyond the default layout, Elementor's page builder offers a versatile solution. Elementor’s intuitive interface and extensive customization options enable you to create a visually appealing and highly functional portfolio page that aligns with your vision.
 
 ### Create a New Page
 
