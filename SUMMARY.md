@@ -69,7 +69,7 @@
   * [Archive Page](post-types/blog/archive-page.md)
   * [Post Card](post-types/blog/post-card.md)
   * [Taxonomy Filter](post-types/blog/taxonomy-filter.md)
-  * [Post Page](post-types/blog/post-page.md)
+  * [Single Page](post-types/blog/single-page.md)
   * [Creating a Blog Page](post-types/blog/creating-a-blog-page.md)
   * [Creating a Blog Post](post-types/blog/creating-a-blog-post.md)
 * [Portfolio](post-types/portfolio/README.md)
