@@ -1,71 +1,101 @@
 ---
-description: Override the header on one page, post, product or project.
+description: >-
+  Change the header for one post, page or portfolio item in the block editor's
+  Kalium sidebar: show or hide it, make it transparent or sticky, and give the
+  page its own logo.
 ---
 
-# In Page Options
+# In-Page Options
 
-The **In Page Options** for headers allow you to customize the appearance and functionality of headers on individual pages, posts, or custom post types like Products and Portfolios.&#x20;
+A post, page or portfolio item can change the header for itself, in the **Header** panel of the block editor's **Kalium** sidebar. This page covers each setting in that panel and where it applies.
 
-This means you can tailor the header settings for each specific page or post, rather than applying a global header style across your entire site. This feature provides flexibility to adjust the header layout, visibility, and other settings to match the unique needs of each content type.
+***
 
-The options you set for specific page[^1], will always take precedence over those configured in the Customizer.
+### Change the header for one page
 
-By using these options, you can create a more personalized and cohesive look for different sections of your site, enhancing the overall user experience.&#x20;
+1. Open the post or page in the block editor.
+2. Click the **Kalium** icon in the editor's toolbar to open the Kalium sidebar. If the icon isn't there, open the sidebar from the editor's ⋮ menu.
+3. Open the **Header** panel.
+4. Change the settings you need.
+5. Save the post or page.
 
-To edit header options, in the post editor page, go to **Parameters and Options** -> **Page Options** then the header settings are split in two tabs: **Header Options** and **Logo & Menu** as shown below:
+{% hint style="warning" %}
+Screenshot needed: the block editor's Kalium sidebar with the Header panel open, showing Header, Transparent Header, Sticky Header, Custom Logo and Sticky Logo.
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/In Page Header Options.jpg" alt=""><figcaption><p>In Page header options</p></figcaption></figure>
+The settings here win over the header's own for that page. Each one starts on **Inherit** or empty, which leaves the header as you set it in **Appearance** -> **Customize** -> **Header**.
 
-### Header Options
+{% content-ref url="../../other/kalium-sidebar.md" %}
+[kalium-sidebar.md](../../other/kalium-sidebar.md)
+{% endcontent-ref %}
 
-In this tab, you can customize the header container and apply your preferred styling options.​
+***
 
-#### Header Position
+### The Header panel
 
-Set the header position in relation with the page content, for example if you have a slider and want to show the header container over the slider/image then choose **Over the Content** (Absolute) otherwise the default option **Content Below (Static)** is applied.&#x20;
+**Header**\
+**Inherit** follows the site. **Hide** removes the header from this page, and hides every other setting in the panel. **Show** shows the **Global Header** on this page even while it's switched off. A header you added whose Display Conditions match the page still takes its place.
 
-This behavior can be adjusted in global site level by going to **Appearance -> Customize -> Header** and toggling **Transparent Header** option:
+**Transparent Header**\
+**Inherit** follows the header's **Transparent Header** switch and Display Conditions. **On** lays the header over the content on this page, even when the header's switch is off or its conditions don't match. **Off** keeps the header from being transparent on this page. See [Transparent Header](transparent-header.md).
 
-<figure><img src="../../.gitbook/assets/Transparent Header.jpg" alt="" width="327"><figcaption></figcaption></figure>
+**Spacing**\
+Shown when **Transparent Header** is **On**. The space above the content, in pixels, in place of the header's own **Spacing**. Left empty, the header's own applies. `0` removes it.
 
-When you select the **Over the Content** option, the **Header Spacing** setting will become available. This option allows you to adjust the spacing for the content that now extends from the very top of the page. This ensures that the content does not overlap with the header and maintains a clean and organized layout.
+**Sticky Header**\
+**Inherit** follows the header's **Sticky Header** switch. **On** makes the header stick on this page, even when its switch is off. **Off** keeps it from sticking. See [Sticky Header](sticky-header.md).
 
-#### Full-width Header
+**Custom Logo**\
+Click **Select Logo** to give this page its own logo. It replaces the image of the header's **Logo** element.
 
-As the name suggests, this option sets the header to span the full width of the page.
+**Logo Width**\
+Shown once you pick a **Custom Logo**. The logo's width in pixels, per device. A device left empty takes the next wider device's width.
 
-#### Header Styling
+**Sticky Logo**\
+The logo shown once the header sticks, in place of the Logo element's sticky **Logo Image**. Hidden while **Sticky Header** is **Off**.
 
-Enabling this option allows you to override the header style. Once you select **Yes**, all available [header style options](styling.md) as defined in the Customizer will become available.
+**Sticky Logo Width**\
+Shown once you pick a **Sticky Logo**. Its width in pixels once the header sticks, one value for every device.
 
-<div><figure><img src="../../.gitbook/assets/In Page Header Options - Header Style 1.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/In Page Header Options - Header Style 2.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/In Page Header Options - Header Style 3.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+{% hint style="info" %}
+**On** for **Transparent Header** or **Sticky Header** still follows the header's **Enable On** devices. A device left out there isn't transparent, or doesn't stick, whatever the page says.
+{% endhint %}
 
-### Logo & Menu
+***
 
-This tab allows you to change the logo and adjust menu options, including the ability to enable or disable the sticky header.
+### How the page's logo works
 
-<figure><img src="../../.gitbook/assets/In Page Header Option - Logo and Menu.jpg" alt=""><figcaption><p>Logo and Sticky Header settings</p></figcaption></figure>
+* The page's **Custom Logo** takes the place of the Logo element's image, whether that's **Site Logo** or **Custom**. A Logo element whose **Image** is **None** stays without one.
+* While the header is transparent, the Logo element's transparent **Logo Image** and **Logo Width** still win over the page's.
+* Only the header's logo changes. A Logo element in the footer keeps its own image.
 
-#### Custom Logo
+The Logo element's own settings are covered in [Elements](header-layout/elements.md).
 
-This option lets you set a unique logo for this specific page, overriding the default logo used throughout the site. It’s ideal for giving this page a distinct look while keeping the rest of your site consistent.
+***
 
-#### Custom Logo Width
+### Where these settings apply
 
-An optional setting to adjust the width of the custom logo on this page. Leaving it empty will retain the logo’s original dimensions.
+**Transparent Header**, **Spacing**, **Sticky Header** and the logos apply where the post or page itself shows. The page you set as your posts page, or as your Shop page, shows an archive, so only **Header** applies there.
 
-#### Sticky Header
+TODO(verify): products. The **Header** panel is registered for products, but WooCommerce edits products in the classic editor, which has no Kalium sidebar (conflict C4).
 
-Enable or disable the sticky header for this specific page. If Enabled, it will display [style options](sticky-header.md#styling) for sticky header as defined in Customizer.
+The panel doesn't set a page's header colors, a full width header or a sticky header look. To give some pages a header of their own, add a header and set its Display Conditions to those pages. See [Custom Headers](custom-headers.md).
 
-#### Custom Sticky Logo
+***
 
-Set a different logo to display when the header is in the sticky state.
+### Coming from Kalium 4
 
-#### Sticky Header Style
+**Parameters and Options** -> **Page Options** no longer has the **Header Options** and **Logo & Menu** tabs. Their settings moved to the Header panel, with your saved values:
 
-Visible when **Sticky Header** is set to **Enable**. These style options will override the sticky header settings configured in the Customizer.
+| Kalium 4 setting | Header panel setting |
+| --- | --- |
+| **Header Position**: **Over the Content (Absolute)** | **Transparent Header**: **On** |
+| **Header Position**: **Content Below (Static)** | **Transparent Header**: **Off** |
+| **Header Spacing** | **Spacing** |
+| **Sticky Header**: **Enable** or **Disable** | **Sticky Header**: **On** or **Off** |
+| **Custom Logo** and **Custom Logo Width** | **Custom Logo** and **Logo Width** |
+| **Custom Sticky Logo** | **Sticky Logo**. TODO(verify): whether a page's Kalium 4 sticky logo carries over (conflict C1). |
 
-<div><figure><img src="../../.gitbook/assets/In Page Header Options - Sticky Style 1.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/In Page Header Options - Sticky Style 2.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+A Kalium 4 **Custom Logo Width** applied on desktop only, so the update stores it as the page's desktop width, with the site's width on tablet and mobile.
 
-[^1]: or any singular item such as: post, product, portfolio, etc.
+**Full-width Header**, **Header Styling** and **Sticky Header Style** have no setting in the panel. The update gives a page with its own Kalium 4 header styling a new header with that look, shown on that page through its Display Conditions. See [What Changes](../../getting-started/migrating-from-kalium-4-to-5/what-changes.md).
