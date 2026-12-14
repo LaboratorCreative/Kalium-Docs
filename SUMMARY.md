@@ -60,6 +60,7 @@
   * [Styling](general/footer/styling.md)
 * [Sidebars](general/sidebars/README.md)
   * [Sidebar Styles](general/sidebars/sidebar-styles.md)
+  * [Widget Areas](general/sidebars/widget-areas.md)
   * [Troubleshooting Sidebar](general/sidebars/troubleshooting-sidebar.md)
 
 ## Post Types
