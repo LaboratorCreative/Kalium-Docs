@@ -4,7 +4,7 @@ description: Moving, deactivating and reviewing your license through Freemius.
 
 # Managing Licenses
 
-Our licensing mechanism is efficiently managed by our trusted partner, [Freemius](https://freemius.com), ensuring a seamless and secure licensing experience for all our users.
+Licensing is managed by our partner, [Freemius](https://freemius.com).
 
 This account management system allows you to view, update, and renew your licenses with ease. Additionally, it provides an overview of your license status, renewal dates, theme download, and access to any related documentation.
 
