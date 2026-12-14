@@ -81,6 +81,7 @@
     * [Lightbox](post-types/portfolio/creating-a-portfolio-item/lightbox.md)
     * [Design Your Own](post-types/portfolio/creating-a-portfolio-item/design-your-own.md)
   * [Portfolio Post Types](post-types/portfolio/portfolio-post-types.md)
+* [Custom Post Types](post-types/custom-post-types/README.md)
 * [WooCommerce](post-types/woocommerce/README.md)
   * [General Settings](post-types/woocommerce/general-settings/README.md)
     * [Mini Cart](post-types/woocommerce/general-settings/mini-cart.md)
