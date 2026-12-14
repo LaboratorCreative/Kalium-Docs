@@ -100,6 +100,7 @@
   * [Product Page](post-types/woocommerce/product-page.md)
   * [Product Images](post-types/woocommerce/product-images.md)
   * [Cart](post-types/woocommerce/cart.md)
+  * [Checkout](post-types/woocommerce/checkout.md)
   * [My Account](post-types/woocommerce/my-account.md)
   * [Store Notice](post-types/woocommerce/store-notice.md)
 * [Search Page](post-types/search-page.md)
