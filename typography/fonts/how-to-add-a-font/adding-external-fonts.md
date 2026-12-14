@@ -1,39 +1,49 @@
 ---
-description: Loading a font from another service by linking its stylesheet.
+description: Add a font from another service by pasting the URL of its stylesheet.
 ---
 
 # Adding External Fonts
 
-Adding external fonts to your site is a straightforward process that involves linking to a stylesheet containing the web fonts you want to use. This method allows you to easily integrate fonts from external sources with minimal setup.
+An External font comes from a stylesheet another service hosts, one that holds `@font-face` rules. This page adds one by its URL and sets up its variants.
 
-### 1. Add a New Font
+***
 
-Navigate to the **Fonts** tab under **Kalium -> Typography**, then click on the "**+ Add Font**" button to start adding a new font.
+### Add the font
 
-<figure><img src="../../../.gitbook/assets/typography-font-1.jpg" alt=""><figcaption></figcaption></figure>
+1. Go to **Kalium** -> **Typography**.
+2. Click **Add Font**.
+3. Under **Font Source**, choose **External Fonts**.
+4. Click **Continue**.
+5. Paste the stylesheet's address into **Font Stylesheet URL:**.
+6. Check the variants that appear below the field. Kalium reads them from the stylesheet as soon as you paste a URL.
+7. Optional: under **Apply Font**, tick where the font applies.
+8. Click **Save Changes**.
 
-### 2. Choose the Font Source
+{% hint style="warning" %}
+Screenshot needed: Edit Font for an External font, with Font Stylesheet URL filled, two Font Variant boxes, the Fetch font variants and Add font variant buttons, and the preview on the right.
+{% endhint %}
 
-Select the font source, in this case **External Fonts** and click "**Continue ->**".&#x20;
+For example, to add Merriweather from Google's own stylesheet, the URL is `https://fonts.googleapis.com/css2?family=Merriweather`.
 
-<figure><img src="../../../.gitbook/assets/typography-external-font.jpg" alt=""><figcaption></figcaption></figure>
+Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
 
-### 3. Add the font URL&#x20;
+***
 
-In the “**Font Stylesheet URL**” field, you need to paste the URL of a stylesheet that includes the web fonts you want to use on your site. This stylesheet should contain `@font-face` rules, which define how the fonts are displayed.&#x20;
+### Variants
 
-For example, if you are adding the Merriweather font directly from Google Fonts, you would use a URL like `https://fonts.googleapis.com/css2?family=Merriweather`.&#x20;
+Each variant is a **Font Variant** box with three fields:
 
-This URL links directly to a stylesheet that includes the necessary font declarations, ensuring that the Merriweather font is properly loaded and applied to your site.
+* **Font Family:** the family name, as the stylesheet's `@font-face` rules write it.
+* **Font Style:** **Normal** or **Italic**.
+* **Font Weight:** from **Thin (100)** to **Black (900)**.
 
-<figure><img src="../../../.gitbook/assets/typography-external-2.jpg" alt=""><figcaption></figcaption></figure>
+The buttons below the boxes:
 
-### 5. Apply the Font
+* **Fetch font variants** reads the stylesheet again and replaces the variants. Kalium asks you to confirm when there are variants already.
+* **Add font variant** adds an empty box, for a variant you fill in by hand.
 
-Decide where you want the font to be applied, such as "Sitewide," "Headings," or "Paragraphs." By default, the font will be applied sitewide. If you want to use different fonts for different sections, you can customize the settings to apply one font to headings and another to paragraphs, or adjust as needed.
+**Remove**, in a box's title bar, deletes that variant. Drag the boxes to change their order.
 
-<figure><img src="../../../.gitbook/assets/typography-font-4.jpg" alt=""><figcaption></figcaption></figure>
-
-### 6. Save Changes
-
-After entering the stylesheet URL, click “**Save Changes**” to apply the font to your site. The font will automatically load from the external source and be available for use.
+{% hint style="info" %}
+Variants are read only when the URL is the first thing you enter. If you change the URL of a font that has variants, click **Fetch font variants**.
+{% endhint %}
