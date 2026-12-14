@@ -6,7 +6,7 @@ description: >-
 
 # White Label
 
-**Kalium -> Settings -> White Label** replaces Kalium's branding throughout the WordPress admin with your own, and hides the dashboard pages that reveal which theme the site is built on.
+**Kalium** -> **Settings** -> **White Label** replaces Kalium's branding throughout the WordPress admin with your own, and hides the dashboard pages and details that reveal which theme the site is built on.
 
 This is built for agencies. If you build sites for clients and would rather the admin say your studio's name than Kalium's, this is the section for it.
 
@@ -14,13 +14,15 @@ This is built for agencies. If you build sites for clients and would rather the 
 **This section only appears if your license includes the White Label feature.** If you can't see it in the settings navigation, that's why. See [Managing Licenses](../license/managing-licenses.md).
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/white-label.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> White Label with the switch on, showing Agency Details, Theme Details and the Hide switches, including Hide Site Health Section.
+{% endhint %}
 
 ***
 
 ### White Label
 
-The master switch. Everything below it applies only while this is on, so you can set it all up first and turn it on when you're ready.
+The master switch. The settings below it appear once it's on, and apply only while it stays on.
 
 ***
 
@@ -35,13 +37,13 @@ What appears in place of "Kalium".
 Where your name links to, your own site.
 
 **Agency Icon**\
-The icon shown beside it.
+The icon shown beside it. The recommended size is 64x64.
 
 ***
 
 ### Theme Details
 
-How the theme itself is presented under **Appearance -> Themes**.
+How the theme itself is presented under **Appearance** -> **Themes**.
 
 **Theme Name**\
 The name shown on the theme card.
@@ -50,18 +52,31 @@ The name shown on the theme card.
 The text underneath it.
 
 **Theme Screenshot**\
-The image on the card. Use one of the client's own site.
+The image on the card. Use one of the client's own site. The recommended size is 1200x900.
 
 ***
 
 ### Hide Extras
 
-Conceals version numbers and the details that identify the theme, then gives you seven switches for individual dashboard pages:
+Conceals the theme's version and the other details that identify it. On the Kalium dashboard this hides:
+
+* The plan name and version number in the dashboard's top bar
+* The update status, **System Status** and **Theme License** cards on Home
+* The hosting card on Home
+* The **Feature Request**, **Community**, **Documentation** and **Customer Support** cards on Home
+
+The copyright line and links in the dashboard footer are hidden whenever White Label is on, with or without this switch.
+
+***
+
+### Hiding pages and sections
+
+Seven more switches hide individual parts of the admin:
 
 * **Hide Plugins Page**
 * **Hide Starter Sites Page**
-* **Hide Template Parts**
-* **Hide Status Page**
+* **Hide Template Parts**, which also removes its section from Kalium -> Settings and its entry from the admin bar
+* **Hide Site Health Section**, which removes the Kalium Theme section from **Tools** -> **Site Health** -> **Info**
 * **Hide Changelog Page**
 * **Hide Account Page**
 * **Hide White Label Settings**
@@ -86,14 +101,14 @@ It isn't permanent. The section is still reachable by going straight to its addr
 {% endhint %}
 
 {% hint style="warning" %}
-**Hiding the Plugins page removes the only place bundled plugins can be installed and updated from.** Handle plugin updates before handing a site over, or leave that page visible.
+**Hiding the Plugins page removes the Kalium screen where bundled plugins are installed and updated.** Handle plugin updates before handing a site over, or leave that page visible.
 {% endhint %}
 
 ***
 
 ### If a dashboard page is missing
 
-Check the Hide switches here before assuming something broke. A missing **Starter Sites**, **Status**, **Changelog** or **Account** page is far more often a White Label switch than a fault.
+Check the Hide switches here before assuming something broke. A missing **Plugins**, **Starter Sites**, **Changelog** or **Account** page, a missing Kalium Theme section in Site Health, or a missing System Status card on Home is far more often a White Label switch than a fault.
 
 {% content-ref url="../dashboard.md" %}
 [dashboard.md](../dashboard.md)
