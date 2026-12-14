@@ -30,7 +30,7 @@ The description for the item can be set to stick to the top of the viewport, jus
 
 ### Stretched Gallery Container
 
-For a fullscreen gallery experience, you can stretch the gallery items to the edge of the viewport. Select the **Full Background** option in the **Gallery Type** to enable this feature and make the gallery extend to the full width and height of the viewport:
+For a fullscreen gallery experience, you can stretch the gallery items to the edge of the viewport. Select the **Full background** option in the **Gallery Type** to enable this feature and make the gallery extend to the full width and height of the viewport:
 
 <figure><img src="../../../.gitbook/assets/Side Portfolio - Stretch Gallery.jpg" alt="" width="299"><figcaption></figcaption></figure>
 
@@ -42,7 +42,7 @@ Please note that this effect is only visible on larger screens; on mobile device
 
 ### Stick Photos to Top
 
-**Stick Photos to Top** pins the gallery column to the top of the viewport instead of the description, which is the right way round when the description is the longer of the two.
+Shown when **Gallery Type** is **Full background**. **Stick Photos to Top** pins the gallery column to the top of the viewport instead of the description, which is the right way round when the description is the longer of the two.
 
 ### Gallery Columns Layout
 
