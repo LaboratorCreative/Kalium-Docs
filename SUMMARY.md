@@ -67,6 +67,7 @@
 
 * [Blog](post-types/blog/README.md)
   * [Archive Page](post-types/blog/archive-page.md)
+  * [Post Card](post-types/blog/post-card.md)
   * [Post Page](post-types/blog/post-page.md)
   * [Creating a Blog Page](post-types/blog/creating-a-blog-page.md)
   * [Creating a Blog Post](post-types/blog/creating-a-blog-post.md)
