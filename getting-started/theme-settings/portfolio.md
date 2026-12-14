@@ -14,7 +14,7 @@ description: >-
 
 ### Portfolio Extension
 
-**On by default.**
+**Off on a fresh install.** Turn it on before you add projects, or before you import them with **Tools -> Import -> WordPress**, which skips portfolio items while it's off.
 
 This loads the portfolio module, the Portfolio post type, its project layouts, its Customizer screens and its builder elements.
 
