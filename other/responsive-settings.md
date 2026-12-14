@@ -105,7 +105,7 @@ Where no such control exists, a CSS snippet with a media query will do it.
 
 Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
 
-**Visible On** uses the fixed device widths above, not the breakpoint. If you change **Breakpoint**, an element hidden on **Mobile** doesn't follow it.
+**Visible On** uses its own fixed widths: **Desktop** is 1200px and wider, **Tablet** 768px to 1199px, and **Mobile** narrower than 768px. It doesn't follow the breakpoint either. If you change **Breakpoint**, an element hidden on **Mobile** doesn't follow it.
 
 {% content-ref url="../general/header/mobile-menu.md" %}
 [mobile-menu.md](../general/header/mobile-menu.md)
