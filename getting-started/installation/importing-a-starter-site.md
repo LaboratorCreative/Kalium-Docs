@@ -1,49 +1,139 @@
 ---
-description: Start from a finished design and replace the content with your own.
+description: Start from a finished design, install it in a few clicks, and remove it again when you want to.
 ---
 
-# Importing a Starter Site
+# Installing a Starter Site
 
-{% embed url="https://www.youtube.com/watch?v=fx1gx1e0u9A" %}
+This page covers finding a starter site, installing it, and removing it again. A starter site is a complete demo website (pages, posts, menus, media, widgets and theme settings) built with Gutenberg, Elementor or WPBakery. Many starter sites come in more than one of them.
 
-Kalium offers a wide variety of full-paged starter sites, making it easy to kickstart your website for various types of businesses. These starter sites are crafted with Gutenberg, Elementor or WPBakery Page Builder, and many come in more than one of them. With each big update, new starter sites are added, providing you with a growing selection of sites to choose from for your business.
+{% hint style="info" %}
+Installing a starter site needs an active license. Without one, the install dialog shows **Active Subscription Required**. See [License](../license/README.md).
+{% endhint %}
 
-### Before You Begin
+### Finding a Starter Site
 
-Before importing any of our available starter sites, please make sure to check the system status. Go to the **Status** tab to ensure your server meets all requirements for a successful import. Settings that need attention are listed in red.
+Go to **Kalium** -> **Starter Sites**. The toolbar above the starter sites helps you narrow the list:
 
-### Step 1: Go to Starter Sites
+* **Page builder buttons:** **All**, **Gutenberg**, **Elementor** and **WPBakery**. Each button shows how many starter sites it has. Pick one to see only the starter sites made with that builder.
+* **Search:** type in the **Search by name or tag** field. It matches the starter site's name, its page builders and its tags, and works together with the page builder buttons. If nothing matches, the page says so, and **Clear search** empties the field.
+* **Columns:** two grid buttons beside the search switch between 3 and 4 columns. They show only when the screen is wide enough for 4, and your browser remembers the choice.
 
-First, access the Starter Sites section by navigating to the Kalium dashboard. In the top menu, click on “**Starter Sites**.” This section contains all the available starter sites:
+Each starter site card has an **Install** button and a **Preview** button. **Preview** opens the demo in a new tab.
 
-<figure><img src="../../.gitbook/assets/starter-sites-import.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Starter Sites, showing the page builder buttons with their counts, the search field, the columns buttons and a few cards.
+{% endhint %}
 
-### Step 2: Choose The Page Builder
+***
 
-Next, choose your preferred page builder. At the top right corner of the Starter Sites page, you will find a dropdown menu. Here, you can select Gutenberg, Elementor or WPBakery as your page builder. The list then shows only the starter sites available in that builder.&#x20;
+### Installing a Starter Site
 
-<figure><img src="../../.gitbook/assets/starter-site-import-1.jpg" alt=""><figcaption></figcaption></figure>
+1. Go to **Kalium** -> **Starter Sites**.
+2. Find the starter site you want, and click **Install** on its card.
+3. If the starter site comes in more than one page builder, pick a builder under **Select a Page Builder for {Name}**, then click **Next Step**.
+4. In the **Install {Name}** dialog, check the parts you want under **Content**.
+5. Review the **Required Plugins** column. These plugins are installed and activated for you.
+6. Click **Install**.
+7. Answer any dialog that appears (see below). Keep the page open until the install finishes.
+8. When you see **Hooray!**, click **View your site now** to open your site.
 
-### Step 3: Select a Starter Site
+{% hint style="warning" %}
+Screenshot needed: the Install {Name} dialog, with the Required Plugins column and the Content checkboxes.
+{% endhint %}
 
-Once you have selected your page builder, you can browse through the collection of starter sites. Hover over the desired template to see options to either import or preview it. Previewing the template allows you to see how it will look and function on your site before committing to the import. If you decide to use a template, click the “**Import**” button to proceed.
+#### The install dialog
 
-<figure><img src="../../.gitbook/assets/starter-site-import-2.jpg" alt=""><figcaption></figcaption></figure>
+* **Content** lists the parts the starter site brings, for example **Content**, **Widgets**, **Site Options** and **Sliders**. The list depends on the starter site. Parts that are already installed show checked and greyed out.
+* **Required Plugins** follows your selection. Clearing a part can drop the plugin it needs from the list. When nothing in your selection needs a plugin, the column says **No plugins are required for this selection**.
+* **Back** returns to the page builder choice, for starter sites that come in more than one builder.
 
-### Step 4: Choose What To Import
+#### The requirement check
 
-On the left side of this popup, you will see a list of required plugins for the starter site. These plugins will be automatically installed as part of the import process. On the right side of the popup, you can select specific content elements you want to import from the starter site. This customization allows you to import only the parts of the starter site that are relevant to your project.&#x20;
+After you click **Install**, Kalium checks the server before anything is installed:
 
-To begin the import process, click the “**Import**” button within the popup.&#x20;
+| Check | Needs | If it falls short |
+| --- | --- | --- |
+| Memory | A PHP memory limit of 256 MB or more | Warning |
+| Zip | PHP's Zip extension, which extracts the media archive | Error |
+| Disk space | Enough free space in the uploads folder for the starter site's media, plus room for its plugins | Error |
+| Theme API | Laborator's server must answer | Error |
+| Time limit | A PHP time limit of at least 30 seconds, or none | Warning |
 
-<figure><img src="../../.gitbook/assets/starter-site-import-3.jpg" alt=""><figcaption></figcaption></figure>
+Each message names what your server has and what the install needs.
 
-The import process will start, and you will see a progress indicator explaining the status of the import. This indicator will provide real-time updates on what is being imported at each moment, from the list you have chosen will be imported, ensuring that you are informed about the progress and status of each element being imported.
+* **Warnings** open **Server limits warning**. Click **Continue** to install anyway, or **Increase limits** to stop and read how to raise them.
+* **Errors** open **Error (the install could not continue)**. The install stops. Click **Learn more** to read the [server requirements](../introduction/before-getting-started/server-requirements.md), or **Close**.
 
-<figure><img src="../../.gitbook/assets/starter-site-import-6.jpg" alt=""><figcaption></figcaption></figure>
+Your server may also ask for FTP credentials before plugins can be installed. Closing that form stops the install.
 
-### Site Successfully Imported
+#### Existing content
 
-Now that your starter site is imported, you can start customizing it to fit your business needs. The imported site will include all the necessary elements and plugins, making it easy for you to tweak and personalize the design.&#x20;
+A starter site keeps the IDs its posts, pages, terms and menu items have on the demo, so its menus, links and settings find them. If your site already has its own content at some of those IDs, Kalium asks before installing, in a dialog titled **Existing content**:
 
-<figure><img src="../../.gitbook/assets/starter-site-import-4.jpg" alt=""><figcaption></figcaption></figure>
+* **Install anyway** installs the starter site beside your content. Your content is never moved or overwritten. The parts of the starter site that can't take their own IDs get new ones, and the starter site's images, links, menus and settings still point at them.
+* **Cancel** closes the dialog before anything is written.
+
+Leftovers of a fresh WordPress site, such as **Hello World**, **Sample Page**, revisions and trashed posts, don't trigger this question. Kalium moves them aside and puts them back if you uninstall the starter site.
+
+#### Alternative plugins
+
+Starter sites built with Elementor Pro install **PRO Elements** instead, a free plugin derived from Elementor Pro. Kalium asks first with **Confirm: Alternative Plugin Installation**. Click **Proceed to Install** to continue, or **Abort** to stop.
+
+#### Installing over another starter site
+
+Only one starter site is installed at a time. If one is already installed, the install dialog's **Content** list starts with **Remove current starter site**, checked and greyed out. Kalium removes the current starter site first, then installs the new one. If the removal fails, the install stops before anything new is installed, and you can retry.
+
+***
+
+### The Installed Card
+
+Once a starter site is installed, a card for it sits under the **Starter Sites** heading. It shows the starter site's thumbnail, its name and page builder, and an **Imported:** line listing the parts you installed. It has two buttons:
+
+* **View site** opens your home page in a new tab.
+* **Uninstall** opens the uninstall dialog.
+
+In the grid, the starter site's card shows an **Installed** badge, and its **Install** button becomes **Uninstall**.
+
+{% hint style="warning" %}
+Screenshot needed: the Installed card under the Starter Sites heading, with View site and Uninstall.
+{% endhint %}
+
+***
+
+### Uninstalling a Starter Site
+
+Uninstalling removes everything the starter site added, including its media files, and returns the settings it changed to what they were before. Content the install moved aside is put back.
+
+{% hint style="danger" %}
+Any change you made to the starter site's content is removed with it. Copy anything you want to keep before you uninstall.
+{% endhint %}
+
+1. Go to **Kalium** -> **Starter Sites**.
+2. Click **Uninstall** on the Installed card, or on the starter site's card in the grid.
+3. Review the **Uninstall {Name}** dialog.
+4. Clear **Deactivate required plugins** if you want to keep the starter site's plugins active afterwards.
+5. Click **Uninstall**.
+6. When you see **Uninstall complete**, close the dialog. The page reloads.
+
+The dialog has two columns:
+
+* **Required Plugins** lists the plugins the starter site used. They're installed and activated first, so their content can be removed too.
+* **Content** lists the parts that will be removed. You can't pick parts here: the whole starter site goes.
+
+If the starter site installed a child theme, uninstalling switches back to the theme you used before. The child theme stays installed.
+
+If a plugin the starter site needs can't be activated, the uninstall still runs. The finish screen then lists what stays behind in that plugin, for example its sliders or forms.
+
+{% hint style="warning" %}
+Screenshot needed: the Uninstall {Name} dialog, with Required Plugins, Content and the Deactivate required plugins checkbox.
+{% endhint %}
+
+***
+
+### If the Install Stops
+
+If the install ends with **Oops!**, the finish screen lists the errors, and the starter site is only partly installed. The parts that did install are recorded, so the starter site shows as installed and you can remove it with **Uninstall**.
+
+Most failures come from the hosting environment. See [Starter Site Import Problems](../../troubleshooting/starter-site-imports.md) for the common causes and fixes.
+
+You can also install and check starter sites from the command line. See [Starter Sites](../../wp-cli-api/starter-sites.md) in the WP-CLI API section.
