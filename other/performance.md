@@ -1,103 +1,94 @@
 ---
 description: >-
-  The settings Kalium gives you for a faster site, and the things that matter
-  more than any of them.
+  The seven Performance settings in Kalium -> Settings, and the things that
+  make a bigger difference than any of them.
 ---
 
 # Performance
 
-A fast site keeps visitors and ranks better. Kalium has a screen of settings that help, but they're the finishing touches, not the main event.
+This page covers the seven settings on Kalium's Performance screen, where the font loading settings are, and what to fix first when a site is slow.
 
-**The three things that actually make the biggest difference** are your images, your hosting, and how many plugins you're running. Get those right first, then come back to this screen.
+The settings are finishing touches. **Your images, your hosting and the number of plugins you run** make a far bigger difference, so get those right first (see [The things that matter more](#the-things-that-matter-more)).
 
-Everything below is at **Appearance -> Customize -> Performance**.
+To open the screen:
 
-<figure><img src="../.gitbook/assets/performance.jpg" alt="" width="347"><figcaption></figcaption></figure>
+1. Go to **Kalium** -> **Settings**.
+2. Click **Performance**.
 
-***
+Settings on this screen save as soon as you change them. There is no Save button.
 
-## Fonts
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings -> Performance, showing the Theme, WordPress Libraries and Images groups.
+{% endhint %}
 
-These three matter most, because fonts block text from appearing until they arrive.
-
-#### Load Google Fonts Locally
-
-**Off by default. Turn this on.**
-
-Downloads your Google Fonts and serves them from your own server instead of Google's. It's faster, one less server to connect to, and it means visitor data isn't sent to Google, which helps with GDPR.
-
-There's very little reason not to enable this.
-
-#### Font Preload
-
-**On by default.**
-
-Tells the browser to start downloading fonts immediately, rather than waiting until it finds the text that needs them. It reaches Self-Hosted fonts only.
-
-#### Font Face Rendering
-
-**Default: Swap.**
-
-What the browser does while a font is still downloading:
-
-* **Swap**: show the text immediately in a fallback font, then swap when the real one arrives. **Best for most sites**: visitors can start reading straight away.
-* **Block**: show nothing until the font arrives. It looks cleaner, but visitors stare at a blank space.
-* **Fallback** and **Optional**, compromises that give up on a slow font entirely.
-* **Auto**: leaves it to the browser.
-
-{% content-ref url="../typography/fonts/advanced-settings.md" %}
-[advanced-settings.md](../typography/fonts/advanced-settings.md)
-{% endcontent-ref %}
+These settings aren't theme options, so a Customizer export doesn't carry them to another site. Set them again on each site.
 
 ***
 
-## Scripts
-
-Each of these removes something your site may not need.
-
-#### WordPress Emoji Script
-
-**On by default, which means the script loads.** Turn it **off** to drop it.
-
-WordPress loads a script to support emoji in older browsers. Every modern browser handles emoji natively, so turning this off is safe, emoji still work.
-
-#### WordPress Embed Script
-
-**On by default, which means the script loads.** Turn it **off** to drop it.
-
-It is the script that turns a pasted link into an embedded frame, a Twitter post for instance. If you don't embed posts from other WordPress sites, you don't need it.
-
-#### Always Include jQuery
-
-**Off by default.**
-
-Kalium only loads jQuery when something needs it. Turn this on only if a plugin breaks without it, some older plugins assume it's always there.
-
-#### jQuery Migrate Script
-
-Only appears when **Always Include jQuery** is on. It's a compatibility layer for very old jQuery code. If nothing on your site needs it, switching it off saves a file.
-
-***
-
-## Other settings
+### Theme
 
 #### Enqueue style.css
 
-**On by default.** Leave it alone unless you know you need to change it.
+**On by default.** Loads the theme's `style.css` file on the front end. Leave it on unless you know you don't need it.
 
 #### Preload Theme Icons
 
-Loads Kalium's icon font earlier, so icons don't appear a moment after the rest of the page.
+**Off by default.** Loads the theme's icon font ahead of the stylesheet that asks for it, so icons don't appear a moment after the rest of the page.
+
+***
+
+### WordPress Libraries
+
+#### Always Include jQuery
+
+**Off by default.** Kalium loads jQuery only where something needs it. Turn this on only if a plugin breaks without it. Some older plugins assume jQuery is always there.
+
+#### jQuery Migrate Script
+
+**On by default.** It shows only while **Always Include jQuery** is on. It's a compatibility layer for old jQuery code. If no plugin on your site uses old jQuery code, turn it off to save a file.
+
+#### WordPress Emoji Script
+
+**On by default, which means the script loads.** Turn it off to drop it.
+
+WordPress loads this script to support emoji in older browsers. Browsers with built-in emoji support still show emoji with it off.
+
+#### WordPress Embed Script
+
+**On by default, which means the script loads.** Turn it off to drop it.
+
+This script turns links into embedded frames, such as a post from another WordPress site. If you don't embed content that way, you don't need it.
+
+***
+
+### Images
 
 #### JPEG Image Quality
 
-How hard WordPress compresses your JPEGs, from 50 to 100. It starts at 82%, which is WordPress's own default. If you change it, regenerate your thumbnails so existing images are recompressed.
+How much WordPress compresses your JPEG images, from 50% to 100%. Left empty, WordPress uses its own default, 82%.
+
+After you change it, regenerate your thumbnails so existing images are compressed again. The setting's description links to the steps.
+
+***
+
+### Font loading
+
+Font settings are in **Kalium** -> **Settings** -> **Typography**, under **Font Loading**: **Font Preload**, **Pull Google Fonts**, **Reinstall Fonts**, **Font Import Placement** and **Font Face Rendering**.
+
+Two of them help speed most:
+
+* **Pull Google Fonts** downloads your Google Fonts and serves them from your own server. It's off by default.
+* **Font Face Rendering** decides what visitors see while a font downloads. **Swap**, the default, shows the text right away in a fallback font.
+
+{% content-ref url="../typography/typography-settings.md" %}
+[typography-settings.md](../typography/typography-settings.md)
+{% endcontent-ref %}
 
 ***
 
 ### The things that matter more
 
-If your site is slow, these will make a far bigger difference than any setting above.
+If your site is slow, these make a far bigger difference than any setting above.
 
 #### 1. Your images
 
@@ -121,7 +112,7 @@ Cheap shared hosting is slow in a way no setting can fix. If your site is slow a
 
 #### 3. Your plugins
 
-Every active plugin adds work to every page load. Deactivate and **delete** anything you're not using, a deactivated plugin still takes up space and still needs updating.
+Every active plugin adds work to every page load. Deactivate and **delete** anything you're not using. A deactivated plugin still takes up space and still needs updating.
 
 #### 4. A caching plugin
 
@@ -152,6 +143,6 @@ If you have a long stylesheet that only applies to your shop, a CSS snippet with
 
 Test before and after you change anything, or you're guessing.
 
-**PageSpeed Insights** and **GTmetrix** are both free. Test the same page each time, and test more than once, the first load after a change is always slower because caches are empty.
+**PageSpeed Insights** and **GTmetrix** are both free. Test the same page each time, and test more than once. The first load after a change is always slower, because caches are empty.
 
 Pay attention to how the page _feels_ as well as the score. A site that scores 85 and shows text instantly is better than one scoring 95 that sits blank for two seconds.
