@@ -141,6 +141,7 @@
 ## Styling
 
 * [Style Tokens](styling/style-tokens/README.md)
+  * [Settings That Follow a Token](styling/style-tokens/settings-that-follow-a-token.md)
 * [Typography](styling/typography.md)
 * [Brand and Logo](styling/brand-and-logo.md)
 * [Colors](styling/colors.md)
