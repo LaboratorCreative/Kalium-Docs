@@ -6,38 +6,49 @@ description: >-
 
 # Theme Settings
 
-Kalium has two places where you change things, and knowing which is which saves a lot of hunting.
+This page explains what belongs in **Kalium** -> **Settings** rather than the Customizer, lists its eight sections, and covers the usual reasons a menu or screen goes missing.
 
-**The Customizer**, **Appearance -> Customize**, decides how your site _looks_. Colors, fonts, header layout, the shop grid.
+**The Customizer**, **Appearance** -> **Customize**, decides how your site _looks_. Colors, fonts, header layout, the shop grid.
 
-**Theme Settings**, **Kalium -> Settings**, decides which features _exist_. Whether Template Parts is available at all, whether the portfolio module is loaded, whether backups are taken before updates.
+**Theme Settings**, **Kalium** -> **Settings**, decides which features _exist_. Whether Template Parts is available at all, whether the portfolio module is loaded, which custom post types get Kalium layouts.
 
 Put simply: the Customizer styles a feature, Theme Settings decides whether there is a feature to style.
 
-<figure><img src="../../.gitbook/assets/theme-settings.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Settings with the section list showing all eight sections, Template Parts through White Label.
+{% endhint %}
+
+Settings on this screen save as soon as you change them. There is no Save button.
 
 ***
 
-### The five sections
+### The eight sections
 
-| Section            | What it controls                                                                        |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| **Template Parts** | Whether the Template Parts system is available, and how Snippets are stored and guarded |
-| **Portfolio**      | The portfolio module, and which post types can use it                                   |
-| **Typography**     | How fonts load, and the font defaults                                                   |
-| **Theme Backups**  | Automatic backups taken before theme updates                                            |
-| **White Label**    | Replacing Kalium's branding with your own                                               |
+| Section               | What it controls                                                                           |
+| --------------------- | ------------------------------------------------------------------------------------------ |
+| **Template Parts**    | Whether the Template Parts system is available, and how Snippets are stored and guarded    |
+| **Custom Post Types** | Which post types from plugins or custom code get Kalium layouts, widget areas and features |
+| **Portfolio**         | The portfolio module, and which post types use it                                          |
+| **Typography**        | Whether fonts load and how, the font editor defaults, and where fonts are stored           |
+| **Performance**       | Which theme and WordPress scripts and styles load, and JPEG image quality                  |
+| **Integrations**      | The Google Maps API key and the Slider Revolution 7 option                                 |
+| **Version Control**   | Reinstalling any released version of Kalium                                                |
+| **White Label**       | Replacing Kalium's branding with your own                                                  |
 
 {% content-ref url="template-parts.md" %}
 [template-parts.md](template-parts.md)
+{% endcontent-ref %}
+
+{% content-ref url="custom-post-types.md" %}
+[custom-post-types.md](custom-post-types.md)
 {% endcontent-ref %}
 
 {% content-ref url="portfolio.md" %}
 [portfolio.md](portfolio.md)
 {% endcontent-ref %}
 
-{% content-ref url="theme-backups.md" %}
-[theme-backups.md](theme-backups.md)
+{% content-ref url="version-control.md" %}
+[version-control.md](version-control.md)
 {% endcontent-ref %}
 
 {% content-ref url="white-label.md" %}
@@ -46,8 +57,18 @@ Put simply: the Customizer styles a feature, Theme Settings decides whether ther
 
 The **Typography** section is covered with the rest of the typography system, since its settings only make sense alongside it:
 
-{% content-ref url="../../typography/fonts/advanced-settings.md" %}
-[advanced-settings.md](../../typography/fonts/advanced-settings.md)
+{% content-ref url="../../typography/typography-settings.md" %}
+[typography-settings.md](../../typography/typography-settings.md)
+{% endcontent-ref %}
+
+**Performance** and **Integrations** have their own pages under Other:
+
+{% content-ref url="../../other/performance.md" %}
+[performance.md](../../other/performance.md)
+{% endcontent-ref %}
+
+{% content-ref url="../../other/integrations.md" %}
+[integrations.md](../../other/integrations.md)
 {% endcontent-ref %}
 
 ***
@@ -57,13 +78,19 @@ The **Typography** section is covered with the rest of the typography system, si
 Most "where did that go?" questions about the Kalium admin are answered on this screen. Before assuming something is broken, check here:
 
 **The Template Parts menu is gone.**\
-Template Parts is switched off, or **Hide Template Parts** is on under White Label.
+**Template Parts Extension** is off, or **Hide Template Parts** is on under White Label.
 
 **The Portfolio options vanished from the Customizer.**\
-**Portfolio Extension** is off, or the post type was unticked under **Portfolio Post Types**.
+**Portfolio Extension** is off, or the post type was removed from **Portfolio Post Types**.
 
-**A dashboard page is missing**, Plugins, Starter Sites, Status, Changelog or Account.\
+**A custom post type has no Customizer screens.**\
+**Custom Post Types Extension** is off, or **Manage Post Type** is off for that post type.
+
+**A dashboard page is missing**, Plugins, Starter Sites, Changelog or Account.\
 Check the Hide switches under White Label.
+
+**The Kalium Theme section is missing from Site Health.**\
+**Hide Site Health Section** is on under White Label.
 
 **None of my snippets run, but they're all published.**\
 **Snippets Safe Mode** is on.
