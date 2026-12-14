@@ -1,68 +1,57 @@
 ---
 description: >-
-  Take over an entire page (the 404 page, search results, an archive) and design
-  it yourself.
+  Replace a whole page, such as the 404 page or an archive, with a page you
+  design yourself, and choose whether it keeps the header and footer.
 ---
 
 # Replace a Page
 
-Some pages on a WordPress site are generated for you and have no entry in **Pages** you can open and edit: the 404 page, the search results page, category and tag archives, author archives. A **Page** template part lets you design those yourself.
+A **Page** template part replaces the whole content of the pages its Display Conditions match, with a page you design. This page covers building one, its **Page Settings**, and when a builder view is the better choice.
 
-Unlike a Section, which adds content to a page, a Page template part **replaces the page's content completely**. What you build is what visitors see.
+It suits pages WordPress generates and that have no entry in **Pages** to edit: the 404 page, category and tag archives, author archives. The most common use is a 404 page with your branding, a search box and a few links.
 
-The most common use by far is a proper 404 page, one with your branding, a search box and a few links, instead of the plain "nothing found" message.
-
-***
-
-### 1. Go to Template Parts
-
-In your WordPress dashboard, go to **Kalium -> Template Parts**.
-
-Switch to the **Pages** tab at the top, then click **Add New**.
+A Page template part replaces the content completely, where a Section adds to it.
 
 ***
 
-### 2. Name it and design the page
+### Build a 404 page
 
-Name it after the page it replaces, such as **404 Page** or **Search Results**.
-
-Build the content in the editor. For a 404 page, a heading, a short line of friendly text, a search form and a button back to the home page covers it.
+1. Go to **Kalium** -> **Template Parts**.
+2. Click the **Pages** tab.
+3. Click **Add New**. **Page** is already selected in the dialog.
+4. Click **Create Page**.
+5. Enter a title, for example *Custom 404 Page*.
+6. Build the page in the editor: a heading, a line of text, a search form and a button back to the home page.
+7. Click the Kalium icon at the top right of the editor. The **Page Settings** sidebar opens.
+8. Under **Display Conditions**, click **Add Condition**.
+9. Set the condition to **General Page** -> **Is** -> **404 Error Page**.
+10. Click **Publish**.
 
 <figure><img src="../../.gitbook/assets/replace-page.jpg" alt=""><figcaption></figcaption></figure>
 
-***
-
-### 3. Open Template Part Settings
-
-Click the **Kalium icon** in the top-right corner to open the **Template Part Settings** panel.
-
-***
-
-### 4. Set the Type to Page
-
-Make sure **Type** is set to **Page**.
-
-{% content-ref url="../settings/type.md" %}
-[type.md](../settings/type.md)
-{% endcontent-ref %}
-
-***
-
-### 5. Choose which page it replaces
-
-This is done with Display Conditions, and for a Page part the condition **is** the choice of page. Click **Add Condition**:
-
-| To replace                 | Choose                                  |
-| -------------------------- | --------------------------------------- |
-| The 404 page               | _General Page_ -> _404 Error Page_      |
-| Search results             | _General Page_ -> _Search Page_         |
-| The blog listing           | _General Page_ -> _Blog Page_           |
-| A category archive         | _Taxonomy_ -> _Category Archive_        |
-| A tag archive              | _Taxonomy_ -> _Tag Archive_             |
-| An author's archive        | _Archive_ -> _Author Archive_           |
-| A custom post type archive | _Archive_ -> _Custom Post Type Archive_ |
-
 <figure><img src="../../.gitbook/assets/replace-page-1.jpg" alt=""><figcaption></figcaption></figure>
+
+To test it, open an address on your site that doesn't exist, such as `yoursite.com/this-page-is-not-real`.
+
+Until the part has a display condition, the sidebar warns *Requires Display Conditions to take effect.* A Page part with no conditions replaces nothing.
+
+***
+
+### Choose which pages it replaces
+
+For a Page part, the display condition is the choice of page:
+
+| To replace | Condition |
+| --- | --- |
+| The 404 page | **General Page** -> **Is** -> **404 Error Page** |
+| Search results | **General Page** -> **Is** -> **Search Page** |
+| The blog listing | **General Page** -> **Is** -> **Blog Page** |
+| Category archives | **Taxonomy** -> **Is** -> **Category Archive** |
+| Tag archives | **Taxonomy** -> **Is** -> **Tag Archive** |
+| Author archives | **Archive** -> **Is** -> **Author Archive** |
+| A custom post type's archive | **Archive** -> **Is** -> **Custom Post Type Archive** |
+
+Set conditions carefully: a Page part replaces every page they match, including pages laid out with the builder, such as the Search Page or the store's pages.
 
 {% content-ref url="../settings/display-conditions.md" %}
 [display-conditions.md](../settings/display-conditions.md)
@@ -70,38 +59,33 @@ This is done with Display Conditions, and for a Page part the condition **is** t
 
 ***
 
-### 6. Page Settings
-
-Page parts have two settings:
-
-**Show Header**\
-Keep the site header above your replaced page. On by default.
-
-**Show Footer**\
-Keep the site footer below it. On by default.
-
-Turning both off gives you a blank canvas with nothing but your content, which is exactly how a distraction-free landing page or a "coming soon" page is built.
+### Page Settings
 
 <figure><img src="../../.gitbook/assets/replace-page-2.jpg" alt=""><figcaption></figcaption></figure>
 
+* **Show Header**: keeps the site header above the page. On by default.
+* **Show Footer**: keeps the site footer below the page. On by default.
+
+Turn both off for a blank canvas with only your content, such as a landing page or a "coming soon" page.
+
+Turned off, they hide every header or footer on the matched pages: the Customizer's, and a Header or Footer template part that matches the same page. See [Replace the Header](replace-the-header.md) and [Replace the Footer](replace-the-footer.md).
+
 ***
 
-### 7. Publish
+### A Page part or a builder view
 
-Click **Publish**.
+Pages, the blog, your custom post types, the Search Page and the store are laid out with the builder. To give some of those pages a different layout, add a view with its own Display Conditions. A view keeps Kalium's elements, such as the Posts Loop, and is edited in the Customizer. See [Views](../../builder/views.md).
 
-To test a 404 page, type a web address on your site that does not exist, something like `yoursite.com/this-page-is-not-real`.
+Use a Page template part for a page you'd rather design in the block editor, Elementor or WPBakery, or for one no layout covers, such as the 404 page.
+
+The Search Page has its own layout and settings in **Appearance** -> **Customize** -> **Search Page**. See [Search Page](../../post-types/search-page.md).
 
 ***
 
 ### Things to know
 
-**Nothing changed.** Check the part is Published, the Type is **Page**, and that a condition is set. A Page part with no conditions never applies.
+**Nothing changed.** Check that the part is published, not **Disabled**, its **Type** is **Page**, and it has a condition.
 
-**The replaced page still shows the old content underneath.** That points to the Type being **Section** rather than **Page**, a Section adds to a page, a Page replaces it.
+**The page still shows its old content under yours.** The **Type** is **Section**, which adds to a page. Set it to **Page**.
 
-**Two Page parts match the same page.** Only one can win. Tighten the conditions so each matches its own page.
-
-{% hint style="info" %}
-Search results have their own settings under **Appearance -> Customize -> Search Results**, the number of results, which post types to include, and the layout. If all you need is to change those, you do not need a template part. See [Search Results](../../post-types/search-results.md).
-{% endhint %}
+**Two Page parts match the same page.** Only the first one shows. Narrow the conditions so each one matches its own pages.
