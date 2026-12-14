@@ -1,60 +1,121 @@
 ---
-description: The single product page, from gallery style to tabs.
+description: >-
+  Lay out every product page in the builder: the four templates, the sticky
+  summary, the product elements and their options, the sidebar and views.
 ---
 
 # Product Page
 
-Located under **Appearance -> Customize -> WooCommerce -> Product Page**, this section allows you to design various aspects of your product page to meet your specific needs. From image dimensions to gallery layouts and additional features, you have control over how your products are presented.
+**Product Page** lays out each product in the builder. This page covers its four templates and the sticky summary, the product elements and their options, the sidebar, and giving some products a layout of their own with views.
 
-## Shop Single Gallery Size
+{% hint style="warning" %}
+Screenshot needed: WooCommerce -> Product Page open in the Customizer, with the Product Page Layout card in the sidebar, the dock at the bottom and the latest product in the preview.
+{% endhint %}
 
-Determine how wide the product image should be displayed on the product page:
+***
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-image-width.jpg" alt="" width="327"><figcaption></figcaption></figure></div>
+### Open the Product Page
 
-* **Small**: A compact image size that conserves space.
-* **Medium**: A balanced option that provides moderate visibility.
-* **Large**: Enlarges the image to highlight products more prominently.
-* **Container Width**: Expands the image to fill the width of its container.
-* **Full Width**: Stretches the image across the entire width of the page for a full-screen effect.
+1. Go to **Appearance** -> **Customize** -> **WooCommerce**.
+2. Click **Product Page**.
+3. Change the layout in the dock that opens at the bottom of the screen.
+4. Click **Publish**.
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-width-small.jpg" alt="" width="375"><figcaption><p>Small</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-width-medium.jpg" alt="" width="375"><figcaption><p>Medium</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-width-large.jpg" alt="" width="375"><figcaption><p>Large</p></figcaption></figure></div>
+The section holds **Product Page Layout**, and its list of views once you add one. The preview loads your latest product. How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-width-container.jpg" alt="" width="375"><figcaption><p>Container Width</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-width-full.jpg" alt="" width="375"><figcaption><p>Full Width</p></figcaption></figure></div>
+The layout prints in place of WooCommerce's `single-product.php`, a child theme's copy included. A template that a plugin supplies from its own folder still loads.
 
-#### Flip Horizontally
+***
 
-Inverts the layout by moving the image to the right and content to the left.
+### Templates
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-page-flip.jpg" alt=""><figcaption></figcaption></figure>
+**Product Page** offers four templates. **Standard** is the default.
 
-#### Sticky Description
+| Template | What it holds |
+| --- | --- |
+| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a row each. |
+| **Sidebar** | Standard's content in a column three quarters of the row wide, with **Upsells** and **Related Products** three products a row, and a **Widget Area** in the last quarter. On mobile, the widgets go below. |
+| **Wide Gallery** | Standard with a wider gallery, seven of the row's twelve columns, showing the images as **Grid 2**. |
+| **Accordion** | Standard with **Product Details** inside the summary as **Accordions**, its **Reviews** hidden, and a **Product Reviews** row where Standard has its tabs. |
 
-Keeps the description area visible and sticky while scrolling through the gallery.
+On mobile, the gallery and the summary stack, the gallery first.
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-sticky-description.jpg" alt=""><figcaption></figcaption></figure>
+To apply a template:
 
-#### Gallery / Summary Gap
+1. Open **WooCommerce** -> **Product Page**.
+2. Click **Templates**.
+3. Click a template.
+4. Confirm *Replace current builder content?*.
+5. Click **Publish**.
 
-Sets the gap between the gallery and summary containers, with responsive controls for different device sizes. Note: This option does not apply to **Container Width** and **Full Width** types.
+A template replaces the whole layout. See [Templates](../../builder/README.md#templates).
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-page-gallery-gap.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the Templates tab of WooCommerce -> Product Page, showing Standard, Sidebar, Wide Gallery and Accordion.
+{% endhint %}
 
-## Gallery
+#### The sticky summary
 
-Customize the layout and behavior of your product image gallery:
+In all four templates, the summary's column is **Sticky** on desktop and tablet: it stays in view, below a sticky header, while a taller gallery scrolls. On mobile it scrolls with the page.
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-gallery.jpg" alt="" width="325"><figcaption></figcaption></figure></div>
+It's the column's **Position**, on the **Advanced** tab, set per device. To turn it off:
 
-* **Thumbnails Bottom**: Displays thumbnail images below the main product image.
-* **Thumbnails Right**: Places thumbnails vertically on the right side of the main image.
-* **Thumbnails Left**: Aligns thumbnails vertically on the left side.
-* **Grid 1**: Organizes gallery images in a single-column grid.
-* **Grid 2**: Arranges images in a two-column grid, below the featured image.
-* **Grid 3**: Shows images in a mixed column grid (1/2/1).
-* **Grid 4**: Formats images in a two-column grid.
-* **Simple**: Presents images without additional thumbnails.
-* **Carousel**: Features a rotating carousel of product images.
+1. Click the summary's column in the dock.
+2. Open the **Advanced** tab.
+3. In **Layout**, pick the desktop device and set **Position** to **Default**.
+4. Click **Publish**.
+
+**Position Offset**'s top sets the gap below the header. Any element can be sticky. See [Sticky position](../../builder/element-settings.md#sticky-position).
+
+***
+
+### Elements
+
+A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, **Text**, **Group** and **Widget Area**, and these **Shop** elements:
+
+| Element | What it shows |
+| --- | --- |
+| **Product Gallery** | The product's images, with its **Badge** |
+| **Product Title** | The product's name |
+| **Product Navigation** | Links to the previous and next products |
+| **Product Rating** | The average rating, once the product has a review |
+| **Short Description** | The product's short description |
+| **Product Price** | The price |
+| **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
+| **Product Meta** | The SKU, categories, brands and tags |
+| **Product Share** | Links that share the product |
+| **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with the tabs plugins add |
+| **Product Reviews** | The reviews and the review form, on their own |
+| **Upsells** | The product's upsells |
+| **Related Products** | Products related to this one |
+| **Notices** | WooCommerce's messages, such as a product added to the cart |
+| **Free Shipping Bar** | The progress bar toward free shipping |
+| **WooCommerce Hook** | What plugins add to one of the product's WooCommerce hooks |
+
+Each goes in a layout once, except **Product Navigation**, **Product Share** and **WooCommerce Hook**.
+
+The Core elements are described on [Elements](../../builder/elements.md). The settings every element shares, such as **Margin**, **Visible On** and **Custom CSS**, are on [Element Settings](../../builder/element-settings.md).
+
+{% hint style="info" %}
+An element shows nothing where a plugin removes the WooCommerce output it stands for, so a plugin that hides prices or the add to cart form still does. Every template ends the summary with a **WooCommerce Hook**, so what a plugin adds after the summary's last piece shows there. See [Plugins on Store Pages](plugins-on-store-pages.md).
+{% endhint %}
+
+***
+
+### Element options
+
+#### Product Gallery
+
+**Type** decides how the images show, and which of the other options appear. **Thumbnails Bottom** is the default.
+
+| Type | Layout |
+| --- | --- |
+| **Thumbnails Bottom** | A slider with thumbnails below it |
+| **Thumbnails Right** | A slider with thumbnails on its right |
+| **Thumbnails Left** | A slider with thumbnails on its left |
+| **Grid 1** to **Grid 4** | The images in a grid, each in its own arrangement |
+| **Simple** | A slider without thumbnails |
+| **Carousel** | Several images side by side, sliding |
 
 <div><figure><img src="../../.gitbook/assets/woocommerce-product-gallery-thumbnail-bottom.jpg" alt="" width="375"><figcaption><p>Thumbnails Bottom</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-gallery-thumbnail-left.jpg" alt="" width="375"><figcaption><p>Thumbnails Left</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-gallery-thumbnail-right.jpg" alt="" width="375"><figcaption><p>Thumbnails Right</p></figcaption></figure></div>
 
@@ -62,196 +123,162 @@ Customize the layout and behavior of your product image gallery:
 
 <div><figure><img src="../../.gitbook/assets/woocommerce-product-gallery-simple.jpg" alt="" width="375"><figcaption><p>Simple</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-gallery-carousel.jpg" alt="" width="375"><figcaption><p>Carousel</p></figcaption></figure></div>
 
-#### Gallery Options
+In the **Layout** section:
 
-* **Enlarge Icon**: Toggle to show or hide the icon that allows users to enlarge images.
-* **Mouse/Touch Behavior**: On by default. It reveals **Shop Single Gallery Image Click Action**, which decides between zooming into the image (**Zoom**) and opening it in a lightbox (**Lightbox**).
-* [**Gap**](#user-content-fn-1)[^1]: Set the space between gallery images. This option has responsive controls for various device sizes and applies to all gallery types except Simple.
-* **Max Items**: Limit the number of images shown in the gallery or select "All" to display every image.
-* [**Gallery Auto Play**](#user-content-fn-2)[^2]: Enter the interval (in seconds) for automatic image rotation.
-* [**Navigation**](#user-content-fn-2)[^2]: Choose between **Arrows**, **Dots**, or both for navigation controls. Only Arrows is ticked by default.
-* [**Animation**](#user-content-fn-2)[^2]: Select **Slide** or **Fade** for image transitions.
-* [**Carousel Thumbnails**](#user-content-fn-3)[^3]: Enable carousel view for thumbnails.
-  * **Auto Thumbnails per View**: Automatically adjusts the number of thumbnails shown per view.
-  * **Thumbnails per View**: Manually set the number of thumbnails displayed per view.
-* **Stretch**: For the Grid types at Small, Medium or Large, stretches the grid to fill the column.
-* **Carousel on Mobile**: On by default, turns a Grid gallery into a carousel on small screens.
-* **Item Max Width**: For the Carousel type, the widest a single slide may be. 600 by default.
+* **Gap** (per device): the space between images, 30px when empty. Every type but **Simple**.
+* **Max Items**: 1 to 6. Empty shows all.
+* **Stretch**, for the grids: the grid reaches the edge of the window.
+* **Carousel on Mobile**, for the grids: on by default. The grid turns into a slider on phones.
+* **Item Max Width** (per device), for **Carousel**: the widest a slide can be. It starts at WooCommerce's **Main image width**.
+* **Carousel Thumbnails**, for the three thumbnails types: on by default. The thumbnails slide.
+* **Auto Thumbnails Per View**, for **Thumbnails Right** and **Thumbnails Left**: the thumbnails keep their own height instead of a set number.
+* **Thumbnails Per View** (per device): 2 to 6, 4 when empty.
 
-## Sidebar
+In the **Content** section:
 
-Configure the visibility and placement of the sidebar on your product page. You can choose to display or hide the sidebar, or adjust its position to fit your design needs. To turn on the sidebar simply switch the toggle to on and then it will become a section which you can click:
+* **Enlarge Icon**: on by default. Opens the image in a lightbox.
+* **Mouse/Touch Behavior**: what the pointer or a tap does on the image. **Zoom** (the default), **Lightbox** or **None**.
+* **Auto Play**, for the slider types: the seconds each image shows, 5 by default. 0 turns it off.
+* **Navigation**, for the slider types and a grid on phones: **Arrows** (ticked by default) and **Dots**.
+* **Animation**: **Slide** (the default) or **Fade**. Every slider type but **Carousel**.
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-page-sidebar.jpg" alt=""><figcaption></figcaption></figure>
+**Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. Hide it with its eye icon. Its options:
 
-#### Shop Single Sidebar Align
+* **Badge Style**: **Default**, **Regular**, **Circle** or **Triangle**. **Default** follows **General Settings** -> **Product Badge**. See [Product Badges](general-settings/product-badges.md).
+* **Outline**, **Size**, **Square Size** and **Border Radius**, depending on the style.
+* **Corner**: **Top Right** (the default), **Top Left**, **Bottom Left** or **Bottom Right**. It's the main image's corner beside thumbnails, and the whole gallery's otherwise.
+* **Offset**: the badge's distance from the corner. A **Triangle** fills its corner instead.
 
-Choose the alignment of the sidebar. **Right** is the default:
+The image sizes come from WooCommerce. See [Product Images](product-images.md).
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-sidebar-inside.jpg" alt="" width="335"><figcaption></figcaption></figure></div>
+#### Product Title, Short Description and Product Price
 
-* **Left**: Position the sidebar on the left side of the Shop Page.
-* **Right**: Position the sidebar on the right side of the Shop Page.
+WooCommerce's own, with no options. The **Typography** of **Product Title** and **Product Price**, on the **Advanced** tab, sizes the title and the price. **Product Price** shows nothing while **Hide Prices** is on.
 
-#### Full Height
+#### Product Rating
 
-Set the height of the sidebar to Full Height if you want it to have a 100% height within the container of the product. On by default.
+The **Style** tab ends with **Rating**:
 
-#### Sidebar Widgets
+* **Style**: **Stars** (the default) or **Circles**.
+* **Color**.
 
-The easiest and fastest way to manage your sidebar widgets is by clicking the **"Sidebar Widgets"** link within the customization options. This link will redirect you directly to the widget management area, where you can add, remove, or rearrange widgets with ease.
+**Product Details**' **Reviews** and **Product Reviews** have the same two for the ratings they show. Set all three alike for one look across the page.
 
-If you’re looking for more detailed instructions on adding widgets to your sidebar, or if you encounter any issues, please check the [adding widgets to the sidebar guide](../../general/sidebars/troubleshooting-sidebar.md#adding-widgets-to-your-sidebar). This guide provides step-by-step instructions and troubleshooting tips to ensure your sidebar is set up exactly as you need.
+<div><figure><img src="../../.gitbook/assets/woocommerce-product-rating-stars.jpg" alt=""><figcaption><p>Stars</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-rating-circle.jpg" alt=""><figcaption><p>Circles</p></figcaption></figure></div>
 
-{% hint style="info" %}
-For additional styling and customization of the sidebar, you can adjust the global sidebar settings located under **Appearance -> Customize -> Sidebars**. This area allows you to manage the overall look and feel of sidebars across your site, check the [sidebar styling article](../../general/sidebars/).
-{% endhint %}
+#### Product Navigation
 
-## Breadcrumb
+The options of the blog's **Post Navigation**, with these differences:
 
-Manage the breadcrumb navigation on the product page, toggle to enable or disable the breadcrumb navigation.
+* **Type** adds **Type 4**: arrows beside the product's title, as in the templates. **Show Info on Hover**, on by default, shows the product an arrow leads to on hover.
+* **Title**: **Product Title**, **Previous / Next** or **None**.
+* **Subtitle Content**: **Product Price** (the default), **Custom Labels** or **Taxonomy**.
+* **Back to Shop**: on by default. It leads to the shop page while **Archive URL** is empty.
 
-#### Position
+See [Post Navigation](../blog/single-page.md#post-navigation) for the rest.
 
-Choose the position of the breadcrumbs within the product page, it has two options:
+#### Add to Cart
 
-* **Below Header**: Place the breadcrumb navigation under the header.
-* **Above Title**: Position the breadcrumb navigation above the product title.
+No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [General Settings](general-settings/README.md).
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-breadcrumbs-above-title.jpg" alt="" width="375"><figcaption><p>Above Title</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-breadcrumbs-below-header.jpg" alt="" width="375"><figcaption><p>Below Header</p></figcaption></figure></div>
+#### Product Meta
 
-## Tabs
+Four switches, all on by default: **SKU**, **Categories**, **Brands** and **Tags**. With nothing to show, it takes no room.
 
-Configure the layout and styling of product tabs, which is a crucial WooCommerce feature for products, there are three types of tab styles:
+#### Product Share
 
-* Tabs
-* Accordions
-* Stacked
+The options of the blog's **Share Buttons**: **Title**, **Style** (**Labels** or **Icons**) and **Networks**. See [Share Buttons](../blog/single-page.md#share-buttons).
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-tabs.jpg" alt="" width="336"><figcaption></figcaption></figure></div>
+#### Product Details
 
-And each of them have the option to show the tab **Titles**, which when toggled will show. Below we'll explain each of the tab styles and their options.
+In the **Layout** section:
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-tabs-titles.jpg" alt=""><figcaption></figcaption></figure>
+* **Type**: **Tabs** (the default), **Accordions** or **Stacked**.
+* **Style**, for **Tabs**: **Pills** (the default) or **Underline**.
+* **Orientation**, for **Tabs**: **Horizontal** (the default) or **Vertical**.
+* **Collapse All**, for **Accordions**: on by default.
+* **Titles**: on by default. Shows each tab's heading inside it.
 
-#### Tabs
+WooCommerce's three tabs, **Description**, **Additional Information** and **Reviews**, are listed inside it. The eye icon hides a tab, and a tab's **Title** replaces its label, WooCommerce's when empty. **Reviews** also has the **Rating** options. Tabs that plugins add show after the three.
 
-Display product details in a tabbed format:
+The **Style** tab has two sections:
 
-* **Style**: Choose between **Pills**, the default, or **Underline**.
-* **Orientation**: Select **Horizontal** or **Vertical** layout.
+* **Labels**, the tabs or accordion toggles: **Typography**, **Alignment** (for horizontal tabs), **Radius**, then **Normal**, **Hover** and **Active** tabs, each with a **Color**, a **Background** for **Pills**, and a **Border**. **Underline** adds an **Indicator** and a **Line**, and **Accordions** add **Dividers**.
+* **Panels**: **Title Typography** for each tab's heading and the reviews' titles, and, for **Stacked**, the **Gap** between panels.
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-underline.jpg" alt="" width="375"><figcaption><p>Underline Style</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-pills.jpg" alt="" width="375"><figcaption><p>Pill Style</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-pills.jpg" alt="" width="375"><figcaption><p>Tabs, Pills</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-underline.jpg" alt="" width="375"><figcaption><p>Tabs, Underline</p></figcaption></figure></div>
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-horizontal.jpg" alt="" width="375"><figcaption><p>Horizontal Orientation</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-vertical.jpg" alt="" width="375"><figcaption><p>Vertical Orientation</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-vertical.jpg" alt="" width="375"><figcaption><p>Tabs, Vertical</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-accordions.jpg" alt="" width="375"><figcaption><p>Accordions</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-stacked.jpg" alt="" width="375"><figcaption><p>Stacked</p></figcaption></figure></div>
 
-#### Accordions
+To show the reviews somewhere else, hide the **Reviews** tab and add a **Product Reviews** element.
 
-Show product details in expandable sections:
+#### Product Reviews
 
-* **Show in Summary**: Toggle to display accordions within the summary or below it.
-* **Collapse All**: Set all accordions to be collapsed by default.
+The reviews and their form, on a product that takes reviews. Its **Style** tab has **Titles**, the **Typography** of the reviews' title and the form's, and **Rating**.
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-accordions.jpg" alt=""><figcaption><p>Accordions</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-accordion-summary.jpg" alt=""><figcaption><p>Show in Summary</p></figcaption></figure></div>
+#### Upsells and Related Products
 
-#### Stacked
+Each lists products in the **Grid Product Card** of **Default Catalog**. See [Product Card](product-catalog/product-card.md).
 
-Displays tabs in a vertical stack without additional styling options.
+* **Products to Show**: 1 to 12. **Upsells** shows all when empty, **Related Products** 4 by default.
+* **Columns** (per device): 4, 2 and 1 by default.
+* **Gap** (per device): 24px when empty.
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-tabs-stacked.jpg" alt=""><figcaption><p>Stacked</p></figcaption></figure>
+Both take a **Background**. Their **Typography** sizes the list's heading. Upsells come from the product's **Linked Products** in WooCommerce. Related products are picked by WooCommerce, in random order.
 
-## Product Meta
+***
 
-Control the visibility of meta information on the product page:
+### The sidebar
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-meta.jpg" alt="" width="337"><figcaption></figcaption></figure></div>
+The product page's sidebar is a **Widget Area** element in a column of the layout. The **Sidebar** template has one.
 
-* **SKU**: Show or hide the product SKU.
-* **Categories**: Toggle the display of product categories.
-* **Tags**: Enable or disable the display of product tags.
+* Left on **Default**, it shows the **Single Product** widget area. Fill it under **Appearance** -> **Widgets**.
+* Its column's width and place in the row decide where it sits. To show it on the left, drag its column before the content's column.
+* A Widget Area without widgets takes no room.
 
-<figure><img src="../../.gitbook/assets/woocommerce-product-meta.jpg" alt=""><figcaption></figcaption></figure>
+{% content-ref url="../../general/sidebars/widget-areas.md" %}
+[widget-areas.md](../../general/sidebars/widget-areas.md)
+{% endcontent-ref %}
 
-#### Social Sharing
+***
 
-Allow visitors to share your product on various social networks directly from the product page. These are the options for social sharing:
+### Product Page views
 
-<div align="left"><figure><img src="../../.gitbook/assets/blog-post-page-8.jpg" alt="" width="329"><figcaption></figcaption></figure></div>
+A view gives some products a layout of their own, for example the products of one category.
 
-#### Style
+1. Open **WooCommerce** -> **Product Page**.
+2. Click **Duplicate** (the copy icon) in the section's title bar.
+3. Enter a **Title** and click **Duplicate**.
+4. Set the view's **Display Conditions**.
+5. Change its layout.
+6. Click **Publish**.
 
-* **Labels**: Displays text labels for sharing buttons.
-* **Icons**: Displays only icons for sharing buttons.
+The section then lists **Default Product Page**, each view with its switch, and **Add Product Page View**. How views are added, ordered and matched is covered on Views:
 
-#### Share Networks
+{% content-ref url="../../builder/views.md" %}
+[views.md](../../builder/views.md)
+{% endcontent-ref %}
 
-Add or remove sharing networks from the following options:
+***
 
-* Facebook
-* Twitter X
-* Bluesky
-* Threads
-* LinkedIn
-* Tumblr
-* Pinterest
-* Email
-* VKontakte
-* WhatsApp
-* Telegram
-* Print
+### A product inside another page
 
-## Reviews
+WooCommerce's `[product_page]` shortcode shows a product inside a page or a post. It shows in **Default Product Page**'s layout, never a view's, at the width of the place it sits in. What plugins add around a product's page, before and after its content and in WooCommerce's sidebar, doesn't show there.
 
-Customize the display of product reviews:
+A password protected product shows WordPress's password form in place of the layout.
 
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-reviews.jpg" alt="" width="335"><figcaption></figcaption></figure></div>
+***
 
-* **Rating Style**: Choose between **Circles** or **Stars** for the rating display.
-* **Rating Color**: Select the color for the rating display.
+### Related pages
 
-<div><figure><img src="../../.gitbook/assets/woocommerce-product-rating-stars.jpg" alt=""><figcaption><p>Star Rating</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-rating-circle.jpg" alt=""><figcaption><p>Circle Rating</p></figcaption></figure></div>
+{% content-ref url="product-images.md" %}
+[product-images.md](product-images.md)
+{% endcontent-ref %}
 
-## Related Products & Upsells
+{% content-ref url="product-catalog/README.md" %}
+[README.md](product-catalog/README.md)
+{% endcontent-ref %}
 
-Manage the display of related and upsell products within the product page:
-
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-related-upsells.jpg" alt="" width="334"><figcaption></figcaption></figure></div>
-
-#### Upsell Products
-
-Toggle to show or hide upsell products.
-
-<figure><img src="../../.gitbook/assets/woocommerce-product-upsell.jpg" alt=""><figcaption></figcaption></figure>
-
-#### Related Products
-
-Show or hide related products in the product page, when toggled it will become a clickable section with the following options:
-
-<figure><img src="../../.gitbook/assets/woocommerce-product-related.jpg" alt=""><figcaption></figcaption></figure>
-
-* **Products Count**: Set the number of related products to display.
-* **Product Columns**: Adjust the number of columns for related products.
-
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-related.jpg" alt="" width="345"><figcaption><p>General Tab</p></figcaption></figure></div>
-
-Customize the appearance of related products:
-
-<div align="center"><figure><img src="../../.gitbook/assets/woocommerce-product-page-related-style.jpg" alt="" width="347"><figcaption><p>Style Tab</p></figcaption></figure></div>
-
-* **Background**: Choose a background color for the related products section.
-* **Padding**: Adjust the top and bottom padding around related products.
-
-[^1]: **Does not apply for:**\
-    \- Simple
-
-[^2]: **Applies only for:**\
-    \- Thumbnails Bottom\
-    \- Thumbnails Left\
-    \- Thumbnails Right\
-    \- Simple\
-    \- Carousel
-
-[^3]: **Applies only for:**\
-    \- Thumbnails Bottom\
-    \- Thumbnails Left\
-    \- Thumbnails Right
+{% content-ref url="plugins-on-store-pages.md" %}
+[plugins-on-store-pages.md](plugins-on-store-pages.md)
+{% endcontent-ref %}
