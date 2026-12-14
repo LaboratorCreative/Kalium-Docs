@@ -1,117 +1,135 @@
 ---
-description: Telling WordPress which page shows your posts.
+description: Telling WordPress which page shows your posts, or listing posts on any page with Elementor or WPBakery.
 ---
 
 # Creating a Blog Page
 
-By default, WordPress allows you to designate a page as your blog, which then serves as a dynamic feed for your posts. This means that whenever you publish a new post, it automatically appears on this page, keeping your content organized and easily accessible for your readers.
+This page covers setting a page as your blog, the posts page WordPress fills with your latest posts, and listing posts on any other page with the **Blog Posts** widget for Elementor or the **Blog Posts** element for WPBakery.
 
-In this guide, we’ll walk you through the steps to create and set up your blog page in WordPress. We’ll cover everything from creating the page to configuring it as your posts page. With a few simple steps, you'll have your blog up and running, ready to showcase your latest content and engage with your audience.
+### Create the page
 
-If you don’t want to use the default homepage as your blog page and prefer to create a separate page for your blog, follow these steps:
+If you don't want your home page to list your posts, create a separate page for them:
 
-1. In the WordPress sidebar, go to **Pages** **->** **Add New**.
-2. Enter a title for your blog page. Common titles include **"Blog"**, **"Thoughts"**, or **"News"**.
-   * Optionally, add a description to introduce your blog or provide context for your readers.
-3. Click **Publish** to make your blog page live on your site.
+1. In the WordPress sidebar, go to **Pages** -> **Add New**.
+2. Enter a title for your blog page, such as **"Blog"**, **"Thoughts"** or **"News"**.
+3. Click **Publish**.
 
 ![Creating the Blog Page](../../.gitbook/assets/blog-2.jpg)
 
-## Setting Your Blog Page as the Posts Page
+### Set it as the posts page
 
-After creating your blog page, you need to designate it as the page that will display your blog posts:
-
-1. Navigate to **Settings** **->** **Reading** in the WordPress sidebar.
-2. In the **Front page displays** section, select **A static page (select below)**.
-3. In the **Posts page** dropdown menu, choose the blog page you created earlier.
-4. Click **Save Changes** to apply the settings.
+1. Go to **Settings** -> **Reading** in the WordPress sidebar.
+2. In **Your homepage displays**, select **A static page (select below)**.
+3. In the **Posts page** dropdown, choose the page you created.
+4. Click **Save Changes**.
 
 ![Setting Your Blog Page](../../.gitbook/assets/blog-1.jpg)
 
-Now, your blog page is set to display all your posts. You can view it by going to **yoursite.com/blog**.
+The page now lists your posts. You can view it at **yoursite.com/blog**.
 
-## Creating a Blog Page with Elementor
+The posts page is laid out by the blog's **Archive Page**, in **Appearance** -> **Customize** -> **Blog** -> **Archive Page**. Its heading shows the page's title, and an **Archive Description** element shows what you write in the page itself. Each post shows in the **Post Card**.
 
-If you want to move beyond the basic WordPress blog archive, Elementor’s powerful page builder can help you design a blog page that matches your vision. With its easy-to-use interface and extensive customization options, Elementor allows you to create a visually appealing and functional blog page.
+{% content-ref url="archive-page.md" %}
+[archive-page.md](archive-page.md)
+{% endcontent-ref %}
 
-### Create a New Page
+***
 
-Go to your WordPress dashboard and under **Pages** from the left-hand menu, and click **Add New** **Page** to create a new page.
+### List posts on a page with Elementor
 
-### Set Up the Page
+The **Blog Posts** widget lists posts on any page you build with Elementor, in a card template you pick. Use it on a regular page, not on the page you set as **Posts page**: the posts page shows the Archive Page layout, and prints the page's own content only through an **Archive Description** element.
 
-1. Enter a title for your blog page (e.g., "Blog" or "Latest News").
-2. Click the **Edit with Elementor** button to start customizing your page with Elementor.
+#### Create the page
+
+1. Go to **Pages** -> **Add New Page**.
+2. Enter a title, for example "Blog" or "Latest News".
+3. Click **Edit with Elementor**.
 
 <figure><img src="../../.gitbook/assets/add-blog-page-elementor-1.jpg" alt=""><figcaption></figcaption></figure>
 
-### Add the Blog Posts Widget
+#### Add the Blog Posts widget
 
-From the left widget area of Elementor, under the **Kalium** section, drag or click the **Blog Posts** widget onto your page (right area).
+1. In Elementor's widget panel, find the **Kalium** group.
+2. Drag the **Blog Posts** widget onto the page.
 
 <figure><img src="../../.gitbook/assets/add-blog-page-elementor-2.jpg" alt=""><figcaption></figcaption></figure>
 
-### Configure the Blog Posts Widget
+#### Configure the widget
 
-Under the **Content** tab, adjust the layout options to fit your needs. These settings will override the default [Blog Page options](blog-page.md).
+The widget's **Content** tab has two sections.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-elementor-3.jpg" alt=""><figcaption></figcaption></figure>
+**Layout**
 
-Switch to the **Style** tab in the widget settings. You can choose to [inherit styles from the Customizer](blog-page.md#style-tab) or set new styles directly in Elementor.
+* **Card Template**: **Same as Blog Archive**, the default, shows the card of the blog's Archive Page. You can also pick one of the eight built-in card templates, or one you saved, listed under **User Templates**.
+* **Columns**: per device, 1 by default.
+* **Gap**: the space between the cards, per device.
+* **Masonry Mode**: on by default.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-elementor-4.jpg" alt=""><figcaption></figcaption></figure>
+**Query**
 
-### Publish Your Page
+Choose which posts show, for example by category, tag or author, how many, and in what order.
 
-Once you're satisfied with the setup, click the **Publish** button in the top right corner to make your blog page live.
+{% hint style="warning" %}
+Screenshot needed: the Blog Posts widget in Elementor, Content tab, with the Layout section open showing Card Template, Columns, Gap and Masonry Mode, and the Query section below it.
+{% endhint %}
 
+The widget has no **Style** tab. The cards look the way their card template is built. To change a card, edit it in the builder. See [Post Card](post-card.md).
 
-## Creating a Blog Page with WPBakery
+#### Publish the page
 
-WPBakery Page Builder enables you to create a blog page with a personalized touch. Instead of using the default WordPress blog archive, WPBakery lets you build a blog page from scratch, offering extensive customization to achieve your desired look and layout.
+Click **Publish** to make the page live.
 
-### Create a New Page
+***
 
-Go to your WordPress dashboard, select **Pages** from the left-hand menu, and click **Add New Page** to create a new page.
+### List posts on a page with WPBakery
 
-### Set Up the Page
+The **Blog Posts** element lists posts on any page you build with WPBakery Page Builder. As with Elementor, use it on a regular page, not on the page you set as **Posts page**.
 
-1. Enter a title for your blog page (e.g., "Blog" or "Latest News").&#x20;
-2. Click the **WPBakery** button to start customizing your page with the WPBakery Page Builder.
+#### Create the page
 
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-1.jpg" alt=""><figcaption></figcaption></figure>
+1. Go to **Pages** -> **Add New Page**.
+2. Enter a title, for example "Blog" or "Latest News".
+3. Click the **WPBakery** button.
 
-### Choose Editor
+{% hint style="warning" %}
+Screenshot needed: the block editor with a new page titled, and the WPBakery Page Builder button in the toolbar
+{% endhint %}
 
-Choose between "**Backend**" or "**Frontend**" editor. For this example, we'll use the Backend editor.
+4. Choose the **Backend** or **Frontend** editor. This example uses the Backend editor.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-2.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the page edit screen with WPBakery's Backend Editor and Frontend Editor buttons
+{% endhint %}
 
-### Select Layout
-
-Choose the **Default Layout** for your blog page.
+5. Choose the **Default Layout**.
 
 <figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-3.jpg" alt=""><figcaption></figcaption></figure>
 
-### Add Blog Posts Element
+#### Add the Blog Posts element
 
-Click the **+ Add Element** button.
+1. Click **+ Add Element**.
+2. Open the **Laborator** tab, or search by name.
+3. Click **Blog Posts**.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-4.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: WPBakery's Add Element dialog on the Laborator tab with Blog Posts highlighted, on a Kalium 5 site.
+{% endhint %}
 
-In the popup that appears:
+#### Configure the element
 
-* Switch to the **Laborator** tab and select **Blog Posts**.
-* Alternatively, use the search bar to find the element directly.
+* **Blog Query**: which posts show, how many, and in what order.
+* **Columns**: 1 to 6 columns, 3 by default.
+* **Gap**: the space between the cards, in pixels.
+* **Card Template**: **Same as Blog Archive**, one of the eight built-in card templates, or one you saved. **Lisbon** is the default.
+* **Masonry**: lays the cards out in a masonry grid.
+* **More Link**: adds a button after the posts, for example to your blog page.
 
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-5.jpg" alt=""><figcaption></figcaption></figure>
+Click **Save Changes**.
 
-### Customize the Blog Posts Widget
+{% hint style="warning" %}
+Screenshot needed: the Blog Posts element's settings in WPBakery, showing Blog Query, Columns, Gap, Card Template, Masonry and More Link.
+{% endhint %}
 
-Set the options in the Blog Posts widget to overwrite the [layout and style of the Blog Page](blog-page.md) under the Customizer. Click **Save Changes** to apply your settings.
+#### Publish the page
 
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-6.jpg" alt=""><figcaption></figcaption></figure>
-
-### Publish Your Page
-
-When you're done customizing the blog page, click the **Publish** button on the right side to make your blog page live.
+Click **Publish**.
