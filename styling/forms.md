@@ -6,7 +6,9 @@ description: The look of every form field, from contact forms to checkout.
 
 Manage the appearance and layout of forms across your entire site to maintain a consistent design. This applies to all forms, including contact forms, search forms, comment sections, checkout pages, and more. You can customize the form styles under **Appearance** -> **Customize** -> **Styling** -> **Forms**.
 
-<figure><img src="../.gitbook/assets/forms.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Styling -> Forms, General tab, with Form Layout and Legacy Form Style, the Style Guide's sample form in the preview.
+{% endhint %}
 
 ### General
 
@@ -39,7 +41,9 @@ In the Style tab, you can customize various aspects of the form fields:
 
 #### Input & Textarea
 
-<figure><img src="../.gitbook/assets/forms-inputs.jpg" alt="" width="341"><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Styling -> Forms, Style tab, the Input & Textarea settings from Placeholder to Border Radius, with the token toggles beside Border Width, Padding and Border Radius.
+{% endhint %}
 
 * **Placeholder**: Set the text color for the placeholder in form fields.
 * **Text**: Customize the text color for three states, Normal, Hover and Focus.
@@ -49,11 +53,15 @@ In the Style tab, you can customize various aspects of the form fields:
 * **Padding**: Control the space inside the form fields to adjust the size and spacing of the text.
 * **Border Radius**: Set how rounded the corners of the form fields are.
 
+**Border Width**, **Padding**, **Border Radius** and the **Box Shadow** settings can follow a Style Token. **Border Width** starts on the **Base** border width token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
+
 #### Box Shadow
 
 Add a shadow effect to the form fields to give them depth and make them stand out, available for the three states (Normal, Hover and Focus).
 
-<figure><img src="../.gitbook/assets/forms-boxshadow.jpg" alt="" width="339"><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Styling -> Forms, Style tab, the Box Shadow settings Normal, Hover and Focus.
+{% endhint %}
 
 {% hint style="info" %}
 Some style settings are hidden when using Type 2, as it lacks a regular border: **Background**, **Border Radius** and the three **Box Shadow** settings appear only for Type 1.
@@ -65,16 +73,18 @@ Some style settings are hidden when using Type 2, as it lacks a regular border: 
 
 * **Height**: Set the height of the textarea field to control how much text space is available.
 
-#### Checkbox and Radio
+#### Checkbox & Radio
 
-<figure><img src="../.gitbook/assets/forms-checkbox.jpg" alt="" width="337"><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Styling -> Forms, Style tab, the Checkbox & Radio settings Checked and Border Radius.
+{% endhint %}
 
 * **Checked**: Define the color that appears when a checkbox or radio button is selected.
 * **Border Radius**: Set the roundness of the checkbox and radio button corners.
 
 ### Will Form Styling Apply to Other Form Plugins?
 
-Kalium has been tested with the most well-known form plugins to ensure a seamless design experience. The theme styles the form fields themselves, so its styling reaches any plugin's fields as long as the plugin is not painting over them.&#x20;
+Kalium has been tested with the most widely used form plugins. The theme styles the form fields themselves, so its styling reaches any plugin's fields as long as the plugin is not painting over them.&#x20;
 
 That is what the plugin's own setting decides. Select the **Theme Styled** option, or the nearest equivalent, in your form plugin settings so it stops applying its own field styles and Kalium's come through.
 
