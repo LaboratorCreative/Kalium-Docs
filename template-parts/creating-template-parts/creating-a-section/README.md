@@ -1,36 +1,47 @@
 ---
-description: Placing your own content at a chosen spot on the site.
+description: >-
+  Build a section, place it at a location on your pages, and insert it with the
+  builder, a block, a widget or a shortcode.
 ---
 
 # Creating a Section
 
-Sections let you insert custom content into specific parts of your site, like above the header, below the content, or inside WooCommerce product pages. These are placed using WordPress and plugin hook locations, and you can decide exactly when and where they appear using display conditions.
-
-{% embed url="https://youtu.be/2PBk-CBg9HI" %}
-
-In this example, we’ll create a banner that displays after the header across the entire site.
+A section is content you build once and show at a spot you choose, such as after the header or below a post. This page walks through a site-wide banner, then covers Placement, Container Settings and the other ways to show a section.
 
 ***
 
-### 1. Go to Template Parts
+### Create a banner after the header
 
-In your WordPress dashboard, go to **Kalium -> Template Parts**.
+This example builds a sale banner that shows after the header on every page.
 
-Switch to the **Sections** tab at the top, then click **Add New** in the top-left corner.
+1. Go to **Kalium** -> **Template Parts**.
+2. Click the **Sections** tab.
+3. Click **Add New**. **Section** is already selected in the dialog.
+4. Click **Create Section**.
+5. Enter a title, for example *30% Off Summer Sale Banner*.
+6. Build the banner in the editor: a message, a button, an image, or a layout of blocks.
+7. Click the Kalium icon at the top right of the editor. The **Section Settings** sidebar opens.
+8. Under **Display Conditions**, click **Add Condition**.
+9. Set the condition to **General Page** -> **Is** -> **Entire Site**.
+10. Under **Placement**, click **Add New Location**.
+11. In **Location**, choose **Header After**.
+12. Click **Publish**.
 
-<figure><img src="../../../.gitbook/assets/section-create.jpg" alt=""><figcaption></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: the block editor with a section open and the Section Settings sidebar showing Type set to Section, a Display Conditions rule and Placement set to Header After.
+{% endhint %}
 
-***
+<div><figure><img src="../../../.gitbook/assets/conditions.jpg" alt="" width="276"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/conditions-1.jpg" alt="" width="275"><figcaption></figcaption></figure></div>
 
-### 2. Create the Section
+The banner now shows after the header on every page.
 
-Enter a name for your section. For example: **30% Off Summer Sale Banner**
+{% hint style="warning" %}
+Screenshot needed: the front end with the sale banner showing directly below the header.
+{% endhint %}
 
-Now add your content in the editor. This can be anything: a short message, a call-to-action, a promotional banner, or even a more complex layout with images and buttons.
+A placed section needs both at least one display condition and at least one location. Without conditions it shows nowhere.
 
-<figure><img src="../../../.gitbook/assets/title-content.jpg" alt=""><figcaption></figcaption></figure>
-
-In this example, we’ll use the default WordPress editor (Gutenberg) to build the section. If you prefer using **Elementor** or **WPBakery**, please check the respective articles:
+You can build the section with Elementor or WPBakery instead of the block editor:
 
 {% content-ref url="creating-a-section-with-elementor.md" %}
 [creating-a-section-with-elementor.md](creating-a-section-with-elementor.md)
@@ -40,171 +51,112 @@ In this example, we’ll use the default WordPress editor (Gutenberg) to build t
 [creating-a-section-with-wpbakery.md](creating-a-section-with-wpbakery.md)
 {% endcontent-ref %}
 
-***
-
-### 3. Open Template Part Settings
-
-Click the **Kalium icon** in the top-right corner to open the **Template Part Settings** panel.
-
-<figure><img src="../../../.gitbook/assets/settings.jpg" alt=""><figcaption></figcaption></figure>
+Display conditions can combine several rules with **AND** and **OR**. [Display Conditions](../../settings/display-conditions.md) covers every rule.
 
 ***
 
-### 4. Set the Type
+### Placement
 
-Make sure the **Type** is set to **Section**.\
-If it's not, switch it manually, otherwise the section may not behave as expected.
+**Placement** decides where on the page the section prints. It's offered for sections and snippets only.
 
-<figure><img src="../../../.gitbook/assets/type.jpg" alt="" width="278"><figcaption></figcaption></figure>
-
-For a complete overview of all types and how to use them, see the article below:
-
-{% content-ref url="../../settings/type.md" %}
-[type.md](../../settings/type.md)
-{% endcontent-ref %}
-
-***
-
-### 5. Set Display Conditions
-
-Click **Add Condition** to choose where this section should appear.
-
-<div><figure><img src="../../../.gitbook/assets/conditions.jpg" alt="" width="276"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/conditions-1.jpg" alt="" width="275"><figcaption></figcaption></figure></div>
-
-For this example, we want the banner to show across the entire site:
-
-* Set **General Page** -> **Is** -> **Entire Site**
-
-You can always add more than one condition and combine them using **AND** or **OR** logical operators to create more advanced specific rules.
-
-For a complete overview of all condition types and how to use them, see the article below:
-
-{% content-ref url="../../settings/display-conditions.md" %}
-[display-conditions.md](../../settings/display-conditions.md)
-{% endcontent-ref %}
-
-***
-
-### 6. Choose Placement
-
-This setting is available only for **Sections**.
-
-Click **Add New Location** to choose where the section appears on the page.
-
-You can:
-
-* Select from a list of predefined hook locations
-* Search within the list
-* Or click the **target icon** to open a visual popup where you can select the exact area
-
-<figure><img src="../../../.gitbook/assets/placement.jpg" alt=""><figcaption></figcaption></figure>
-
-For this example, choose **Header After**.
-
-<figure><img src="../../../.gitbook/assets/placement-1.jpg" alt=""><figcaption></figcaption></figure>
-
-{% hint style="info" %}
-Want to see the same hook locations as shown in the popup, but live on your site?\
-Just add `?view-theme-hooks=1` to the end of any page URL. This will display all available hook positions directly on the front end, exactly like the visual overlay in the Placement popup above. It's a helpful tool for advanced placement and testing.
+{% hint style="warning" %}
+Screenshot needed: the Placement panel with the Location list open, showing its groups, and the target button beside the field.
 {% endhint %}
 
-Leave the **Priority** set to `10` unless you need to control the display order of multiple sections targeting the same location.
+* **Location**: the list groups the locations by area, such as the header, the footer, posts and the store. Click **Add New Location** again to show the same section in more places.
+* **Target button**: click the field, then the target icon beside it (**Open hook location selector**). The **Hook Location Selector** opens a preview of your site with the locations marked. Click one to choose it.
+* **Custom Location**: enter a hook name that isn't listed. It must exist in your theme or a plugin.
+* **Priority**: `10` by default. When several sections share a location, lower numbers print first: a section at `5` prints before one at `10`.
 
-Sections with **lower priority numbers** appear first. For example, a section with priority `5` will show before one with priority `10` in the same hook location.
+{% hint style="info" %}
+Add `?view-theme-hooks=1` to a page's address while you're logged in as an administrator to see the locations marked on the front end.
+{% endhint %}
 
-This is especially useful when you're stacking multiple sections in the same area (e.g. adding a notice above a banner).
+{% content-ref url="../../settings/placement.md" %}
+[placement.md](../../settings/placement.md)
+{% endcontent-ref %}
+
+#### Sections on store pages
+
+The store's pages, such as a product page, the cart and checkout, are laid out with the builder. Their layouts don't print a section placed at a WooCommerce location they lay out, so those locations aren't offered to sections. To put a section on a store page, add the builder's **Section** element to its layout instead.
+
+{% content-ref url="placing-a-section-with-the-builder.md" %}
+[placing-a-section-with-the-builder.md](placing-a-section-with-the-builder.md)
+{% endcontent-ref %}
 
 ***
 
-### 7. Container Settings
+### Container Settings
 
-Under **Container Settings**, you can fine-tune how your section is wrapped and displayed:
-
-* **Wrap with Container** – This is enabled by default. Turn it off if you want your content to stretch full-width or appear without wrapper elements.
-* **Visibility** – Choose whether the section appears on desktop, tablet, mobile, or all.
-* **Container Classes** – You can enter a class like `container` if you want the content to follow your site’s layout width. For this example, leave it blank.
-* **Tag Name** – You can optionally set a semantic HTML tag like `<aside>` or `<section>`. By default, this is set to `<div>`, so you can leave it empty.
+**Container Settings** decide how the section is wrapped.
 
 <div><figure><img src="../../../.gitbook/assets/container.jpg" alt="" width="277"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/container-settings.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
-***
+* **Wrap with Container**: on by default. Turn it off to print the content without a wrapper. The settings below apply only while it's on.
+* **Visibility**: the devices the section shows on: **Desktop**, **Tablet** and **Mobile**.
+* **Container Classes**: your own classes for the wrapper. Enter `container` to keep the content within your site's width.
+* **Tag Name**: the HTML tag of the wrapper, such as `section` or `aside`. Empty means `div`.
 
-### 8. Publish
-
-Once everything is configured, click **Publish**.
-
-<figure><img src="../../../.gitbook/assets/publish.jpg" alt=""><figcaption></figcaption></figure>
-
-Your section will now appear after the header on every page of your site, based on the conditions and placement you selected, as you can see below:
-
-<figure><img src="../../../.gitbook/assets/final.jpg" alt=""><figcaption></figcaption></figure>
+{% content-ref url="../../settings/container-settings.md" %}
+[container-settings.md](../../settings/container-settings.md)
+{% endcontent-ref %}
 
 ***
 
-### Optional: Insert the Section Manually
+### Other ways to show a section
 
-In addition to automatic placement, Kalium lets you manually insert Template Part sections anywhere inside a page or post using the default editor.
+Besides Placement, you can insert a section exactly where you want it:
 
-This is especially useful when you want to show a section in a very specific spot, without relying on automatic placement rules.
+| Where | How |
+| --- | --- |
+| A builder layout or header | The builder's **Section** element |
+| A page or post in the block editor | The **Content Section** block |
+| An Elementor page | The **Content Section** widget |
+| A WPBakery page | The **Content Section** element |
+| A widget, or anywhere shortcodes run | `[kalium_section]` |
 
-It only applies to **Sections**, since they’re designed to be embedded within content. Other types like **Headers**, **Footers**, and **Pages** replace parts of your site and can’t be inserted manually.
+Inserted this way, a section shows wherever you put it. Its display conditions are checked only when you ask: **Respect Its Conditions** in the Section element, **Check Conditions** in the block, **Check Display Conditions** in the Elementor widget and the WPBakery element, and `check_conditions="yes"` in the shortcode.
 
-Below, we’ll explain how to insert sections manually using each method.
+Only sections can be inserted. Headers, footers and pages replace part of the site instead.
 
-#### Why use this?
+#### The Section element
 
-* **Visual placement** – Drop the section exactly where you want in your design
-* **Simple selection** – Choose any existing section from the dropdown
-* **No display rules needed** – Skip conditions and hook settings if you want manual control
+The builder's **Section** element places a section inside a layout, such as Page Layout, the blog's pages or a store page, and in the header, footer and menu panels.
 
-To insert a section manually:
+{% content-ref url="placing-a-section-with-the-builder.md" %}
+[placing-a-section-with-the-builder.md](placing-a-section-with-the-builder.md)
+{% endcontent-ref %}
 
-1. Edit your page or post in the default WordPress editor.
-2.  Start by typing `/` or click the “+” icon to add a new block.<br>
+#### The Content Section block
 
-    <figure><img src="../../../.gitbook/assets/gutenberg-1.jpg" alt=""><figcaption></figcaption></figure>
-3. Search for **Content Section** and select the block.
-4.  In the block settings, choose the section you want to display from the dropdown.<br>
+1. Edit a page or post in the block editor.
+2. Type `/` or click **+** to add a block.
+3. Search for **Content Section** and choose it.
+4. In the block's **Select Section** panel, choose the section in **Display Section**.
+5. Optional: turn **Check Conditions** on if the section should show only where its display conditions match.
+6. Save the page.
 
-    <figure><img src="../../../.gitbook/assets/gutenberg-2.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/gutenberg-1.jpg" alt=""><figcaption></figcaption></figure>
 
-The block's **Select Section** panel holds **Display Section**, **Check Conditions**, and an **Edit Section** button. Clicking **Edit Section** opens that section in a new tab so you can edit it directly.
-
-<figure><img src="../../../.gitbook/assets/gutenberg-3.jpg" alt=""><figcaption></figcaption></figure>
-
-{% hint style="info" %}
-Check Conditions lets you control where and when this section appears, for example, only on specific pages or for certain user roles.
+{% hint style="warning" %}
+Screenshot needed: the Content Section block selected in the block editor, with the Select Section panel showing Display Section, Check Conditions and the Edit Section button.
 {% endhint %}
 
-***
+**Edit Section** opens the chosen section in a new tab.
 
-#### Optional: Shortcode Option
-
-If you prefer, you can insert any Template Part Section using a shortcode.
-
-**Shortcode format:**
+#### The shortcode
 
 ```
 [kalium_section id="123"]
 ```
 
-You don’t need to look up the ID manually, the shortcode is already visible next to each Template Part in the **Template Parts** dashboard. Just copy and paste it wherever you need.
+The **Shortcode** column of **Kalium** -> **Template Parts** shows each section's shortcode with its ID. Paste it into a widget, a custom HTML area, or any plugin field that runs shortcodes.
 
-#### Controlling Display Conditions
+Add `check_conditions` to decide whether the section's display conditions apply:
 
-You can control whether the shortcode respects the section’s display conditions by adding the `check_conditions` parameter:
-
-* `check_conditions="yes"` – The section will only appear if its display conditions are met
-* `check_conditions="no"` – The section will appear unconditionally, wherever the shortcode is placed
-
-**Example**:
+* `check_conditions="yes"`: the section shows only where its display conditions match.
+* `check_conditions="no"`: the section shows wherever the shortcode is. This is the default.
 
 ```
-[kalium_section id="123" check_conditions="no"]
+[kalium_section id="123" check_conditions="yes"]
 ```
-
-This is useful if you're placing the section inside:
-
-* Widgets
-* Custom HTML areas
-* Third-party shortcode-compatible plugins
