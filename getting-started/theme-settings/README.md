@@ -68,6 +68,12 @@ The **Typography** section is covered with the rest of the typography system, si
 [ai-assistant.md](../ai-assistant.md)
 {% endcontent-ref %}
 
+To connect Claude, ChatGPT or Codex to your site with **MCP**, follow the steps here:
+
+{% content-ref url="../connect-ai-apps.md" %}
+[connect-ai-apps.md](../connect-ai-apps.md)
+{% endcontent-ref %}
+
 **Performance** and **Integrations** have their own pages under Other:
 
 {% content-ref url="../../other/performance.md" %}

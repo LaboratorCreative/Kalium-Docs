@@ -23,6 +23,7 @@
 * [Dashboard](getting-started/dashboard.md)
 * [Customizer](getting-started/customizer.md)
 * [AI Assistant](getting-started/ai-assistant.md)
+* [Connect Claude or ChatGPT](getting-started/connect-ai-apps.md)
 * [Theme Settings](getting-started/theme-settings/README.md)
   * [Template Parts Settings](getting-started/theme-settings/template-parts.md)
   * [Custom Post Types Settings](getting-started/theme-settings/custom-post-types.md)

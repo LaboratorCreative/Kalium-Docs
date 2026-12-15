@@ -223,7 +223,7 @@ Go to **Kalium** -> **Settings** -> **AI & MCP**. The section shows on WordPress
 | **AI** | On | Lets Kalium use the AI provider from **Settings** -> **Connectors**. Off, every AI feature of the theme is off, MCP included |
 | **AI Assistant** | On | Shows the assistant in the Customizer, the wand on each builder and the **Design with AI** quick link. Shown while **AI** is on |
 | **Effort** | **Medium** | The effort new chats and agent runs start with. Shown while **AI** is on |
-| **MCP** | Off | Lets AI apps you connect to your site read it and change it with Kalium's tools |
+| **MCP** | Off | Lets AI apps you connect to your site read it and change it with Kalium's tools. See [Connect Claude or ChatGPT](connect-ai-apps.md) |
 | **MCP Agents** | Off | Lets those apps run Kalium's own AI agents too. Shown while **MCP** is on |
 
 {% hint style="warning" %}
@@ -232,9 +232,13 @@ Screenshot needed: Kalium -> Settings -> AI & MCP with AI and MCP on, showing al
 
 #### Connect an AI app over MCP
 
-MCP, the Model Context Protocol, is how an AI app outside WordPress works with your site. You chat in that app instead of the Customizer.
+MCP, the Model Context Protocol, is how an AI app outside WordPress, such as Claude or the ChatGPT desktop app, works with your site. You chat in that app instead of the Customizer. While **AI** and **MCP** are on, the **Connect an App** steps on this screen add your site to it. For the whole setup, step by step:
 
-It needs the **MCP Adapter** plugin, with **AI** and **MCP** on. The app signs in as one of your site's users and can do only what that user can.
+{% content-ref url="connect-ai-apps.md" %}
+[connect-ai-apps.md](connect-ai-apps.md)
+{% endcontent-ref %}
+
+It needs the **MCP Adapter** plugin. The app signs in as one of your site's users and can do only what that user can.
 
 What the app changes lands in the same places as in [What Accept does](#what-accept-does), but there is no **Accept** step in Kalium:
 
