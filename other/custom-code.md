@@ -155,7 +155,7 @@ Something more specific is overriding it, normal CSS behavior. A caching plugin 
 Check it's published and not showing an **Error** status, and check its **Execution Scope**.
 
 **A CSS or JavaScript snippet does nothing.**\
-It needs a **Placement**. Set it to **Enqueue Scripts**.
+It needs a **Placement**. Set CSS to **Enqueue Scripts** and JavaScript to **WP Footer**.
 
 {% content-ref url="../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md" %}
 [troubleshooting-snippets.md](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md)

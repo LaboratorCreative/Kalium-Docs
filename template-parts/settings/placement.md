@@ -159,7 +159,7 @@ This is the one part of Placement that assumes some technical knowledge. If you'
 
 For a Snippet, Placement answers _when the code runs_ rather than where content appears. The rules are different enough to be worth stating plainly:
 
-* **CSS and JavaScript snippets need a placement.** Without one they do not run at all. When you switch a snippet to CSS or JavaScript and it has no placement, Kalium gives it **Enqueue Scripts**, which is almost always the right answer.
+* **CSS and JavaScript snippets need a placement.** Without one they do not run at all. When you switch a snippet to CSS or JavaScript and it has no placement, Kalium gives it one, which is almost always the right answer: **Enqueue Scripts** for CSS, **WP Footer** for JavaScript.
 * **PHP snippets usually should not have one.** Left with no placement, a PHP snippet runs as the theme loads, early enough to add hooks, filters and shortcodes. Give it a placement only when the code needs to output something at a specific spot on the page.
 
 Snippets can use all 98 locations, the 20 snippet-only store locations included.

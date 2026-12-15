@@ -16,12 +16,12 @@ Anyone who can edit Template Parts can write **CSS** snippets. **JavaScript** re
 
 This is the opposite of PHP, where an empty placement is normal and usually correct. Styles and scripts have to be attached to the page, and the placement is what attaches them.
 
-Kalium handles this for you: **when you switch a snippet to CSS or JavaScript and it has no placement, it's given the Enqueue Scripts placement automatically**. Leave it alone and everything works. But if you clear the placement, or you're editing an older snippet, this is the first thing to check when nothing happens.
+Kalium handles this for you: **when you switch a snippet to CSS or JavaScript and it has no placement, it's given one automatically**, **Enqueue Scripts** for CSS and **WP Footer** for JavaScript. Leave it alone and everything works. But if you clear the placement, or you're editing an older snippet, this is the first thing to check when nothing happens.
 
 <figure><img src="../../../.gitbook/assets/custom-css.jpg" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Enqueue Scripts** is in the **Head** group of the location list. It's the standard spot where WordPress loads styles and scripts, and it is almost always the right one.
+**Enqueue Scripts** is in the **Head** group of the location list, the standard spot where WordPress loads styles. **WP Footer** is in the **Footer** group and runs a script at the end of the page, where the theme's own JavaScript API, `kalium()`, is available.
 {% endhint %}
 
 ***
@@ -143,6 +143,9 @@ The title is hidden on that page and nowhere else. `.entry-title` is the class o
 
 **My CSS snippet does nothing.**\
 Check **Placement**. Empty means it never loads. Set it to **Enqueue Scripts**.
+
+**My JavaScript says `kalium` is not defined.**\
+The snippet is placed at **Enqueue Scripts**, before the theme's API is available. Change its **Placement** to **WP Footer**.
 
 **My styles load but are ignored.**\
 Something more specific is overriding them. This is normal CSS behavior rather than a snippet problem: a more specific selector wins.

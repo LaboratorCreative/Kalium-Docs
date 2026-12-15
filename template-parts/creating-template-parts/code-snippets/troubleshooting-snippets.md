@@ -88,7 +88,7 @@ Work down this list:
 
 #### A CSS or JavaScript snippet does nothing
 
-Almost always **Placement**. Styles and scripts need one. Set it to **Enqueue Scripts** from the **Head** group. An empty placement means the code is never attached to the page.
+Almost always **Placement**. Styles and scripts need one. Set CSS to **Enqueue Scripts** from the **Head** group, and JavaScript to **WP Footer** from the **Footer** group. An empty placement means the code is never attached to the page.
 
 #### The snippet runs twice
 
