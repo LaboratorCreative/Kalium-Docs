@@ -61,10 +61,10 @@ AI can misread a request or get a fact wrong. Check each change in the preview b
 
 #### Your chats
 
-The bar at the top shows the chat's name and three buttons: **Chats**, **New chat** and **Chat settings**. They can't be used while AI works.
+The bar at the top shows the chat's name and three buttons: **Chats**, **New chat** and **Chat Settings**. They can't be used while AI works.
 
 * **Chats** lists your earlier chats under **Today**, **Yesterday** and **Earlier**. Click one to open it. Each user sees only their own.
-* **New chat** starts an empty one. AI names it after your first message.
+* **New chat** starts an empty one, so the button isn't there while the open chat is still empty. AI names the chat after your first message.
 * **To delete a chat**, click the three dots beside it in the list, then **Delete**, and confirm. A deleted chat can't be brought back. Changes you accepted stay, published or not, and the rest are discarded.
 
 In a long chat, earlier messages fold to one line each. Click one to read it again.
@@ -73,25 +73,37 @@ In a long chat, earlier messages fold to one line each. Click one to read it aga
 
 ### Review the changes
 
-Proposed changes wait above the message box, under one of two labels:
+Proposed changes wait in a bar above the message box. It shows how many there are, with a trash button, **Discard All**, and **Accept All** beside it.
+
+* **Accept All** keeps them.
+* **Discard All** takes them back.
+
+To decide one at a time, click the count, such as **4 changes**. The list shows each change's area, what it does and what accepting it does, with an X to discard it and a check to accept it. A single change has plain **Accept** and **Discard** buttons in the bar.
+
+The eye icon says whether the preview shows a change:
 
 | Label | What it means |
 | --- | --- |
-| **Preview only** | The preview shows the changes, and they aren't kept yet |
-| **Not in the preview** | The preview doesn't show the changes. A line says what **Accept** does, or a **Preview** button shows them |
-
-Click the summary under the label, such as **Theme Options (2)**, to list the changes. Then decide:
-
-* **Accept** keeps them.
-* **Discard** takes them back.
-
-When a request changes several areas, the buttons read **Accept All** and **Discard All**. Open the list to accept or discard one area at a time.
+| **Preview only** | The preview shows the change, and it isn't kept yet |
+| **Not in the preview** | The preview doesn't show the change. Click **Show in preview** where it's offered |
 
 {% hint style="warning" %}
-Screenshot needed: the strip above the message box with changes in two areas, opened, showing Accept All, Discard All and each area's own Accept and Discard.
+Screenshot needed: the bar above the message box with changes in several areas, its list open, showing Accept All, the trash button and each change's own X and check.
 {% endhint %}
 
-**Changed a setting yourself while AI worked?** Your edit stays. The proposed change reads **Not in the preview** and **You changed this during the run.** Click **Preview** to see it in place of your edit, and **Discard** to bring your edit back.
+#### What the preview shows
+
+The preview shows nearly every change before you accept it, and only to you: options, layouts, template parts, fonts, page settings, settings and CSS snippets. A new template part shows as if it were published, even though **Accept** saves it as a draft.
+
+These are different:
+
+* **JavaScript snippets** wait until you click **Show in preview**, so you can read what they do first.
+* **PHP snippets** never show. They would act on your site before you accept them.
+* **Premium fonts** that aren't on your site yet don't show. Google Fonts do.
+* **Font Preload**, **Pull Google Fonts** and **Font Face Rendering**, in **Kalium** -> **Settings** -> **Typography**, don't show, because saving them changes your font files.
+* **A chat you open again** waits for **Show in preview**.
+
+**Changed a setting yourself while AI worked?** Your edit stays. The proposed change reads **Not in the preview** and **You changed this during the run.** Open the list and click **Show in preview** under it to see it in place of your edit, and **Discard** to bring your edit back.
 
 #### What Accept does
 
@@ -122,7 +134,7 @@ After you decide, a line under the answer says where the change stands:
 
 #### Publish
 
-Clicking **Publish** also accepts every change still marked **Preview only**, in any of your chats. Discard what you don't want first. Changes marked **Not in the preview** aren't included: they wait until you accept them. Card layouts are the exception: they stay pending until you accept them. See [Card layouts](#card-layouts).
+Clicking **Publish** also accepts every change still marked **Preview only**, in any of your chats. That includes changes that go live as soon as they're accepted, such as settings, fonts and snippets. Discard what you don't want first. Changes marked **Not in the preview** aren't included: they wait until you accept them. Card layouts are the exception: they stay pending until you accept them. See [Card layouts](#card-layouts).
 
 #### Undo and Try another
 
@@ -137,9 +149,9 @@ Clicking **Publish** also accepts every change still marked **Preview only**, in
 
 ***
 
-### Chat settings
+### Chat Settings
 
-Click the gear icon, **Chat settings**, to change how the open chat works. Click **Done** to go back to it.
+Click the gear icon, **Chat Settings**, to change how the open chat works. Click **Done** to go back to it.
 
 * **Effort**: **Low**, **Medium**, **High**, **Extra High** or **Max**. Higher effort uses a stronger model, takes longer and costs more with your provider. A new chat starts with the **Effort** set in **Kalium** -> **Settings** -> **AI & MCP**.
 * **Scope**: the areas this chat may change. Every area is checked in a new chat. Uncheck one and the assistant still reads it and answers questions about it, but proposes no changes there.
@@ -161,7 +173,7 @@ In **Settings**, some options can only be changed by you, on the screen itself: 
 
 ### Design a layout from its builder
 
-Every builder has a wand, **Design with AI**, beside its tabs: headers, footers, menu panels, page layouts and cards. It shows once an AI provider is connected.
+Every builder has a wand, **Design with AI**, beside its tabs: headers, footers, menu panels, page layouts and cards. A builder without tabs, such as your social networks, has it at the end of the row with the **Add** button. It shows once an AI provider is connected.
 
 1. Open the layout in the Customizer, for example **Blog** -> **Single Page**.
 2. Click the wand. A chat about that layout opens over the section, with ideas of its own. The builder and the preview stay where they were.
@@ -272,7 +284,7 @@ Connect an AI provider in **Settings** -> **Connectors**, then load the Customiz
 Only administrators get them.
 
 **The assistant says it can't change something.**\
-Open **Chat settings** and check that the area is checked under **Scope**.
+Open **Chat Settings** and check that the area is checked under **Scope**.
 
 **An accepted change isn't on the site.**\
 Read the line under the answer. **Goes live when you publish** waits for **Publish**, and **Saved as a draft** waits in **Kalium** -> **Template Parts**. If it reads **Live on your site.**, clear your caches. See [A Setting Isn't Working](../troubleshooting/settings-not-applying.md).
