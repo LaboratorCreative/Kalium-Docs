@@ -55,6 +55,8 @@ A request about "this page" or "this post" is about the one open in the preview.
 
 If a request fails, **AI couldn't finish this** shows where the answer would be. Nothing has changed on your site. Click **Try again** to send the request once more.
 
+A large request can run out of steps before it's done. The parts AI finished are listed there and wait for **Accept**, like any other change. Ask for the rest in a new message.
+
 {% hint style="info" %}
 AI can misread a request or get a fact wrong. Check each change in the preview before you accept it.
 {% endhint %}
@@ -66,8 +68,19 @@ The bar at the top shows the chat's name and three buttons: **Chats**, **New cha
 * **Chats** lists your earlier chats under **Today**, **Yesterday** and **Earlier**. Click one to open it. Each user sees only their own.
 * **New chat** starts an empty one, so the button isn't there while the open chat is still empty. AI names the chat after your first message.
 * **To delete a chat**, click the three dots beside it in the list, then **Delete**, and confirm. A deleted chat can't be brought back. Changes you accepted stay, published or not, and the rest are discarded.
+* **Copy run details** is in the same menu while **Run Details** is on. It copies what AI read, called and used in tokens for each answer in the chat, ready to paste into a support ticket. It can include text from your site, so read it before you send it. See [AI & MCP settings](#ai-and-mcp-settings).
 
 In a long chat, earlier messages fold to one line each. Click one to read it again.
+
+#### What AI remembers
+
+A chat doesn't know what you said in another one. For what should always hold, use the **Site Brief**: a text AI reads before every answer, in every chat. It can say what your site is about, who visits it, its colors and tone, and what to avoid.
+
+* **To write the first one**, click the idea **Write a site brief from my content** in an empty chat. AI reads your pages and posts and proposes a text.
+* **To add to it**, say so in any chat, such as "Remember that we never use red". AI proposes the whole new text. Click the count of changes above the message box to read it, then **Accept**.
+* **To write or change it yourself**, go to **Kalium** -> **Settings** -> **AI & MCP** -> **Site Brief**.
+
+What you ask for in a message wins over the brief.
 
 ***
 
@@ -79,6 +92,16 @@ Proposed changes wait in a bar above the message box. It shows how many there ar
 * **Discard All** takes them back.
 
 To decide one at a time, click the count, such as **4 changes**. The list shows each change's area, what it does and what accepting it does, with an X to discard it and a check to accept it. A single change has plain **Accept** and **Discard** buttons in the bar.
+
+One change can use another, such as a header row colored with a token added in the same answer. Accepting the header change accepts the token too, and discarding or undoing the token takes the header change with it. The list says so under both.
+
+Ask for a correction before you decide, and the new change takes the place of the one that waits. This applies to what's saved as soon as you accept it, such as a template part, a code snippet or a font. The earlier message then reads **Replaced**. Discard the new change to get the earlier one back.
+
+Some changes have a line with a caution icon, such as **Text in the footer: a contrast of 2.0:1 is hard to read.** AI checks its own work for text that's hard to read, elements that show nothing, images without alt text, and template parts or snippets that never show. It corrects what it didn't mean to do, and keeps what you asked for with that line. You can still accept the change.
+
+Once the preview shows the changes, the theme also checks the page itself. If something went wrong, the answer says so, such as **The preview shows 1 problem**, and lists it: the page scrolls sideways, an element shows nothing, is cut off or is wider than the screen, or a script failed. Click **Fix** to have AI correct it.
+
+This covers the page and device the preview shows at that moment, so switch the preview to mobile before you ask for a change that matters there. Problems the page already had aren't listed.
 
 The eye icon says whether the preview shows a change:
 
@@ -131,6 +154,7 @@ After you decide, a line under the answer says where the change stands:
 | **Failed:** and a reason | It couldn't be saved |
 | **Undone. Your site is as it was.** | You took it back with **Undo** |
 | **Discarded. Nothing has changed.** | You discarded it |
+| **Replaced by a later change.** | A follow-up took its place |
 
 #### Publish
 
@@ -235,11 +259,13 @@ Go to **Kalium** -> **Settings** -> **AI & MCP**. The section shows on WordPress
 | **AI** | On | Lets Kalium use the AI provider from **Settings** -> **Connectors**. Off, every AI feature of the theme is off, MCP included |
 | **AI Assistant** | On | Shows the assistant in the Customizer, the wand on each builder and the **Design with AI** quick link. Shown while **AI** is on |
 | **Effort** | **Medium** | The effort new chats and agent runs start with. Shown while **AI** is on |
+| **Site Brief** | Empty | What AI reads before every answer, up to 2,000 characters. See [What AI remembers](#what-ai-remembers). Shown while **AI** is on |
+| **Run Details** | Off | Keeps what each answer read, called and cost in tokens, for support. Answers from before you turn it on have none. Shown while **AI** is on |
 | **MCP** | Off | Lets AI apps you connect to your site read it and change it with Kalium's tools. See [Connect Claude or ChatGPT](connect-ai-apps.md) |
 | **MCP Agents** | Off | Lets those apps run Kalium's own AI agents too. Shown while **MCP** is on |
 
 {% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> AI & MCP with AI and MCP on, showing all five settings.
+Screenshot needed: Kalium -> Settings -> AI & MCP with AI and MCP on, showing all seven settings.
 {% endhint %}
 
 #### Connect an AI app over MCP
