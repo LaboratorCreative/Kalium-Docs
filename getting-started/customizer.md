@@ -24,6 +24,16 @@ Responsive controls are located at the bottom of the Customizer, allowing you to
 
 ***
 
+### Design with AI
+
+On WordPress 7.2 or later, **AI Assistant** sits below the search box, under **Design with AI**. Describe a change in your own words, see it in the preview, and accept or discard it. It needs an AI provider and an active license.
+
+{% content-ref url="ai-assistant.md" %}
+[ai-assistant.md](ai-assistant.md)
+{% endcontent-ref %}
+
+***
+
 ### What's in the Customizer
 
 Kalium's options sit in three groups:
@@ -86,6 +96,8 @@ Values are inherited from _Desktop_ -> _Tablet_ -> _Mobile_, meaning that if you
 Everything you change is a preview until you click **Publish** at the top. Close the Customizer without publishing and your changes are discarded.
 
 That makes it safe to experiment: open it, change whatever you like, and if you don't like the result, close without publishing.
+
+Some changes you accept in the AI Assistant are the exception: template parts, code snippets, fonts, **Kalium** -> **Settings**, a page's own settings, and adding or deleting a header, footer or similar entry are saved when you accept them. See [What Accept does](ai-assistant.md#what-accept-does).
 
 The arrow beside **Publish** offers two more options:
 

@@ -53,6 +53,7 @@ Header and footer layouts, page layouts and the Fullscreen and Off-Canvas Top me
 
 * **The sidebar card.** The section shows **Builder**, **Templates** and **Hide Builder** where the layout's setting sits. **Builder** and **Templates** switch what the dock shows.
 * **The dock's bar.** It names the section, repeats the **Builder** and **Templates** tabs, and has an arrow on the right that hides the dock.
+* **The wand.** **Design with AI**, beside the tabs, opens a chat where you describe the layout and AI builds it. It shows once an AI provider is connected. See [AI Assistant](../getting-started/ai-assistant.md#design-a-layout-from-its-builder).
 * **Sizing.** The dock grows with its rows, up to 40% of the window's height, and scrolls past that. You can't drag it taller. To see more of the preview, click **Hide Builder** or the arrow. The dock folds down to its bar, and the link reads **Show Builder**.
 * **When it shows.** The dock opens every time you open the section. Opening a subsection, such as **Post Card** or **Mobile Menu**, hides it until you go back.
 

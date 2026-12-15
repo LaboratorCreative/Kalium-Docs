@@ -22,6 +22,7 @@
   * [Prorating Plan Updates](getting-started/license/prorating-plan-updates.md)
 * [Dashboard](getting-started/dashboard.md)
 * [Customizer](getting-started/customizer.md)
+* [AI Assistant](getting-started/ai-assistant.md)
 * [Theme Settings](getting-started/theme-settings/README.md)
   * [Template Parts Settings](getting-started/theme-settings/template-parts.md)
   * [Custom Post Types Settings](getting-started/theme-settings/custom-post-types.md)

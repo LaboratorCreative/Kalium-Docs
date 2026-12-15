@@ -22,7 +22,7 @@ Everything Kalium adds to your admin lives under the **Kalium** menu. The top ba
 
 The first screen of the dashboard. It holds:
 
-* **Quick Links**: direct links to the Customizer sections you'll use most, such as **Site Brand**, **Header**, **Footer**, **Style Tokens**, **Colors**, **Blog Options** and **Custom CSS**, plus the **Style Guide** (see [Style Guide](#style-guide) below).
+* **Quick Links**: direct links to the Customizer sections you'll use most, such as **Site Brand**, **Header**, **Footer**, **Style Tokens**, **Colors**, **Blog Options** and **Custom CSS**, plus the **Style Guide** (see [Style Guide](#style-guide) below). On WordPress 7.2 or later, **Design with AI** comes first and opens the [AI Assistant](ai-assistant.md), while **AI** and **AI Assistant** are on under **Settings** -> **AI & MCP**.
 * **The update status**: **Kalium is up to date!**, or **New update available** with a link to the Updates page.
 * **System Status**: a short health check of your server (see [System Status and Site Health](#system-status-and-site-health) below).
 * **Theme License**: your plan, subscription term, expiration date, license key, owner and email.
@@ -82,7 +82,7 @@ Where you install and update the plugins Kalium works with, including four premi
 
 Where whole features are switched on and off. **Settings decides whether a feature exists, the Customizer decides how it looks.**
 
-Settings has eight sections:
+Settings has nine sections:
 
 | Section | What it holds |
 | --- | --- |
@@ -92,6 +92,7 @@ Settings has eight sections:
 | **Typography** | The **Typography Extension** switch, how fonts load, and **Import Fonts** and **Export Fonts** |
 | **Performance** | Which theme and WordPress scripts load, and **JPEG Image Quality** |
 | **Integrations** | **Google Maps API Key** and **Slider Revolution 7** |
+| **AI & MCP** | The **AI**, **AI Assistant**, **Effort**, **MCP** and **MCP Agents** settings, on WordPress 7.2 or later |
 | **Version Control** | Reinstall any released version of Kalium |
 | **White Label** | Rebrand the theme and hide parts of the dashboard |
 

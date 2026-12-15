@@ -6,7 +6,7 @@ description: >-
 
 # Theme Settings
 
-This page explains what belongs in **Kalium** -> **Settings** rather than the Customizer, lists its eight sections, and covers the usual reasons a menu or screen goes missing.
+This page explains what belongs in **Kalium** -> **Settings** rather than the Customizer, lists its nine sections, and covers the usual reasons a menu or screen goes missing.
 
 **The Customizer**, **Appearance** -> **Customize**, decides how your site _looks_. Colors, fonts, header layout, the shop grid.
 
@@ -15,14 +15,14 @@ This page explains what belongs in **Kalium** -> **Settings** rather than the Cu
 Put simply: the Customizer styles a feature, Theme Settings decides whether there is a feature to style.
 
 {% hint style="warning" %}
-Screenshot needed: Kalium -> Settings with the section list showing all eight sections, Template Parts through White Label.
+Screenshot needed: Kalium -> Settings with the section list showing all nine sections, Template Parts through White Label.
 {% endhint %}
 
 Settings on this screen save as soon as you change them. There is no Save button.
 
 ***
 
-### The eight sections
+### The nine sections
 
 | Section               | What it controls                                                                           |
 | --------------------- | ------------------------------------------------------------------------------------------ |
@@ -32,6 +32,7 @@ Settings on this screen save as soon as you change them. There is no Save button
 | **Typography**        | Whether fonts load and how, the font editor defaults, and where fonts are stored           |
 | **Performance**       | Which theme and WordPress scripts and styles load, and JPEG image quality                  |
 | **Integrations**      | The Google Maps API key and the Slider Revolution 7 option                                 |
+| **AI & MCP**          | Whether Kalium uses your AI provider, and what AI apps connected to the site may do        |
 | **Version Control**   | Reinstalling any released version of Kalium                                                |
 | **White Label**       | Replacing Kalium's branding with your own                                                  |
 
@@ -59,6 +60,12 @@ The **Typography** section is covered with the rest of the typography system, si
 
 {% content-ref url="../../typography/typography-settings.md" %}
 [typography-settings.md](../../typography/typography-settings.md)
+{% endcontent-ref %}
+
+**AI & MCP** shows on WordPress 7.2 or later. Its settings are covered with the AI Assistant:
+
+{% content-ref url="../ai-assistant.md" %}
+[ai-assistant.md](../ai-assistant.md)
 {% endcontent-ref %}
 
 **Performance** and **Integrations** have their own pages under Other:
@@ -91,6 +98,9 @@ Check the Hide switches under White Label.
 
 **The Kalium Theme section is missing from Site Health.**\
 **Hide Site Health Section** is on under White Label.
+
+**The AI Assistant is missing from the Customizer.**\
+**AI** or **AI Assistant** is off under AI & MCP, or the site runs a WordPress version older than 7.2.
 
 **None of my snippets run, but they're all published.**\
 **Snippets Safe Mode** is on.
