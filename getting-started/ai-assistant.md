@@ -28,8 +28,8 @@ When the provider or the license is missing, the section says so in place of the
 
 | Message | What to do |
 | --- | --- |
-| **Connect an AI provider in Settings → Connectors to design with AI.** | Click **Open Connectors** and connect a provider |
-| **Designing with AI needs an active Kalium subscription.** | Click **Go to your account** to check your license. If it's active there, activate it on this site |
+| **Connect an AI provider** | Click **Open Connectors** and connect a provider |
+| **An active subscription is needed** | Click **Go to your account** to check your license. If it's active there, activate it on this site |
 
 ***
 
@@ -45,7 +45,7 @@ When the provider or the license is missing, the section says so in place of the
 
 1. Go to **Appearance** -> **Customize** -> **AI Assistant**.
 2. Type your request in the message box. A new chat also lists three **Ideas**: click one to put it in the message box, then edit it or send it as it is.
-3. Press **Enter**, or click the send icon. **Shift+Enter** starts a new line.
+3. Press **Enter**, or click the **Send** button. **Shift+Enter** starts a new line.
 4. Wait for the answer. The chat lists the steps it has finished, the one it's on and the time so far.
 5. Review the changes it proposes. See [Review the changes](#review-the-changes).
 
@@ -53,7 +53,7 @@ A request about "this page" or "this post" is about the one open in the preview.
 
 **Publish** waits while AI works. To stop a request, click **Cancel**: nothing it proposed is kept, and your message goes back into the message box. You can also leave the Customizer. Open the chat again later, and it continues.
 
-If a request fails, nothing has changed on your site. Click **Try again** to send it once more.
+If a request fails, **AI couldn't finish this** shows where the answer would be. Nothing has changed on your site. Click **Try again** to send the request once more.
 
 {% hint style="info" %}
 AI can misread a request or get a fact wrong. Check each change in the preview before you accept it.
@@ -65,11 +65,7 @@ The bar at the top shows the chat's name and three buttons: **Chats**, **New cha
 
 * **Chats** lists your earlier chats under **Today**, **Yesterday** and **Earlier**. Click one to open it. Each user sees only their own.
 * **New chat** starts an empty one. AI names it after your first message.
-* **To delete a chat**, click the three dots beside it in the list, then **Delete**, and confirm. A deleted chat can't be brought back. Changes already on your site stay.
-
-{% hint style="warning" %}
-Publish the changes you accepted before you delete the chat you have open. Deleting it takes its unpublished changes out of the Customizer.
-{% endhint %}
+* **To delete a chat**, click the three dots beside it in the list, then **Delete**, and confirm. A deleted chat can't be brought back. Changes you accepted stay, published or not, and the rest are discarded.
 
 In a long chat, earlier messages fold to one line each. Click one to read it again.
 
