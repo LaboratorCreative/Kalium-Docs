@@ -72,7 +72,7 @@ Output with no element beside it shows only through a **WooCommerce Hook** of th
 On the Product Catalog and the Product Page, some output never has an element beside it: what plugins add before or after the page's main content, and in WooCommerce's own sidebar. The templates hold no Hook for these. If a plugin prints there, add a **WooCommerce Hook** for **Before Main Content**, **After Main Content** or **Shop Sidebar**.
 
 {% hint style="info" %}
-On a site updated from Kalium 4, the updated Product Catalog and Product Page layouts end with a row holding a **WooCommerce Hook** for **After Main Content** and one for **Shop Sidebar**, where Kalium 4 printed them.
+Kalium 4 printed this output on its own. The layouts of a site updated from Kalium 4 hold no Hook for it either, so add one if a plugin's output is missing after the update.
 {% endhint %}
 
 #### The plugin switches off a WooCommerce piece
