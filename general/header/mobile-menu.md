@@ -58,7 +58,7 @@ In a **Fullscreen** or **Off-Canvas** menu, or a **Dropdown** of **Full** height
 * **Space Between** puts the group's last element at the bottom of the panel, for example social icons or a language switcher under the menu. The templates do it this way.
 * **A second group at the root** starts partway down the panel, since the two share the height. To pin items to the bottom, put them in the same group as the Menu and use **Space Between**. Wrap several bottom items in a nested group with **Direction** **Stack**.
 
-On a site updated from Kalium 4, the old Main Content and Footer Content are two root groups, so the second one starts about halfway down.
+On a site updated from Kalium 4, the old Main Content and Footer Content are two root groups. The first has a **Height** of 100%, so the second one stays at the bottom, as in Kalium 4.
 
 ***
 
@@ -83,15 +83,15 @@ The dropdown follows a sticky or transparent header, and leaves the header usabl
 
 * **Side**: **Left** (the default) or **Right**.
 * **Width**: 280px by default, from 240 to 600px or from 50 to 100%. On a smaller screen the panel stays within the window.
-* **Shift Wrapper**: how far the page moves aside, as a share of the panel's width, 30% by default. It's hidden while **Open Effect** is **None** or **Fade**. Set it to 0 to keep the page still.
+* **Shift Wrapper**: how far the page moves aside, as a share of the panel's width, 30% by default. The panel pushes the page: both move together until the page has moved its share, and the same on the way back. It's hidden while **Open Effect** is **None** or **Fade**. Set it to 0 to keep the page still.
 
 ***
 
 ### Animation
 
 * **Open Effect**: how the menu itself opens: **None**, **Fade**, and by type **Wipe** and **Slide** for **Dropdown**, **Slide** for **Off-Canvas** and **Scale** for **Fullscreen**. The default is each type's own effect: **Wipe** for **Dropdown**, **Slide** for **Off-Canvas** and **Fade** for **Fullscreen**.
-* **Items Effect**: how the close button, the elements and the menu items come in: **None** (the default), **Fade**, **Fade and Slide from Left**, **Fade and Slide from Right**, **Fade and Slide from Top**, **Fade and Slide from Bottom** or **Fade and Scale**.
-* **Stagger** and **Delay**: the delay between items and the wait before the first one, shown once **Items Effect** isn't **None**. **Delay** starts at the **Base** Duration token, 300ms.
+* **Items Effect**: how the elements and the menu items come in: **None** (the default), **Fade**, **Fade and Slide from Left**, **Fade and Slide from Right**, **Fade and Slide from Top**, **Fade and Slide from Bottom** or **Fade and Scale**.
+* **Stagger** and **Delay**: the delay between items and the wait before the first one, shown once **Items Effect** isn't **None**. **Delay** starts on **Auto**, the time the menu takes to open, and counts from when the menu starts to open.
 
 They work as a menu panel's Animation does. See [Menu Panels](menu-panels.md#animation).
 

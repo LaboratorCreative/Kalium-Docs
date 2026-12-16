@@ -135,11 +135,11 @@ Opens from the top of the window.
 
 ### Animation
 
-Each panel's **Animation** group sets how the close button, the elements and the menu items come in once the panel opens.
+Each panel's **Animation** group sets how the elements and the menu items come in once the panel opens. The close button shows with the panel.
 
 * **Effect**: **None**, **Fade**, **Fade and Slide from Left**, **Fade and Slide from Right**, **Fade and Slide from Top**, **Fade and Slide from Bottom** or **Fade and Scale**.
 * **Stagger**: the delay between one item and the next, from 0 to 300ms. 0 brings them in together.
-* **Delay**: the wait before the first item comes in, from 0 to 1000ms.
+* **Delay**: the wait before the first item comes in, from 0 to 1000ms, counted from when the panel starts to open.
 
 **Stagger** and **Delay** show once **Effect** isn't **None**. **Delay** starts at the time the panel itself takes to open: the **Fast** Duration token for the Fullscreen Menu, the **Slow** token for the Off-Canvas Side Menu, and 0 for the Off-Canvas Top Menu. Change the Duration tokens and the panel's opening and its Delay change together. Empty the field to go back to the panel's own default.
 

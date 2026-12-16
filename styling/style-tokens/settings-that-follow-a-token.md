@@ -89,7 +89,6 @@ Some settings start on the token the theme itself uses. Their field opens in tok
 | **Off-Canvas Top Menu** -> **Padding** | Spacing **XL**, above and below |
 | **Fullscreen Menu** -> Animation **Delay** | Durations **Fast** |
 | **Off-Canvas Side Menu** -> Animation **Delay** | Durations **Slow** |
-| **Mobile Menu** -> Animation **Delay** | Durations **Base** |
 
 When you switch one of these to a value, the empty field shows the token's value as a hint, for example 20 for Spacing **M**. On **Border Radius** and a panel's **Padding**, a side you leave empty beside one you set keeps the token.
 
