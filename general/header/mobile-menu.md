@@ -143,7 +143,7 @@ To put the toggle somewhere else:
 3. Set its **Opens** to **Mobile Menu**.
 4. Click **Publish**.
 
-The trigger's **Label**, **Bars** and colors are on [Elements](header-layout/elements.md#menu-trigger).
+The trigger's **Label**, **Icon** and colors are on [Elements](header-layout/elements.md#menu-trigger).
 
 ***
 

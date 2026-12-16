@@ -127,20 +127,29 @@ In the **Layout** section:
 
 * **Gap** (per device): the space between images, 30px when empty. Every type but **Simple**.
 * **Max Items**: 1 to 6. Empty shows all.
-* **Stretch**, for the grids: the grid reaches the edge of the window.
-* **Carousel on Mobile**, for the grids: on by default. The grid turns into a slider on phones.
 * **Item Max Width** (per device), for **Carousel**: the widest a slide can be. It starts at WooCommerce's **Main image width**.
-* **Carousel Thumbnails**, for the three thumbnails types: on by default. The thumbnails slide.
+
+In the **Thumbnails** section, for the three thumbnails types:
+
+* **Carousel Thumbnails**: on by default. The thumbnails slide.
 * **Auto Thumbnails Per View**, for **Thumbnails Right** and **Thumbnails Left**: the thumbnails keep their own height instead of a set number.
 * **Thumbnails Per View** (per device): 2 to 6, 4 when empty.
+
+In the **Grid** section, for the grids:
+
+* **Stretch**: the grid reaches the edge of the window.
+* **Carousel on Mobile**: on by default. The grid turns into a slider on phones.
+
+In the **Slider** section, for the slider types and a grid on phones:
+
+* **Auto Play**, for the slider types: the seconds each image shows, 5 by default. 0 turns it off.
+* **Navigation**: **Arrows** (ticked by default) and **Dots**.
+* **Animation**: **Slide** (the default) or **Fade**. Every slider type but **Carousel**.
 
 In the **Content** section:
 
 * **Enlarge Icon**: on by default. Opens the image in a lightbox.
 * **Mouse/Touch Behavior**: what the pointer or a tap does on the image. **Zoom** (the default), **Lightbox** or **None**.
-* **Auto Play**, for the slider types: the seconds each image shows, 5 by default. 0 turns it off.
-* **Navigation**, for the slider types and a grid on phones: **Arrows** (ticked by default) and **Dots**.
-* **Animation**: **Slide** (the default) or **Fade**. Every slider type but **Carousel**.
 
 **Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. Hide it with its eye icon. Its options:
 
@@ -194,10 +203,13 @@ The options of the blog's **Share Buttons**: **Title**, **Style** (**Labels** or
 In the **Layout** section:
 
 * **Type**: **Tabs** (the default), **Accordions** or **Stacked**.
-* **Style**, for **Tabs**: **Pills** (the default) or **Underline**.
-* **Orientation**, for **Tabs**: **Horizontal** (the default) or **Vertical**.
 * **Collapse All**, for **Accordions**: on by default.
 * **Titles**: on by default. Shows each tab's heading inside it.
+
+In the **Tabs** section, for **Tabs**:
+
+* **Style**: **Pills** (the default) or **Underline**.
+* **Orientation**: **Horizontal** (the default) or **Vertical**.
 
 WooCommerce's three tabs, **Description**, **Additional Information** and **Reviews**, are listed inside it. The eye icon hides a tab, and a tab's **Title** replaces its label, WooCommerce's when empty. **Reviews** also has the **Rating** options. Tabs that plugins add show after the three.
 

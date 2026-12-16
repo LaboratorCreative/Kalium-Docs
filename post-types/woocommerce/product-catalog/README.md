@@ -120,11 +120,12 @@ Both are WooCommerce's own and have no options. The order the dropdown starts on
 #### Filters Toggle
 
 * **Toggle Action**: **Sidebar** (the default) hides and shows the widget area's column in place. **Off-Canvas** opens the widgets in a drawer. On tablets and phones it's always a drawer.
-* **Off-Canvas Title**: the drawer's heading.
-* **Default State**, for **Sidebar**: **Show Sidebar** (the default) or **Hide Sidebar**.
-* **Animate Sidebar**, for **Sidebar**: on by default. A masonry products grid doesn't animate.
 * **Active Filters Indicator**: on by default. A dot marks the button while the products are filtered.
 * **Show Text** and **Hide Text**: the button's labels, *Show Filters* and *Hide Filters* when empty.
+* **Sidebar** section, for **Sidebar**:
+  * **Default State**: **Show Sidebar** (the default) or **Hide Sidebar**.
+  * **Animate Sidebar**: on by default. A masonry products grid doesn't animate.
+* **Off-Canvas** section: **Title**, the drawer's heading.
 
 The button shows only where the layout holds a **Widget Area** with widgets in it.
 

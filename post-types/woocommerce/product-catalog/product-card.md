@@ -123,8 +123,9 @@ The options below are the main ones each element has today.
 
 #### Image
 
-* **Gallery Type**: **Featured Image**, **Second Image on Hover** or **Product Gallery**. **Product Gallery** adds **Max. Images**, 5 by default.
-* **Gallery Settings**, for **Product Gallery**: **Navigation Type** (**Slider** or **Hover**), **Navigation Arrows**, **Gallery Pagination**, **Effect** (**Slide** or **Fade**) and **Loop**.
+* **Gallery Type**: **Featured Image**, **Second Image on Hover** or **Product Gallery**.
+* **Gallery Settings** section, for **Product Gallery**: **Max. Images**, 5 by default, **Navigation Type** (**Slider** or **Hover**) and **Gallery Pagination**.
+* **Slider** section, while **Navigation Type** is **Slider**: **Navigation Arrows**, **Effect** (**Slide** or **Fade**) and **Loop**.
 * **Link to Product**: on by default.
 * On the **Style** tab, the look of the gallery's arrows and pagination.
 
@@ -143,7 +144,7 @@ No options of its own. It shows nothing while **Hide Prices** is on. See [Catalo
 
 * **Display Type**: **Button** or **Link**.
 * **Structure**: **Icon and Text**, **Icon Only** or **Text Only**.
-* **Tooltip on Hover** and **Tooltip Placement**, for **Icon Only**.
+* **Tooltip** section, for **Icon Only**: **Tooltip on Hover**, **Tooltip on Add to Cart** and **Tooltip Placement**.
 * **Full Width Button**, and the button's colors and **Border Radius**.
 
 It shows nothing in **Catalog Mode**.

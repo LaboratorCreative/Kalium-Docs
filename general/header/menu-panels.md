@@ -34,7 +34,7 @@ Things to know:
 * **Opening a panel's section opens the panel in the preview**, and leaving the section closes it.
 * **Below the mobile menu's breakpoint, every Menu Trigger opens the mobile menu** instead of its panel. See [Mobile Menu](mobile-menu.md).
 
-The Menu Trigger's own options, such as its **Label** and **Bars**, are described on [Elements](header-layout/elements.md#menu-trigger).
+The Menu Trigger's own options, such as its **Label** and **Icon**, are described on [Elements](header-layout/elements.md#menu-trigger).
 
 ***
 

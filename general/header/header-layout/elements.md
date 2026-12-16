@@ -133,17 +133,23 @@ Screenshot needed: the Menu Trigger element's settings, Content tab, with the Op
   * **Fullscreen Menu** (the default), **Off-Canvas Side Menu** or **Off-Canvas Top Menu**: a menu panel. See [Menu Panels](../menu-panels.md).
   * **Standard Menu**: the Menu in the same column. It stays hidden until the trigger is clicked, then its items come in.
   * **Mobile Menu**: the mobile menu. A trigger set to this shows only at and below the mobile menu's **Breakpoint**. See [Mobile Menu](../mobile-menu.md).
-* **Effect**: how the Menu's items come in, for **Standard Menu**: **Fade** (the default), **Slide from Left**, **Slide from Right**, **Slide from Top**, **Slide from Bottom** or **Scale**.
-* **Order**: for **Standard Menu**, **From the First Item**, **From the Last Item** or **All at Once** (the default).
+
+**Standard Menu** section, shown when **Opens** is **Standard Menu**:
+
+* **Effect**: how the Menu's items come in: **Fade** (the default), **Slide from Left**, **Slide from Right**, **Slide from Top**, **Slide from Bottom** or **Scale**.
+* **Order**: **From the First Item**, **From the Last Item** or **All at Once** (the default).
+
+**Label** section:
+
 * **Label**: adds text beside the icon. Off by default.
 * **Text**: the label, *Menu* by default.
 * **Text when Open**: the label while the menu is open, *Close* by default.
 * **Label Position**: **Before** or **After** the icon. **After** by default.
-* **Bars**: shows the icon beside the label. On by default. Turn it off for a text-only trigger.
 
-**Style** tab, **Bars** section:
+**Style** tab, **Icon** section:
 
-* **Color**: **Normal**, **Hover** and **Active**, for the bars and the label. Empty, they follow the header's **Links** color.
+* **Icon**: **Bars** (the default) or **None**, for a text-only trigger. Shown while **Label** is on.
+* **Color**: **Normal**, **Hover** and **Active**, for the icon and the label. Empty, they follow the header's **Links** color.
 * **Number of Bars**: **Two** or **Three** (the default).
 * **Width**, **Height** and **Thickness**: the icon's size, 23, 18 and 2 pixels by default.
 

@@ -181,9 +181,10 @@ With **Icon** and **Label** both off, or a group without icons, it prints nothin
 A search form.
 
 * **Display**: **Field** keeps the search field visible. **Icon** shows it on click.
-* **Show Icon**: the icon inside the field, for **Field**.
 * **Placeholder**: the text in the empty field.
-* **Field Position**: **Before the Icon** or **After the Icon**. For **Icon**, the side the field opens on. For **Field** with **Show Icon** on, the side the text stands on.
+* **Field** section (**Content** tab):
+  * **Show Icon**: the icon inside the field, for **Field**.
+  * **Field Position**: **Before the Icon** or **After the Icon**. For **Icon**, the side the field opens on. For **Field** with **Show Icon** on, the side the text stands on.
 * **Field** section (**Style** tab): **Field Width**, **Padding**, **Background**, **Text**, **Placeholder Color**, **Border Width**, **Border Color**, **Radius** and **Shadow**.
 * **Icon** section (**Style** tab): **Icon**, **Icon Size**, **Icon Gap** (the space between the icon and the text) and **Icon Color**. Its icon picker has no **No icon**.
 

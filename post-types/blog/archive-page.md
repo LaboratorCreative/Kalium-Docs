@@ -165,7 +165,7 @@ In the **Pagination** section, **Type** is **Numbers** (the default) or **Load M
 
 * **Display Type**: **Numbers**, **Numbers + Previous/Next** (the default) or **Previous/Next**.
 
-**Load More** shows a button that adds the next posts below the ones already shown:
+**Load More** shows a button that adds the next posts below the ones already shown. Its options are in the **Load More** section:
 
 * **Infinite Scroll**: the next posts load as the page scrolls, without a click.
 * **Loading Effect**: **Spinner** or **Pulsate**, shown while the posts load.

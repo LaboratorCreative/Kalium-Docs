@@ -155,23 +155,35 @@ The name links to the author's website, or to their archive when they have none.
 #### Post Navigation
 
 {% hint style="warning" %}
-Screenshot needed: Post Navigation's settings in the dock, Content tab, showing Type, Title, Subtitle and the Navigation section.
+Screenshot needed: Post Navigation's settings in the dock, Content tab, showing the Layout section with Type, and the Title, Subtitle, Arrows, Image, Archive Link and Navigation sections.
 {% endhint %}
 
 **Layout**
 
 * **Type**: **Type 1**, **Type 2** or **Type 3**. Type 3 shows arrows only.
 * **Alignment**: **Left**, **Center** or **Right**. Type 3 only.
+* **Label Visible On** (Types 1 and 2): the devices that show the labels. Desktop and tablet by default.
 
-**Content** (Types 1 and 2)
+**Title** (Types 1 and 2)
 
 * **Title**: **Post Title**, **Previous / Next** or **None**. **Previous / Next** adds **Previous Title** and **Next Title**.
+
+**Subtitle** (Types 1 and 2)
+
 * **Subtitle**: on by default. **Subtitle Content** is **Custom Labels**, with **Previous Label** and **Next Label** (*Older Post* and *Newer Post* when empty), or **Taxonomy**, with **Subtitle Taxonomy**. **Subtitle Position** is **Above** or **Below**. **Subtitle on Hover** (Type 1) holds the subtitle back until the visitor hovers.
-* **Label Visible On**: the devices that show the labels. Desktop and tablet by default.
-* **Arrows** (Type 1) and **Arrow Type** (**Type 1** or **Type 2**).
+
+**Arrows**
+
+* **Arrows** (Type 1): adds arrows. Types 2 and 3 always have them.
+* **Arrow Type**: **Type 1** or **Type 2**.
+
+**Image** (Types 1 and 2)
+
 * **Image**, with **Image Alignment** (**Outside** or **Inside**), **Image Size**, **Aspect Ratio** and **Image Visible On**.
 
-**Back to Archive** (Types 1 and 3) adds a link to the archive. **Archive URL** sets where it points, the post type's archive when empty. **Taxonomy as Archive Link** links to the archive of the post's first term in **Archive Taxonomy** instead.
+**Archive Link** (Types 1 and 3)
+
+* **Back to Archive**: adds a link to the archive. **Archive URL** sets where it points, the post type's archive when empty. **Taxonomy as Archive Link** links to the archive of the post's first term in **Archive Taxonomy** instead.
 
 **Navigation**
 
