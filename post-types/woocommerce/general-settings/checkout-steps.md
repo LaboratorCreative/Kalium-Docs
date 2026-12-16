@@ -4,7 +4,7 @@ description: Show the steps from the cart to the completed order, set their look
 
 # Checkout Steps
 
-Checkout Steps shows customers where they are on the way to a completed order: **Shopping cart**, **Checkout** and **Order complete**. This page covers adding the **Checkout Steps** element to a layout, its **Style**, and the **Step Numbers** and **Type** options in General Settings.
+Checkout Steps shows customers where they are on the way to a completed order: **Shopping cart**, **Checkout** and **Order complete**. This page covers adding the **Checkout Steps** element to a layout, its **Style**, and the **Step Numbers** and **Type** options in **General Settings** -> **Checkout**.
 
 ***
 
@@ -50,7 +50,7 @@ The page's own step is the current one. The steps before it are marked completed
 
 The element's **Style** sets its look:
 
-* **Global**: the default. Takes the **Type** set in General Settings, so every element on Global looks the same.
+* **Global**: the default. Takes the **Type** set in **General Settings** -> **Checkout**, so every element on Global looks the same.
 * **Classic**: numbered steps joined by arrows.
 * **Stepper**: markers on a line that fills as the steps are reached.
 * **Progress Bar**: a bar under each step, filled once the step is reached. Numbers show as two digits, such as 01.
@@ -81,16 +81,16 @@ The steps show on phones unless the element's **Visible On** leaves them out. Ea
 
 ### Step Numbers and Type
 
-Two options in General Settings apply to every Checkout Steps element:
+Two options in WooCommerce's Checkout section apply to every Checkout Steps element:
 
-1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
-2. Scroll to the **Checkout Steps** heading, at the end of the section.
+1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Checkout**.
+2. Find the **Checkout Steps** heading, at the top of the section.
 3. Turn **Step Numbers** on or off.
 4. Choose a **Type**: **Classic**, **Stepper**, **Progress Bar** or **Pills**.
 5. Click **Publish**.
 
 {% hint style="warning" %}
-Screenshot needed: General Settings' Checkout Steps heading, with Step Numbers on and the four Type choices.
+Screenshot needed: the Checkout section's Checkout Steps heading, with Step Numbers on and the four Type choices.
 {% endhint %}
 
 * **Step Numbers** numbers the steps of every element, whatever its Style. On by default.

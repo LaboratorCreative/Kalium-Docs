@@ -123,7 +123,7 @@ The cross-sells of the products in the cart, the products set on each product's 
 
 The steps *Shopping cart*, *Checkout* and *Order complete*, with the steps reached so far marked. It shows on the Cart page and the Checkout page alone. The cart, checkout and Thank You layouts offer it.
 
-* **Style**: **Global** (default), **Classic**, **Stepper**, **Progress Bar** or **Pills**. **Global** takes the **Type** set in **General Settings**.
+* **Style**: **Global** (default), **Classic**, **Stepper**, **Progress Bar** or **Pills**. **Global** takes the **Type** set in **General Settings** -> **Checkout**.
 * **Completed Icon**: marks the steps already done, in every style but **Classic**.
 
 {% content-ref url="general-settings/checkout-steps.md" %}

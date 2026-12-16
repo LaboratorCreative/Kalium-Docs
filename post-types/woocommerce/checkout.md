@@ -31,7 +31,7 @@ The layout shows only while the page shows the checkout itself. These show as Wo
 The page that confirms a placed order has a layout of its own, **Thank You Page** (see [The order confirmation](#the-order-confirmation)).
 
 {% hint style="info" %}
-**WooCommerce** -> **Checkout** in the Customizer is WooCommerce's own section, with its checkout field settings. It opens from **WooCommerce** -> **General Settings** and holds none of Kalium's settings.
+**WooCommerce** -> **Checkout** in the Customizer is WooCommerce's own section, with its checkout field settings. It opens from **WooCommerce** -> **General Settings** and opens with Kalium's [Checkout Steps](general-settings/checkout-steps.md#step-numbers-and-type) options, **Step Numbers** and **Type**.
 {% endhint %}
 
 ***
@@ -121,7 +121,7 @@ Both show to a visitor who isn't logged in, while WooCommerce's **Enable log-in 
 
 The steps *Shopping cart*, *Checkout* and *Order complete*, with the steps reached so far marked.
 
-* **Style**: **Global** (default), **Classic**, **Stepper**, **Progress Bar** or **Pills**. **Global** takes the **Type** set in **General Settings**.
+* **Style**: **Global** (default), **Classic**, **Stepper**, **Progress Bar** or **Pills**. **Global** takes the **Type** set in **General Settings** -> **Checkout**.
 * **Completed Icon**: marks the steps already done, in every style but **Classic**.
 
 When **Checkout Layout** holds **Checkout Steps**, the steps also show above the Order Pay page. They show above the order confirmation too while **Thank You Page**'s **Layout Builder** is off.
