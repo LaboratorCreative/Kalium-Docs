@@ -60,11 +60,11 @@ To show that content again, turn **Layout Builder** off, or move the content int
 
 The preview shows the Cart page. With nothing in your own cart, it shows the layout around an empty table, so you can build the page without adding a product.
 
-**Templates** has one layout, **Standard**, in three rows:
+**Templates** has one layout, **Standard**, a row between two groups:
 
-1. **Notices**, **Post Title** and **Cart Items Message**.
+1. **Notices**, **Post Title** and **Cart Items Message**, in a group.
 2. **Free Shipping Bar** and **Cart Table** in one column, with **Cart Totals** beside them. On tablets and phones the two columns stack.
-3. **Cross-sells**.
+3. **Cross-sells**, in a group.
 
 No template holds **Checkout Steps**. Add it where you want the steps to show.
 

@@ -33,10 +33,10 @@ The layout prints in place of WooCommerce's `single-product.php`, a child theme'
 
 | Template | What it holds |
 | --- | --- |
-| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a row each. |
+| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a group each. |
 | **Sidebar** | Standard's content in a column three quarters of the row wide, with **Upsells** and **Related Products** three products a row, and a **Widget Area** in the last quarter. On mobile, the widgets go below. |
 | **Wide Gallery** | Standard with a wider gallery, seven of the row's twelve columns, showing the images as **Grid 2**. |
-| **Accordion** | Standard with **Product Details** inside the summary as **Accordions**, its **Reviews** hidden, and a **Product Reviews** row where Standard has its tabs. |
+| **Accordion** | Standard with **Product Details** inside the summary as **Accordions**, its **Reviews** hidden, and a **Product Reviews** group where Standard has its tabs. |
 
 On mobile, the gallery and the summary stack, the gallery first.
 

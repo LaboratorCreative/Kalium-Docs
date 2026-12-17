@@ -61,11 +61,11 @@ A note below **Layout Builder** tells you when the page holds WooCommerce's Chec
 
 The preview shows the Checkout page around an empty order review, so you can build the page without adding a product. It also shows you the login pieces, which customers who are logged in never see, so you can place and style them.
 
-**Templates** has one layout, **Standard**, in three rows:
+**Templates** has one layout, **Standard**, a row and two groups:
 
 1. **Post Title** and **Cart Items Message**, with **Login Toggle** beside them.
-2. **Notices** and **Login Form**.
-3. **Checkout Form**, holding a row with **Billing Details** and **Shipping Details** in one column and **Order Review** beside them. On tablets and phones the two columns stack.
+2. **Notices** and **Login Form**, in a group.
+3. **Checkout Form**, in a group, holding a row with **Billing Details** and **Shipping Details** in one column and **Order Review** beside them. On tablets and phones the two columns stack.
 
 No template holds **Checkout Steps** or a **Free Shipping Bar**. Add them where you want them.
 

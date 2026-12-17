@@ -63,12 +63,13 @@ The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the si
 
 ### How a layout is built
 
-A layout is made of rows. A row holds columns, and a column holds elements.
+A layout is made of rows. A row holds columns, and a column holds elements. A page layout also takes groups between its rows.
 
 * **Rows** run down the layout. In a page layout or a footer you add, move and remove rows freely. A row holds up to 12 columns, or up to 6 in a footer.
 * **Header rows are fixed.** A header always has **Top Row**, **Main Row** and **Bottom Row**. You can't add, remove or reorder them. Each holds up to 6 columns. Leave a row empty and it prints nothing.
 * **Columns** sit side by side in a row. A column takes any element except another column. To split a column, add a **Row** inside it, which holds columns of its own.
 * **Group** holds elements directly, with no columns, and lays them out side by side or stacked. See [Elements](elements.md).
+* **In a page layout**, a **Group** can stand between the rows, in place of a row with a single column. It holds what a column holds and has a row's **Container Width**. The templates use one wherever a row would hold a single column.
 
 #### Reading the builder
 
@@ -119,11 +120,13 @@ The **Social Icons** and **Share Networks** lists use a **Social** group, and an
 
 In a page layout or a footer:
 
-1. Click **Add Row**, at the end of the layout. The new row is added below the others, empty.
+1. Click **Add Row**, at the end of the layout. In a page layout it reads **Add Row or Group**: click it, then **Row**. The new row is added below the others, empty.
 2. On the new row's title bar, click the **+** (**Add Column**), or click the empty row. A column is added at once.
 3. Repeat step 2 for each column you need.
 4. Click the cog on the row's title bar to set its **Container Width** and gaps.
 5. Click **Publish**.
+
+To add a group in a page layout, click **Add Row or Group**, then **Group**. It's added below the others, empty: click it to add an element, and click its cog to set its **Container Width**.
 
 #### Move an element
 
@@ -188,6 +191,8 @@ Screenshot needed: a row's settings open in the dock, Content tab, showing Horiz
 The **Style** tab sets the row's **Text**, **Headings** and **Links** colors and its **Background**. A header or footer row has a few more, such as **Menu Links**. The settings every element shares, from **Margin** to **Custom CSS**, are on [Element Settings](element-settings.md).
 
 A **Row** added inside a column has no **Container Width**. It's as wide as its column.
+
+A **Group** between a page layout's rows has the same **Container Width** choices, and its **Style** tab the same **Text**, **Headings** and **Links** colors. A **Group** inside a column has neither.
 
 ***
 

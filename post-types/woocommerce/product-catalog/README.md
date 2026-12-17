@@ -45,18 +45,18 @@ WooCommerce's own columns and rows settings aren't in the Customizer. The **Prod
 
 ### Templates
 
-The Product Catalog starts from one of two templates. Both have three rows:
+The Product Catalog starts from one of two templates. Both have three parts:
 
-1. A heading: **Breadcrumb**, **Page Title** and **Archive Description**.
-2. A toolbar: **Results Count** on the left, **Columns Switcher** and **Sorting Dropdown** on the right.
-3. The products: a **WooCommerce Hook**, **Notices** and the **Products Loop**.
+1. A heading, in a group: **Breadcrumb**, **Page Title** and **Archive Description**.
+2. A toolbar, in a row: **Results Count** on the left, **Columns Switcher** and **Sorting Dropdown** on the right.
+3. The products: a **WooCommerce Hook**, **Notices** and the **Products Loop**, in a group, or in a row beside the sidebar.
 
 | Template | Layout |
 | --- | --- |
-| **Standard** | The default. The products take the full row. |
-| **Sidebar** | Adds a **Filters Toggle** to the toolbar, and a **Widget Area** in a column a quarter of the row wide, beside the products. On mobile, the widgets go below. |
+| **Standard** | The default. The products take the full width. |
+| **Sidebar** | Adds a **Filters Toggle** to the toolbar, and puts the products in a row, with a **Widget Area** in a column a quarter of the row wide beside them. On mobile, the widgets go below. |
 
-A row that shows nothing takes no room, so a page without a toolbar has its products right below the heading.
+A part that shows nothing takes no room, so a page without a toolbar has its products right below the heading.
 
 To apply a template:
 
@@ -192,13 +192,16 @@ The shop's sidebar is a **Widget Area** element in a column of the layout. The *
 * Its column's width and place in the row decide where it sits. To show it on the left, drag its column before the products' column. See [Move an element](../../../builder/README.md#move-an-element).
 * A Widget Area without widgets takes no room, and the **Filters Toggle** beside it hides too.
 
-To add a sidebar to the **Standard** template:
+To add a sidebar to the **Standard** template, whose products sit in a group:
 
 1. Open **WooCommerce** -> **Product Catalog**.
-2. Add a column to the row that holds the **Products Loop**.
-3. Add a **Widget Area** to the new column.
-4. Optional: add a **Filters Toggle** to the toolbar row.
-5. Click **Publish**.
+2. Click **Add Row or Group**, then **Row**, and add two columns to the new row.
+3. Drag the **WooCommerce Hook**, **Notices** and **Products Loop** from the products' group into the first column, then remove the empty group.
+4. Add a **Widget Area** to the second column.
+5. Optional: add a **Filters Toggle** to the toolbar row.
+6. Click **Publish**.
+
+Or apply the **Sidebar** template, which replaces the whole layout.
 
 {% content-ref url="../../../general/sidebars/widget-areas.md" %}
 [widget-areas.md](../../../general/sidebars/widget-areas.md)

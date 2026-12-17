@@ -56,9 +56,9 @@ To apply a template:
 Screenshot needed: the dock's Templates tab for Pages, showing the Standard, Title, Hero and Hero Image tiles.
 {% endhint %}
 
-In every template, the content sits in a **Full Width** row with no gap. The content's blocks keep the site's width, while full-width blocks, and the full-width rows of a page built with Elementor or WPBakery, run the full width of the window.
+In every template, the content sits in a **Full Width** group. The content's blocks keep the site's width, while full-width blocks, and the full-width rows of a page built with Elementor or WPBakery, run the full width of the window.
 
-On **Hero Image**, a page without a featured image shows no image row. The breadcrumb, title and content still show.
+On **Hero Image**, a page without a featured image shows no image group. The breadcrumb, title and content still show.
 
 ***
 
@@ -119,7 +119,7 @@ Screenshot needed: the block editor on a page with the Kalium sidebar open, show
 * **Block Spacing**: **No Spacing**, **XX Small** to **XX Large**, or **Custom**. **Medium** is the default.
 * **Custom Spacing**: per device. Shown for **Custom**.
 
-The page's container width replaces the site's on that page. Rows at **Default** Container Width, and the content's blocks, follow it. A row set to its own width, such as **Edge to Edge** or **M**, keeps that width.
+The page's container width replaces the site's on that page. Rows and groups at **Default** Container Width, and the content's blocks, follow it. A row or group set to its own width, such as **Edge to Edge** or **M**, keeps that width.
 
 #### Header
 

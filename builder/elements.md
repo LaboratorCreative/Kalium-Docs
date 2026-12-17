@@ -77,6 +77,7 @@ Rows and columns have **Direction**, the two alignments and **Order** too. See [
 * **In the header, the footer and the menu panels**, a group starts laid out like the column it sits in, and **Gap** shows from the start.
 * **In the cards and page layouts**, its elements stack until you set a **Direction**, and **Gap** shows once **Direction** is **Stack** or **Row**.
 * **In Row direction**, its elements wrap onto the next line when they run out of room.
+* **Between a page layout's rows**, a group stands in place of a row with a single column. It lays out its elements as a column does, so in **Row** direction they stay on one line, and it has a row's **Container Width** and **Text**, **Headings** and **Links** colors. See [Row settings](README.md#row-settings).
 * **Background** (per device), on the **Style** tab, is offered in the post cards, the Category Card, the page layouts, the header, the footer and the menu panels. In the product cards, a group takes the cards' **Visibility** and **Placement** instead.
 
 An empty group reads *Click to add an element*.

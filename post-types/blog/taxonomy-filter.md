@@ -34,7 +34,7 @@ In the Customizer preview, a click on a filter link loads the page. On your site
 ### Where it can go
 
 * **In archive layouts.** The blog's **Archive Page**, and a custom post type's **Archive Page** when the post type has a taxonomy to filter by. Single layouts, cards, the **Search Page**, the header and the footer don't offer it.
-* **In a column.** Any row's column, beside or above the posts. It can't go inside the **Posts Loop**.
+* **In a column or group.** Any row's column, or a group, beside or above the posts. It can't go inside the **Posts Loop**.
 * **More than once.** A layout can hold several, for example one for categories and one for tags. See [Several filters](#several-filters).
 
 #### Taxonomies it can filter by

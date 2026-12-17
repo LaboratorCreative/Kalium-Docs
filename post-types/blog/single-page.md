@@ -38,10 +38,10 @@ How the dock, rows, columns and devices work is covered once, on [How the Builde
 | Template | What it holds |
 | --- | --- |
 | **Standard** | The title as Heading 1, a row of date, author and categories, then the featured image. Below: the content, the post's tags, **Share Buttons**, **Author Info** and **Post Navigation**, then **Related Posts**, then the comments and the comment form. |
-| **Boxed** | Everything in a 750px column: the featured image over the title, and a date and category line with icons. **Related Posts** shows 2 posts. |
-| **Wide** | The featured image at 16:9 in a 990px row, over a 750px column of title, meta and content. Share Buttons show as labels and Author Info sits on a filled background. Galleries change slides every 5 seconds. |
-| **Full Width** | The featured image runs edge to edge, at 16:7 on desktops, 16:9 on tablets and 4:3 on phones. The meta adds the author's avatar. **Related Posts** shows 4 posts on a filled row. |
-| **No Image** | One 750px column that starts with the categories, title, date, author and comment count. The featured image shows only for a gallery, video or audio post. No Author Info and no Related Posts. |
+| **Boxed** | Everything 750px wide: the featured image over the title, and a date and category line with icons. **Related Posts** shows 2 posts. |
+| **Wide** | The featured image at 16:9 in a 990px group, over 750px groups of title, meta and content. Share Buttons show as labels and Author Info sits on a filled background. Galleries change slides every 5 seconds. |
+| **Full Width** | The featured image runs edge to edge, at 16:7 on desktops, 16:9 on tablets and 4:3 on phones. The meta adds the author's avatar. **Related Posts** shows 4 posts on a filled group. |
+| **No Image** | Everything 750px wide, starting with the categories, title, date, author and comment count. The featured image shows only for a gallery, video or audio post. No Author Info and no Related Posts. |
 | **Sidebar** | **Standard** with the content beside a **Widget Area**. |
 | **Boxed + Sidebar**, **Wide + Sidebar**, **Full Width + Sidebar**, **No Image + Sidebar** | Each base template with its text beside a **Widget Area**. A wide or edge-to-edge image stays above the sidebar. |
 

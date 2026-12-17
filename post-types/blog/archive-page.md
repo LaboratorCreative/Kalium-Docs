@@ -39,7 +39,7 @@ A custom post type that Kalium doesn't manage also uses the Archive Page. See [C
 
 ### Templates
 
-The Archive Page starts from one of three templates. Each has a row with the **Archive Title** and **Archive Description**, and a row with the **Posts Loop**.
+The Archive Page starts from one of three templates. Each has a group with the **Archive Title** and **Archive Description**, then the **Posts Loop**, in a group or, in **Sidebar**, in a row beside a **Widget Area**.
 
 | Template | Layout |
 | --- | --- |
