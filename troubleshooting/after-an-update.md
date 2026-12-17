@@ -77,7 +77,7 @@ The upgrade rebuilds your site from your Kalium 4 settings, but a few things hav
 
 * **The breadcrumb bar is gone.** Add the **Breadcrumb** element to your header to show the trail. See [Breadcrumbs](../other/breadcrumbs.md).
 * **A page's own full width header or fixed footer** has no replacement.
-* **A header shows on pages it didn't before**, or stops showing. Display Conditions with **Day of Month**, **Month** or **Year** rules were dropped, and **Is Not** rules match fewer pages. Check the conditions of your custom headers and of the transparent header. See [Header and Menu Problems](header-and-menus.md#the-wrong-header-shows).
+* **A header shows on pages it didn't before**, or stops showing. The transparent header's **Day of Month**, **Month** and **Year** rules were dropped. Check its conditions and those of your custom headers. See [Header and Menu Problems](header-and-menus.md#the-wrong-header-shows).
 * **Content you added beside the WooCommerce shortcode** on the Cart, Checkout or My Account page no longer shows while that page's **Layout Builder** is on.
 * **Your own CSS stopped matching.** Custom CSS written against Kalium 4's markup, theme icons or `!important` overrides may no longer apply. Converted elements keep Kalium 4's class names, new layouts don't.
 * **Editing a style token doesn't move a converted layout.** The layouts the upgrade built hold pixel values. See [Settings That Follow a Token](../styling/style-tokens/settings-that-follow-a-token.md).

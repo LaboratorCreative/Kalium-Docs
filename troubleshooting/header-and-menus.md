@@ -183,9 +183,8 @@ The header is never transparent on a password-protected post or page, or while m
 
 The update rebuilds your Kalium 4 header as the **Global Header**. Most problems afterwards are one of these:
 
-* **A header shows on the wrong pages.** **Day of Month**, **Month** and **Year** rules were dropped from Display Conditions, and **Is Not** rules match fewer pages. Check the conditions of each custom header and of the transparent header.
+* **A header shows on the wrong pages.** The transparent header's **Day of Month**, **Month** and **Year** rules were dropped. Check its conditions and those of each custom header.
 * **A page's own header styling** became a custom header shown on that page, named after the page or **Page Header (4.x)**. Edit or delete it in the **Header** list.
-* **Items in the mobile menu start halfway down the panel.** The Kalium 4 main and footer content became two root groups. Move the bottom items into the Menu's group and set its **Horizontal Alignment** to **Space Between**. See [Mobile Menu](../general/header/mobile-menu.md).
 * **Off-canvas widgets** are in the **Off-Canvas Top (Legacy)** and **Off-Canvas Side (Legacy)** widget areas.
 * **The breadcrumb bar is gone.** Add the **Breadcrumb** element to the header. See [Breadcrumbs](../other/breadcrumbs.md).
 * **Your own CSS stopped matching.** Kalium 4's header markup is gone, so CSS written against it may no longer apply.

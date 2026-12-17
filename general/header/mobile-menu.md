@@ -152,7 +152,7 @@ The trigger's **Label**, **Icon** and colors are on [Elements](header-layout/ele
 The **Style** tab of the Mobile Menu section:
 
 * **Overlay**: the color over the page, for **Off-Canvas** and a **Dropdown** that opens **Over**. The theme's **Overlay** color by default.
-* **Overlay Blur**: blurs the page under the overlay, from 0 to 10px.
+* **Overlay Blur**: blurs the page behind the menu, from 0 to 10px, for **Off-Canvas**, a **Dropdown** that opens **Over** and **Fullscreen**. A Fullscreen menu shows it only through a see-through **Background**.
 * **Background**: empty, each type keeps its own: the Site Background, or Color 1 at 90% for **Fullscreen**.
 * **Padding** (per device): empty, each type keeps its own: the **M** Spacing token, or **L** for **Fullscreen**.
 * **Text**: the color of text and headings in the menu.

@@ -175,7 +175,7 @@ The **Submenu Items** section styles the items inside it:
 
 In a header whose Sticky Header or Transparent Header is on, the Style tab adds:
 
-* **Sticky Header**: **Link** colors while the header is stuck. Empty, the normal ones stay.
+* **Sticky Header**: **Link** colors while the header is stuck. For the **Buttons** display, a **Background** and a **Text** for the buttons too. Empty, the normal ones stay.
 * **Transparent Header**: **Link** colors while the header is transparent, white by default. For the **Buttons** display, a **Background** and a **Text** for the buttons too.
 
 Submenus open over the page, so they keep their own colors in both states. See [Sticky Header](../sticky-header.md) and [Transparent Header](../transparent-header.md).

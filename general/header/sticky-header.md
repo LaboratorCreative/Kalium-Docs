@@ -84,7 +84,8 @@ Each element has its own options:
 | --- | --- |
 | Rows | **Background Color**, **Text**, **Links**, **Menu Links**, **Border Bottom**, **Box Shadow**, **Padding**, **Shrink** |
 | Logo | **Logo Image** and **Logo Width** in the **Content** tab, **Title Color** and **Tagline Color** in the **Style** tab |
-| Menu, Language Switcher | **Link** |
+| Menu | **Link**, plus **Background** and **Text** when its **Display** is **Buttons** |
+| Language Switcher | **Link** |
 | Menu Trigger | **Color** |
 | Search | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
 | Social Icons | **Color**, **Hover Color**, **Label Color**, **Label Hover Color**, **Background**, **Hover Background** |
