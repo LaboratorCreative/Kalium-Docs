@@ -297,7 +297,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 
 **Product Catalog:** Page Title, Archive Description, Notices, Free Shipping Bar, Results Count, Sorting Dropdown, Columns Switcher, Filters Toggle, Product Categories, Products Loop (with Query, Product Categories, Pagination and No Products as its parts) and WooCommerce Hook. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md).
 
-**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information and Reviews tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information and Reviews tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
 
 **Cart Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Cart Table, Cart Totals, Cross-sells and WooCommerce Hook.
 

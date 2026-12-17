@@ -9,7 +9,7 @@ description: >-
 **Product Page** lays out each product in the builder. This page covers its four templates and the sticky summary, the product elements and their options, the sidebar, and giving some products a layout of their own with views.
 
 {% hint style="warning" %}
-Screenshot needed: WooCommerce -> Product Page open in the Customizer, with the Product Page Layout card in the sidebar, the dock at the bottom and the latest product in the preview.
+Screenshot needed: WooCommerce -> Product Page open in the Customizer, with the Product Page Layout card in the sidebar, the dock at the bottom and a recent product with gallery images in the preview.
 {% endhint %}
 
 ***
@@ -21,7 +21,7 @@ Screenshot needed: WooCommerce -> Product Page open in the Customizer, with the 
 3. Change the layout in the dock that opens at the bottom of the screen.
 4. Click **Publish**.
 
-The section holds **Product Page Layout**, and its list of views once you add one. The preview loads your latest product. How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
+The section holds **Product Page Layout**, and its list of views once you add one. The preview loads one of your latest products that has gallery images, so a change of the gallery's **Type** shows. How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
 
 The layout prints in place of WooCommerce's `single-product.php`, a child theme's copy included. A template that a plugin supplies from its own folder still loads.
 
@@ -75,7 +75,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 
 | Element | What it shows |
 | --- | --- |
-| **Product Gallery** | The product's images, with its **Badge** |
+| **Product Gallery** | The product's images, with its **Sale Badge** |
 | **Product Title** | The product's name |
 | **Product Navigation** | Links to the previous and next products |
 | **Product Rating** | The average rating, once the product has a review |
@@ -151,7 +151,7 @@ In the **Content** section:
 * **Enlarge Icon**: on by default. Opens the image in a lightbox.
 * **Mouse/Touch Behavior**: what the pointer or a tap does on the image. **Zoom** (the default), **Lightbox** or **None**.
 
-**Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. To hide it, click **Hide** in its settings. Its options:
+**Sale Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. To hide it, click **Hide** in its settings. Its options:
 
 * **Badge Style**: **Default**, **Regular**, **Circle** or **Triangle**. **Default** follows **General Settings** -> **Product Badge**. See [Product Badges](general-settings/product-badges.md).
 * **Outline**, **Size**, **Square Size** and **Border Radius**, depending on the style.

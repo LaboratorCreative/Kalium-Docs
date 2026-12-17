@@ -59,7 +59,7 @@ To change how product images are shown rather than the size they're saved at:
 | To change | Go to |
 | --- | --- |
 | The gallery type on a product page, its thumbnails, zoom and lightbox | The **Product Gallery** element in **WooCommerce** -> **Product Page**. See [Product Gallery](product-page.md#product-gallery) |
-| The badge on the product page's gallery | The gallery's **Badge**, in the same element |
+| The badge on the product page's gallery | The gallery's **Sale Badge**, in the same element |
 | The image inside a product card, a second image or a gallery on hover | The **Image** element of **WooCommerce** -> **Product Catalog** -> **Grid Product Card** or **List Product Card**. See [Product Card](product-catalog/product-card.md#image) |
 | A category's image and its size | The **Category Image** element of **WooCommerce** -> **Product Catalog** -> **Category Card**, which has its own **Image Size**. See [Category Card](product-catalog/category-card.md#category-image) |
 | The image in product navigation | The **Product Navigation** element in **WooCommerce** -> **Product Page**. See [Product Navigation](product-page.md#product-navigation) |
