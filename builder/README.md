@@ -63,35 +63,33 @@ The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the si
 
 ### How a layout is built
 
-A layout is made of rows. A row holds columns, and a column holds elements. A page layout also takes groups between its rows.
+A layout is made of rows. A row holds columns, and a column holds elements. A page layout or a footer also takes groups between its rows.
 
 * **Rows** run down the layout. In a page layout or a footer you add, move and remove rows freely. A row holds up to 12 columns, or up to 6 in a footer.
 * **Header rows are fixed.** A header always has **Top Row**, **Main Row** and **Bottom Row**. You can't add, remove or reorder them. Each holds up to 6 columns. Leave a row empty and it prints nothing.
 * **Columns** sit side by side in a row. A column takes any element except another column. To split a column, add a **Row** inside it, which holds columns of its own.
 * **Group** holds elements directly, with no columns, and lays them out side by side or stacked. See [Elements](elements.md).
-* **In a page layout**, a **Group** can stand between the rows, in place of a row with a single column. It holds what a column holds and has a row's **Container Width**. The templates use one wherever a row would hold a single column.
+* **In a page layout or a footer**, a **Group** can stand between the rows, in place of a row with a single column. It holds what a column holds and has a row's **Container Width**. The page layout templates use one wherever a row would hold a single column.
 
 #### Reading the builder
 
 Every builder, in the dock or in the sidebar, shows each element by its icon and name. What you can do with an element is in its settings.
 
 * **An element** is a line with its icon and name. Click the name to open its settings (*Click to edit*).
-* **A row, a column, a group** and the other elements that hold elements, such as a **Posts Loop**, have a title bar over what they hold: the name, a **+** that adds an element inside, and a cog (**Settings**) that opens the settings. One with fixed parts, such as a **Posts Loop**, has no **+**. Click anywhere else on the title bar to collapse or expand it. Collapsed, it lists the elements it holds.
+* **A row, a column, a group** and the other elements that hold elements, such as a **Posts Loop**, have a title bar over what they hold: the name, a **+** that adds an element inside, and a cog (**Settings**) that opens the settings. One with fixed parts, such as a **Posts Loop**, has no **+**. Click anywhere else on the title bar to collapse or expand it. Collapsed, it shows a chevron at the end of its line.
 * **A header's rows** read **Top**, **Main** and **Bottom** on their title bars.
 * **A column's width.** In the dock, the columns of the layout's rows show their **Width** beside their name: **Auto**, **Fit**, a span such as **4/12**, or a percent such as **30%**. Click **Auto** or **Fit** to swap the two for the device you're previewing. Set other widths in the column's settings. An empty column reads *Click to add an element*.
-* **A group with a single element** shows that element in its place, and so can a column that holds a single group. In the sidebar, a column does the same with any single element that holds others, except a **Row**. The settings of the group or column then open from **Group Settings** or **Column Settings**, in the header of the shown element's settings.
 
 These marks show beside a name:
 
 * **A blue dot** after the name: the element has a setting changed from its default.
-* **A crossed-out eye** at the end of the line: the element is hidden, and its name is struck through. Click the eye to show it again.
+* **A crossed-out eye** at the end of the line: the element is hidden, and its name is grayed out. Click the eye to show it again.
 * **A funnel** at the end of the line: the element has Display Conditions, so it shows only where they match. The preview leaves it out on pages where they don't.
 
 The header of an element's settings names it and holds what you can do with it. Point at a button to see its name:
 
 * **Add Element** or **Add Column**, on a row, column or group whose **+** isn't showing, for example while it's collapsed.
 * **Duplicate**, **Hide** or **Show**, and **Remove**. Each shows only where the element allows it.
-* **Group Settings** or **Column Settings**, on an element shown in the place of its group or column.
 
 An element with nothing to set says *This element has no settings.*
 
@@ -120,13 +118,13 @@ The **Social Icons** and **Share Networks** lists use a **Social** group, and an
 
 In a page layout or a footer:
 
-1. Click **Add Row**, at the end of the layout. In a page layout it reads **Add Row or Group**: click it, then **Row**. The new row is added below the others, empty.
+1. Click **Add Row or Group**, at the end of the layout, then **Row**. The new row is added below the others, empty.
 2. On the new row's title bar, click the **+** (**Add Column**), or click the empty row. A column is added at once.
 3. Repeat step 2 for each column you need.
 4. Click the cog on the row's title bar to set its **Container Width** and gaps.
 5. Click **Publish**.
 
-To add a group in a page layout, click **Add Row or Group**, then **Group**. It's added below the others, empty: click it to add an element, and click its cog to set its **Container Width**.
+To add a group in a page layout or a footer, click **Add Row or Group**, then **Group**. It's added below the others, empty: click it to add an element, and click its cog to set its **Container Width**.
 
 #### Move an element
 
@@ -154,7 +152,7 @@ Neither **Duplicate** nor the copy icon shows where a copy isn't possible:
 1. Open the element's settings and click **Hide** in their header.
 2. Click **Publish**.
 
-A hidden element isn't printed on the site. In the builder its name is struck through, with a crossed-out eye at the end of its line. Click that eye, or **Show** in its settings, to bring it back. Some parts can't be hidden, such as a Posts Loop's **Query**, and the **Social Icons** and **Share Networks** lists have no **Hide**: remove their items instead.
+A hidden element isn't printed on the site. In the builder its name is grayed out, with a crossed-out eye at the end of its line. Click that eye, or **Show** in its settings, to bring it back. Some parts can't be hidden, such as a Posts Loop's **Query**, and the **Social Icons** and **Share Networks** lists have no **Hide**: remove their items instead.
 
 #### Remove an element
 

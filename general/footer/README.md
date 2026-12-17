@@ -51,14 +51,14 @@ Each footer's settings have two tabs.
 | **Style** | **Background**, **Text**, **Headings**, **Links** | The colors and background of the whole footer. See [Styling](styling.md) |
 
 {% hint style="warning" %}
-Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing the Standard template's row and the Add Row button.
+Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing the Standard template's row and the Add Row or Group button.
 {% endhint %}
 
 ***
 
 ### Footer Layout
 
-A footer is a list of rows. **Add Row**, at the end of the layout, adds one, and you can drag a row to another place or remove it. Each row holds up to 6 columns, and every other element goes in a column. A row you leave empty prints nothing, and a footer with nothing in it takes no space on the page.
+A footer is a list of rows and groups. **Add Row or Group**, at the end of the layout, adds either, and you can drag one to another place or remove it. Each row holds up to 6 columns, and every other element goes in a column or a group. A row you leave empty prints nothing, and a footer with nothing in it takes no space on the page.
 
 A footer saved by an earlier build of Kalium 5, for example with a starter site imported then, opens with the three rows it had, each a plain **Row**. One left empty prints nothing, and you can remove it.
 

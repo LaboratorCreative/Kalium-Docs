@@ -20,16 +20,17 @@ The builder works the same way in every layout. [How the Builder Works](../../bu
 The builder opens in a dock under the preview, showing the footer's rows. **Hide Builder**, in the sidebar, folds the dock down when you need more of the preview.
 
 {% hint style="warning" %}
-Screenshot needed: the Global Footer open, with the docked builder showing the Standard template's row with its two columns, and the Add Row button under it.
+Screenshot needed: the Global Footer open, with the docked builder showing the Standard template's row with its two columns, and the Add Row or Group button under it.
 {% endhint %}
 
 ***
 
 ### The rows
 
-A footer is a list of rows, each named **Row** in the dock. Each row holds up to 6 columns, and every other element goes in a column.
+A footer is a list of rows, each named **Row** in the dock, and groups. Each row holds up to 6 columns, and every other element goes in a column or a group.
 
-* **Add a row:** click **Add Row**, at the end of the layout. The new row is added below the others, empty.
+* **Add a row:** click **Add Row or Group**, at the end of the layout, then **Row**. The new row is added below the others, empty.
+* **Add a group:** click **Add Row or Group**, then **Group**. A group holds elements without columns, stacked as in a column until you set its **Direction**, and takes a row's **Container Width** and colors.
 * **Reorder rows:** drag a row by its title bar.
 * **Remove a row:** open its settings with the cog on its title bar and click **Remove**. What the row holds goes with it.
 

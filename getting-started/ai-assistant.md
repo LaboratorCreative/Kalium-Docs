@@ -207,9 +207,7 @@ Every builder has a wand, **Design with AI**, beside its tabs: headers, footers,
 
 Click the wand again to hide the chat, and once more to show it. The layout's name in the chat's top bar also takes you back to the builder.
 
-{% hint style="warning" %}
-Screenshot needed: the builder docked under the preview with the wand pressed in its bar, and the chat open in the sidebar.
-{% endhint %}
+<figure><img src="../.gitbook/assets/ai-assistant-builder-chat.png" alt="The Customizer with Design with AI pressed in the dock's bar and the chat about Archive Page open in the sidebar"><figcaption><p>The chat about Blog -> Archive Page, opened from the dock's wand</p></figcaption></figure>
 
 #### Card layouts
 

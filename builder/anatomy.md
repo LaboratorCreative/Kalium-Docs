@@ -2,7 +2,8 @@
 description: >-
   A marked tour of the builder's screen: the sidebar card, the dock, rows,
   columns and elements, the title bar, the marks beside a name, the element
-  list, element settings, templates and the builders that stay in the sidebar.
+  list, element settings, templates, Design with AI and the builders that stay
+  in the sidebar.
 ---
 
 # Builder Anatomy
@@ -17,7 +18,7 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 
 <figure><img src="../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the sidebar card, the preview, the builder docked under it and the device buttons marked"><figcaption><p>Blog -> Archive Page with its builder open</p></figcaption></figure>
 
-1. **The sidebar card.** It sits where the layout's setting is, here **Archive Layout**. **Builder** and **Templates** switch what the dock shows. **Hide Builder** folds the dock down to its bar, and then reads **Show Builder**.
+1. **The sidebar card.** It sits where the layout's setting is, here **Archive Layout**. **Builder** and **Templates** switch what the dock shows, and the wand beside them is [Design with AI](#design-with-ai). **Hide Builder** folds the dock down to its bar, and then reads **Show Builder**.
 2. **The preview.** It shows a page the layout applies to and reloads after each change. Nothing reaches your site until you click **Publish**.
 3. **The dock.** The builder itself, docked along the bottom of the preview. It grows with its rows, up to 40% of the window's height, and scrolls past that.
 4. **The device buttons.** Pick desktop, tablet or mobile. The preview and the dock follow, so column widths show as they will on that device.
@@ -26,11 +27,12 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 
 ### The dock's bar
 
-<figure><img src="../.gitbook/assets/builder-anatomy-dock-bar.png" alt="The dock's bar with its title, the Builder and Templates tabs and the arrow marked"><figcaption><p>The bar at the top of the dock</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/builder-anatomy-dock-bar.png" alt="The dock's bar with its title, the Builder and Templates tabs, Design with AI and the arrow marked"><figcaption><p>The bar at the top of the dock</p></figcaption></figure>
 
 1. **The title.** The section the layout belongs to.
 2. **Builder and Templates.** The same tabs as in the sidebar card. **Builder** shows the layout, **Templates** the ready layouts you can start from.
-3. **The arrow.** Hides the dock down to its bar, like **Hide Builder**. Click it again to bring the dock back.
+3. **Design with AI.** Opens a chat where you describe the layout and AI builds it. See [Design with AI](#design-with-ai).
+4. **The arrow.** Hides the dock down to its bar, like **Hide Builder**. Click it again to bring the dock back.
 
 ***
 
@@ -81,7 +83,7 @@ A header always has these three rows. You can't add, remove or reorder them, and
 
 <figure><img src="../.gitbook/assets/builder-anatomy-add-row.png" alt="The Add Row or Group button at the end of the Archive Page layout marked"><figcaption><p>The button at the end of a page layout</p></figcaption></figure>
 
-1. **Add Row or Group.** Adds a row, or a **Group** that stands between the rows, at the end of a page layout. A footer has **Add Row** here. A header has no button, since its rows are fixed.
+1. **Add Row or Group.** Adds a row, or a **Group** that stands between the rows, at the end of a page layout or a footer. A header has no button, since its rows are fixed.
 
 ***
 
@@ -117,15 +119,29 @@ A header always has these three rows. You can't add, remove or reorder them, and
 
 ***
 
+### Design with AI
+
+<figure><img src="../.gitbook/assets/builder-anatomy-ai.png" alt="The Customizer with Design with AI pressed in the dock's bar and the chat open in the sidebar, with the layout's name, the ideas and the message box marked"><figcaption><p>The chat about Archive Page</p></figcaption></figure>
+
+1. **Design with AI.** Pressed while its chat is open. Click it again to hide the chat, and once more to show it.
+2. **The layout's name.** In the chat's top bar, after **AI Assistant**. Click it to go back to the builder.
+3. **Ideas.** Starting points for this layout. Click one to put it in the message box, then change it or send it.
+4. **The message box.** Describe the layout and press Enter to send it. Shift+Enter adds a line.
+
+While AI works, the builder is locked and reads *The builder unlocks when AI finishes*. The result shows in the builder and the preview, and waits in the chat for **Accept** or **Discard**. The wand shows once AI is set up, see [What it needs](../getting-started/ai-assistant.md#what-it-needs). [Design a layout from its builder](../getting-started/ai-assistant.md#design-a-layout-from-its-builder) takes it step by step.
+
+***
+
 ### Builders in the sidebar
 
-<figure><img src="../.gitbook/assets/builder-anatomy-sidebar.png" alt="The Mobile Menu builder in the sidebar with the Builder and Templates switch, a Group and the Add Element button marked"><figcaption><p>Header -> Global Header -> Mobile Menu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/builder-anatomy-sidebar.png" alt="The Mobile Menu builder in the sidebar with the Builder and Templates switch, the wand, a Group and the Add Element button marked"><figcaption><p>Header -> Global Header -> Mobile Menu</p></figcaption></figure>
 
 The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the sidebar and open no dock. So do the post cards, the product cards, the **Category Card** and the **Search Result Card**.
 
 1. **Builder and Templates.** The same switch as in the sidebar card, with the layout right under it.
-2. **A Group.** These layouts hold groups of elements instead of rows and columns. The title bar works as in the dock.
-3. **Add Element.** Opens the element list, at the end of the layout.
+2. **Design with AI.** The wand, as in the sidebar card. A builder without tabs, such as your social networks, has it at the end of the row with the **Add Element** button.
+3. **A Group.** These layouts hold groups of elements instead of rows and columns. The title bar works as in the dock.
+4. **Add Element.** Opens the element list, at the end of the layout.
 
 {% content-ref url="README.md" %}
 [README.md](README.md)
