@@ -51,14 +51,16 @@ Each footer's settings have two tabs.
 | **Style** | **Background**, **Text**, **Headings**, **Links** | The colors and background of the whole footer. See [Styling](styling.md) |
 
 {% hint style="warning" %}
-Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing Top Row, Middle Row and Bottom Row.
+Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing the Standard template's row and the Add Row button.
 {% endhint %}
 
 ***
 
 ### Footer Layout
 
-A footer has three rows: **Top Row**, **Middle Row** and **Bottom Row**. They're always there, in that order, and each holds up to 6 columns. A row you leave empty prints nothing, and a footer with nothing in it takes no space on the page.
+A footer is a list of rows. **Add Row**, at the end of the layout, adds one, and you can drag a row to another place or remove it. Each row holds up to 6 columns, and every other element goes in a column. A row you leave empty prints nothing, and a footer with nothing in it takes no space on the page.
+
+A footer saved by an earlier build of Kalium 5, for example with a starter site imported then, opens with the three rows it had, each a plain **Row**. One left empty prints nothing, and you can remove it.
 
 The builder opens in a dock under the preview whenever you open a footer. Building the footer, the elements you can use and the widget areas are covered here:
 
@@ -70,17 +72,17 @@ The builder opens in a dock under the preview whenever you open a footer. Buildi
 
 ### Footer templates
 
-Every footer can start from one of seven templates. A new site's footer uses **Standard**.
+Every footer can start from one of seven templates. A new site's footer uses **Standard**. Each template holds only the rows it fills.
 
 | Template | What it holds |
 | --- | --- |
-| **Standard** | In the Middle Row, the copyright line on one side and Social Icons on the other |
-| **Columns** | In the Middle Row, four columns: the logo with a short text, then three titled columns with a menu, contact details and Social Icons. The copyright line in the Bottom Row |
-| **Centered** | In the Middle Row, the logo, a menu and Social Icons in one column. The copyright line in the Bottom Row |
-| **Minimal** | In the Middle Row, the logo, a menu and Social Icons in three columns |
-| **Call to Action** | A heading and a **Get in Touch** button in the Top Row. The copyright line and Social Icons in the Middle Row |
-| **Widgets** | **Footer Widget Area 1** in the Middle Row, its widgets 4 per row on desktops, 2 on tablets and 1 on phones. The copyright line and Social Icons in the Bottom Row |
-| **Brand** | In the Middle Row, the logo, a short text and Social Icons, then three titled columns, each with a menu. The copyright line in the Bottom Row |
+| **Standard** | One row: the copyright line on one side and Social Icons on the other |
+| **Columns** | Four columns: the logo with a short text, then three titled columns with a menu, contact details and Social Icons. The copyright line in a second row |
+| **Centered** | The logo, a menu and Social Icons in one column. The copyright line in a second row |
+| **Minimal** | One row: the logo, a menu and Social Icons in three columns |
+| **Call to Action** | A heading and a **Get in Touch** button. The copyright line and Social Icons in a second row |
+| **Widgets** | **Footer Widget Area 1**, its widgets 4 per row on desktops, 2 on tablets and 1 on phones. The copyright line and Social Icons in a second row |
+| **Brand** | The logo, a short text and Social Icons, then three titled columns, each with a menu. The copyright line in a second row |
 
 **Widgets** is the only template that holds a widget area. The others are built from elements, so you edit their text in the builder, not in **Appearance** -> **Widgets**.
 

@@ -46,7 +46,7 @@ Add one where a plugin's output belongs:
 3. In **Hook**, pick the hook the plugin uses.
 4. Click **Publish**.
 
-To remove a plugin's output from a page, hide the **WooCommerce Hook** that shows it with the eye icon. A hidden Hook element still takes its hook's output, so that output shows nowhere.
+To remove a plugin's output from a page, hide the **WooCommerce Hook** that shows it with **Hide** in its settings. A hidden Hook element still takes its hook's output, so that output shows nowhere.
 
 Which layouts offer it:
 

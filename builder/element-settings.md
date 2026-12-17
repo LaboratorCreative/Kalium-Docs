@@ -16,7 +16,7 @@ Screenshot needed: an element's settings open on the Advanced tab, with the Layo
 
 ### How the settings are laid out
 
-Click an element in the builder to open its settings. See [How the Builder Works](README.md) for the builder itself.
+Click an element's name in the builder to open its settings, or the cog on the title bar of a row, column or group. See [How the Builder Works](README.md) for the builder itself.
 
 The settings sit on up to three tabs, always in this order:
 
@@ -148,7 +148,7 @@ The Product Page's templates use **Sticky** to keep the product summary beside t
 **Visible On**, in the **Content** tab's **Responsive** section, has **Desktop**, **Tablet** and **Mobile** buttons, all on by default. Turn one off to hide the element on that device.
 
 * **Visible On** hides the element with CSS. Its markup stays on the page.
-* **The eye** beside an element in the builder hides it on every device, and the page doesn't print it at all.
+* **Hide**, in the header of an element's settings in the builder, hides it on every device, and the page doesn't print it at all.
 * **Show When** leaves the element out where its rules don't match (see below).
 
 The elements of a product card also have a **Visibility** section on the Advanced tab: **Visibility** (per device) is **Always**, **Hover** or **Hidden**, with a **Hover Animation**, **Animation Duration** and **Animation Delay** for **Hover**. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).

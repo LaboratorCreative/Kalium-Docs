@@ -68,7 +68,7 @@ If none of the rows in **Sticky Rows** shows on a page, the whole header sticks 
 Turning on **Sticky Header** adds a **Sticky Header** section to each row and element of that header. The section sets how the row or element looks once the header sticks. Left empty, a sticky option changes nothing.
 
 1. Open the header's **Header Layout** in the dock under the preview.
-2. Open a row's settings (**Edit Row**) or an element's settings (three dots).
+2. Open a row's settings (the cog on its title bar) or an element's settings (click its name).
 3. Open the **Style** tab.
 4. Open **Sticky Header**.
 5. Set the colors you need.
@@ -120,7 +120,7 @@ To let the page show through the stuck bar, set the header's **Background** to a
 The sticky logo is set on the header's **Logo** element.
 
 1. Open the header's **Header Layout**.
-2. Open the **Logo** element's settings (three dots).
+2. Open the **Logo** element's settings (click its name).
 3. In the **Content** tab, open **Sticky Header**.
 4. Click **Select Logo** under **Logo Image**, and pick an image.
 5. Optional: set **Logo Width**, in pixels.

@@ -38,7 +38,7 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 
 | To do this | Use |
 | --- | --- |
-| Run the header across the full window width | The row's **Container Width**: **Full Width**, or **Edge to Edge** for no side padding. Open the row with **Edit Row**. Each row has its own. See [How the Builder Works](../../../builder/README.md#row-settings). |
+| Run the header across the full window width | The row's **Container Width**: **Full Width**, or **Edge to Edge** for no side padding. Open the row's settings with the cog on its title bar. Each row has its own. See [How the Builder Works](../../../builder/README.md#row-settings). |
 | Show an arrow beside menu items that have a submenu | The Menu element's **Caret** section. See [Menu](menu.md#carets). |
 | Add a label such as "Menu" beside the hamburger icon | The Menu Trigger element's **Label**, **Text** and **Text when Open**. See [Menu Trigger](#menu-trigger). |
 | Put the hamburger icon on the left or the right | Place the Menu Trigger in the column you want, before or after the other elements. |
@@ -158,7 +158,7 @@ The **Sticky Header** and **Transparent Header** sections each have a **Color** 
 Things to know:
 
 * **Below the mobile menu's breakpoint, every Menu Trigger opens the mobile menu**, whatever **Opens** says.
-* **A panel appears only while the header holds a trigger for it.** Its section in the Customizer shows up when you add the trigger. A trigger hidden with the eye, or inside a hidden column, doesn't count.
+* **A panel appears only while the header holds a trigger for it.** Its section in the Customizer shows up when you add the trigger. A hidden trigger, or one inside a hidden column, doesn't count.
 * **A header with no Menu Trigger** still opens the mobile menu: below the breakpoint, its Menu turns into a toggle in the same place. See [Mobile Menu](../mobile-menu.md#where-the-toggle-appears).
 
 ***

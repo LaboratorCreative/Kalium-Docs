@@ -79,7 +79,7 @@ Screenshot needed: Appearance -> Widgets on a Kalium 5 site, with Blog Archive o
 
 1. Go to **Appearance** -> **Customize** and open the layout's section, for example **Blog** -> **Archive Page**.
 2. In the dock, find the row that holds the content.
-3. Click **+** (**Add Column**) at the row's right to add a column for the sidebar.
+3. Click **+** (**Add Column**) on the row's title bar to add a column for the sidebar.
 4. Click the new column, which reads *Click to add an element*.
 5. Click **Widget Area**, under **Core**. Its settings open.
 6. Leave **Widget Area** on **Default** to show the page's own area, or pick another one.
@@ -113,7 +113,7 @@ In the dock, a **Widget Area** is named by the area it shows.
 The footer, the mobile menu, the fullscreen menu and the two off-canvas menus offer the **Widget Area** element too. The header doesn't.
 
 1. Open the footer or the panel in the Customizer, for example **Footer** -> **Global Footer**.
-2. Click the **+** at the top of a column, or in a group of a panel.
+2. Click the **+** on a column's title bar, or on a group's in a panel.
 3. Click **Widget Area**.
 4. In **Widget Area**, pick an area, for example **Footer Widget Area 1**.
 5. Optional: set **Widgets Per Row** to lay the widgets out side by side.

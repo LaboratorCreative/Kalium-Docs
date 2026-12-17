@@ -85,7 +85,7 @@ Screenshot needed: Project Page -> Social Sharing, showing Layout (Labels, Icons
 {% endhint %}
 
 * **Layout:** **Labels** shows the network names. **Icons** shows icons only, and is the default.
-* **Share Networks:** The networks to show. Click **Add** to add one, and remove one with its **X**. The choices are:
+* **Share Networks:** The networks to show. Click **Add Element** to add one, and remove one with **Remove** in its settings. The choices are:
   * Facebook
   * Twitter X
   * Bluesky

@@ -44,7 +44,7 @@ Applying a template replaces the whole layout. To keep your layout, add a **Widg
 
 **Cause:** one of these hides it:
 
-* **The eye** beside the element in the dock, or **Hide Row** on its row, is off. A hidden element isn't printed at all.
+* **Hide**, in the settings of the element, its column or its row. A hidden element isn't printed at all. In the builder, its name is struck through, with a crossed-out eye at the end of its line.
 * **Visible On** has the device turned off, on the element, its column or its row.
 * **Show When** has rules that don't match the page.
 

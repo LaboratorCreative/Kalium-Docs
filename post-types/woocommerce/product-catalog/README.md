@@ -150,7 +150,7 @@ In the **Layout** section:
 
 A pick in the **Columns Switcher** overrides **View** and the desktop **Columns** for that customer.
 
-The loop always holds four parts. You can't remove them, but you can hide all except the **Query** with the eye icon:
+The loop always holds four parts. You can't remove them, but you can hide all except the **Query** with **Hide** in their settings:
 
 * **Query** decides which products are listed.
 * **Product Categories** shows categories as the first items of the grid.

@@ -1,13 +1,12 @@
 ---
 description: >-
-  Build a footer from its Top, Middle and Bottom rows, add columns and
-  elements, edit the copyright line, and fill widget areas from the Widgets
-  screen.
+  Build a footer from rows you add, add columns and elements, edit the
+  copyright line, and fill widget areas from the Widgets screen.
 ---
 
 # Adding and Editing Content
 
-A footer is built in its **Footer Layout**, from rows, columns and elements. This page covers the footer's three rows, adding columns and elements, the elements a footer offers, the copyright line, and the widget areas you fill from **Appearance** -> **Widgets**.
+A footer is built in its **Footer Layout**, from rows, columns and elements. This page covers the footer's rows, adding columns and elements, the elements a footer offers, the copyright line, and the widget areas you fill from **Appearance** -> **Widgets**.
 
 The builder works the same way in every layout. [How the Builder Works](../../builder/README.md) covers the dock, moving and hiding elements, saving and per-device editing.
 
@@ -18,37 +17,37 @@ The builder works the same way in every layout. [How the Builder Works](../../bu
 1. Go to **Appearance** -> **Customize** -> **Footer**.
 2. Click **Global Footer**, or a footer you added.
 
-The builder opens in a dock under the preview, showing the footer's three rows. **Hide Builder**, in the sidebar, folds the dock down when you need more of the preview.
+The builder opens in a dock under the preview, showing the footer's rows. **Hide Builder**, in the sidebar, folds the dock down when you need more of the preview.
 
 {% hint style="warning" %}
-Screenshot needed: the Global Footer open, with the docked builder showing Top Row, Middle Row and Bottom Row and the Standard template's two columns in the Middle Row.
+Screenshot needed: the Global Footer open, with the docked builder showing the Standard template's row with its two columns, and the Add Row button under it.
 {% endhint %}
 
 ***
 
 ### The rows
 
-A footer has three rows, in this order:
+A footer is a list of rows, each named **Row** in the dock. Each row holds up to 6 columns, and every other element goes in a column.
 
-* **Top Row**
-* **Middle Row**
-* **Bottom Row**
+* **Add a row:** click **Add Row**, at the end of the layout. The new row is added below the others, empty.
+* **Reorder rows:** drag a row by its title bar.
+* **Remove a row:** open its settings with the cog on its title bar and click **Remove**. What the row holds goes with it.
 
-You can't add, remove or reorder them, and each holds up to 6 columns. A row with nothing in it prints nothing, so leave a row empty when you don't need it. Each row that holds something gets some space above and below it, which its own **Padding** replaces.
+A row with nothing in it prints nothing. Each row that holds something gets some space above and below it, which its own **Padding** replaces.
 
-To hide a whole row without emptying it, click the eye on the row (**Hide Row**).
+To hide a whole row without emptying it, open its settings and click **Hide**.
 
 ***
 
 ### Add a column
 
-1. On the row, click the **+** at its right (**Add Column**). On an empty row, you can click the row itself.
+1. On the row's title bar, click the **+** (**Add Column**). On an empty row, you can click the row itself.
 2. Repeat for each column you need.
 3. Click **Publish**.
 
-Columns sit side by side and share the row's width. Each is headed in the dock by its **Width**. To set it:
+Columns sit side by side and share the row's width. Each shows its **Width** beside its name in the dock. To set it:
 
-1. Click the column's settings (the three dots in its heading).
+1. Click the cog on the column's title bar.
 2. In **Width**, choose a value for the device you're previewing.
 3. Click **Publish**.
 
@@ -59,7 +58,7 @@ Columns sit side by side and share the row's width. Each is headed in the dock b
 | **1/12** to **12/12** | Spans that many twelfths of the row |
 | **Custom** | Is as wide as **Custom Width**, a percent of the row's content width |
 
-Click **Auto** or **Fit** in a column's heading to swap the two for the device you're previewing.
+Click **Auto** or **Fit** beside a column's name to swap the two for the device you're previewing.
 
 A column takes any element except another column. To split a column, add a **Row** inside it, which holds columns of its own.
 
@@ -67,7 +66,7 @@ A column takes any element except another column. To split a column, add a **Row
 
 ### Add an element
 
-1. Click the **+** at the top of a column, or click an empty column.
+1. Click the **+** on a column's title bar, or click an empty column.
 2. Optional: type in the **Search...** field to filter the list.
 3. Click the element. It's added at the end of the column, and its settings open.
 4. Change its settings.
@@ -112,7 +111,7 @@ Most footer templates print the copyright line with a **Text** element whose **C
 It prints the copyright sign, the current year, your site's title and the theme credit. To change the wording, or to remove the theme credit:
 
 1. Open the footer.
-2. In the dock, click the **Text** element's settings (the three dots).
+2. In the dock, click the **Text** element's name to open its settings.
 3. In **Content**, give the shortcode a `display` of your own, for example:
 
    ```
@@ -136,7 +135,7 @@ A **Widget Area** element prints the widgets of one of the site's widget areas. 
 #### Place a widget area
 
 1. Open the footer.
-2. Click the **+** at the top of a column.
+2. Click the **+** on a column's title bar.
 3. Click **Widget Area**.
 4. In **Widget Area**, choose the area, for example **Footer Widget Area 1**.
 5. Optional: set **Widgets Per Row** for each device, from 1 to 6.

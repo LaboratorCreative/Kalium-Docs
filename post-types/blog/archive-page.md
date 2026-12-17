@@ -121,8 +121,8 @@ In the **Layout** section:
 The Posts Loop always holds three parts, in this order. You can't remove them or add others:
 
 * **Query**, which decides which posts are listed. It prints nothing and can't be hidden.
-* **Pagination**, the links to the next pages. Hide it with the eye icon to show no pagination.
-* **No Posts**, the message shown when there are no posts. Hide it with the eye icon to show nothing.
+* **Pagination**, the links to the next pages. Click **Hide** in its settings to show no pagination.
+* **No Posts**, the message shown when there are no posts. Click **Hide** in its settings to show nothing.
 
 {% hint style="warning" %}
 Screenshot needed: the Posts Loop open in the dock, showing its Query, Pagination and No Posts parts.

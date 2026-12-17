@@ -103,7 +103,7 @@ A category with neither an image nor WooCommerce's placeholder shows no image.
 * **Link to Category**: on by default.
 * **Color** (**Style** tab): **Normal** and **Hover**.
 
-The name always holds a **Product Count**, which shows below the name. You can't remove it, but you can hide it with the eye icon.
+The name always holds a **Product Count**, which shows below the name. You can't remove it, but you can hide it with **Hide** in its settings.
 
 #### Product Count
 
@@ -140,8 +140,8 @@ To lay the name over the image:
 2. Drag the **Category Image** into its **Content**.
 3. Click the **Category Image** and turn off **Link to Category**.
 4. Drag the **Category Name** into its **Layer**.
-5. Click **Layer** and set **Link** to **Category**.
-6. Click the **Overlay** and set **Show Layer**.
+5. Click the cog on **Layer** and set **Link** to **Category**.
+6. Click the cog on the **Overlay** and set **Show Layer**.
 7. Save the template and click **Publish**.
 
 Every Overlay option is described on [Elements](../../../builder/elements.md#overlay).

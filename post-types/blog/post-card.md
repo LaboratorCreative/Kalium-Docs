@@ -72,7 +72,7 @@ Screenshot needed: the Edit template screen of the Post Card, with Template Layo
 1. Open **Blog** -> **Archive Page** -> **Post Card**.
 2. Click the **User Templates** tab.
 3. Click **Add**.
-4. Under **Template Layout**, click **Add** and pick an element. Repeat for each element you want.
+4. Under **Template Layout**, click **Add Element** and pick an element. Repeat for each element you want.
 5. Under **Save Template**, enter a name.
 6. Click **Save**.
 7. Click **Publish**.
@@ -217,8 +217,8 @@ To build one:
 1. Add an **Overlay** to the card.
 2. Drag a **Post Image** into its **Content**.
 3. Drag the elements to show over it into its **Layer**.
-4. Click the **Overlay** and set **Show Layer**, **Hover On** and **Animation**.
-5. Click **Layer** to set its **Link**, **Position** and **Background**.
+4. Click the cog on the **Overlay** and set **Show Layer**, **Hover On** and **Animation**.
+5. Click the cog on **Layer** to set its **Link**, **Position** and **Background**.
 
 Every Overlay option is described here:
 

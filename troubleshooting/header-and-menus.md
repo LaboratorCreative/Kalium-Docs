@@ -55,7 +55,7 @@ The menu is the **Menu** element in the header's **Header Layout**. Open the hea
 
 1. **Is there a Menu element?** Look for it in the dock under the preview. Add one from the add list if it's missing. See [Menu](../general/header/header-layout/menu.md).
 2. **Which menu does it show?** Its **Menu** setting picks a location, **Main Menu (location)** or **Mobile Menu (location)**, or a menu by name. A location shows whichever menu you assigned to it in **Appearance** -> **Menus**.
-3. **Is it hidden?** Check **Visible On** in the element's **Content** tab, its **Show When** rules in the **Advanced** tab, and the eye beside it in the builder. See [Element Settings](../builder/element-settings.md).
+3. **Is it hidden?** Check **Visible On** in the element's **Content** tab, its **Show When** rules in the **Advanced** tab, and whether it's hidden in the builder, its name struck through with a crossed-out eye. See [Element Settings](../builder/element-settings.md).
 4. **Is it a small screen?** At and below the mobile menu's **Breakpoint**, a header Menu hides by default and the mobile menu takes over. Its **On Mobile** setting, in the **Responsive** section, can **Keep** it.
 
 #### The menu shows my pages instead of my menu

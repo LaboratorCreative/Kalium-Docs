@@ -231,8 +231,8 @@ To build one:
 1. Add an **Overlay** to the card.
 2. Drag the **Image** into its **Content**.
 3. Drag the elements to show over it into its **Layer**.
-4. Click the **Overlay** and set **Show Layer**, **Hover On** and **Animation**.
-5. Click **Layer** to set its **Link**, **Position** and **Background**.
+4. Click the cog on the **Overlay** and set **Show Layer**, **Hover On** and **Animation**.
+5. Click the cog on **Layer** to set its **Link**, **Position** and **Background**.
 
 Every Overlay option is described here:
 

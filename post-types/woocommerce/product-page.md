@@ -60,7 +60,7 @@ In all four templates, the summary's column is **Sticky** on desktop and tablet:
 
 It's the column's **Position**, on the **Advanced** tab, set per device. To turn it off:
 
-1. Click the summary's column in the dock.
+1. In the dock, click the cog on the summary's column.
 2. Open the **Advanced** tab.
 3. In **Layout**, pick the desktop device and set **Position** to **Default**.
 4. Click **Publish**.
@@ -151,7 +151,7 @@ In the **Content** section:
 * **Enlarge Icon**: on by default. Opens the image in a lightbox.
 * **Mouse/Touch Behavior**: what the pointer or a tap does on the image. **Zoom** (the default), **Lightbox** or **None**.
 
-**Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. Hide it with its eye icon. Its options:
+**Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. To hide it, click **Hide** in its settings. Its options:
 
 * **Badge Style**: **Default**, **Regular**, **Circle** or **Triangle**. **Default** follows **General Settings** -> **Product Badge**. See [Product Badges](general-settings/product-badges.md).
 * **Outline**, **Size**, **Square Size** and **Border Radius**, depending on the style.
@@ -211,7 +211,7 @@ In the **Tabs** section, for **Tabs**:
 * **Style**: **Pills** (the default) or **Underline**.
 * **Orientation**: **Horizontal** (the default) or **Vertical**.
 
-WooCommerce's three tabs, **Description**, **Additional Information** and **Reviews**, are listed inside it. The eye icon hides a tab, and a tab's **Title** replaces its label, WooCommerce's when empty. **Reviews** also has the **Rating** options. Tabs that plugins add show after the three.
+WooCommerce's three tabs, **Description**, **Additional Information** and **Reviews**, are listed inside it. **Hide**, in a tab's settings, hides the tab, and a tab's **Title** replaces its label, WooCommerce's when empty. **Reviews** also has the **Rating** options. Tabs that plugins add show after the three.
 
 The **Style** tab has two sections:
 

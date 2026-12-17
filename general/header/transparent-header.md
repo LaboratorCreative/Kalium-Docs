@@ -74,7 +74,7 @@ The header is never transparent on a password-protected post or page, or while m
 Turning on **Transparent Header** adds a **Transparent Header** section to each row and element of that header. The section sets how the row or element looks while the header is transparent.
 
 1. Open the header's **Header Layout** in the dock under the preview.
-2. Open a row's settings (**Edit Row**) or an element's settings (three dots).
+2. Open a row's settings (the cog on its title bar) or an element's settings (click its name).
 3. Open the **Style** tab.
 4. Open **Transparent Header**.
 5. Set the colors you need.
@@ -107,7 +107,7 @@ The elements are covered in [Elements](header-layout/elements.md).
 
 #### A logo for the transparent header
 
-1. Open the **Logo** element's settings (three dots).
+1. Open the **Logo** element's settings (click its name).
 2. In the **Content** tab, open **Transparent Header**.
 3. Click **Select Logo** under **Logo Image**, and pick an image, for example a white version of your logo.
 4. Optional: set **Logo Width**, in pixels, per device.

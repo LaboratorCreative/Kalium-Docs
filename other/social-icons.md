@@ -13,18 +13,18 @@ Your social profile links live in one place, and every Social Icons element, blo
 ### Add your social icons
 
 1. Go to **Appearance** -> **Customize** -> **General** -> **Social Icons**.
-2. Click **Add** below the list.
+2. Click **Add Element** below the list.
 3. Pick a network, for example **Facebook**. You can search the list.
 4. In the icon's settings, enter the **Link**.
 5. Click **Publish**.
 
 {% hint style="warning" %}
-Screenshot needed: General -> Social Icons with a few icons in the list and the network picker open below Add.
+Screenshot needed: General -> Social Icons with a few icons in the list and the network picker open below Add Element.
 {% endhint %}
 
 A new site starts with **Facebook**, **Instagram** and **Twitter**, linked to `#facebook`, `#instagram` and `#twitter`. Replace the links with your own, or remove the icons you don't use.
 
-To change an icon later, click the three dots beside it. Drag icons to change their order. You can add the same network more than once.
+To change an icon later, click its name. Drag icons to change their order. You can add the same network more than once.
 
 #### An icon's settings
 

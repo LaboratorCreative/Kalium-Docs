@@ -33,10 +33,10 @@ Turn it off to give the header a mobile menu of its own. The section then shows 
 
 The **Layout**, at the top of the **General** tab, is the mobile menu's content, built with the builder in the Customizer sidebar. See [How the Builder Works](../../builder/README.md).
 
-* **At its root, the layout holds groups.** Click **Add** under the layout to add one.
+* **At its root, the layout holds groups.** Click **Add Element** under the layout to add one.
 * **Inside a group** you can add the header's elements, except **Menu Trigger**, plus **Widget Area**. See [Elements](header-layout/elements.md#the-same-elements-in-the-footer-and-the-panels).
 * **A Menu added here** starts vertical, with its submenus as an accordion and an arrow caret. The Language Switcher starts on the **List** design. See [Menu](header-layout/menu.md).
-* **Adding an element leaves its settings closed.** Click it to open them.
+* **Adding an element leaves its settings closed.** Click its name to open them.
 
 The starting layout is one group holding a Menu set to the **Mobile Menu (location)**. Assign a menu to that location in **Appearance** -> **Menus**. To show the header's menu instead, set the Menu to **Main Menu (location)**.
 

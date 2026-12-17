@@ -53,7 +53,7 @@ Header and footer layouts, page layouts and the Fullscreen and Off-Canvas Top me
 
 * **The sidebar card.** The section shows **Builder**, **Templates** and **Hide Builder** where the layout's setting sits. **Builder** and **Templates** switch what the dock shows.
 * **The dock's bar.** It names the section, repeats the **Builder** and **Templates** tabs, and has an arrow on the right that hides the dock.
-* **The wand.** **Design with AI**, beside the tabs, opens a chat where you describe the layout and AI builds it. It shows once an AI provider is connected. See [AI Assistant](../getting-started/ai-assistant.md#design-a-layout-from-its-builder).
+* **The wand.** **Design with AI**, beside the tabs in the sidebar card and at the right of the dock's bar, opens a chat where you describe the layout and AI builds it. It shows once an AI provider is connected. See [AI Assistant](../getting-started/ai-assistant.md#design-a-layout-from-its-builder).
 * **Sizing.** The dock grows with its rows, up to 40% of the window's height, and scrolls past that. You can't drag it taller. To see more of the preview, click **Hide Builder** or the arrow. The dock folds down to its bar, and the link reads **Show Builder**.
 * **When it shows.** The dock opens every time you open the section. Opening a subsection, such as **Post Card** or **Mobile Menu**, hides it until you go back.
 
@@ -65,30 +65,41 @@ The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the si
 
 A layout is made of rows. A row holds columns, and a column holds elements.
 
-* **Rows** run down the layout. In a page layout you add, move and remove rows freely. A row holds up to 12 columns.
-* **Header and footer rows are fixed.** A header always has **Top Row**, **Main Row** and **Bottom Row**, and a footer **Top Row**, **Middle Row** and **Bottom Row**. You can't add, remove or reorder them. Each holds up to 6 columns. Leave a row empty and it prints nothing.
+* **Rows** run down the layout. In a page layout or a footer you add, move and remove rows freely. A row holds up to 12 columns, or up to 6 in a footer.
+* **Header rows are fixed.** A header always has **Top Row**, **Main Row** and **Bottom Row**. You can't add, remove or reorder them. Each holds up to 6 columns. Leave a row empty and it prints nothing.
 * **Columns** sit side by side in a row. A column takes any element except another column. To split a column, add a **Row** inside it, which holds columns of its own.
 * **Group** holds elements directly, with no columns, and lays them out side by side or stacked. See [Elements](elements.md).
 
-#### Reading the dock
+#### Reading the builder
 
-Each row is a band. Its name runs up its left side, its columns sit inside it, and its buttons stand on its right: **+** (**Add Column**), settings (**Edit Row**) and the eye (**Hide Row**). The arrow above a row's name collapses it to one line that names the elements in it.
+Every builder, in the dock or in the sidebar, shows each element by its icon and name. What you can do with an element is in its settings.
 
-Each column is headed by its **Width**: **Auto**, **Fit**, a span such as **6/12**, or a custom percent. Click **Auto** or **Fit** to swap the two for the device you're previewing. Set a span in the column's settings. An empty column reads *Click to add an element*.
+* **An element** is a line with its icon and name. Click the name to open its settings (*Click to edit*).
+* **A row, a column, a group** and the other elements that hold elements, such as a **Posts Loop**, have a title bar over what they hold: the name, a **+** that adds an element inside, and a cog (**Settings**) that opens the settings. One with fixed parts, such as a **Posts Loop**, has no **+**. Click anywhere else on the title bar to collapse or expand it. Collapsed, it lists the elements it holds.
+* **A header's rows** read **Top**, **Main** and **Bottom** on their title bars.
+* **A column's width.** In the dock, the columns of the layout's rows show their **Width** beside their name: **Auto**, **Fit**, a span such as **4/12**, or a percent such as **30%**. Click **Auto** or **Fit** to swap the two for the device you're previewing. Set other widths in the column's settings. An empty column reads *Click to add an element*.
+* **A group with a single element** shows that element in its place, and so can a column that holds a single group. In the sidebar, a column does the same with any single element that holds others, except a **Row**. The settings of the group or column then open from **Group Settings** or **Column Settings**, in the header of the shown element's settings.
 
-Each element shows these controls beside its name:
+These marks show beside a name:
 
-* **Settings** (three dots): opens its settings.
-* **Eye**: hides the element without deleting it, and shows it again. A hidden element isn't printed on the site. A cog in its place means the element can't be hidden.
-* **×**: removes the element and what it holds.
-* **Funnel**: the element has Display Conditions, so it shows only where they match. The preview leaves it out on pages where they don't.
+* **A blue dot** after the name: the element has a setting changed from its default.
+* **A crossed-out eye** at the end of the line: the element is hidden, and its name is struck through. Click the eye to show it again.
+* **A funnel** at the end of the line: the element has Display Conditions, so it shows only where they match. The preview leaves it out on pages where they don't.
 
-In the dock, a **Heading** is named by its text, a **Button** by its label, and a **Widget Area**, **Section** or **Social Icons** by the area, section or group it shows.
+The header of an element's settings names it and holds what you can do with it. Point at a button to see its name:
+
+* **Add Element** or **Add Column**, on a row, column or group whose **+** isn't showing, for example while it's collapsed.
+* **Duplicate**, **Hide** or **Show**, and **Remove**. Each shows only where the element allows it.
+* **Group Settings** or **Column Settings**, on an element shown in the place of its group or column.
+
+An element with nothing to set says *This element has no settings.*
+
+A **Heading** is named by its text, a **Button** by its label, and a **Widget Area**, **Section** or **Social Icons** by the area, section or group it shows.
 
 #### Add an element
 
 1. Open the section that holds the layout.
-2. In the dock, click the **+** at the top of a column, or click an empty column.
+2. In the dock, click the **+** on a column's title bar, or click an empty column.
 3. Optional: type in the **Search...** field to filter the list. It appears when the list holds more than ten elements.
 4. Click the element. It's added at the end of the column, and its settings open.
 5. Change its settings.
@@ -106,35 +117,56 @@ The **Social Icons** and **Share Networks** lists use a **Social** group, and an
 
 #### Add a row
 
-In a page layout:
+In a page layout or a footer:
 
-1. Click **Add Row**. In an empty layout, click *Click to add a row*. The new row is added below the others, empty.
-2. On the new row, click the **+** at its right (**Add Column**). A column is added at once.
+1. Click **Add Row**, at the end of the layout. The new row is added below the others, empty.
+2. On the new row's title bar, click the **+** (**Add Column**), or click the empty row. A column is added at once.
 3. Repeat step 2 for each column you need.
-4. Click **Edit Row** to set the row's **Container Width** and gaps.
+4. Click the cog on the row's title bar to set its **Container Width** and gaps.
 5. Click **Publish**.
 
 #### Move an element
 
-1. Point at the element's name.
+1. Point at the element's name, or at the title bar of a row, column or group.
 2. Drag it to its new place: higher or lower in the same column, into another column, or into a **Group**.
 3. Release it.
 4. Click **Publish**.
 
 Rows and columns move the same way, where the layout lets them. The builder refuses a drop where the element can't go, for example a column inside a column.
 
-#### Remove an element
+#### Duplicate an element
 
-1. Click the **×** beside the element's name.
+1. Open the element's settings and click **Duplicate** in their header. Or hold **Alt** (**Option** on a Mac) and point at the element: a copy icon takes the place of its icon, or of a row's, column's or group's cog. Click it.
+2. The copy is added right after the original, with the same settings and everything it holds.
+3. Click **Publish**.
+
+Neither **Duplicate** nor the copy icon shows where a copy isn't possible:
+
+* The layout allows the element only once, such as **Post Title**, or it's a row, column or **Group** that holds one.
+* It's a fixed part, such as a header's rows or a Posts Loop's **Query**.
+* Its row is full: a header or footer row holds up to 6 columns, a page row up to 12.
+
+#### Hide an element
+
+1. Open the element's settings and click **Hide** in their header.
 2. Click **Publish**.
 
-The **×** asks no question and removes what the element holds too. To take an element out for a while, click its eye instead. Some parts can't be removed, such as an Overlay's **Content** and **Layer** or a Posts Loop's **Query**, **Pagination** and **No Posts**: remove or hide what they hold.
+A hidden element isn't printed on the site. In the builder its name is struck through, with a crossed-out eye at the end of its line. Click that eye, or **Show** in its settings, to bring it back. Some parts can't be hidden, such as a Posts Loop's **Query**, and the **Social Icons** and **Share Networks** lists have no **Hide**: remove their items instead.
+
+#### Remove an element
+
+1. Open the element's settings and click **Remove** in their header. Or hold **Control** and click the trash icon that takes the place of the element's icon, or of a row's, column's or group's cog. Every element that can be removed shows one at once. A Control-click works on a Mac too.
+2. Click **Publish**.
+
+You can also click an element's name and press **Delete** or **Backspace**.
+
+Removing asks no question and removes what the element holds too. To take an element out for a while, hide it instead. Some parts can't be removed and show no trash icon, such as a header's rows, an Overlay's **Content** and **Layer** or a Posts Loop's **Query**, **Pagination** and **No Posts**: remove or hide what they hold.
 
 ***
 
 ### Row settings
 
-Click **Edit Row** on a row to open its settings. The **Content** tab holds, among others:
+Click the cog on a row's title bar to open its settings. The **Content** tab holds, among others:
 
 * **Horizontal Gap** and **Vertical Gap**: the space between the row's columns, per device.
 * **Container Width**, in its **Container** section: how wide the row's content runs.

@@ -57,7 +57,7 @@ The **Products Loop** element in **Appearance** -> **Customize** -> **WooCommerc
 To change an element's columns per device:
 
 1. Open the layout, for example **Blog** -> **Archive Page**.
-2. Click the **Posts Loop** in the dock.
+2. In the dock, click the cog on the **Posts Loop**'s title bar.
 3. Pick **Mobile** with the device icon beside **Columns**.
 4. Set **Columns** to 1.
 5. Click **Publish**.

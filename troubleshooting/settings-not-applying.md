@@ -92,7 +92,7 @@ A builder element can be left out on some pages or devices on purpose. Open the 
 
 * **Show When**, in the **Advanced** tab's **Display Conditions** section. With rules, the element shows only where they match. An element with rules shows a funnel beside its name in the builder.
 * **Visible On**, in the **Content** tab's **Responsive** section. A device turned off hides the element on that device.
-* **The eye** beside the element in the builder. It hides the element on every device.
+* **Hide**, in the header of the element's settings. It hides the element on every device. A hidden element's name is struck through in the builder, with a crossed-out eye at the end of its line.
 
 Rows and columns have the same settings, so check the row that holds the element too.
 

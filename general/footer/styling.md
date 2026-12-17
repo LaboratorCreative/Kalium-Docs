@@ -40,7 +40,7 @@ See [Style Tokens](../../styling/style-tokens/README.md) and [Colors](../../styl
 ### A row's colors and background
 
 1. Open the footer.
-2. In the dock, click **Edit Row** (the settings button) on the row.
+2. In the dock, click the cog on the row's title bar.
 3. Click the **Style** tab.
 4. In **Colors**, set **Text**, **Headings**, **Links** or **Menu Links**.
 5. In **Background**, set the row's background for each device: a color, a gradient or an image.
@@ -54,7 +54,7 @@ Screenshot needed: a footer row's settings in the dock, Style tab, with the Colo
 * **Menu Links** colors the menus in the row, **Normal**, **Hover** and **Active**. A **Menu** or **Language Switcher** that sets its own colors keeps them.
 * A row's **Background** sits over the footer's **Background**.
 
-A good use: make the **Bottom Row** with the copyright line quieter than the rows above it, with its own background and a softer text color.
+A good use: make the last row, with the copyright line, quieter than the rows above it, with its own background and a softer text color.
 
 ***
 
@@ -63,7 +63,7 @@ A good use: make the **Bottom Row** with the copyright line quieter than the row
 A row's content sits in the site's container width by default. To widen it:
 
 1. Open the footer.
-2. In the dock, click **Edit Row** on the row.
+2. In the dock, click the cog on the row's title bar.
 3. On the **Content** tab, open the **Container** section.
 4. In **Container Width**, choose **Full Width**.
 5. Click **Publish**.
@@ -81,7 +81,7 @@ Screenshot needed: a footer row's settings in the dock, Content tab, Container s
 Each column has a **Width**, set per device. To balance a row of two columns, for example a narrow one for the logo and a wide one for links:
 
 1. Open the footer.
-2. In the dock, click the first column's settings (the three dots in its heading).
+2. In the dock, click the cog on the first column's title bar.
 3. In **Width**, choose **3/12**.
 4. Leave the other column on **Auto**, so it takes the room that's left.
 5. Pick **Tablet** or **Mobile** with the device buttons, and set **Width** again, for example **12/12** to stack the columns on phones.

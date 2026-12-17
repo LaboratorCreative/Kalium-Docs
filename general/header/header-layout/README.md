@@ -21,7 +21,7 @@ The builder works the same way in every layout Kalium offers. Adding, moving, hi
 **Header Layout** is first in the header's **General** tab, as a card with **Builder**, **Templates** and **Hide Builder**. **Templates** lists ready-made layouts. See [Templates](../templates.md).
 
 {% hint style="warning" %}
-Screenshot needed: the Customizer at Header -> Global Header with the Header Layout card in the sidebar and the dock showing Top Row, Main Row and Bottom Row, the Main Row holding a Logo column and a Menu column.
+Screenshot needed: the Customizer at Header -> Global Header with the Header Layout card in the sidebar and the dock showing the Top, Main and Bottom rows, the Main row holding a Logo column and a Menu column.
 {% endhint %}
 
 ***
@@ -36,11 +36,11 @@ Every header has three rows, in this order:
 | **Main Row** | The logo and the main menu |
 | **Bottom Row** | A second line under the main row, for example a menu below a centered logo |
 
-The rows are fixed. You can't add, remove or reorder them. Each row holds up to 6 columns, and each column holds elements.
+The rows are fixed. You can't add, remove or reorder them. Each row holds up to 6 columns, and each column holds elements. In the dock, their title bars read **Top**, **Main** and **Bottom**.
 
 A row with no columns, or with only empty columns, prints nothing, so it takes no space on the site. A new header fills only the **Main Row**, with a **Logo** column and a **Menu** column. The **Top Row** and **Bottom Row** start empty.
 
-To take a row out for a while without emptying it, click its eye (**Hide Row**) in the dock. A hidden row isn't printed.
+To take a row out for a while without emptying it, open its settings with the cog on its title bar and click **Hide**. A hidden row isn't printed.
 
 ***
 
@@ -49,8 +49,8 @@ To take a row out for a while without emptying it, click its eye (**Hide Row**) 
 The **Top Row** is the header's top bar. Fill it like any other row.
 
 1. Open **Header Layout**.
-2. On the **Top Row**, click **+** (**Add Column**). Add a second column if you want content on both sides.
-3. Click a column and pick an element, for example **Text**, **Social Icons** or **Menu**.
+2. On the **Top Row**'s title bar, click **+** (**Add Column**). Add a second column if you want content on both sides.
+3. Click the **+** on a column's title bar, or click an empty column, and pick an element, for example **Text**, **Social Icons** or **Menu**.
 4. Change the element's settings.
 5. Click **Publish**.
 
@@ -64,7 +64,7 @@ The **Top Row** is styled for a top bar:
 
 #### Choose the devices it shows on
 
-1. Click **Edit Row** on the **Top Row**.
+1. Click the cog on the **Top Row**'s title bar.
 2. In the **Content** tab, under **Responsive**, set **Visible On** to the devices you want: **Desktop**, **Tablet** and **Mobile**.
 3. Click **Publish**.
 
@@ -72,7 +72,7 @@ The Top Row in the **Top Bar** and **Shop** templates shows on **Desktop** and *
 
 #### Style it
 
-The **Top Row** has the same settings as every header row. Its background, colors and border are in **Edit Row**:
+The **Top Row** has the same settings as every header row. Its background, colors and border are in its settings:
 
 * **Style** tab -> **Colors**: **Text**, **Headings**, **Links** and **Menu Links**.
 * **Style** tab: **Background**.
@@ -112,7 +112,7 @@ Set it at any level. A level you leave empty takes the gap from the level above:
 
 ### Row settings
 
-Click **Edit Row** on a row to open its settings. A header row has the settings every row has, covered in [How the Builder Works](../../../builder/README.md#row-settings), and a few of its own.
+Click the cog on a row's title bar to open its settings. A header row has the settings every row has, covered in [How the Builder Works](../../../builder/README.md#row-settings), and a few of its own.
 
 #### Content tab
 
@@ -174,7 +174,7 @@ The **Menu** element has a page of its own:
 ### When the header layout doesn't behave
 
 **I can't delete a row.**\
-The three rows are fixed. Remove the columns inside it, or hide it with its eye.
+The three rows are fixed. Remove the columns inside it, or hide it with **Hide** in its settings.
 
 **An element is grayed out in the list.**\
 **Cart**, **Cart Totals** and **My Account** need WooCommerce. **Language Switcher** needs WPML, Polylang or TranslatePress.

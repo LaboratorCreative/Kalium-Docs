@@ -28,7 +28,7 @@ Screenshot needed: the Global Header's General tab with the Off-Canvas heading a
 
 Things to know:
 
-* **A panel's link shows only while the header's layout holds a Menu Trigger that opens it.** It appears and disappears as you edit the layout, before you publish. A trigger hidden with the eye, or inside a hidden row or column, doesn't count.
+* **A panel's link shows only while the header's layout holds a Menu Trigger that opens it.** It appears and disappears as you edit the layout, before you publish. A hidden trigger, or one inside a hidden row or column, doesn't count.
 * **The site prints a panel only while the published layout holds its trigger.** A panel you built stays saved after you remove its trigger, and comes back when you add one.
 * **Each header has its own panels.** A header you add has its own Fullscreen Menu, Off-Canvas Side Menu and Off-Canvas Top Menu, separate from the Global Header's.
 * **Opening a panel's section opens the panel in the preview**, and leaving the section closes it.

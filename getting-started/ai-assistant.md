@@ -197,7 +197,7 @@ In **Settings**, some options can only be changed by you, on the screen itself: 
 
 ### Design a layout from its builder
 
-Every builder has a wand, **Design with AI**, beside its tabs: headers, footers, menu panels, page layouts and cards. A builder without tabs, such as your social networks, has it at the end of the row with the **Add** button. It shows once an AI provider is connected.
+Every builder has a wand, **Design with AI**, beside its tabs: headers, footers, menu panels, page layouts and cards. A builder docked under the preview also has it, with its label, at the right of the dock's bar. A builder without tabs, such as your social networks, has it at the end of the row with the **Add Element** button. It shows once an AI provider is connected.
 
 1. Open the layout in the Customizer, for example **Blog** -> **Single Page**.
 2. Click the wand. A chat about that layout opens over the section, with ideas of its own. The builder and the preview stay where they were.

@@ -51,7 +51,7 @@ So:
 **Check the element's Visible On**, in its **Content** tab's **Responsive** section. All three devices are on by default. Turn off the device the element shouldn't show on, then click **Publish**.
 
 * **Check the row and column too.** A row hidden on **Mobile** hides everything in it.
-* **The eye** beside an element in the builder hides it on every device, not just one.
+* **Hide**, in the header of an element's settings in the builder, hides it on every device, not just one.
 * **Visible On hides with CSS.** The element's markup stays in the page.
 
 For the header's own menu, **On Mobile** in the Menu element's **Responsive** section decides whether it hides at the mobile menu's breakpoint. **Hide** is the default.
