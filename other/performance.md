@@ -29,7 +29,9 @@ These settings aren't theme options, so a Customizer export doesn't carry them t
 
 #### Enqueue style.css
 
-**On by default.** Loads the theme's `style.css` file on the front end. Leave it on unless you know you don't need it.
+**Off by default.** Loads the theme's `style.css` file on the front end. The file holds only the theme's details, such as its name and version, and no styling, so you don't need it on. A site that saved this setting before keeps its choice.
+
+It doesn't affect your child theme's own `style.css`.
 
 #### Preload Theme Icons
 
