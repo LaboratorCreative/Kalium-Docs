@@ -54,7 +54,7 @@ So:
 * **Hide**, in the header of an element's settings in the builder, hides it on every device, not just one.
 * **Visible On hides with CSS.** The element's markup stays in the page.
 
-For the header's own menu, **On Mobile** in the Menu element's **Responsive** section decides whether it hides at the mobile menu's breakpoint. **Hide** is the default.
+For the header's own menu, **Mobile** in the Menu's **Visible On** means at and below the mobile menu's breakpoint. It starts off, so the menu hides there.
 
 ***
 

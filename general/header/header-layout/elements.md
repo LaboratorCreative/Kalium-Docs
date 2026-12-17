@@ -109,7 +109,7 @@ How the width works:
 
 A navigation menu. **Menu** picks a menu location or a menu, **Main Menu (location)** by default. **Direction** runs the items **Horizontal** or **Vertical**, and the Style tab's **Display** shows the links **Plain**, **Animated** or as **Buttons**.
 
-Below the mobile menu's breakpoint, a header Menu hides and the Menu Trigger opens the mobile menu instead. **On Mobile**, in the **Responsive** section, set to **Keep** leaves a Menu in place, for example a short menu in the top row.
+Below the mobile menu's breakpoint, a header Menu hides and the Menu Trigger opens the mobile menu instead. In a header Menu's **Visible On**, **Mobile** means below that breakpoint: turn it on to leave the Menu in place, for example a short menu in the top row.
 
 Submenus, carets, item states and colors are covered on their own page:
 
@@ -270,7 +270,7 @@ The footer and the menu panels offer the header's elements, with a few differenc
 
 * **No Menu Trigger.** A trigger in a panel would point at the panel it sits in.
 * **Widget Area** is offered, with a **Widget Area** chooser. See [Elements](../../../builder/elements.md#widget-area).
-* **The footer's Menu has no On Mobile** setting. It stays visible on every device unless you change its **Visible On**.
+* **The footer's Menu stays visible** on every device unless you change its **Visible On**, where **Mobile** is the phone width, as for any element.
 * **In the mobile menu and the Off-Canvas Side Menu**, elements go inside a **Group**. A Menu there starts vertical, with its submenus as an accordion and an arrow caret, and the Language Switcher starts on the **List** design.
 * **No Sticky Header or Transparent Header sections.**
 

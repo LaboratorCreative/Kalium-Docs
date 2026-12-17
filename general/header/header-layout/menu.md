@@ -186,11 +186,11 @@ Submenus open over the page, so they keep their own colors in both states. See [
 
 At and below the mobile menu's **Breakpoint**, a header hands its navigation over to the mobile menu:
 
-* **On Mobile**, in the **Responsive** section: **Hide** (the default) hides the Menu below the breakpoint. **Keep** leaves it in place, for a short menu that fits a phone.
+* **Visible On**, in the **Responsive** section: with **Mobile** off, the default, the Menu hides below the breakpoint. Turn **Mobile** on to keep it in place, for a short menu that fits a phone.
 * **The Menu Trigger** shows the mobile menu's toggle. If the header has no Menu Trigger, one hidden Menu turns into the toggle in its place. See [Mobile Menu](../mobile-menu.md#where-the-toggle-appears).
 * **The mobile menu** shows the menu you put in its own layout, usually the **Mobile Menu (location)**.
 
-**On Mobile** exists only in the header. A footer Menu stays visible, and in a menu panel the setting changes nothing.
+**Mobile** means below the breakpoint only in the header. In the footer and the menu panels, a Menu's **Mobile** is the phone width, as for any element.
 
 {% content-ref url="../mobile-menu.md" %}
 [mobile-menu.md](../mobile-menu.md)

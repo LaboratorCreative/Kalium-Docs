@@ -56,7 +56,7 @@ The menu is the **Menu** element in the header's **Header Layout**. Open the hea
 1. **Is there a Menu element?** Look for it in the dock under the preview. Add one from the add list if it's missing. See [Menu](../general/header/header-layout/menu.md).
 2. **Which menu does it show?** Its **Menu** setting picks a location, **Main Menu (location)** or **Mobile Menu (location)**, or a menu by name. A location shows whichever menu you assigned to it in **Appearance** -> **Menus**.
 3. **Is it hidden?** Check **Visible On** in the element's **Content** tab, its **Show When** rules in the **Advanced** tab, and whether it's hidden in the builder, its name grayed out with a crossed-out eye. See [Element Settings](../builder/element-settings.md).
-4. **Is it a small screen?** At and below the mobile menu's **Breakpoint**, a header Menu hides by default and the mobile menu takes over. Its **On Mobile** setting, in the **Responsive** section, can **Keep** it.
+4. **Is it a small screen?** At and below the mobile menu's **Breakpoint**, a header Menu hides by default and the mobile menu takes over. Turning on **Mobile** in its **Visible On** keeps it.
 
 #### The menu shows my pages instead of my menu
 
@@ -84,7 +84,7 @@ At and below the mobile menu's **Breakpoint**, the header shows a toggle that op
 **Check first:**
 
 1. **Does the header hold a toggle?** A **Menu Trigger** whose **Opens** is **Mobile Menu** is the toggle. Any other Menu Trigger opens the mobile menu below the breakpoint too.
-2. **With no Menu Trigger**, one of the header's Menus turns into the toggle below the breakpoint. It must be visible, set to **Hide** under **On Mobile**, and visible on **Mobile**.
+2. **With no Menu Trigger**, one of the header's Menus turns into the toggle below the breakpoint. It must be visible and have **Mobile** off in its **Visible On**.
 3. **Is there a header on this page?** No header means no mobile menu (see [No header at all](#no-header-at-all)).
 
 **The fix:** add a **Menu Trigger** where the toggle should go and set its **Opens** to **Mobile Menu**.

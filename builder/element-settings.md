@@ -145,7 +145,7 @@ The Product Page's templates use **Sticky** to keep the product summary beside t
 
 ### Visibility per device
 
-**Visible On**, in the **Content** tab's **Responsive** section, has **Desktop**, **Tablet** and **Mobile** buttons, all on by default. Turn one off to hide the element on that device.
+**Visible On**, in the **Content** tab's **Responsive** section, has **Desktop**, **Tablet** and **Mobile** buttons, all on by default. Turn one off to hide the element on that device. A header Menu is the exception: its **Mobile** starts off and means below the mobile menu's breakpoint (see [Menu](../general/header/header-layout/menu.md)).
 
 * **Visible On** hides the element with CSS. Its markup stays on the page.
 * **Hide**, in the header of an element's settings in the builder, hides it on every device, and the page doesn't print it at all.

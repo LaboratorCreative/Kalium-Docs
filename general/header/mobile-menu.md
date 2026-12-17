@@ -115,7 +115,7 @@ Its color and size are on the Style tab.
 
 At and below the breakpoint:
 
-* **Header Menus hide**, unless their **On Mobile** is **Keep**.
+* **Header Menus hide**, unless **Mobile** is on in their **Visible On**.
 * **Menu Triggers set to Mobile Menu show.** Above the breakpoint they're hidden.
 * **Every Menu Trigger opens the mobile menu**, whatever its **Opens** says.
 * **Menus whose submenus open on Hover, Click on Mobile** open them on click.
@@ -134,7 +134,7 @@ The mobile menu opens from a toggle in the header, the hamburger icon:
 
 * **A Menu Trigger set to Mobile Menu** is the toggle, wherever you place it. It shows only at and below the breakpoint. The **Top Bar**, **Shop** and **Call to Action** header templates put one last in the right column, after Search, Cart and the Button.
 * **Any other Menu Trigger** opens the mobile menu too, below the breakpoint. A header with a Fullscreen Menu trigger needs no second toggle.
-* **A header with no Menu Trigger** still gets a toggle: below the breakpoint, one of its Menus turns into the toggle, in the same place, drawn in the Menu's link colors. It's the last Menu of the **Main Row**, or the last in the header if the main row has none, counting only Menus that are visible, set to **Hide** on mobile and visible on **Mobile**.
+* **A header with no Menu Trigger** still gets a toggle: below the breakpoint, one of its Menus turns into the toggle, in the same place, drawn in the Menu's link colors. It's the last Menu of the **Main Row**, or the last in the header if the main row has none, counting only Menus that are visible and have **Mobile** off in their **Visible On**.
 
 To put the toggle somewhere else:
 

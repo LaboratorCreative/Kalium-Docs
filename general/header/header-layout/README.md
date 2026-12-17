@@ -151,7 +151,7 @@ A device you leave empty takes the value of the larger one. The dock follows the
 
 To show a row, a column or an element on some devices only, use its **Visible On**.
 
-At and below its mobile breakpoint, 768px by default, the header hands over to its mobile menu. The **Menu** hides there unless its **On Mobile** is **Keep**, and a **Menu Trigger** or the menu's own toggle opens the mobile menu. See [Mobile Menu](../mobile-menu.md).
+At and below its mobile breakpoint, 768px by default, the header hands over to its mobile menu. The **Menu** hides there unless **Mobile** is on in its **Visible On**, and a **Menu Trigger** or the menu's own toggle opens the mobile menu. See [Mobile Menu](../mobile-menu.md).
 
 ***
 
@@ -183,7 +183,7 @@ The three rows are fixed. Remove the columns inside it, or hide it with **Hide**
 Check the row's **Visible On**. The **Top Bar** and **Shop** templates leave out **Mobile**.
 
 **The menu disappears on phones.**\
-Below the mobile breakpoint the header shows the mobile menu's toggle instead. To keep a Menu there, set its **On Mobile** to **Keep**.
+Below the mobile breakpoint the header shows the mobile menu's toggle instead. To keep a Menu there, turn on **Mobile** in its **Visible On**.
 
 **My changes aren't on the site.**\
 Click **Publish**. The preview updates as you work, but nothing is saved until you publish.
