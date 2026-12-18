@@ -8,7 +8,7 @@ description: >-
 
 You can work on your Kalium site from an AI app such as Claude or the ChatGPT desktop app: ask about your settings, change colors and layouts, or create a template part, all from a chat in that app. The connection uses MCP, the Model Context Protocol.
 
-Kalium has the steps on one screen, with buttons that add your site to some apps, and your site's values ready to copy for the rest: **Kalium** -> **Settings** -> **AI & MCP** -> **Connect an App**. This page walks you through it.
+Kalium has the steps on one screen, with buttons that add your site to some apps, and your site's values ready to copy for the rest: **Kalium** -> **Settings** -> **AI & MCP** -> **Connect over MCP**. This page walks you through it.
 
 This is separate from the [AI Assistant](ai-assistant.md), which works inside the Customizer. Here, the app uses its own AI and your plan with it, so you don't need an AI provider under **Settings** -> **Connectors**.
 
@@ -26,18 +26,18 @@ This is separate from the [AI Assistant](ai-assistant.md), which works inside th
 
 ***
 
-### Step 1: Turn on MCP
+### Step 1: Open the steps
 
 You need WordPress 7.2 or later and a site on `https://`.
 
 1. Go to **Kalium** -> **Settings** -> **AI & MCP**.
-2. Check that **AI** is on, and turn **MCP** on. It's off by default. The **Connect an App** steps appear below.
+2. Check that **AI** is on. It's on by default. The **Connect over MCP** steps show below the settings.
 3. If the first step there asks you to, click **MCP Adapter** to find the plugin, then install and activate it. Come back to this screen when it's done.
 
-Leave **MCP Agents** off unless you need it. It lets the app run Kalium's own AI agents, which use the AI provider under **Settings** -> **Connectors** and its credits.
+The app can also run Kalium's own AI agents, which use the AI provider under **Settings** -> **Connectors** and its credits.
 
 {% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> AI & MCP with MCP on and the Connect an App steps showing: the buttons, and one app's entry open.
+Screenshot needed: Kalium -> Settings -> AI & MCP with the Connect over MCP steps showing: the buttons, and one app's entry open.
 {% endhint %}
 
 The app can read your site without an active Kalium license. To change anything, the license must be active. See [License Activation](installation/license-activation.md).
@@ -48,10 +48,10 @@ The app can read your site without an active Kalium license. To change anything,
 
 The app signs in with your WordPress user and an application password made for it. It never needs your normal password.
 
-1. In **Connect an App**, right-click **application password** and open it in a new tab. It leads to **Application Passwords** on your profile.
+1. In **Connect over MCP**, right-click **application password** and open it in a new tab. It leads to **Application Passwords** on your profile.
 2. Type a name you'll recognize, such as *Claude Desktop*, and click **Add New Application Password**.
 3. Copy the password. WordPress shows it only once.
-4. Go back to **Connect an App** and paste it into the password field. The buttons and values below it now work.
+4. Go back to **Connect over MCP** and paste it into the password field. The buttons and values below it now work.
 
 Kalium doesn't save the password you paste. It goes only to the app you add. After you load the screen again, paste it once more.
 
@@ -65,7 +65,7 @@ Make one password for each app, so you can disconnect one without the others.
 
 ### Step 3: Add your site to the app
 
-**Connect an App** has two ways to add your site:
+**Connect over MCP** has two ways to add your site:
 
 * **A button**, for Claude, Claude Code, Cursor and VS Code. It opens the app, which asks you before it adds the site. The buttons stay off until you paste the password.
 * **The list** under **Or copy what your app needs**, for Claude, Claude Desktop, Claude Code, the ChatGPT desktop app and Codex, and a prompt for any other app. Click an entry to open it, and use **Copy** to take each value.
@@ -155,26 +155,26 @@ After that, ask for a change. Theme options, colors and layouts are saved as an 
 
 ### Disconnect an app
 
-Go to **Users** -> **Profile** -> **Application Passwords** and click **Revoke** beside the app's password. It loses access at once. To disconnect every app from Kalium's tools, turn **MCP** off.
+Go to **Users** -> **Profile** -> **Application Passwords** and click **Revoke** beside the app's password. It loses access at once. To disconnect every app from Kalium's tools, deactivate the MCP Adapter plugin or turn **AI** off.
 
 ***
 
 ### If it doesn't connect
 
-**There are no Connect an App steps.**\
-They show while **AI** and **MCP** are both on. If **AI & MCP** is missing too, the site runs a WordPress version older than 7.2.
+**There are no Connect over MCP steps.**\
+They show while **AI** is on. If **AI & MCP** is missing too, the site runs a WordPress version older than 7.2.
 
 **"Application passwords are not available on this site."**\
 WordPress needs `https://` for them. Some security plugins and hosts also turn them off: check the plugin's settings, or ask your host.
 
 **"401" or "Unauthorized".**\
-Check that the value you copied doesn't still read `APPLICATION_PASSWORD` or `BASE64_CODE`. If it does, paste the password into **Connect an App** and copy it again. Then check that the password hasn't been revoked. If all that is right, your server may be removing the sign-in details from the request. Ask your host to pass the `Authorization` header to PHP.
+Check that the value you copied doesn't still read `APPLICATION_PASSWORD` or `BASE64_CODE`. If it does, paste the password into **Connect over MCP** and copy it again. Then check that the password hasn't been revoked. If all that is right, your server may be removing the sign-in details from the request. Ask your host to pass the `Authorization` header to PHP.
 
 **"rest_no_route", or a web page instead of an answer.**\
-Check that MCP Adapter is active. Then go to **Settings** -> **Permalinks**, click **Save Changes** and copy the values from **Connect an App** again.
+Check that MCP Adapter is active. Then go to **Settings** -> **Permalinks**, click **Save Changes** and copy the values from **Connect over MCP** again.
 
 **It connects, but lists nothing from Kalium.**\
-Check that **AI** and **MCP** are both on, then start a new chat.
+Check that **AI** is on, then start a new chat.
 
 **It can read the site but not change it.**\
 Your Kalium license isn't active, or the user you connected isn't an administrator.

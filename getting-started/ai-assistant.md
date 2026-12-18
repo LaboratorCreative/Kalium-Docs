@@ -68,7 +68,7 @@ The bar at the top shows the chat's name and three buttons: **Chats**, **New cha
 * **Chats** lists your earlier chats under **Today**, **Yesterday** and **Earlier**. Click one to open it. Each user sees only their own.
 * **New chat** starts an empty one, so the button isn't there while the open chat is still empty. AI names the chat after your first message.
 * **To delete a chat**, click the three dots beside it in the list, then **Delete**, and confirm. A deleted chat can't be brought back. Changes you accepted stay, published or not, and the rest are discarded.
-* **Copy run details** is in the same menu while **Run Details** is on. It copies what AI read, called and used in tokens for each answer in the chat, ready to paste into a support ticket. It can include text from your site, so read it before you send it. See [AI & MCP settings](#ai-and-mcp-settings).
+* **Copy run details** is in the same menu while `WP_DEBUG` is on in `wp-config.php`. It copies what AI read, called and used in tokens for each answer in the chat, ready to paste into a support ticket. It can include text from your site, so read it before you send it.
 
 In a long chat, earlier messages fold to one line each. Click one to read it again.
 
@@ -177,7 +177,7 @@ Clicking **Publish** also accepts every change still marked **Preview only**, in
 
 Click the gear icon, **Chat Settings**, to change how the open chat works. Click **Done** to go back to it.
 
-* **Effort**: **Low**, **Medium**, **High**, **Extra High** or **Max**. Higher effort uses a stronger model, takes longer and costs more with your provider. A new chat starts with the **Effort** set in **Kalium** -> **Settings** -> **AI & MCP**.
+* **Effort**: **Low**, **Medium**, **High**, **Extra High** or **Max**. Higher effort uses a stronger model, takes longer and costs more with your provider. A new chat starts with the **Default Effort** set in **Kalium** -> **Settings** -> **AI & MCP**.
 * **Scope**: the areas this chat may change. Every area is checked in a new chat. Uncheck one and the assistant still reads it and answers questions about it, but proposes no changes there.
 
 | Scope | What it covers |
@@ -254,21 +254,20 @@ Go to **Kalium** -> **Settings** -> **AI & MCP**. The section shows on WordPress
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **AI** | On | Lets Kalium use the AI provider from **Settings** -> **Connectors**. Off, every AI feature of the theme is off, MCP included |
+| **AI** | On | Turns on Kalium's AI, using the AI provider from **Settings** -> **Connectors**, and makes your site available to AI apps over MCP. Off, every AI feature of the theme is off, MCP included |
 | **AI Assistant** | On | Shows the assistant in the Customizer, the wand on each builder and the **Design with AI** quick link. Shown while **AI** is on |
-| **Effort** | **Medium** | The effort new chats and agent runs start with. Shown while **AI** is on |
-| **Site Brief** | Empty | What AI reads before every answer, up to 2,000 characters. See [What AI remembers](#what-ai-remembers). Shown while **AI** is on |
-| **Run Details** | Off | Keeps what each answer read, called and cost in tokens, for support. Answers from before you turn it on have none. Shown while **AI** is on |
-| **MCP** | Off | Lets AI apps you connect to your site read it and change it with Kalium's tools. See [Connect Claude or ChatGPT](connect-ai-apps.md) |
-| **MCP Agents** | Off | Lets those apps run Kalium's own AI agents too. Shown while **MCP** is on |
+| **Default Effort** | **Medium** | The effort new chats and agent runs start with. A chat can change its own. Shown while **AI** and **AI Assistant** are on |
+| **Site Brief** | Empty | A few sentences about your site that AI reads before every answer, up to 2,000 characters. See [What AI remembers](#what-ai-remembers). Shown while **AI** is on |
+
+Below them, **Connect over MCP** has the steps to connect an AI app. See [Connect Claude or ChatGPT](connect-ai-apps.md).
 
 {% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> AI & MCP with AI and MCP on, showing all seven settings.
+Screenshot needed: Kalium -> Settings -> AI & MCP with AI on, showing the four settings.
 {% endhint %}
 
 #### Connect an AI app over MCP
 
-MCP, the Model Context Protocol, is how an AI app outside WordPress, such as Claude or the ChatGPT desktop app, works with your site. You chat in that app instead of the Customizer. While **AI** and **MCP** are on, the **Connect an App** steps on this screen add your site to it. For the whole setup, step by step:
+MCP, the Model Context Protocol, is how an AI app outside WordPress, such as Claude or the ChatGPT desktop app, works with your site. You chat in that app instead of the Customizer. While **AI** is on, the **Connect over MCP** steps on this screen add your site to it. For the whole setup, step by step:
 
 {% content-ref url="connect-ai-apps.md" %}
 [connect-ai-apps.md](connect-ai-apps.md)
@@ -289,8 +288,8 @@ The app can read your site with Kalium's tools without an active license. Changi
 | Feature | Uses the provider in **Settings** -> **Connectors** |
 | --- | --- |
 | **AI Assistant** | Yes, for each message and for naming a new chat |
-| **MCP** | No. The app you connect uses its own AI |
-| **MCP Agents** | Yes, on top of what the app itself uses |
+| **An app connected over MCP** | No. The app uses its own AI |
+| **Kalium's agents, run by that app** | Yes, on top of what the app itself uses |
 
 What a request costs depends on your provider, the effort and the request.
 

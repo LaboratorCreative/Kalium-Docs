@@ -92,7 +92,7 @@ Settings has nine sections:
 | **Typography** | The **Typography Extension** switch, how fonts load, and **Import Fonts** and **Export Fonts** |
 | **Performance** | Which theme and WordPress scripts load, and **JPEG Image Quality** |
 | **Integrations** | **Google Maps API Key** and **Slider Revolution 7** |
-| **AI & MCP** | The **AI**, **AI Assistant**, **Effort**, **Site Brief**, **Run Details**, **MCP** and **MCP Agents** settings, on WordPress 7.2 or later |
+| **AI & MCP** | The **AI**, **AI Assistant**, **Default Effort** and **Site Brief** settings and the **Connect over MCP** steps, on WordPress 7.2 or later |
 | **Version Control** | Reinstall any released version of Kalium |
 | **White Label** | Rebrand the theme and hide parts of the dashboard |
 
