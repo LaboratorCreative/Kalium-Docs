@@ -256,7 +256,7 @@ Go to **Kalium** -> **Settings** -> **AI & MCP**. The section shows on WordPress
 | --- | --- | --- |
 | **AI** | On | Turns on Kalium's AI, using the AI provider from **Settings** -> **Connectors**, and makes your site available to AI apps over MCP. Off, every AI feature of the theme is off, MCP included |
 | **AI Assistant** | On | Shows the assistant in the Customizer, the wand on each builder and the **Design with AI** quick link. Shown while **AI** is on |
-| **Default Effort** | **Medium** | The effort new chats and agent runs start with. A chat can change its own. Shown while **AI** and **AI Assistant** are on |
+| **Default Effort** | **Medium** | The effort new chats start with. Each chat can change its own. Higher gives better results but costs more. Shown while **AI** and **AI Assistant** are on |
 | **Site Brief** | Empty | A few sentences about your site that AI reads before every answer, up to 2,000 characters. See [What AI remembers](#what-ai-remembers). Shown while **AI** is on |
 
 Below them, **Connect over MCP** has the steps to connect an AI app. See [Connect Claude or ChatGPT](connect-ai-apps.md).
