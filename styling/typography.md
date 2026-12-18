@@ -270,7 +270,7 @@ A few things work differently from 4.x:
 * **Units.** Kalium 5 sizes take PX, REM or EM. The updater converts PT to PX and a % size to EM. A VW size has no equivalent and is dropped.
 * **Your own CSS.** Sizes set here print after Additional CSS. If a rule of yours overrode a 4.x Font Sizes size, such as a rule on `h2`, set the size here instead.
 * **Headings Font stays empty.** A font applied to **Headings** in **Kalium** -> **Typography** keeps styling your headings, as in 4.x.
-* **Imports.** A 4.x font export string, or a starter site's fonts, imports without its Font Sizes.
+* **Imports.** A 4.x font export string imports without its Font Sizes. A 4.x starter site keeps its Font Sizes, and the updater moves them here when it runs after the import.
 
 To size one part of the page by its CSS class, add a custom selector to a font in **Kalium** -> **Typography**:
 
