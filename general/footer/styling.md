@@ -27,9 +27,7 @@ A row's or a column's settings win over the footer's inside that row or column.
 | **Headings** | The footer's headings, including **Heading** elements and widget titles |
 | **Links** | The footer's links, **Normal** and **Hover**. Menus in the footer take these colors too, unless a row sets **Menu Links** |
 
-{% hint style="warning" %}
-Screenshot needed: a footer's Style tab, showing Background, Text, Headings and Links.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-footer-style-tab.png" alt="A footer's Style tab, showing the Background, Text, Headings and Links color pickers"><figcaption><p>Footer Style tab</p></figcaption></figure>
 
 **Background** starts on the sixth color of your Style Tokens palette, and **Text**, **Headings** and **Links** on the site's own text, heading and link colors. Until you change them, the footer follows those colors. Each footer has its own **Style** tab, and a footer you add with **Blank** starts on these defaults. The preview updates as you change them.
 
@@ -42,13 +40,11 @@ See [Style Tokens](../../styling/style-tokens/README.md) and [Colors](../../styl
 1. Open the footer.
 2. In the dock, click the cog on the row's title bar.
 3. Click the **Style** tab.
-4. In **Colors**, set **Text**, **Headings**, **Links** or **Menu Links**.
-5. In **Background**, set the row's background for each device: a color, a gradient or an image.
+4. In **Background**, set the row's background for each device: a color, a gradient or an image.
+5. In **Colors**, set **Text**, **Headings**, **Links** or **Menu Links**.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a footer row's settings in the dock, Style tab, with the Colors and Background sections.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-row-style.png" alt="A footer row's settings in the dock, Style tab, with the Background section closed and the Colors section open showing Text, Headings, Links and Menu Links"><figcaption><p>Row settings, Style tab</p></figcaption></figure>
 
 * **Links** colors the row's links, **Normal** and **Hover**. It doesn't color menus.
 * **Menu Links** colors the menus in the row, **Normal**, **Hover** and **Active**. A **Menu** or **Language Switcher** that sets its own colors keeps them.
@@ -68,9 +64,7 @@ A row's content sits in the site's container width by default. To widen it:
 4. In **Container Width**, choose **Full Width**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a footer row's settings in the dock, Content tab, Container section, with Container Width set to Full Width.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-row-container-width.png" alt="A footer row's settings in the dock, Content tab, with the Container section open and Container Width set to Full Width"><figcaption><p>Container Width</p></figcaption></figure>
 
 **Full Width** runs the row's content across the whole window, keeping the site's side padding. **Container Width** also offers **Default**, **Edge to Edge**, **L**, **M**, **S** and **Custom**. See [Row settings](../../builder/README.md#row-settings) for what each does.
 
@@ -87,9 +81,7 @@ Each column has a **Width**, set per device. To balance a row of two columns, fo
 5. Pick **Tablet** or **Mobile** with the device buttons, and set **Width** again, for example **12/12** to stack the columns on phones.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a footer column's settings in the dock, with the Width list open.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-column-width.png" alt="A footer column's settings in the dock, Content tab, with Width set to Auto, followed by Direction, Horizontal Alignment and Vertical Alignment"><figcaption><p>Column Width</p></figcaption></figure>
 
 **Width** offers **Auto**, **Content Fit**, **1/12** to **12/12**, and **Custom**, which shows **Custom Width** in percent. See [Add a column](adding-editing-content.md#add-a-column).
 
@@ -102,8 +94,6 @@ Screenshot needed: a footer column's settings in the dock, with the Width list o
 * **Above and below a row:** each row that holds something has some space above and below it. Set the row's **Padding**, on its **Advanced** tab, to change it.
 * **Around any element:** **Margin** and **Padding**, on the element's **Advanced** tab.
 
-{% hint style="warning" %}
-Screenshot needed: a footer row's settings in the dock, Content tab, showing Horizontal Gap and Vertical Gap.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-row-gaps.png" alt="A footer row's settings in the dock, Content tab, showing Horizontal Gap at 24 px and Vertical Gap at 0 px"><figcaption><p>Row gaps</p></figcaption></figure>
 
 The Gap settings take a number and a unit, or a Spacing token. The settings every element shares are on [Element Settings](../../builder/element-settings.md).

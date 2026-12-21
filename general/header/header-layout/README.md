@@ -20,9 +20,7 @@ The builder works the same way in every layout Kalium offers. Adding, moving, hi
 
 **Header Layout** is first in the header's **General** tab, as a card with **Builder**, **Templates** and **Hide Builder**. **Templates** lists ready-made layouts. See [Templates](../templates.md).
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer at Header -> Global Header with the Header Layout card in the sidebar and the dock showing the Top, Main and Bottom rows, the Main row holding a Logo column and a Menu column.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/header-layout-overview.png" alt="The Customizer at Header -> Global Header, with the Header Layout card in the sidebar and the dock below the preview showing the Top, Main and Bottom rows; the Main row holds a column with the Logo and a column with the Menu, Menu Trigger, Search and Cart"><figcaption><p>Appearance -> Customize -> Header -> Global Header</p></figcaption></figure>
 
 ***
 
@@ -135,9 +133,7 @@ A row's height comes from **Min Height**, under **Size**. The **Main Row** of ev
 {% endtab %}
 {% endtabs %}
 
-{% hint style="warning" %}
-Screenshot needed: a header row's settings open in the dock, Style tab, showing Colors with Text, Headings, Links and Menu Links.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/header-layout-row-colors.png" alt="The Main row's settings in the dock, Style tab, with the Colors section open showing Text, Headings, Links and Menu Links"><figcaption><p>A header row's Style tab, Colors section</p></figcaption></figure>
 
 ***
 

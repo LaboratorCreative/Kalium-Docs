@@ -16,9 +16,7 @@ The Store Notice is WooCommerce's one-line message shown on every page of your s
 4. Tick **Enable store notice**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> General Settings -> Store Notice, with the Store notice text and Enable store notice ticked, and the notice bar in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/store-notice-section.png" alt="The Store Notice section: 1 marks the Store notice text, 2 Enable store notice, ticked, 3 the notice bar along the bottom of the preview"><figcaption><p>WooCommerce -> General Settings -> Store Notice</p></figcaption></figure>
 
 The preview shows the notice as you type. Both settings are WooCommerce's own. Kalium opens them from **General Settings**, beside WooCommerce's **Product Images** and **Checkout**.
 

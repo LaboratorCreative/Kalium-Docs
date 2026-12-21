@@ -22,9 +22,7 @@ The portfolio has to be on, and the **ACF Pro** plugin active. See [Portfolio](.
 6. Optional: choose **Portfolio Categories** and **Portfolio Tags**. Visitors filter projects by them.
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor on a new portfolio item, with Parameters and Options open on Project Layout (the Item Type choices) and the Kalium sidebar button in the toolbar.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-new.png" alt="The block editor on a new portfolio item titled Riverside Pavilion, with Parameters and Options open on Project Layout showing the Item Type choices, and a note on the Kalium sidebar icon in the toolbar"><figcaption><p>A new portfolio item</p></figcaption></figure>
 
 New items start on the item type set in **Preselected Item Type**, under **Kalium** -> **Settings** -> **Portfolio**.
 
@@ -57,9 +55,7 @@ The rest of this page covers the tabs every item type shares. Each item type's o
 
 #### Item Details
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> General Details -> Item Details, with the current tab list.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-item-details.png" alt="Parameters and Options -> General Details on the Item Details tab, with Sub Title and the other fields"><figcaption><p>Parameters and Options -> General Details -> Item Details</p></figcaption></figure>
 
 * **Sub Title:** A one-line description of the project. Optional. Listings can show it under the title (see [Subtitle](../portfolio-page.md#subtitle)).
 
@@ -67,9 +63,7 @@ Screenshot needed: Parameters and Options -> General Details -> Item Details, wi
 
 Replaces the previous and next links on this project, so you can set your own order.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> General Details -> Prev-Next Navigation with Custom Prev-Next Links on.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-prev-next.png" alt="Parameters and Options -> General Details on the Prev-Next Navigation tab, with Custom Prev-Next Links on and the previous and next items chosen"><figcaption><p>Parameters and Options -> General Details -> Prev-Next Navigation</p></figcaption></figure>
 
 * **Custom Prev-Next Links:** Turns on this project's own links.
 * **Previous Item:** The project the previous link goes to. Type to search your projects.
@@ -82,9 +76,7 @@ Screenshot needed: Parameters and Options -> General Details -> Prev-Next Naviga
 
 A link shown with the project's content, such as a link to the live website. You can also send visitors to that link instead of the project's page.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Project Link.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-project-link.png" alt="Parameters and Options -> Project Link with its fields"><figcaption><p>Parameters and Options -> Project Link</p></figcaption></figure>
 
 * **Launch Link Title:** The link text. It starts as "Launch website".
 * **Link URL:** Where the link goes. Leave it empty to hide the link.
@@ -99,9 +91,7 @@ To make a project unclickable in listings, enter `#` in **Link URL** and choose 
 
 Lists of work or services that belong to the project, such as "Branding" or "Web design". Each item type places them in its own way. Optional.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Checklists with one checklist added.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-checklists.png" alt="Parameters and Options -> Checklists with one checklist, Service, holding three items"><figcaption><p>Parameters and Options -> Checklists</p></figcaption></figure>
 
 1. Click **New Checklist**.
 2. Enter a **Checklist Title**.
@@ -116,9 +106,7 @@ Each checklist has its own Column Width. To delete one, hover over it and click 
 
 A video that replaces the featured image in portfolio listings. It shows in listings only, not on the project's page.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Featured Video with a video added.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-featured-video.png" alt="Parameters and Options -> Featured Video with a video file added"><figcaption><p>Parameters and Options -> Featured Video</p></figcaption></figure>
 
 * **Featured Video:** Click **Add Video**, then choose a **Video Source** (MP4, OGG or WEBM).
 * **Autoplay:** Plays the video when it scrolls into view, muted. On by default.
@@ -132,9 +120,7 @@ Screenshot needed: Parameters and Options -> Featured Video with a video added.
 
 Hover settings for this project's card in portfolio listings.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Other Settings.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-portfolio-item-other-settings.png" alt="Parameters and Options -> Other Settings with its fields"><figcaption><p>Parameters and Options -> Other Settings</p></figcaption></figure>
 
 * **Custom Hover Background Color**: The color of the hover layer on this project.
 * **Custom Hover Text Color**: The color of the title and subtitle on that layer.

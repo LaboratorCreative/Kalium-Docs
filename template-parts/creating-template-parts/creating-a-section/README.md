@@ -27,17 +27,13 @@ This example builds a sale banner that shows after the header on every page.
 11. In **Location**, choose **Header After**.
 12. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a section open and the Section Settings sidebar showing Type set to Section, a Display Conditions rule and Placement set to Header After.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-editor.png" alt="A section open in the block editor with the Section Settings sidebar; the Kalium icon (1), a display condition (2), the Placement location set to Header After (3) and Publish (4) are marked"><figcaption><p>Section Settings in the block editor</p></figcaption></figure>
 
 <div><figure><img src="../../../.gitbook/assets/conditions.jpg" alt="" width="276"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/conditions-1.jpg" alt="" width="275"><figcaption></figcaption></figure></div>
 
 The banner now shows after the header on every page.
 
-{% hint style="warning" %}
-Screenshot needed: the front end with the sale banner showing directly below the header.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-front-end.png" alt="The sale banner section showing directly below the header on the front end"><figcaption><p>The section below the header</p></figcaption></figure>
 
 {% hint style="info" %}
 A placed section needs both at least one display condition and at least one location. Without conditions it shows nowhere.
@@ -61,9 +57,7 @@ Display conditions can combine several rules with **AND** and **OR**. [Display C
 
 **Placement** decides where on the page the section prints. It's offered for sections and snippets only.
 
-{% hint style="warning" %}
-Screenshot needed: the Placement panel with the Location list open, showing its groups, and the target button beside the field.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-placement.png" alt="The Placement panel with the Location list open, showing its Head, Body and Header groups, and the target button in the field"><figcaption><p>Placement -> Location</p></figcaption></figure>
 
 * **Location**: the list groups the locations by area, such as the header, the footer, posts and the store. Click **Add New Location** again to show the same section in more places.
 * **Target button**: click the field, then the target icon beside it (**Open hook location selector**). The **Hook Location Selector** opens a preview of your site with the locations marked. Click one to choose it.
@@ -140,9 +134,7 @@ The builder's **Section** element places a section inside a layout, such as Page
 
 <figure><img src="../../../.gitbook/assets/gutenberg-1.jpg" alt=""><figcaption></figcaption></figure>
 
-{% hint style="warning" %}
-Screenshot needed: the Content Section block selected in the block editor, with the Select Section panel showing Display Section, Check Conditions and the Edit Section button.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-content-section-block.png" alt="The Content Section block selected in the block editor, with Display Section (1) and Check Conditions (2) marked and the Edit Section button"><figcaption><p>Content Section block</p></figcaption></figure>
 
 **Edit Section** opens the chosen section in a new tab.
 {% endtab %}

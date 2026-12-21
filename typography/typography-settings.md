@@ -14,9 +14,7 @@ Font sizes, and which font your body text, headings, buttons and forms use, are 
 [typography.md](../styling/typography.md)
 {% endcontent-ref %}
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Typography in Kalium 5, from Typography Extension down to Transfer Fonts.
-{% endhint %}
+<figure><img src="../.gitbook/assets/typography-settings.png" alt="Kalium -> Settings -> Typography from Typography Extension down to Transfer Fonts"><figcaption><p>Kalium -> Settings -> Typography</p></figcaption></figure>
 
 ***
 

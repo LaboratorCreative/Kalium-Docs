@@ -82,8 +82,6 @@ After the upgrades, make sure your site appears as expected and adjust anything 
 
 You can also confirm that each upgrade was applied under **Tools** -> **Site Health** -> **Info** -> **Kalium Theme** -> **Database upgrades**. Each upgrade shows the date it was applied, or how many of its steps succeeded.
 
-{% hint style="warning" %}
-Screenshot needed: Tools -> Site Health -> Info, with the Kalium Theme section open on its Database upgrades row.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/migrating-manually-database-upgrades.png" alt="The Kalium Theme section of Site Health Info, open on the Database upgrades row, listing each upgrade with the date it was applied"><figcaption><p>Tools -> Site Health -> Info -> Kalium Theme</p></figcaption></figure>
 
 Once everything is complete and you have confirmed that your staging site is functioning correctly, you can proceed to migrate the updates from staging to your live site. Follow the same steps you used for the staging environment.​

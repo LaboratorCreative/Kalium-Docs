@@ -8,9 +8,7 @@ description: >-
 
 This page covers the settings that come with almost every element in the builder, whatever it shows: how the settings panel is laid out, which settings you can set per device, and how Sticky, Effects and Show When work. An element's own options are on [Elements](elements.md).
 
-{% hint style="warning" %}
-Screenshot needed: an element's settings open on the Advanced tab, with the Layout section expanded and Position set to Sticky.
-{% endhint %}
+<figure><img src="../.gitbook/assets/element-settings-sticky.png" alt="The Archive Title element's settings on the Advanced tab, with the Layout section open and Position set to Sticky"><figcaption><p>Element settings, Advanced tab -> Layout</p></figcaption></figure>
 
 ***
 
@@ -166,9 +164,9 @@ The elements of a product card also have a **Visibility** section on the Advance
 2. Open the **Advanced** tab.
 3. Open the **Display Conditions** section.
 4. Under **Show When**, click **Add Condition**.
-5. Pick what the rule checks, for example **Front Page** under **General Page**.
-6. Pick **Is** or **Is Not**. Some rules offer other choices, such as **Has**.
-7. If the rule asks for a value, such as a page or a user role, pick it.
+5. In the first field, pick a group, for example **General Page**.
+6. In the second, pick **Is** or **Is Not**. Some rules offer other choices, such as **Has**.
+7. In the third, pick what to match, for example **Front Page**. Some choices add a field for a value, such as a page or a user role.
 8. To add another rule, click **Add Condition** again, then set **AND** or **OR** on the new rule.
 9. Click **Publish**.
 

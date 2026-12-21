@@ -6,9 +6,7 @@ description: Showcasing your work, and giving other post types the same layouts.
 
 Kalium's portfolio module lists your projects in a filterable grid and gives each project one of seven page layouts. This page covers turning it on, what it needs, and where its settings live.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Content -> Portfolio, with a portfolio listing in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-customizer-section.png" alt="The Customizer open on Content -> Portfolio, with the portfolio listing in the preview"><figcaption><p>Appearance -> Customize -> Content -> Portfolio</p></figcaption></figure>
 
 ***
 
@@ -22,9 +20,7 @@ The portfolio is off on a fresh install.
 
 The change saves on its own. A **Portfolio** menu appears in the WordPress sidebar, and a **Portfolio** section appears in the Customizer.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Portfolio with Portfolio Extension on.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-settings-extension.png" alt="Kalium -> Settings with steps marked: 1 the Settings menu, 2 the Portfolio tab, 3 the Portfolio Extension toggle turned on"><figcaption><p>Kalium -> Settings -> Portfolio</p></figcaption></figure>
 
 {% hint style="warning" %}
 Turn it on before you import projects with **Tools** -> **Import** -> **WordPress**. The importer skips portfolio items while the extension is off.

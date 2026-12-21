@@ -10,9 +10,7 @@ This page covers the fourteen settings in **Appearance** -> **Customize** -> **S
 
 Fonts themselves are added in **Kalium** -> **Typography**. This section is where you assign them.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Styling -> Typography, showing the Global, Headings, Buttons & Forms and Quotes & Code groups.
-{% endhint %}
+<figure><img src="../.gitbook/assets/typography-sections.png" alt="The Typography section with the Global, Headings, Buttons & Forms and Quotes & Code groups"><figcaption><p>Styling -> Typography</p></figcaption></figure>
 
 ***
 
@@ -27,9 +25,7 @@ Screenshot needed: Appearance -> Customize -> Styling -> Typography, showing the
 
 The preview updates as you type, before you publish.
 
-{% hint style="warning" %}
-Screenshot needed: the H2 field open on its Size tab, with the device switcher and the Use a token button beside Font Size.
-{% endhint %}
+<figure><img src="../.gitbook/assets/typography-h2-size-tab.png" alt="The H2 field, marked 2, open on its Size tab, with the device icon in its label marked 3 and the Use a token button beside Font Size pointed out by a note"><figcaption><p>Styling -> Typography -> H2</p></figcaption></figure>
 
 ***
 

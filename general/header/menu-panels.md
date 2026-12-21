@@ -22,9 +22,7 @@ The mobile menu works the same way and has its own page: [Mobile Menu](mobile-me
 6. Set the panel's options.
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Global Header's General tab with the Off-Canvas heading and the Fullscreen Menu link, next to the Menu Trigger's Opens list.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/menu-panels-off-canvas-link.png" alt="The Customizer at Header -> Global Header with a Menu Trigger's settings open in the dock; its Opens list, set to Fullscreen Menu, is marked 1 and the Fullscreen Menu link under the Off-Canvas heading in the sidebar is marked 2"><figcaption><p>Opens on the Menu Trigger and the Fullscreen Menu link</p></figcaption></figure>
 
 Things to know:
 
@@ -64,9 +62,7 @@ Click **Templates** to start the panel from a ready layout. Applying one replace
 | **Off-Canvas Side Menu** | **Standard** (the starting content) and **Contact** |
 | **Off-Canvas Top Menu** | **Standard** (the starting content) and **Columns** |
 
-{% hint style="warning" %}
-Screenshot needed: the Fullscreen Menu's Templates tab in the dock, showing Left, Centered, Horizontal and Split.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/menu-panels-fullscreen-templates.png" alt="The Fullscreen Menu's Templates tab in the dock, showing the Left, Centered, Horizontal and Split templates"><figcaption><p>Fullscreen Menu, Templates tab</p></figcaption></figure>
 
 ***
 

@@ -19,11 +19,9 @@ For example, the theme's spacing between elements is built on the **Spacing** to
 
 To open the tokens, go to **Appearance** -> **Customize** -> **Styling** -> **Style Tokens**. The **Style Tokens** quick link on the Kalium dashboard opens the same place.
 
-The section lists five groups. Each one shows a preview of what it holds: colors and gradients as swatches, font families by name, and a count for the others.
+The section lists five groups. Each one shows a preview of what it holds, such as swatches for colors and type samples for typography, and how many tokens it has.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Style Tokens, with its intro and the five group links (Colors, Typography, Spacing, Shape, Effects) and their previews.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/style-tokens-groups.png" alt="The Style Tokens section with its intro and the Colors, Typography, Spacing, Shape and Effects links with their previews"><figcaption><p>Styling -> Style Tokens</p></figcaption></figure>
 
 ***
 
@@ -104,9 +102,7 @@ The **Durations** are the theme's three transition speeds, and **Standard** is t
 4. Set the new value with the picker, for example a size on the slider.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Spacing set with the M token's editor open on its Value tab (slider with unit), showing the Value, Custom Value and Settings tabs.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/style-tokens-spacing-m-editor.png" alt="The Spacing set with the M token's preview marked 3 and its editor open on the Value tab, beside the Custom Value and Settings tabs"><figcaption><p>Style Tokens -> Spacing</p></figcaption></figure>
 
 The preview updates as you change the value, and so does every setting that follows the token. A token you changed is marked in the list.
 
@@ -157,9 +153,7 @@ A palette is a full set of colors for the **Colors** list. The **Palette** choos
 3. Click a palette.
 4. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Palette chooser open in Style Tokens -> Colors, showing Your Palettes and the Kalium group of palettes.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/style-tokens-palette-chooser.png" alt="The Palette chooser open in Style Tokens -> Colors, marked 2, showing Your Palettes and the Kalium group, with the Default palette marked 3"><figcaption><p>Style Tokens -> Colors -> Palette</p></figcaption></figure>
 
 The chooser lists the palettes Kalium ships under **Kalium**: **Default**, **Construction**, **Wedding**, **Landing**, **Restaurant**, **Photography**, **Bookstore**, **Personal Blog**, **Automotive**, **Architecture** and **Fitness**.
 

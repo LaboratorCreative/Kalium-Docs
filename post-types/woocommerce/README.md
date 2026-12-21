@@ -104,9 +104,7 @@ WooCommerce's own settings, in **WooCommerce** -> **Settings**, run the store: p
 * [**Checkout Page**](checkout.md): the checkout form and the order review.
 * [**My Account**](my-account.md): the **Login/Register Page**, the **Account Page** and the **Thank You Page**, the order confirmation shown after checkout.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce, listing General Settings, Product Catalog, Product Page, Cart, Checkout Page and My Account.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/woocommerce-customizer-sections.png" alt="The Customizer's WooCommerce panel listing General Settings, Product Catalog, Product Page, Cart, Checkout Page and My Account"><figcaption><p>Appearance -> Customize -> WooCommerce</p></figcaption></figure>
 
 Every page in this list except General Settings is a layout you build in the builder, from rows, columns and elements. Each one can have views, so a product category, for example, can have a catalog layout of its own. See [How the Builder Works](../../builder/README.md) and [Views](../../builder/views.md).
 

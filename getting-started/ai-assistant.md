@@ -261,9 +261,7 @@ Go to **Kalium** -> **Settings** -> **AI & MCP**. The section shows on WordPress
 
 Below them, **Connect over MCP** has the steps to connect an AI app. See [Connect Claude or ChatGPT](connect-ai-apps.md).
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> AI & MCP with AI on, showing the four settings.
-{% endhint %}
+<figure><img src="../.gitbook/assets/ai-assistant-ai-mcp-settings.png" alt="The AI & MCP settings with AI and AI Assistant on, Default Effort set to Medium, and an empty Site Brief"><figcaption><p>Kalium -> Settings -> AI & MCP</p></figcaption></figure>
 
 #### Connect an AI app over MCP
 

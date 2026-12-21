@@ -19,9 +19,7 @@ description: >-
 
 The preview loads your latest post. The layout is called **Single Layout**, and the view every post uses until you add another is **Default Single Page**.
 
-{% hint style="warning" %}
-Screenshot needed: Blog -> Single Page open in the Customizer, with the Single Layout card in the sidebar, the dock at the bottom and the latest post in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/single-page-overview.png" alt="Blog -> Single Page open in the Customizer, with the Single Layout card in the sidebar, the dock at the bottom and the latest post in the preview"><figcaption><p>Appearance -> Customize -> Blog -> Single Page</p></figcaption></figure>
 
 For how the dock, rows, columns and devices work, see [How the Builder Works](../../builder/README.md).
 
@@ -53,9 +51,7 @@ To apply a template:
 4. Confirm *Replace current builder content?*.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the dock's Templates tab for Blog -> Single Page, showing the ten template tiles.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/single-page-templates.png" alt="The dock's Templates tab for Blog -> Single Page, with the Templates tab marked 1 and the Standard tile marked 2 among the ten tiles"><figcaption><p>Blog -> Single Page -> Templates</p></figcaption></figure>
 
 Applying a template replaces the whole layout. See [Templates](../../builder/README.md#templates).
 
@@ -154,9 +150,7 @@ The name links to the author's website, or to their archive when they have none.
 
 #### Post Navigation
 
-{% hint style="warning" %}
-Screenshot needed: Post Navigation's settings in the dock, Content tab, showing the Layout section with Type, and the Title, Subtitle, Arrows, Image, Archive Link and Navigation sections.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/single-page-post-navigation.png" alt="Post Navigation's settings in the dock on the Content tab, with the Layout section open showing Type, and the Title, Subtitle, Arrows and Image sections"><figcaption><p>Post Navigation, Content tab</p></figcaption></figure>
 
 **Layout**
 

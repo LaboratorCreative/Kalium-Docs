@@ -24,14 +24,12 @@ A setting only offers tokens of its own kind: a padding lists the **Spacing** to
 ### Make a setting follow a token
 
 1. Open the setting's section, for example **Appearance** -> **Customize** -> **Styling** -> **Buttons**.
-2. Click **Use a token**, the hexagon button beside the setting's label. The field changes to a token field that reads **Choose**.
+2. Click **Use a token**, the hexagon button beside the setting's label. The field changes to a token field that reads **Choose**. On a setting with four sides, such as padding, each side shows a dash until you pick a token.
 3. Click the field.
 4. Pick a token from the list, for example **M**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a setting in token mode (for example Buttons -> Padding), with the hexagon button pressed and the token list open, showing token names, values, previews and the "Edit Spacing tokens" link.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/settings-that-follow-a-token-padding.png" alt="Buttons -> Padding in token mode: the hexagon button pressed, marked 2, the token field marked 3, and the token list open with names, values and previews, the M token marked 4, and the Edit Spacing tokens link"><figcaption><p>Styling -> Buttons -> Padding, following a token</p></figcaption></figure>
 
 The list shows each token's name, its value and a small preview. The link at its foot, for example **Edit Spacing tokens**, opens the group in **Style Tokens** so you can change a token's value.
 

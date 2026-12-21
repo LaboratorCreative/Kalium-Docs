@@ -43,9 +43,7 @@ The **Content Section** element places a section in a WPBakery page, with no Pla
 6. Click **Save Changes**.
 7. Click **Update**.
 
-{% hint style="warning" %}
-Screenshot needed: WPBakery's Add Element dialog on the Laborator tab, with the Content Section element visible.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-with-wpbakery-add-element.png" alt="WPBakery Add Element dialog with the Laborator tab (1) and the Content Section element (2) marked"><figcaption><p>WPBakery -> Add Element -> Laborator</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/wpb-1.jpg" alt=""><figcaption></figcaption></figure>
 

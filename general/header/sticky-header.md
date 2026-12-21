@@ -20,9 +20,7 @@ A sticky header stays at the top of the screen as visitors scroll. This page cov
 6. Set the other options you need (see [Sticky Header settings](#sticky-header-settings)).
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a header's Sticky Header subsection, showing Sticky Rows, Mode, Effect, Progress with Scroll, Offset and Enable On.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/sticky-header-settings.png" alt="The Sticky Header subsection of the Global Header, showing Sticky Rows, Mode, Effect, Progress with Scroll, Offset and Enable On"><figcaption><p>Appearance -> Customize -> Header -> Global Header -> Sticky Header</p></figcaption></figure>
 
 Each header has its own **Sticky Header**, which starts off. Turning it on for the **Global Header** doesn't turn it on for the headers you add. A header you copy with **Start from** or **Duplicate** takes the sticky settings of the header it copies.
 
@@ -74,9 +72,7 @@ Turning on **Sticky Header** adds a **Sticky Header** section to each row and el
 5. Set the colors you need.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a header row's Style tab with the Sticky Header section open, showing Background Color, Text, Links, Menu Links, Border Bottom, Box Shadow, Padding and Shrink.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/sticky-header-row-style.png" alt="The Main row's Style tab with the Sticky Header section open, showing Background Color, Text, Links, Menu Links, Border Bottom, Box Shadow, Padding and Shrink"><figcaption><p>A header row's Style tab, Sticky Header section</p></figcaption></figure>
 
 Each element has its own options:
 

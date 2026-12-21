@@ -59,9 +59,7 @@ Once you add a second style, the section lists **Global Sidebar Style**, the sty
 
 Every option, and the steps to add a style, are on [Sidebar Styles](sidebar-styles.md).
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Sidebars with only the global style, General tab, showing the Duplicate icon in the title bar, Type, Widgets Vertical Spacing and Sticky Sidebar.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/sidebars-global-general.png" alt="The global sidebar style open in Appearance -> Customize -> Sidebars, General tab, with the Duplicate icon in the title bar, Type, Widgets Vertical Spacing and the Sticky Sidebar switch"><figcaption><p>Appearance -> Customize -> Sidebars</p></figcaption></figure>
 
 {% hint style="info" %}
 To open the style a sidebar uses, point at the sidebar in the Customizer preview and click its edit button, for example **Edit Sidebars**.

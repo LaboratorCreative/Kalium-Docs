@@ -10,9 +10,7 @@ This page covers the site's container width, the space between the container and
 
 Go to **Appearance** -> **Customize** -> **Styling** -> **Layout**.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Layout with the Container Width bar (Full Width, L, M, S, Custom), Container Spacing, and Block Editor with Block Spacing.
-{% endhint %}
+<figure><img src="../.gitbook/assets/layout-container-width.png" alt="The Layout section with the Container Width bar, Container Spacing, and Block Spacing under Block Editor"><figcaption><p>Styling -> Layout</p></figcaption></figure>
 
 ***
 
@@ -77,9 +75,7 @@ A post or page can use its own container width and block spacing:
 6. Optional: turn on **Custom Block Spacing** and pick a **Block Spacing**. For **Custom**, set **Custom Spacing** per device.
 7. Save the post or page.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor's Kalium sidebar with the Layout panel open, Custom Container Width on with the Container Width bar, and Custom Block Spacing on with Block Spacing.
-{% endhint %}
+<figure><img src="../.gitbook/assets/layout-kalium-sidebar.png" alt="The block editor's Kalium sidebar with the Layout panel open: Custom Container Width on, marked 4, the Container Width bar, marked 5, and Custom Block Spacing on, marked 6, with Block Spacing"><figcaption><p>Kalium sidebar -> Layout</p></figcaption></figure>
 
 The choices are the same as in **Styling** -> **Layout**, and each size shows its width when you hover it. **Container Width** starts on **L** once you turn on **Custom Container Width**. **Minimum Spacing** and **Maximum Spacing** are site-wide only.
 

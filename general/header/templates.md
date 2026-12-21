@@ -20,9 +20,7 @@ A header can start from one of Kalium's ready-made layouts, called templates. Th
 6. Change anything you like in the **Builder** tab, which opens by itself.
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the dock's Templates tab for Header -> Global Header, showing the nine header template tiles.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/templates-header-templates.png" alt="The dock's Templates tab for the Global Header, showing nine templates: Standard, Centered, Fullscreen, Off-Canvas Side, Off-Canvas Top, Top Bar, Stacked, Shop and Call to Action"><figcaption><p>Global Header, Templates tab</p></figcaption></figure>
 
 Until you click **Publish**, the site keeps the old layout.
 

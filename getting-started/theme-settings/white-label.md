@@ -14,9 +14,7 @@ This is built for agencies. If you build sites for clients and would rather the 
 **This section only appears if your license includes the White Label feature.** If you can't see it in the settings navigation, that's why. See [Managing Licenses](../license/managing-licenses.md).
 {% endhint %}
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> White Label with the switch on, showing Agency Details, Theme Details and the Hide switches, including Hide Site Health Section.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/white-label-settings.png" alt="The White Label settings with the switch on, showing Agency Details, Theme Details and the Hide switches from Hide Extras to Hide White Label Settings"><figcaption><p>Kalium -> Settings -> White Label</p></figcaption></figure>
 
 ***
 

@@ -15,9 +15,7 @@ At the top of the settings panel, you'll see the **Type** dropdown. It defines t
 * **Popup**: opens over the page on load, scroll, click, exit intent and more.
 * **Snippet**: runs your own PHP, JavaScript or CSS on the site instead of showing content.
 
-{% hint style="warning" %}
-Screenshot needed: the Type dropdown at the top of the settings panel, with its help line "Select the part type and where it's used."
-{% endhint %}
+<figure><img src="../../.gitbook/assets/type-dropdown.png" alt="The Type dropdown at the top of the settings panel with its help line"><figcaption><p>Section Settings -> Type</p></figcaption></figure>
 
 ***
 
@@ -28,9 +26,7 @@ Screenshot needed: the Type dropdown at the top of the settings panel, with its 
 3. In the **Add New Template Part** dialog, click the type you want.
 4. Click **Create {Type}**, for example **Create Section**.
 
-{% hint style="warning" %}
-Screenshot needed: the Add New Template Part dialog with its six type cards and the Create Section button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/type-add-new-dialog.png" alt="The Add New Template Part dialog with its six type cards, the Section card (1) and the Create Section button (2) marked"><figcaption><p>Kalium -> Template Parts -> Add New</p></figcaption></figure>
 
 The editor opens with that type already set. If you click **Add New** while one of the tabs at the top of the screen is open, for example **Footers**, the dialog starts with that type selected. As the dialog says, you can change the type later in the editor.
 

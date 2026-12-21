@@ -17,9 +17,7 @@ Every template part is created and managed in **Kalium** -> **Template Parts**. 
 5. Enter a title, build the content and set the part's settings in the editor.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Add New Template Part dialog with its six type cards, Section selected, and the Cancel and Create Section buttons.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-template-parts-add-new-dialog.png" alt="The Add New Template Part dialog with its six type cards, the Section card (1) and the Create Section button (2) marked"><figcaption><p>Kalium -> Template Parts -> Add New</p></figcaption></figure>
 
 The dialog shows the six types as cards, each with a picture and one line on what it does. When you open it from a type's tab, such as **Headers**, that type is already selected. Otherwise **Section** is.
 
@@ -50,9 +48,7 @@ You can change the type later in the editor, in the **Type** setting at the top 
 
 The tabs at the top of the list filter it by type: **All**, **Sections**, **Headers**, **Footers**, **Pages**, **Popups** and **Snippets**, each with its count.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Template Parts on the All tab, showing the type tabs and a few parts with their Type pictures, Conditions and Shortcode.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-template-parts-list.png" alt="Kalium -> Template Parts on the All tab, listing template parts with their type, conditions and shortcode"><figcaption><p>Kalium -> Template Parts</p></figcaption></figure>
 
 The columns are:
 

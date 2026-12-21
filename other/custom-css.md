@@ -20,9 +20,7 @@ First, head over to your WordPress dashboard. Once there, navigate to **Appearan
 
 Within the Customizer, you'll notice your site's live preview on the right side, and a panel full of customization options on the left. To start adding your custom CSS, click on the **Additional CSS** section, under **WordPress Core**.
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer's main panel scrolled to the WordPress Core group, with Additional CSS highlighted.
-{% endhint %}
+<figure><img src="../.gitbook/assets/custom-css-additional-css.png" alt="The WordPress Core group of the Customizer's main panel, with Additional CSS outlined and marked 2"><figcaption><p>WordPress Core -> Additional CSS</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

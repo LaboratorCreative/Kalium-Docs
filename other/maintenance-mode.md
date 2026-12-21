@@ -8,9 +8,7 @@ With Kalium, there’s no need to install extra plugins to display a maintenance
 
 To do that go to **Appearance** -> **Customize** -> **General** -> **Maintenance Mode** and enable maintenance mode:
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> General in Kalium 5, with the Maintenance Mode switch turned on.
-{% endhint %}
+<figure><img src="../.gitbook/assets/maintenance-mode-switch.png" alt="The General panel with the Maintenance Mode switch turned on, pointed out by a note"><figcaption><p>Appearance -> Customize -> General</p></figcaption></figure>
 
 There are several options you can set for this mode:
 

@@ -21,9 +21,7 @@ Look for the small **device icon** beside a setting's name. Where it appears, th
 3. Set the value for that device.
 4. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a builder element's Columns setting with its device icon open, beside the Customizer's device buttons at the bottom of the panel, with the preview on Mobile.
-{% endhint %}
+<figure><img src="../.gitbook/assets/responsive-settings-columns-mobile.png" alt="The Products Loop element's Columns setting with its device icon open on Mobile, marked 2, and the Customizer's device buttons at the bottom of the panel, also marked 2, with the preview on Mobile"><figcaption><p>Columns per device, in the builder and at the bottom of the Customizer</p></figcaption></figure>
 
 Picking a device in one place switches it in the other, and in the preview. The devices cover these widths:
 

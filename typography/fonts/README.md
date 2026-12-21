@@ -63,9 +63,7 @@ The same four actions are in the **Bulk actions** menu, for the fonts you tick.
 
 Only active fonts load, and only active fonts appear in the **Font Family** lists.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Typography with two or three fonts in the list, showing the Add Font button and the Name, Font Preview, Source and Status columns.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/fonts-list.png" alt="Kalium -> Typography listing three fonts with the Name, Font Preview, Source and Status columns and the Add Font button"><figcaption><p>Kalium -> Typography</p></figcaption></figure>
 
 ***
 

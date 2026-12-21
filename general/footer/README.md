@@ -21,9 +21,7 @@ Go to **Appearance** -> **Customize** -> **Footer**. The section lists:
 
 Click a footer's name to open its settings.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Footer, listing Global Footer with its switch, one custom footer with its switch, and the Add Footer button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/footer-list.png" alt="The Footer section of the Customizer, listing Global Footer and a custom footer named Shop Footer, each with its switch, and the Add Footer button"><figcaption><p>Appearance -> Customize -> Footer</p></figcaption></figure>
 
 The **Global Footer** has a switch too. Turn it off and pages that no other footer matches have no footer at all.
 
@@ -50,9 +48,7 @@ Each footer's settings have two tabs.
 | **General** | **Display Conditions** | Where the footer shows. Footers you add only, since the Global Footer shows wherever no other footer does |
 | **Style** | **Background**, **Text**, **Headings**, **Links** | The colors and background of the whole footer. See [Styling](styling.md) |
 
-{% hint style="warning" %}
-Screenshot needed: the Global Footer's General tab, with the Builder, Templates and Hide Builder card, the Fixed Footer switch, and the docked builder under the preview showing the Standard template's row and the Add Row or Group button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/footer-global-footer-general.png" alt="The Global Footer open in the Customizer: the General tab with Footer Layout set to Builder, Hide Builder and the Fixed Footer switch, and under the preview the docked builder with the Standard template's row and the Add Row or Group button"><figcaption><p>Global Footer, General tab</p></figcaption></figure>
 
 ***
 
@@ -95,9 +91,7 @@ To apply a template:
 5. Confirm *Replace current builder content?*.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the dock's Templates tab for the Global Footer, showing the seven footer templates.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/footer-templates.png" alt="The dock's Templates tab for the Global Footer, showing the seven footer templates"><figcaption><p>Footer templates</p></figcaption></figure>
 
 A template replaces every row, column and element of the footer. The footer's **Fixed Footer** and **Style** settings stay as they are. See [Templates](../../builder/README.md#templates) for how templates work in every builder.
 
@@ -114,9 +108,7 @@ A fixed footer sits behind the page. As a visitor reaches the end of the page, t
 5. In **Enable On**, choose the devices: **Desktop**, **Tablet** and **Mobile**.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a footer's General tab with Fixed Footer on, showing Effect and Enable On.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/footer-fixed-footer.png" alt="A footer's General tab with Fixed Footer turned on, showing Effect set to None and Enable On with desktop and tablet selected"><figcaption><p>Fixed Footer</p></figcaption></figure>
 
 Things to know:
 

@@ -12,9 +12,7 @@ You can publish Customizer changes immediately, save them as a draft, or schedul
 
 To access the Customizer, go to **Appearance** -> **Customize** from the WordPress Admin menu.
 
-{% hint style="warning" %}
-Screenshot needed: the Kalium 5 Customizer start screen, with the General Options, Content and Other groups on the left and the site preview on the right.
-{% endhint %}
+<figure><img src="../.gitbook/assets/customizer-start-screen.png" alt="The Customizer start screen with the General Options, Content and Other groups on the left and the site preview on the right"><figcaption><p>Appearance -> Customize</p></figcaption></figure>
 
 Use the search function to go straight to a section or option.
 

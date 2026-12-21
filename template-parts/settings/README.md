@@ -16,9 +16,7 @@ To open the Template Part settings, click the **Kalium icon** in the top-right c
 
 This toggles the settings panel on the right side of the editor. The panel is named after the type, for example **Section Settings** or **Snippet Settings**.
 
-{% hint style="warning" %}
-Screenshot needed: the template part editor with the Kalium icon in the top bar and the Section Settings panel open (Type, Display Conditions, Placement, Container Settings).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/template-parts-settings-panel.png" alt="The template part editor with the Kalium icon (1) marked and the Section Settings panel open, showing Type, Display Conditions, Placement and Container Settings"><figcaption><p>Section Settings</p></figcaption></figure>
 
 ***
 

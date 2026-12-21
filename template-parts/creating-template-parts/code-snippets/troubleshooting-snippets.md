@@ -34,9 +34,7 @@ Sometimes a snippet doesn't crash the site but breaks something in a way you nee
 
 A yellow notice appears on the Template Parts screens to remind you, with an **Open settings** link.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Template Parts with Snippets Safe Mode switched on, below Template Parts Extension and Snippet Files.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/troubleshooting-snippets-safe-mode.png" alt="The Template Parts settings with Snippets Safe Mode switched on"><figcaption><p>Kalium -> Settings -> Template Parts</p></figcaption></figure>
 
 Turn it on and confirm the problem goes away. Then disable your snippets in the list, turn Safe Mode off, and enable them one at a time until the problem returns. The last one you enabled is the culprit.
 

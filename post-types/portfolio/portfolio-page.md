@@ -8,9 +8,7 @@ The Portfolio Page settings control how your projects are listed: the card layou
 
 To open them, go to **Appearance** -> **Customize** -> **Content** -> **Portfolio** -> **Portfolio Page**. The screen has a **General** tab and a **Style** tab.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Content -> Portfolio -> Portfolio Page, General tab, with the portfolio preview beside it.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-general-tab.png" alt="The Customizer on Portfolio Page, General tab, with the portfolio preview beside it"><figcaption><p>Content -> Portfolio -> Portfolio Page</p></figcaption></figure>
 
 {% hint style="info" %}
 A post type you added under **Portfolio Post Types** has its own copy of these settings, in a Customizer section named after it. See [Portfolio Post Types](portfolio-post-types.md).
@@ -42,9 +40,7 @@ The title and subtitle show on top of the image when the visitor hovers over it.
 
 ### Grid Options
 
-{% hint style="warning" %}
-Screenshot needed: the Grid Options group of Portfolio Page (Items per Page, Columns, Columns Gap with its style token toggle, Layout Mode).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-grid-options.png" alt="The Grid Options group of Portfolio Page, with Items per Page, Columns, Columns Gap and its style token toggle, and Layout Mode"><figcaption><p>Portfolio Page -> Grid Options</p></figcaption></figure>
 
 * **Items per Page:** How many projects load per page. It starts at 12. Set it to `-1` to show all projects.
 * **Columns:** Projects per row, set per device. It starts at 4 on desktop, 2 on tablet and 1 on mobile.
@@ -77,9 +73,7 @@ Opens the image settings of the card. This screen has its own **General** and **
 
 {% tabs %}
 {% tab title="General" %}
-{% hint style="warning" %}
-Screenshot needed: Portfolio Page -> Featured Image, General tab (Hover Overlay, Offset with its style token toggle, Icon, Eye Icon, Image Size, Aspect Ratio).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-featured-image-general.png" alt="Portfolio Page -> Featured Image on the General tab, with Hover Overlay, Offset and its style token toggle, Icon, Eye Icon, Image Size and Aspect Ratio"><figcaption><p>Portfolio Page -> Featured Image -> General</p></figcaption></figure>
 
 * **Hover Overlay:** Turns the colored layer shown on hover on or off.
 * **Offset:** The distance between the overlay and the edges of the image, per device. It can take a style token.
@@ -96,9 +90,7 @@ Screenshot needed: Portfolio Page -> Featured Image, General tab (Hover Overlay,
 {% endtab %}
 
 {% tab title="Style" %}
-{% hint style="warning" %}
-Screenshot needed: Portfolio Page -> Featured Image, Style tab (Border Radius with its style token toggle, Hover Overlay Background, Background Color, Text Color).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-featured-image-style.png" alt="Portfolio Page -> Featured Image on the Style tab, with Border Radius and its style token toggle, Hover Overlay Background, Background Color and Text Color"><figcaption><p>Portfolio Page -> Featured Image -> Style</p></figcaption></figure>
 
 * **Border Radius:** How rounded the image corners are, per device. It can take a style token.
 * **Hover Overlay**
@@ -169,9 +161,7 @@ The heading above the projects. Turn it off to hide it. Click the arrow beside t
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description View.jpg" alt=""><figcaption></figcaption></figure>
 
-{% hint style="warning" %}
-Screenshot needed: Portfolio Page -> Title & Description, General tab (Portfolio Title, Portfolio Description, Heading and Filter Layout).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-title-description.png" alt="Portfolio Page -> Title & Description on the General tab, with Portfolio Title, Portfolio Description and Heading and Filter Layout"><figcaption><p>Portfolio Page -> Title & Description</p></figcaption></figure>
 
 On the **General** tab:
 
@@ -328,8 +318,6 @@ The **Style** tab of Portfolio Page holds **Typography** for three parts of the 
 * **Card Title:** The project titles.
 * **Card Subtitle:** The line under the titles. Shown while **Subtitle** is on.
 
-{% hint style="warning" %}
-Screenshot needed: Portfolio Page, Style tab, showing Typography with Filters, Card Title and Card Subtitle.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-page-style-tab.png" alt="Portfolio Page on the Style tab, showing Typography with Filters, Card Title and Card Subtitle"><figcaption><p>Portfolio Page -> Style</p></figcaption></figure>
 
 These settings apply to this post type's portfolios only. See [Typography](../../styling/typography.md) for the site-wide fonts.

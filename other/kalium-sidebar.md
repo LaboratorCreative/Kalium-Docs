@@ -21,9 +21,7 @@ The **Kalium** sidebar is a panel in the block editor that holds settings for th
 
 If the icon isn't in the top bar, open the editor's options menu (⋮) and choose **Kalium**. To put the icon back, click the star beside the sidebar's title (**Pin to toolbar**).
 
-{% hint style="warning" %}
-Screenshot needed: the block editor on a page with the Kalium icon in the top bar highlighted and the Kalium sidebar open, showing the Layout, Header, Footer and Custom CSS panels.
-{% endhint %}
+<figure><img src="../.gitbook/assets/kalium-sidebar-open.png" alt="The block editor on a page, with the Kalium icon in the top bar marked 1 and the Layout panel of the open Kalium sidebar marked 2, above the Header, Footer and Custom CSS panels"><figcaption><p>The Kalium sidebar</p></figcaption></figure>
 
 The settings are saved with the post when you click **Save** or **Update**, and **Undo** and **Redo** in the editor reach them too.
 

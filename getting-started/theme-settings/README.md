@@ -12,9 +12,7 @@ This page explains what belongs in **Kalium** -> **Settings** rather than the Cu
 
 **Theme Settings**, **Kalium** -> **Settings**, decides which features _exist_. Whether Template Parts is available at all, whether the portfolio module is loaded, which custom post types get Kalium layouts.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings with the section list showing all nine sections, Template Parts through White Label.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/theme-settings-sections.png" alt="Kalium Settings with its nine sections listed on the left, from Template Parts to White Label, and the Template Parts section open"><figcaption><p>Kalium -> Settings</p></figcaption></figure>
 
 Settings on this screen save as soon as you change them. There is no Save button.
 

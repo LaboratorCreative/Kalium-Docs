@@ -20,9 +20,7 @@ Go to **Kalium** -> **Starter Sites**. The toolbar above the starter sites helps
 
 Each starter site card has an **Install** button and a **Preview** button. **Preview** opens the demo in a new tab.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Starter Sites, showing the page builder buttons with their counts, the search field, the columns buttons and a few cards.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/importing-a-starter-site-grid.png" alt="The Starter Sites screen with the All, Gutenberg, Elementor and WPBakery buttons and their counts, the search field, the columns buttons and the first starter site cards"><figcaption><p>Kalium -> Starter Sites</p></figcaption></figure>
 
 ***
 
@@ -37,9 +35,7 @@ Screenshot needed: Kalium -> Starter Sites, showing the page builder buttons wit
 7. Answer any dialog that appears (see below). Keep the page open until the install finishes.
 8. When you see **Hooray!**, click **View your site now** to open your site.
 
-{% hint style="warning" %}
-Screenshot needed: the Install {Name} dialog, with the Required Plugins column and the Content checkboxes.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/importing-a-starter-site-install-dialog.png" alt="The Install Furniture dialog with the Required Plugins column on the left, the Content checkboxes on the right, and the Back and Install buttons"><figcaption><p>The install dialog</p></figcaption></figure>
 
 #### The install dialog
 

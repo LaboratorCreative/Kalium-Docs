@@ -45,9 +45,7 @@ The variants you tick here are the ones Kalium loads. To change them later, edit
 
 The setting saves on its own. The **Get your Adobe Fonts API token** link below the field opens Adobe's token page.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Typography, the Adobe Fonts heading with the Adobe Fonts API Token field filled.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/adding-adobe-fonts-token.png" alt="The Adobe Fonts heading in the Typography settings with the Adobe Fonts API Token field filled"><figcaption><p>Kalium -> Settings -> Typography</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

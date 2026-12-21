@@ -27,9 +27,7 @@ On any other post or page there's no box. The settings a post or page sets for i
 The box needs the **ACF Pro** plugin, which is bundled with Kalium. Install it from **Kalium** -> **Plugins**. ACF Pro is needed only for the portfolio, so a site without a portfolio can leave it out.
 {% endhint %}
 
-{% hint style="warning" %}
-Screenshot needed: the block editor on a portfolio item, with Parameters and Options below the content open on the Project Layout tab, and the Kalium icon in the top bar.
-{% endhint %}
+<figure><img src="../.gitbook/assets/parameters-and-options-portfolio-item.png" alt="The block editor on the Bangju Church portfolio item with Parameters and Options below the content, open on Project Layout, and a note on the Kalium sidebar icon in the top bar"><figcaption><p>Parameters and Options on a portfolio item</p></figcaption></figure>
 
 ***
 

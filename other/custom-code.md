@@ -102,9 +102,7 @@ Goes just before the end of the page. Better for anything that doesn't need to r
 
 Both accept JavaScript and HTML, so you can paste a complete `<script>` tag exactly as the service gives it to you.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> General -> Custom JavaScript, with the Code Snippets button and its list at the top, and the Header JavaScript and Footer JavaScript boxes under Legacy.
-{% endhint %}
+<figure><img src="../.gitbook/assets/custom-code-custom-javascript.png" alt="The Custom JavaScript section with the Code Snippets button and its list at the top, and the Header JavaScript and Footer JavaScript boxes under Legacy"><figcaption><p>General -> Custom JavaScript</p></figcaption></figure>
 
 {% hint style="info" %}
 **Use the footer box unless the service tells you otherwise.** Scripts in the head delay your page from appearing; scripts in the footer don't.

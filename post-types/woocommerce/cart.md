@@ -8,9 +8,7 @@ description: >-
 
 Kalium lays out WooCommerce's Cart page in the builder, with two layouts: **Cart Page** for a cart that holds products, and **Empty Cart Page** for one that holds none. This page covers both layouts, their **Layout Builder** switches, the cart's elements and views.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> Cart -> Cart Page, with the Layout Builder switch on and the builder docked under the Cart page, showing the Standard template's three rows.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/cart-page-layout.png" alt="The Cart Page section: 1 marks the Layout Builder switch, turned on, 2 the builder docked under the Cart page with the Standard template's three rows"><figcaption><p>WooCommerce -> Cart -> Cart Page</p></figcaption></figure>
 
 ***
 
@@ -154,13 +152,11 @@ The preview shows the Cart page as an empty cart, whatever your own cart holds. 
 The empty cart offers the Core elements, **Post Title**, **Notices**, **Free Shipping Bar**, **WooCommerce Hook** and two elements of its own, each going in a layout once:
 
 * **Empty Cart Message**: a shopping bag icon, *Your cart is currently empty!* and the line *Browse our store, find products, and happy shopping!*
-* **Return to Shop**: WooCommerce's button to the shop. It shows only on a store with a shop page.
+* **Return to Shop**: a **Browse products** button that links to the shop. It shows only on a store with a shop page.
 
 **Checkout Steps** isn't offered on the empty cart.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> Cart -> Empty Cart Page, with the preview showing the Standard template's message and Return to Shop button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/cart-empty-cart-page.png" alt="The Empty Cart Page section, with the Standard template's empty cart message and button in the preview"><figcaption><p>WooCommerce -> Cart -> Empty Cart Page</p></figcaption></figure>
 
 ***
 

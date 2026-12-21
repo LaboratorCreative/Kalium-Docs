@@ -17,9 +17,7 @@ At and below a set screen width, the header hands its navigation over to the mob
 
 The preview switches to the mobile device and opens the mobile menu, so you see your changes as you make them. Leaving the section closes it and restores the device.
 
-{% hint style="warning" %}
-Screenshot needed: the Global Header's Mobile Menu section, General tab, with the Layout builder in the sidebar and the Type choices below it, beside the open mobile menu in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/mobile-menu-section.png" alt="The Mobile Menu section of the Global Header, General tab, with the Layout builder holding a Menu group and a Search group, and the Type choices Dropdown, Fullscreen and Off-Canvas below it, beside the open Off-Canvas mobile menu in the mobile preview"><figcaption><p>Appearance -> Customize -> Header -> Global Header -> Mobile Menu</p></figcaption></figure>
 
 #### On a header you added
 

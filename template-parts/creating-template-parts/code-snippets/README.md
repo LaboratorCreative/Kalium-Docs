@@ -15,9 +15,7 @@ A **Snippet** is a Template Part that holds code instead of layout: a few lines 
 * **It switches itself off if it breaks**, so a bad snippet cannot take your site down.
 * **You don't need a child theme** for small additions.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Template Parts on the Snippets tab, with a PHP, a CSS and a JavaScript snippet listed (Placement, Conditions and Shortcode columns, one row marked Disabled).
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/code-snippets-list.png" alt="The Snippets tab of Kalium -> Template Parts listing PHP, CSS and JavaScript snippets with their Placement, Conditions and Shortcode, two of them Disabled"><figcaption><p>Kalium -> Template Parts -> Snippets</p></figcaption></figure>
 
 ***
 
@@ -182,9 +180,7 @@ On by default. Kalium stores each snippet as a file in `wp-content/uploads/kaliu
 **Snippets Safe Mode**\
 Off by default. Turn it on to stop every snippet from running without disabling any of them, for example while you track down a snippet that breaks the site. A notice on the Template Parts screens reminds you while it's on. If you can't reach your admin, the `KALIUM_SNIPPETS_SAFE_MODE` constant in `wp-config.php` turns it on from outside, and the setting then says it's forced on by that constant.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Template Parts with the Template Parts Extension, Snippet Files (with its folder and Writable label) and Snippets Safe Mode switches.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/code-snippets-settings.png" alt="The Template Parts settings with the Template Parts Extension, Snippet Files and Snippets Safe Mode switches"><figcaption><p>Kalium -> Settings -> Template Parts</p></figcaption></figure>
 
 ***
 

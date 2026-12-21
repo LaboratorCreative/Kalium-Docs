@@ -8,9 +8,7 @@ description: >-
 
 The Category Card is how each product category looks wherever the store lists categories. This page covers where the card shows, its six templates, making your own, and the elements a card can hold.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> Product Catalog -> Category Card in the Customizer, showing the Templates tab with the six template tiles and Geneva selected, and the shop's categories in the preview.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/category-card-section.png" alt="The Category Card section's Templates tab with the six template tiles and Geneva selected, and the shop's categories in the preview"><figcaption><p>WooCommerce -> Product Catalog -> Category Card</p></figcaption></figure>
 
 ***
 
@@ -50,9 +48,33 @@ The card starts from **Geneva**.
 
 Geneva, Lyon, Zurich and Seville are built with an **Overlay** whose **Layer** always shows and links to the category, so the whole card is a link.
 
-{% hint style="warning" %}
-Screenshot needed: the shop's category list in each of the six templates, Geneva to Seville.
-{% endhint %}
+{% tabs %}
+
+{% tab title="Geneva" %}
+<figure><img src="../../../.gitbook/assets/category-card-geneva.png" alt="Three shop categories in the Geneva template, the name and product count over the image, at the bottom left"><figcaption><p>Geneva</p></figcaption></figure>
+{% endtab %}
+
+{% tab title="Lyon" %}
+<figure><img src="../../../.gitbook/assets/category-card-lyon.png" alt="Three shop categories in the Lyon template, the name and product count over the image, centered"><figcaption><p>Lyon</p></figcaption></figure>
+{% endtab %}
+
+{% tab title="Zurich" %}
+<figure><img src="../../../.gitbook/assets/category-card-zurich.png" alt="Three shop categories in the Zurich template, the name and product count over the image, at the top left"><figcaption><p>Zurich</p></figcaption></figure>
+{% endtab %}
+
+{% tab title="Bergen" %}
+<figure><img src="../../../.gitbook/assets/category-card-bergen.png" alt="Three shop categories in the Bergen template, the name and product count below the image"><figcaption><p>Bergen</p></figcaption></figure>
+{% endtab %}
+
+{% tab title="Malmo" %}
+<figure><img src="../../../.gitbook/assets/category-card-malmo.png" alt="Three shop categories in the Malmo template, the name and product count below the image, centered"><figcaption><p>Malmo</p></figcaption></figure>
+{% endtab %}
+
+{% tab title="Seville" %}
+<figure><img src="../../../.gitbook/assets/category-card-seville.png" alt="Three shop categories in the Seville template, the name and product count centered on a box over the image"><figcaption><p>Seville</p></figcaption></figure>
+{% endtab %}
+
+{% endtabs %}
 
 {% hint style="info" %}
 A store updated from Kalium 4 keeps the category box it had, saved on the **User Templates** tab as **Category Card (4.x)** and selected. Pick a template to replace it.

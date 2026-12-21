@@ -19,9 +19,7 @@ Kalium adds six blocks to the inserter, in a category named **Kalium**.
 3. Scroll to the **Kalium** category, or search for the block's name.
 4. Click the block to add it.
 
-{% hint style="warning" %}
-Screenshot needed: the block inserter open on the Kalium category, showing Blog Posts, Portfolio Items, Content Section and Social Icons.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Blog Posts, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
 **Blog Posts**\
 A grid of posts. The **Layout** panel sets the **Card Template**, **Columns** and **Gap (px)** per device, and **Masonry Mode**. The **Query** panel picks which posts show. **Card Template** lists **Same as Blog Archive**, the built-in Post Card templates and your own. See [Post Card](../../post-types/blog/post-card.md).
@@ -66,9 +64,7 @@ The block shows the icons of one group from **Appearance** -> **Customize** -> *
 
 When the group has no icons, the editor says so and the page shows nothing.
 
-{% hint style="warning" %}
-Screenshot needed: a Social Icons block selected, with the Styles tab open on the Icons and Color panels.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/block-editor-social-icons-styles.png" alt="A Social Icons block's settings on the Styles tab, showing the Icons, Shape and Color panels"><figcaption><p>Social Icons -> Styles</p></figcaption></figure>
 
 {% content-ref url="../social-icons.md" %}
 [social-icons.md](../social-icons.md)

@@ -18,33 +18,25 @@ The lightbox can show images and videos: the _featured image_, _a custom assigne
 {% tab title="Featured Image" %}
 By default, the lightbox shows the item's featured image, with nothing else to configure.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options on a portfolio item with the Lightbox tab open, Content to Show set to Featured Image.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/lightbox-featured-image.png" alt="Parameters and Options on the Lightbox tab with Content to Show set to Featured Image"><figcaption><p>Content to Show: Featured Image</p></figcaption></figure>
 {% endtab %}
 
 {% tab title="Custom Image" %}
 This option lets you set a single custom image for the portfolio item. In the [Portfolio Page](../portfolio-page.md) (portfolio archive), the featured image is displayed, but when the lightbox opens, the image assigned in this field will be shown.
 
-{% hint style="warning" %}
-Screenshot needed: the Lightbox tab with Content to Show set to Custom Image and the Custom Image field.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/lightbox-custom-image.png" alt="The Lightbox tab with Content to Show set to Custom Image and the empty Custom Image field"><figcaption><p>Content to Show: Custom Image</p></figcaption></figure>
 {% endtab %}
 
 {% tab title="Video Content" %}
 Shows a video from any supported source (_YouTube_, _Vimeo_ or _self-hosted_) in lightbox. A **Video Poster** field sets the still image shown before playback starts.
 
-{% hint style="warning" %}
-Screenshot needed: the Lightbox tab with Content to Show set to YouTube, showing YouTube Video URL and Video Poster.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/lightbox-youtube.png" alt="The Lightbox tab with Content to Show set to YouTube, showing YouTube Video URL and Video Poster"><figcaption><p>Content to Show: YouTube</p></figcaption></figure>
 {% endtab %}
 
 {% tab title="Mix of Images and Videos" %}
 Selecting **Multiple Images and/or Video Gallery** allows you to display multiple media items in the lightbox.
 
-{% hint style="warning" %}
-Screenshot needed: the Lightbox tab with Content to Show set to Multiple Images and/or Video Gallery and a few items added.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/lightbox-gallery.png" alt="The Lightbox tab with Content to Show set to Multiple Images and/or Video Gallery, holding three images and a video"><figcaption><p>Content to Show: Multiple Images and/or Video Gallery</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 

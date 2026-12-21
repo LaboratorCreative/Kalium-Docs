@@ -17,9 +17,7 @@ This page covers writing a post, the post formats Kalium shows and the media eac
 7. Add tags, if you use them.
 8. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new post, its Post sidebar showing Set featured image, Format, Categories and Tags.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-post-sidebar.png" alt="The Post sidebar of a new post, with Set featured image marked 1, Format marked 2, Categories marked 3 and Tags marked 4"><figcaption><p>Posts -> Add New Post</p></figcaption></figure>
 
 How the post looks is set by the blog's **Single Page** layout, not by the post. See [Single Page](single-page.md).
 
@@ -98,9 +96,7 @@ Without an **Audio File**, Kalium uses the first audio in the content: an **Audi
 
 The slider takes its images from **Post Slider Images** only. A **Gallery** block in the content stays part of the content. To make the slides change on their own, set **Gallery Auto Play** on the layout's **Post Image** element.
 
-{% hint style="warning" %}
-Screenshot needed: the Kalium sidebar's Post Gallery panel with three images in Post Slider Images and Include Featured Image on.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-post-gallery.png" alt="The Kalium sidebar's Post Gallery panel with three images in Post Slider Images and Include Featured Image on"><figcaption><p>Kalium sidebar -> Post Gallery</p></figcaption></figure>
 
 #### Quote
 
@@ -138,9 +134,7 @@ The post's title and image link to that URL in lists, and opening the post's own
 
 Each post has a **Kalium** sidebar in the block editor, with settings for that post alone. To open it, click the Kalium icon in the editor's top bar, or choose it from the editor's options menu (⋮).
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with the Kalium sidebar open on a Video post, showing the Layout, Header, Footer, Custom CSS and Video panels.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-post-video.png" alt="The block editor with the Kalium sidebar open on a Video post, showing the Layout, Header, Footer and Custom CSS panels and the open Video panel"><figcaption><p>Kalium sidebar on a Video post</p></figcaption></figure>
 
 A post has these panels:
 

@@ -50,9 +50,7 @@ The Add button appears once a page has two views. The first view you add is a co
 6. Change its layout in the builder.
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Duplicate dialog for Default Archive, with its description line, the Title field and the Duplicate button.
-{% endhint %}
+<figure><img src="../.gitbook/assets/views-duplicate-dialog.png" alt="The Duplicate dialog for Default Archive, with its description line, the Title field set to News Archive and the Duplicate button"><figcaption><p>Duplicate a view</p></figcaption></figure>
 
 The Customizer reloads into the new view's section. The page's section now lists its views:
 
@@ -60,9 +58,7 @@ The Customizer reloads into the new view's section. The page's section now lists
 * Each view you added, with its on/off switch.
 * The Add button, for example **Add Archive View**.
 
-{% hint style="warning" %}
-Screenshot needed: Blog -> Archive Page listing Default Archive, one custom view with its switch, and the Add Archive View button.
-{% endhint %}
+<figure><img src="../.gitbook/assets/views-list.png" alt="Blog -> Archive Page listing Default Archive, the News Archive view with its switch, and the Add Archive View button"><figcaption><p>Blog -> Archive Page views</p></figcaption></figure>
 
 ***
 
@@ -98,16 +94,15 @@ A view you add shows nowhere until it has at least one condition. Its section sa
 
 1. Open the view, from the page's list.
 2. Scroll to **Display Conditions**, at the end of the section.
-3. Click **Add Condition**.
-4. Choose what to check, for example **Taxonomy** -> **Category Archive**.
-5. Choose **Is** or **Is Not**.
-6. Choose the value, for example the **News** category.
-7. To add a rule, click **Add Condition** again, then pick **AND** (both must match) or **OR** (either can match).
-8. Click **Publish**.
+3. Click **Add Condition**. A new condition starts as **General Page**, **Is**, **Entire Site**, which matches every page.
+4. In the first field, choose a group, for example **Taxonomy**.
+5. In the second, choose **Is** or **Is Not**.
+6. In the third, choose what to match, for example **Category Archive**.
+7. In the field that appears, choose the category, for example **Magazine**.
+8. To add a rule, click **Add Condition** again, then pick **AND** (both must match) or **OR** (either can match).
+9. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a custom Archive View's Display Conditions with one rule, Taxonomy, Category Archive, Is, and a category picked.
-{% endhint %}
+<figure><img src="../.gitbook/assets/views-display-conditions.png" alt="A custom Archive View's Display Conditions with one rule: Taxonomy, Is, Category Archive and the Magazine category"><figcaption><p>Archive View -> Display Conditions</p></figcaption></figure>
 
 The rules are the ones a template part uses, with the same groups and values:
 

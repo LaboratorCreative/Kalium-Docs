@@ -8,9 +8,7 @@ description: >-
 
 The Style Guide is a page on your site that shows your styling in one place, as your **Styling** settings render it. This page covers what it shows, how to open it, and who can see it.
 
-{% hint style="warning" %}
-Screenshot needed: the Style Guide page, with its sticky menu and the Colors and Typography sections.
-{% endhint %}
+<figure><img src="../.gitbook/assets/style-guide-page.png" alt="The Style Guide page with its menu of sections and the Colors and Typography sections"><figcaption><p>The Style Guide page</p></figcaption></figure>
 
 ***
 
@@ -38,9 +36,7 @@ The preview loads the Style Guide at that section, so you see your changes there
 * **Layout**
 * **General** -> **Brand**
 
-{% hint style="warning" %}
-Screenshot needed: the Typography section's title bar in the Customizer, with the Preview Style Guide button.
-{% endhint %}
+<figure><img src="../.gitbook/assets/style-guide-preview-button.png" alt="The Typography section's title bar in the Customizer, with the Preview Style Guide button marked 3"><figcaption><p>Styling -> Typography, Preview Style Guide</p></figcaption></figure>
 {% endtab %}
 
 {% tab title="By its address" %}

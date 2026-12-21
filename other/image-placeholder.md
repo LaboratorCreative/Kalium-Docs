@@ -49,9 +49,7 @@ Kalium makes a tiny preview of each image and blurs it in the browser. It adds a
 * An image uploaded earlier, or while another **Background** was set, gets its preview the first time it shows.
 * SVG images, and images that aren't in your Media Library, get no preview. They show the **Custom Background** instead.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Image Placeholder -> Style tab with Background set to Blurred Preview, showing the Background dropdown and Custom Background.
-{% endhint %}
+<figure><img src="../.gitbook/assets/image-placeholder-blurred-preview.png" alt="The Image Placeholder Style tab with Background set to Blurred Preview and the Custom Background setting"><figcaption><p>General -> Image Placeholder -> Style</p></figcaption></figure>
 
 ***
 

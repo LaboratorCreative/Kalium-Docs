@@ -26,9 +26,7 @@ Site Frame is an optional border around your entire site. It is usually used by 
 
 To enable the Site Frame go to **Appearance** -> **Customize** -> **Styling** -> **Site Frame** and click the toggle on the right to enable it:
 
-{% hint style="warning" %}
-Screenshot needed: the Styling panel's list of sections, with the Site Frame switch turned on.
-{% endhint %}
+<figure><img src="../.gitbook/assets/site-frame-switch.png" alt="The Styling panel's list of sections with the Site Frame switch turned on, pointed out by a note"><figcaption><p>Appearance -> Customize -> Styling</p></figcaption></figure>
 
 These options set the look of the frame, and the preview shows each change as you make it:
 
@@ -42,6 +40,4 @@ These options set the look of the frame, and the preview shows each change as yo
 
 **Width** can follow a **Border Width** token, and **Radius** a **Radius** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Site Frame with Color, Width, Radius, Animation, Duration, Delay and Visible On, the frame showing in the preview.
-{% endhint %}
+<figure><img src="../.gitbook/assets/site-frame-options.png" alt="The Site Frame section with Color, Width, Radius, Animation, Duration, Delay and Visible On, and the frame around the site in the preview"><figcaption><p>Styling -> Site Frame</p></figcaption></figure>

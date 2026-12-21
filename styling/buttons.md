@@ -10,9 +10,7 @@ These settings style every theme button on the site: buttons in forms, the block
 
 Go to **Appearance** -> **Customize** -> **Styling** -> **Buttons**.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Buttons with Color, Box Shadow (Normal, Hover, Active and Focus) and Padding & Border, the Style Guide's buttons in the preview.
-{% endhint %}
+<figure><img src="../.gitbook/assets/buttons-style-guide.png" alt="The Buttons section with Color, Box Shadow (Normal, Hover, Active and Focus) and Padding & Border, beside the Style Guide's buttons in the preview"><figcaption><p>Styling -> Buttons</p></figcaption></figure>
 
 The font of buttons is set in **Styling** -> **Typography** -> **Buttons**. See [Typography](typography.md).
 

@@ -24,9 +24,7 @@ Footers work like the views of a page layout. The rules they share are on [Views
 8. Change its layout in the builder under the preview.
 9. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Add Footer dialog, with Title, Start from and the Create button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-footers-add-footer-dialog.png" alt="The Add Footer dialog with the Title "Shop Footer", Start from set to Blank, and the Cancel and Create buttons"><figcaption><p>Add Footer</p></figcaption></figure>
 
 The Customizer reloads into the new footer's settings.
 
@@ -58,16 +56,14 @@ A footer you add shows nowhere until it has at least one condition. Until then i
 
 1. Open the footer.
 2. Scroll to **Display Conditions**, at the end of the **General** tab.
-3. Click **Add Condition**.
-4. Choose what to check, for example **WooCommerce** -> **Checkout Page**.
-5. Choose **Is** or **Is Not**.
-6. If the rule asks for a value, such as a page or a category, choose it.
+3. Click **Add Condition**. A new condition starts as **General Page**, **Is**, **Entire Site**, which matches every page.
+4. In the first field, choose a group, for example **WooCommerce**.
+5. In the second, choose **Is** or **Is Not**.
+6. In the third, choose what to match, for example **Checkout Page**. Some choices add a field for a value, such as a page or a category.
 7. To add a rule, click **Add Condition** again, then pick **AND** (both must match) or **OR** (either can match).
 8. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a custom footer's General tab, scrolled to Display Conditions, with one rule set.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-footers-display-conditions.png" alt="A custom footer named Shop Footer, General tab, with Display Conditions holding one rule: WooCommerce, Is, Checkout Page, and the Add Condition button below it"><figcaption><p>Display Conditions</p></figcaption></figure>
 
 The rules are the ones a template part uses, with the same groups and values:
 

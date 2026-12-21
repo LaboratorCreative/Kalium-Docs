@@ -12,9 +12,7 @@ The description can be collapsed or expanded by default, or hidden entirely. The
 
 These options control the visibility and display of the description and project information:
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options on a portfolio item with the Fullscreen tab open (Item Description Visibility, Show Project Info Text, Hide Project Description).
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/fullscreen-options-tab.png" alt="Parameters and Options on the Fullscreen tab, with Item Description Visibility, Show Project Info Text and Hide Project Description"><figcaption><p>Parameters and Options -> Fullscreen</p></figcaption></figure>
 
 ### Content Box State
 
@@ -30,9 +28,7 @@ The Project Gallery options include:
 
 * **Auto Play:** Set the number of seconds for automatic slide transitions. Leave empty to disable.
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Project Gallery on a Fullscreen item (Auto Play, Gallery).
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/fullscreen-project-gallery.png" alt="Parameters and Options -> Project Gallery on a Fullscreen item, with Auto Play and Gallery"><figcaption><p>Parameters and Options -> Project Gallery</p></figcaption></figure>
 
 The Project Gallery supports images and videos only.
 

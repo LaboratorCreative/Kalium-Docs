@@ -10,9 +10,7 @@ This page lists the elements a header's rows can hold and describes the options 
 
 Every element also has the settings all builder elements share, such as **Visible On**, Margin, Padding, Border, **Effects**, **Show When** and **Custom CSS**. They're described once, on [Element Settings](../../../builder/element-settings.md).
 
-{% hint style="warning" %}
-Screenshot needed: the add list open in a header column of the Global Header's Header Layout, showing the Core, Site and Shop groups.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/elements-add-list.png" alt="The add list open in a header column, with the Core, Site and Shop groups; Language Switcher is grayed out because no multilingual plugin is active"><figcaption><p>The header's add list</p></figcaption></figure>
 
 ***
 
@@ -53,9 +51,7 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 
 The site's logo image, with the site title and tagline beside it if you turn them on.
 
-{% hint style="warning" %}
-Screenshot needed: the Logo element's settings, Content tab, with Image set to Site Logo and the Logo Width field.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/elements-logo-settings.png" alt="The Logo element's settings, Content tab, with Image set to Site Logo, Logo Width and Link"><figcaption><p>Logo element, Content tab</p></figcaption></figure>
 
 {% tabs %}
 {% tab title="Content" %}
@@ -127,9 +123,7 @@ Submenus, carets, item states and colors are covered on their own page:
 
 The hamburger icon, with an optional label. It opens a menu panel, or reveals the Menu in its own column.
 
-{% hint style="warning" %}
-Screenshot needed: the Menu Trigger element's settings, Content tab, with the Opens list open.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/elements-menu-trigger-settings.png" alt="The Menu Trigger element's settings, Content tab, with Opens set to Fullscreen Menu and the Label and Responsive sections closed"><figcaption><p>Menu Trigger element, Content tab</p></figcaption></figure>
 
 {% tabs %}
 {% tab title="Content" %}

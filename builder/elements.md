@@ -10,9 +10,7 @@ This page lists the elements you can add in the builder, grouped as the add list
 
 The settings every element shares, such as spacing, **Sticky**, **Effects** and **Show When**, are on [Element Settings](element-settings.md).
 
-{% hint style="warning" %}
-Screenshot needed: the add list open in a page layout's dock, showing the Core, Post and Archive groups and the search field.
-{% endhint %}
+<figure><img src="../.gitbook/assets/elements-archive-add-list.png" alt="The add list open in the blog archive layout's dock, with the search field and the Core and Archive groups"><figcaption><p>The add list</p></figcaption></figure>
 
 ***
 

@@ -8,9 +8,7 @@ description: >-
 
 A product card is how each product looks in a list of products. This page covers the two cards, Grid and List, their templates, making your own, the elements a card can hold, the **Visibility** and **Placement** settings that make parts of a card show on hover, and the Overlay.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> Product Catalog -> Grid Product Card in the Customizer, showing the Templates and User Templates tabs and the twelve template tiles with London selected.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-card-templates.png" alt="The Grid Product Card section with the Templates and User Templates tabs, and the twelve template tiles from London to Athens with London selected"><figcaption><p>WooCommerce -> Product Catalog -> Grid Product Card</p></figcaption></figure>
 
 ***
 
@@ -69,9 +67,7 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 
 What shows on hover on desktop shows all the time on tablets and phones.
 
-{% hint style="warning" %}
-Screenshot needed: the shop with the default Grid Product Card (London), one card hovered.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-card-hover.png" alt="The shop's first three products in the default Grid Product Card, London, with the first card hovered: a layer with a shadow behind it shows the description and the Select options button"><figcaption><p>Grid Product Card, London, on hover</p></figcaption></figure>
 
 ***
 
@@ -214,9 +210,7 @@ To show **Add to Cart** only on hover:
 6. Optional: choose a **Hover Animation**.
 7. Save the template and click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a product card element's Advanced tab, Visibility section, with Hover picked on desktop and Hover Animation shown.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-card-visibility.png" alt="The Advanced tab of the Add to Cart element in a product card, with the Visibility section open: 1 marks Hover, picked for desktop, 2 Hover Animation, which appears once Hover is picked"><figcaption><p>Add to Cart element, Advanced tab, Visibility</p></figcaption></figure>
 
 #### Placement
 

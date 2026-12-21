@@ -15,9 +15,7 @@ To open the screen:
 
 Settings on this screen save as soon as you change them. There is no Save button.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Integrations, showing the Google Maps API Key field and the Slider Revolution 7 switch.
-{% endhint %}
+<figure><img src="../.gitbook/assets/integrations-settings.png" alt="The Integrations settings with the Google Maps API Key field and the Slider Revolution 7 switch"><figcaption><p>Kalium -> Settings -> Integrations</p></figcaption></figure>
 
 {% hint style="info" %}
 These settings aren't theme options, so a Customizer export doesn't carry them to another site. Enter them again on each site.

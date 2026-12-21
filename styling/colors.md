@@ -33,9 +33,7 @@ Every setting in the **Colors** section starts on one of those tokens. Change **
 3. Click a token swatch in the picker's first row to follow that color, or pick any other color.
 4. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Colors, with the Global Colors, Headings and Other Colors groups, and one color picker open showing the row of Colors token swatches.
-{% endhint %}
+<figure><img src="../.gitbook/assets/colors-picker-token-swatches.png" alt="The Colors section with the Links Hover swatch marked 2 and its color picker open, the row of Colors token swatches marked 3"><figcaption><p>Styling -> Colors</p></figcaption></figure>
 
 The color settings have a reset button that returns them to their default. Click **Preview Style Guide** in the section's title bar to see the colors in use on one page. See [Style Guide](style-guide.md).
 

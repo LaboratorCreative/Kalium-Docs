@@ -66,9 +66,7 @@ The bar shows only while the free shipping method of the customer's shipping zon
 2. Turn on **Free Shipping Bar**.
 3. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> General Settings with the Free Shipping Bar switch turned on and the arrow that opens its options.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/free-shipping-bar-switch.png" alt="General Settings: 1 marks the Free Shipping Bar switch, turned on, 2 the arrow that opens its options"><figcaption><p>WooCommerce -> General Settings</p></figcaption></figure>
 
 While the switch is on, the bar shows in the mini cart drawer, and wherever a store layout holds a **Free Shipping Bar** element. Turn it off and the bar shows nowhere, elements included.
 
@@ -94,9 +92,7 @@ Of the shipped templates, only the Cart Page's **Standard** places it, above the
 3. Click **Free Shipping Bar**, in the **Shop** group.
 4. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Checkout Page layout's add list with Free Shipping Bar in the Shop group.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/free-shipping-bar-add-list.png" alt="The add list of the Checkout Page layout: 1 marks the + at the top of a column, 2 Free Shipping Bar in the Shop group"><figcaption><p>Checkout Page, add list</p></figcaption></figure>
 
 A layout holds one Free Shipping Bar. The element has no options of its own: its messages and colors are the ones set below, and it shares the settings every element has, such as **Visible On**. See [Element Settings](../../../builder/element-settings.md).
 
@@ -110,9 +106,7 @@ Click the arrow beside **Free Shipping Bar** to open its options.
 
 {% tabs %}
 {% tab title="General" %}
-{% hint style="warning" %}
-Screenshot needed: the Free Shipping Bar section, General tab, with Initial Message and Qualified for Free Shipping Message.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/free-shipping-bar-messages.png" alt="The Free Shipping Bar section's General tab, with Initial Message, Qualified for Free Shipping Message and the available shortcodes"><figcaption><p>WooCommerce -> General Settings -> Free Shipping Bar</p></figcaption></figure>
 
 * **Initial Message**: shown while the cart is below the minimum amount. Default: *\[amount\_left] away from free shipping!*
 * **Qualified for Free Shipping Message**: shown once the cart qualifies. Default: *Free shipping will be applied at checkout!*

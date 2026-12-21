@@ -19,9 +19,7 @@ A post, page or portfolio item can change the header for itself, in the **Header
 4. Change the settings you need.
 5. Save the post or page.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor's Kalium sidebar with the Header panel open, showing Header, Transparent Header, Sticky Header, Custom Logo and Sticky Logo.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/in-page-options-header-panel.png" alt="The block editor's Kalium sidebar with the Header panel open, showing Header, Transparent Header, Sticky Header, Custom Logo and Sticky Logo; the Kalium icon in the toolbar is marked 1 and the Header panel 2"><figcaption><p>Kalium sidebar, Header panel</p></figcaption></figure>
 
 The settings here win over the header's own for that page. Each one starts on **Inherit** or empty, which leaves the header as you set it in **Appearance** -> **Customize** -> **Header**.
 

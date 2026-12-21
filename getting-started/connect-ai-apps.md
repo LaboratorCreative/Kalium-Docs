@@ -36,9 +36,7 @@ You need WordPress 7.2 or later and a site on `https://`.
 
 The app can also run Kalium's own AI agents, which use the AI provider under **Settings** -> **Connectors** and its credits.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> AI & MCP with the Connect over MCP steps showing: the buttons, and one app's entry open.
-{% endhint %}
+<figure><img src="../.gitbook/assets/connect-ai-apps-connect-over-mcp.png" alt="The Connect over MCP steps with the password field, the Add to Claude, Add to Claude Code, Add to Cursor and Add to VS Code buttons, and the Claude entry open with its address and sign-in value"><figcaption><p>Kalium -> Settings -> AI & MCP -> Connect over MCP</p></figcaption></figure>
 
 The app can read your site without an active Kalium license. To change anything, the license must be active. See [License Activation](installation/license-activation.md).
 

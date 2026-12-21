@@ -62,9 +62,7 @@ Kalium reports your server environment in two places:
 
 If you need help, you can also contact your hosting provider to find out your current settings and ask them to make adjustments if needed.
 
-{% hint style="warning" %}
-Screenshot needed: Tools -> Site Health -> Info with the Kalium Theme section open, or the System Status card on Kalium -> Home.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/server-requirements-site-health.png" alt="The Kalium Theme section of Site Health Info, open, with the Previous versions, Subscription term, Database upgrades, API server and Server IP address rows"><figcaption><p>Tools -> Site Health -> Info -> Kalium Theme</p></figcaption></figure>
 
 ### How to upgrade PHP version and increase server limits
 

@@ -14,9 +14,7 @@ This page covers the brand settings in **General** -> **Brand**, and how they re
 
 Go to **Appearance** -> **Customize** -> **General** -> **Brand**.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Brand with Site Title, Tagline, the Site Logo switch on with an image picked, Logo Width, the note about the header builder, Site Icon and Tab Color.
-{% endhint %}
+<figure><img src="../.gitbook/assets/brand-and-logo-brand-section.png" alt="The Brand section with Site Title, Tagline, the Site Logo switch on with a logo picked, Logo Width, the note about the header builder, Tab Color and Site Icon"><figcaption><p>General -> Brand</p></figcaption></figure>
 
 **Site Title**\
 Your site's name, the WordPress setting of the same name. The **Logo** element shows it when there's no logo image, or beside the image when you turn on its **Site Title**.
@@ -30,11 +28,13 @@ Turn it on, then click **Select Site Logo** to pick your logo image. This is the
 **Logo Width**\
 Shown while **Site Logo** is on. The logo's width in pixels, per device, starting at 150. A **Logo** element uses this width on each device where its own **Logo Width** is empty.
 
-**Site Icon**\
-The small image browsers show in tabs and bookmarks, the WordPress setting of the same name. It should be square and at least `512 × 512` pixels.
+Under **Browser**:
 
 **Tab Color**\
 The color of the browser's tab or toolbar, in browsers that support the `theme-color` feature. Other browsers ignore it. It starts on **Color 1** of your Style Tokens.
+
+**Site Icon**\
+The small image browsers show in tabs and bookmarks, the WordPress setting of the same name. It should be square and at least `512 × 512` pixels.
 
 **General** -> **Brand** has no sticky or transparent logo, and no logo per header. Those are on the **Logo** element.
 

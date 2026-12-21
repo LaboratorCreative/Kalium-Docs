@@ -10,9 +10,7 @@ The Post Card is how each post looks in the blog's Posts Loop. This page covers 
 
 The Search Result Card and each custom post type's Post Card are built the same way, with the same elements and templates.
 
-{% hint style="warning" %}
-Screenshot needed: Blog -> Archive Page -> Post Card in the Customizer, showing the Templates and User Templates tabs and the eight template tiles with Oslo selected.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/post-card-templates.png" alt="Blog -> Archive Page -> Post Card in the Customizer, showing the Templates and User Templates tabs and the eight template tiles with Oslo selected"><figcaption><p>Blog -> Archive Page -> Post Card</p></figcaption></figure>
 
 ***
 
@@ -61,9 +59,7 @@ You don't change a built-in template. You edit a copy, which is saved as one of 
 
 The copy is added to the **User Templates** tab and becomes the card. The built-in template stays as it was.
 
-{% hint style="warning" %}
-Screenshot needed: the Edit template screen of the Post Card, with Template Layout listing a card's elements and the Save Template name field.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/post-card-edit-template.png" alt="The Post Card's Edit template screen, with Template Layout listing the card's elements and the Save Template name field"><figcaption><p>Post Card -> Edit template</p></figcaption></figure>
 
 ***
 

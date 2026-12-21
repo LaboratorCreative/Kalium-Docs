@@ -71,9 +71,7 @@ Template Parts are on when you install Kalium. To turn them off or back on:
 2. Click **Template Parts** in the left column.
 3. Turn **Template Parts Extension** off or on. It saves at once.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Template Parts with the Template Parts Extension switch.
-{% endhint %}
+<figure><img src="../.gitbook/assets/what-are-template-parts-extension.png" alt="Kalium -> Settings with the Template Parts tab (1) and the Template Parts Extension switch (2) marked"><figcaption><p>Kalium -> Settings -> Template Parts</p></figcaption></figure>
 
 Turned off, the **Kalium** -> **Template Parts** menu is removed, no template part shows and no snippet runs.
 

@@ -74,9 +74,7 @@ A style you add has **Display Conditions** at the end of its **General** tab. Se
 
 With **Separate Widgets** on, the **Container** options and **Inner Spacing** apply to each widget's box.
 
-{% hint style="warning" %}
-Screenshot needed: a sidebar style's Style tab with Type 2 selected, showing the Container options Background, Border, Shadow and Border Radius.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/sidebar-styles-style-tab.png" alt="A sidebar style's Style tab showing Text, Typography and the Container options Background, Border, Shadow and Border Radius"><figcaption><p>Sidebar style, Style tab</p></figcaption></figure>
 
 ***
 
@@ -98,9 +96,7 @@ The Customizer reloads into the new style's section. **Sidebars** now lists:
 * Each style you added, with its on/off switch.
 * **Add Sidebar Style**.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Sidebars listing Global Sidebar Style, one added style with its switch, and the Add Sidebar Style button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/sidebar-styles-list.png" alt="The Sidebars section listing Global Sidebar Style, an added style named Shop Sidebar with its switch, and the Add Sidebar Style button"><figcaption><p>Appearance -> Customize -> Sidebars</p></figcaption></figure>
 {% endtab %}
 
 {% tab title="Another style" %}
@@ -136,10 +132,10 @@ A style you add applies nowhere until it has at least one condition. Its section
 
 1. Open the style from the **Sidebars** list.
 2. On the **General** tab, scroll to **Display Conditions**.
-3. Click **Add Condition**.
-4. Choose what to check, for example **WooCommerce** -> **Shop Archive**.
-5. Choose **Is** or **Is Not**.
-6. Choose the value, where the rule takes one, for example a category for **Taxonomy** -> **Category Archive**.
+3. Click **Add Condition**. A new condition starts as **General Page**, **Is**, **Entire Site**, which matches every page.
+4. In the first field, choose a group, for example **WooCommerce**.
+5. In the second, choose **Is** or **Is Not**.
+6. In the third, choose what to match, for example **Shop Archive**. Some choices add a field for a value, such as the category for **Category Archive**.
 7. To add a rule, click **Add Condition** again, then pick **AND** (both must match) or **OR** (either can match).
 8. Click **Publish**.
 

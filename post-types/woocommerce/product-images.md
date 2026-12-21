@@ -14,9 +14,7 @@ description: >-
 2. Click **General Settings**.
 3. Click **Product Images**.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> General Settings -> Product Images in the Customizer, with Main image width, Thumbnail width and Thumbnail cropping, and the shop in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/product-images-section.png" alt="The Product Images section with Main image width, Thumbnail width and Thumbnail cropping, and the shop in the preview"><figcaption><p>WooCommerce -> General Settings -> Product Images</p></figcaption></figure>
 
 {% hint style="info" %}
 **This section comes from WooCommerce itself, not Kalium.** It decides the sizes WordPress generates for your product images. How those images are then shown, the gallery type and the card's layout and hover, is set in Kalium's layouts and cards (see [Where Kalium's own image settings live](#where-kaliums-own-image-settings-live)).

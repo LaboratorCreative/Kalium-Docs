@@ -18,9 +18,7 @@ Your social profile links live in one place, and every Social Icons element, blo
 4. In the icon's settings, enter the **Link**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Social Icons with a few icons in the list and the network picker open below Add Element.
-{% endhint %}
+<figure><img src="../.gitbook/assets/social-icons-network-picker.png" alt="General -> Social Icons with Facebook, Instagram, YouTube and LinkedIn in the list, and the network picker open below Add Element with its search field"><figcaption><p>General -> Social Icons</p></figcaption></figure>
 
 A new site starts with **Facebook**, **Instagram** and **Twitter**, linked to `#facebook`, `#instagram` and `#twitter`. Replace the links with your own, or remove the icons you don't use.
 
@@ -53,15 +51,11 @@ The icons you add first are the **Global Social Icons**. Every element, block an
 5. Change the new group's icons and links.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Duplicate Global Social Icons dialog, with its Title field, help text and Duplicate button.
-{% endhint %}
+<figure><img src="../.gitbook/assets/social-icons-duplicate-dialog.png" alt="The Duplicate Global Social Icons dialog, with the Title "Footer Icons", its help text, and the Cancel and Duplicate buttons"><figcaption><p>Duplicate a social icons group</p></figcaption></figure>
 
 The Customizer reloads into the new group. From now on, **Social Icons** lists **Global Social Icons** and each group, with an **Add Social Icons Group** button below them.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Social Icons listing Global Social Icons, one group and the Add Social Icons Group button.
-{% endhint %}
+<figure><img src="../.gitbook/assets/social-icons-groups.png" alt="General -> Social Icons listing Global Social Icons, a group named Footer Icons, and the Add Social Icons Group button"><figcaption><p>Social icons groups</p></figcaption></figure>
 
 #### Add another group
 
@@ -118,9 +112,7 @@ A color left empty takes the color around the element, and an empty **Label Colo
 
 In a header, the **Style** tab adds **Sticky Header** and **Transparent Header** sections while that header's sticky or transparent header is on.
 
-{% hint style="warning" %}
-Screenshot needed: a Social Icons element selected in the footer builder, with the Style tab open on the Icons section.
-{% endhint %}
+<figure><img src="../.gitbook/assets/social-icons-footer-element-style.png" alt="A Social Icons element selected in the footer builder, with the Style tab open on the Icons section showing Gap and Icon Size, and the Color and Shape sections below"><figcaption><p>Social Icons element, Style tab</p></figcaption></figure>
 
 A group without icons shows nothing.
 

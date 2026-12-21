@@ -8,9 +8,7 @@ description: >-
 
 Kalium lays out WooCommerce's Checkout page in the builder, in **Checkout Layout**. This page covers the layout, its **Layout Builder** switch, the checkout's elements and views, and where the order confirmation is laid out.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> Checkout Page, with the Layout Builder switch on and the builder docked under the Checkout page, showing the Standard template with the Checkout Form holding Billing Details, Shipping Details and Order Review.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/checkout-page-layout.png" alt="The Checkout Page section: 1 marks the Layout Builder switch, turned on, 2 the Checkout Form in the dock holding Billing Details, Shipping Details and Order Review"><figcaption><p>WooCommerce -> Checkout Page</p></figcaption></figure>
 
 ***
 

@@ -9,9 +9,7 @@ description: >-
 
 The Product Catalog is the layout of the pages that list your products. This page covers its templates, its elements, how the Products Loop picks and arranges products, the sidebar and its Filters Toggle, catalog views, and **Catalog Mode**.
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer at WooCommerce -> Product Catalog, with the Catalog Layout card, the Cards heading with its three links, the Options heading with Catalog Mode, and the builder docked under the shop preview.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-catalog-overview.png" alt="The Product Catalog section: 1 marks the Catalog Layout card, 2 the Cards heading with Grid Product Card, List Product Card and Category Card, 3 the Options heading with Catalog Mode, 4 the builder docked under the shop preview"><figcaption><p>WooCommerce -> Product Catalog</p></figcaption></figure>
 
 ***
 
@@ -24,7 +22,7 @@ The section holds, from top to bottom:
 
 * **Catalog Layout**, the builder for the page. It opens in the dock under the preview.
 * **Cards**, a heading with three links: **Grid Product Card**, **List Product Card** and **Category Card**. See [Product Card](product-card.md) and [Category Card](category-card.md).
-* **Options**, a heading with **Catalog Mode** and **Hide Prices**. See [Catalog Mode](#catalog-mode).
+* **Options**, a heading with **Catalog Mode**, and **Hide Prices** while Catalog Mode is on. See [Catalog Mode](#catalog-mode).
 * WooCommerce's own **Shop page display**, **Category display** and **Default product sorting**, below a line.
 
 The preview loads the shop page. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../../builder/README.md).
@@ -70,9 +68,7 @@ To apply a template:
 A template replaces the whole layout. It doesn't change the product cards. See [Templates](../../../builder/README.md#templates).
 {% endhint %}
 
-{% hint style="warning" %}
-Screenshot needed: the Templates tab of WooCommerce -> Product Catalog, showing Standard and Sidebar.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-catalog-templates.png" alt="The dock's Templates tab for the Product Catalog, showing Standard and Sidebar"><figcaption><p>Product Catalog templates</p></figcaption></figure>
 
 ***
 
@@ -159,9 +155,7 @@ The loop always holds four parts. You can't remove them, but you can hide all ex
 * **Pagination** links to the next pages.
 * **No Products** shows WooCommerce's message where there is nothing to list.
 
-{% hint style="warning" %}
-Screenshot needed: the Products Loop open in the dock, with its Query, Product Categories, Pagination and No Products listed inside it.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/product-catalog-products-loop.png" alt="The Products Loop in the dock, holding Query, Product Categories, Pagination and No Products"><figcaption><p>Products Loop in the dock</p></figcaption></figure>
 
 #### Choose which products are listed
 

@@ -23,9 +23,7 @@ A Self-Hosted font is one you upload. Its files are served from your own site, s
 11. Optional: under **Apply Font**, tick where the font applies.
 12. Click **Save Changes**.
 
-{% hint style="warning" %}
-Screenshot needed: Edit Font for a Self-Hosted font, with Font Face Name filled, one Font Variant box open showing Font Style, Font Weight and the WOFF2 and WOFF fields, and the preview on the right.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/adding-self-hosted-fonts-edit.png" alt="Edit Font for a Self-Hosted font with Font Face Name filled and a Font Variant box showing Font Style, Font Weight and the WOFF2 and WOFF fields, with the preview"><figcaption><p>Edit Font: Self-Hosted</p></figcaption></figure>
 
 The preview on the right shows the variants you add.
 

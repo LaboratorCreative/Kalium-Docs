@@ -69,9 +69,7 @@ The Customizer lists the widget areas that the page in the preview shows. If an 
 {% endtab %}
 {% endtabs %}
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Widgets on a Kalium 5 site, with Blog Archive open and holding two blocks, and the list showing Single Post, Shop Archive, Single Product, then Footer Widget Area 1.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/widget-areas-widgets-screen.png" alt="Appearance -> Widgets with Blog Archive open, holding a search form, a Book Club form and Recent Posts, and below it Single Post, Shop Archive, Single Product and Footer Widget Area 1"><figcaption><p>Appearance -> Widgets</p></figcaption></figure>
 
 ***
 
@@ -86,9 +84,7 @@ Screenshot needed: Appearance -> Widgets on a Kalium 5 site, with Blog Archive o
 7. Open the column's settings and set its **Width**, for example **3/12**, and the content column's, for example **9/12**.
 8. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Archive Page builder in the dock, with a row holding a 9/12 column with the Posts Loop and a 3/12 column with a Widget Area named Blog Archive, and the Widget Area's settings open.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/widget-areas-archive-builder.png" alt="The Archive Page builder in the dock, with a row holding a 9/12 column with the Posts Loop and a 3/12 column with a Widget Area named Blog Archive, whose settings are open"><figcaption><p>Archive Page builder</p></figcaption></figure>
 
 To start from a ready-made layout instead, apply a template with a sidebar, such as **Sidebar**. See [Templates](../../builder/README.md#templates).
 

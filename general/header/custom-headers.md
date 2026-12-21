@@ -22,9 +22,7 @@ Headers follow the same rules as the views of other layouts, described for every
 
 Each header is complete on its own, with its own **Header Layout**, **Sticky Header**, **Transparent Header**, **Mobile Menu**, menu panels and **Style** tab. A custom header also has **Display Conditions**, the last setting of its **General** tab.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Header listing Global Header, two custom headers with their switches, and the Add Header button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-headers-list.png" alt="The Header section of the Customizer, listing Global Header, two custom headers named Page Header (4.x) and Shop Header with their switches, and the Add Header button"><figcaption><p>Appearance -> Customize -> Header</p></figcaption></figure>
 
 ***
 
@@ -40,9 +38,7 @@ Screenshot needed: Appearance -> Customize -> Header listing Global Header, two 
 8. Change its layout in **Header Layout**.
 9. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Add Header dialog with Title, Start from and the Create button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-headers-add-header-dialog.png" alt="The Add Header dialog with Shop Header entered as the Title and Global Header chosen in Start from, with Title, Start from and the Create button marked 1 to 3"><figcaption><p>The Add Header dialog</p></figcaption></figure>
 
 The Customizer reloads into the new header's settings.
 
@@ -73,16 +69,14 @@ A custom header shows nowhere until it has at least one condition. Its **Display
 
 1. Open the header, from the **Header** list.
 2. In the **General** tab, scroll to **Display Conditions**, at the end.
-3. Click **Add Condition**.
-4. Choose what to check, for example **WooCommerce** -> **Shop Archive**.
-5. Choose **Is** or **Is Not**.
-6. Choose the value, if the rule takes one.
+3. Click **Add Condition**. A new condition starts as **General Page**, **Is**, **Entire Site**, which matches every page.
+4. In the first field, choose a group, for example **WooCommerce**.
+5. In the second, choose **Is** or **Is Not**.
+6. In the third, choose what to match, for example **Shop Archive**. Some choices add a field for a value, such as a page or a category.
 7. To add a rule, click **Add Condition** again, then pick **AND** (both must match) or **OR** (either can match).
 8. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a custom header's Display Conditions with one rule set.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-headers-display-conditions.png" alt="The General tab of a custom header named Shop Header, with one display condition set to WooCommerce, Is, Shop Archive; the Add Condition button is marked 1 and the three fields of the rule 2 to 4"><figcaption><p>Display Conditions of a custom header</p></figcaption></figure>
 
 The rules are the ones template parts use:
 

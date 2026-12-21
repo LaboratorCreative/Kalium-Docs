@@ -8,9 +8,7 @@ description: >-
 
 Visitors can like a post with one click, and the count shows beside the button. This page covers turning likes on for a post type, the **Like Button** element, how likes are counted, resetting them, and how likes from Kalium 4 carry over.
 
-{% hint style="warning" %}
-Screenshot needed: a custom post type's Single Layout in the builder with a Like Button element selected, showing its Icon and Count settings.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/post-likes-like-button.png" alt="The Like Button element's settings in the dock, showing its Icon and Count settings"><figcaption><p>Like Button settings</p></figcaption></figure>
 
 ***
 

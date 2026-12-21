@@ -6,9 +6,7 @@ description: The look of every form field, from contact forms to checkout.
 
 These settings set the look and layout of every form on your site, including contact forms, search forms, comment sections, checkout pages and more. Find them under **Appearance** -> **Customize** -> **Styling** -> **Forms**.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Forms, General tab, with Form Layout and Legacy Form Style, the Style Guide's sample form in the preview.
-{% endhint %}
+<figure><img src="../.gitbook/assets/forms-general-style-guide.png" alt="The Forms General tab with Form Layout and Legacy Form Style, beside the Style Guide's sample form in the preview"><figcaption><p>Styling -> Forms -> General</p></figcaption></figure>
 
 ### General
 
@@ -41,9 +39,7 @@ In the Style tab, you can customize various aspects of the form fields:
 
 #### Input & Textarea
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Forms, Style tab, the Input & Textarea settings from Placeholder to Border Radius, with the token toggles beside Border Width, Padding and Border Radius.
-{% endhint %}
+<figure><img src="../.gitbook/assets/forms-input-textarea.png" alt="The Forms Style tab's Input & Textarea settings from Placeholder to Border Radius, with the token toggles beside Border Width, Padding and Border Radius"><figcaption><p>Styling -> Forms -> Style, Input & Textarea</p></figcaption></figure>
 
 * **Placeholder**: Set the text color for the placeholder in form fields.
 * **Text**: Customize the text color for three states, Normal, Hover and Focus.
@@ -59,9 +55,7 @@ Screenshot needed: Styling -> Forms, Style tab, the Input & Textarea settings fr
 
 A shadow around the form fields, for the three states (Normal, Hover and Focus).
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Forms, Style tab, the Box Shadow settings Normal, Hover and Focus.
-{% endhint %}
+<figure><img src="../.gitbook/assets/forms-box-shadow.png" alt="The Forms Box Shadow settings Normal, Hover and Focus"><figcaption><p>Styling -> Forms -> Style, Box Shadow</p></figcaption></figure>
 
 {% hint style="info" %}
 Some style settings are hidden when using Type 2, as it lacks a regular border: **Background**, **Border Radius** and the three **Box Shadow** settings appear only for Type 1.
@@ -75,9 +69,7 @@ Some style settings are hidden when using Type 2, as it lacks a regular border: 
 
 #### Checkbox & Radio
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Forms, Style tab, the Checkbox & Radio settings Checked and Border Radius.
-{% endhint %}
+<figure><img src="../.gitbook/assets/forms-checkbox-radio.png" alt="The Forms Checkbox & Radio settings Checked and Border Radius"><figcaption><p>Styling -> Forms -> Style, Checkbox & Radio</p></figcaption></figure>
 
 * **Checked**: Define the color that appears when a checkbox or radio button is selected.
 * **Border Radius**: Set the roundness of the checkbox and radio button corners.

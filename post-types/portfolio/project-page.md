@@ -18,19 +18,21 @@ A post type you added under **Portfolio Post Types** has its own **Project Page*
 
 Turn on **Navigation** to show links to the previous and next project. Click the arrow beside the toggle for its settings, on a **General** and a **Style** tab.
 
-{% hint style="warning" %}
-Screenshot needed: Project Page -> Navigation, General tab, showing the Layout choices (Type 1, Type 2, Type 3) and the Options group.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/project-page-navigation-general.png" alt="Project Page -> Navigation on the General tab, showing the three Layout choices and the Options group"><figcaption><p>Project Page -> Navigation</p></figcaption></figure>
 
 #### Layout
+
+The three choices show as pictures, in this order:
 
 * **Type 1:** The links sit at the end of the project, with a **Back to Archive** link between them.
 * **Type 2:** The links stay fixed at the left and right edges of the window, halfway down. This layout has no **Back to Archive** link.
 * **Type 3:** Compact arrows stay fixed at the bottom of the window. **Alignment** places them **Left**, **Center** or **Right**.
 
-{% hint style="warning" %}
-Screenshot needed: a project's front end with navigation Type 1, Type 2 and Type 3.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/project-page-navigation-type-1.png" alt="A project page with navigation Type 1: previous and next links at the end of the project with Back to Archive between them" width="375"><figcaption><p>Type 1</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/project-page-navigation-type-2.png" alt="A project page with navigation Type 2: previous and next links fixed at the left and right edges of the window" width="375"><figcaption><p>Type 2</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/project-page-navigation-type-3.png" alt="A project page with navigation Type 3: compact arrows fixed at the bottom of the window" width="375"><figcaption><p>Type 3</p></figcaption></figure>
 
 {% hint style="info" %}
 A [Fullscreen](creating-a-portfolio-item/fullscreen.md) project always uses Type 2 or Type 3. With any other layout chosen here, it shows Type 3 at the bottom right.
@@ -68,9 +70,7 @@ Each option you turn on adds its own group of settings below:
 
 A project can link to projects of your choice instead. In the project's **Parameters and Options**, open **General Details** -> **Prev-Next Navigation**.
 
-{% hint style="warning" %}
-Screenshot needed: a project's Parameters and Options -> General Details -> Prev-Next Navigation, with the current tab list.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/project-page-prev-next.png" alt="Parameters and Options -> General Details on the Prev-Next Navigation tab, with Custom Prev-Next Links on and the previous and next items chosen"><figcaption><p>Parameters and Options -> General Details -> Prev-Next Navigation</p></figcaption></figure>
 
 See [Prev-Next Navigation](creating-a-portfolio-item/README.md#prev-next-navigation) for its fields.
 
@@ -80,9 +80,7 @@ See [Prev-Next Navigation](creating-a-portfolio-item/README.md#prev-next-navigat
 
 Share links on the project, so visitors can post it to a social network. On by default. Click the arrow beside the toggle for its settings.
 
-{% hint style="warning" %}
-Screenshot needed: Project Page -> Social Sharing, showing Layout (Labels, Icons) and the Share Networks list.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/project-page-social-sharing.png" alt="Project Page -> Social Sharing, showing Layout with Labels and Icons, and the Share Networks list"><figcaption><p>Project Page -> Social Sharing</p></figcaption></figure>
 
 * **Layout:** **Labels** shows the network names. **Icons** shows icons only, and is the default.
 * **Share Networks:** The networks to show. Click **Add Element** to add one, and remove one with **Remove** in its settings. The choices are:

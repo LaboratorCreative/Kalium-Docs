@@ -13,9 +13,7 @@ This page covers the **Manage Options** section of the Customizer: exporting you
 1. Go to **Appearance** -> **Customize** in the WordPress dashboard.
 2. Click **Manage Options**, under **Other**.
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer's start screen in Kalium 5, with Manage Options under Other.
-{% endhint %}
+<figure><img src="../.gitbook/assets/manage-options-in-customizer-start-screen.png" alt="The Customizer's start screen with Manage Options under Other, outlined and marked 2"><figcaption><p>Appearance -> Customize -> Manage Options</p></figcaption></figure>
 
 ***
 

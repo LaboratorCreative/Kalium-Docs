@@ -8,9 +8,7 @@ description: >-
 
 **Product Page** lays out each product in the builder. This page covers its four templates and the sticky summary, the product elements and their options, the sidebar, and giving some products a layout of their own with views.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> Product Page open in the Customizer, with the Product Page Layout card in the sidebar, the dock at the bottom and a recent product with gallery images in the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/product-page-overview.png" alt="The Product Page section: 1 marks the Product Page Layout card, 2 the builder docked under a product in the preview"><figcaption><p>WooCommerce -> Product Page</p></figcaption></figure>
 
 ***
 
@@ -50,9 +48,7 @@ To apply a template:
 
 A template replaces the whole layout. See [Templates](../../builder/README.md#templates).
 
-{% hint style="warning" %}
-Screenshot needed: the Templates tab of WooCommerce -> Product Page, showing Standard, Sidebar, Wide Gallery and Accordion.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/product-page-templates.png" alt="The dock's Templates tab for the Product Page, showing Standard, Sidebar, Wide Gallery and Accordion"><figcaption><p>Product Page templates</p></figcaption></figure>
 
 #### The sticky summary
 

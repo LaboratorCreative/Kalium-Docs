@@ -21,9 +21,7 @@ Placement is available for **Sections** and **Snippets** only. The other types a
 5. Optional: change the **Priority** next to it.
 6. Publish or update the Template Part.
 
-{% hint style="warning" %}
-Screenshot needed: the Placement panel of a Section with the Location list open, showing the Head, Body and Header groups, the Priority field and the Add New Location button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/placement-location-list.png" alt="The Placement panel with the Location list open on its Head, Body and Header groups; Add New Location (1), the new location field (2) and Priority (3) are marked"><figcaption><p>Placement</p></figcaption></figure>
 
 Locations are named for where they sit, and the names follow a pattern once you've seen a few: **Header After** is just below the header, **Loop Card Before** is above each card in a list of posts, **Content Before** in the **Single Page** group is above the text of a single post.
 
@@ -35,11 +33,9 @@ While the **Location** field is active, a target icon appears at its right, **Op
 2. Browse to the kind of page you want, by clicking links in the view as you would on your site.
 3. Find the marked location and click its **Select** button.
 
-The selector closes and the location is filled in. Each marker's **Hooks** button lists what is already attached there. The selector only marks the locations offered to the part's type, so a Section's selector leaves out the store locations that only Snippets can use (see [Store pages](#store-pages)).
+The selector closes and the location is filled in. A marker that already has something attached shows a **Hooks** button with the count, which lists what is there. The selector only marks the locations offered to the part's type, so a Section's selector leaves out the store locations that only Snippets can use (see [Store pages](#store-pages)).
 
-{% hint style="warning" %}
-Screenshot needed: the Hook Location Selector over a blog archive, with the Loop Before, Loop Card Before, Image Before and Title Before markers and their Hooks and Select buttons.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/placement-hook-selector.png" alt="The Hook Location Selector over a blog archive, showing the Main Content Before, Loop Before, Loop Card Before, Image Before and Title Before markers, each with a Select button, and a Hooks button on Main Content Before"><figcaption><p>Hook Location Selector</p></figcaption></figure>
 
 {% hint style="info" %}
 You can see the same markers on any page of your site, outside the editor: add `?view-theme-hooks=1` to the page's address while logged in as an administrator. The sticky header is switched off while the markers show.

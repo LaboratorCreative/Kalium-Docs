@@ -25,9 +25,7 @@ The **Breadcrumb** element is a Core element. You can add it to any page layout 
 5. Change its settings.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Breadcrumb element's Content tab in the builder, showing Home, Home Label, Current Page and Separator.
-{% endhint %}
+<figure><img src="../.gitbook/assets/breadcrumbs-content-tab.png" alt="The Breadcrumb element's settings open on the Content tab, with Home, Home Label, Current Page and Separator, above the selected Breadcrumb element in the Product Catalog builder"><figcaption><p>Breadcrumb element -> Content tab</p></figcaption></figure>
 
 Some built-in templates already hold one:
 

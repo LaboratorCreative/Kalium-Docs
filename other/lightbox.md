@@ -27,6 +27,4 @@ Settings that lightbox supports are:
 * **Thumbnail**: Image size for the thumbnails.
 * **Autoplay Videos**: Starts a video as soon as its slide opens. On by default.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Lightbox in Kalium 5, from Color Scheme and Blurred Backdrop Image down to Main Image.
-{% endhint %}
+<figure><img src="../.gitbook/assets/lightbox-settings-panel.png" alt="The Lightbox Settings section from Color Scheme and Blurred Backdrop Image through General Settings down to Main Image under Image Size"><figcaption><p>General -> Lightbox</p></figcaption></figure>

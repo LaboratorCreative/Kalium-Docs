@@ -18,9 +18,7 @@ Each header has a **Style** tab that styles the header as a whole: its backgroun
 4. Change the options you need.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Global Header's Style tab, showing Background, Text, Links, Border, Box Shadow and Margin Bottom.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/styling-style-tab.png" alt="The Global Header's Style tab, showing Background, Text, Links, Border, Box Shadow and Margin Bottom"><figcaption><p>Appearance -> Customize -> Header -> Global Header -> Style</p></figcaption></figure>
 
 Every header has its own Style tab: the **Global Header** and each header you add. A header you copy with **Start from** or **Duplicate** takes the Style options of the header it copies. See [Custom Headers](custom-headers.md).
 

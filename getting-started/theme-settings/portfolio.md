@@ -8,9 +8,7 @@ description: >-
 
 **Kalium** -> **Settings** -> **Portfolio** controls the portfolio module: whether it's loaded at all, and which post types get to use it.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Portfolio with Portfolio Extension on, showing Portfolio Post Types and the Portfolio Post Type group with Preselected Item Type and Default Archive Page.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-settings.png" alt="The Portfolio settings with Portfolio Extension on, Portfolio Post Types set to Portfolio and Case Studies, and a group for each post type with Preselected Item Type and Default Archive Page"><figcaption><p>Kalium -> Settings -> Portfolio</p></figcaption></figure>
 
 ***
 
@@ -41,9 +39,7 @@ A post type you add receives:
 * **The Parameters and Options panel** on its items, Project Layout, Project Gallery, Checklists and the rest
 * **Its own Preselected Item Type and Default Archive Page** (below)
 
-{% hint style="warning" %}
-Screenshot needed: the Portfolio Post Types dropdown open in Kalium -> Settings -> Portfolio, with a second post type such as Case Studies selected.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-post-types-dropdown.png" alt="The Portfolio Post Types dropdown open, listing Portfolio, Books and Case Studies, with Portfolio and Case Studies selected"><figcaption><p>Portfolio Post Types</p></figcaption></figure>
 
 ***
 

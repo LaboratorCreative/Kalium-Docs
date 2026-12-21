@@ -19,9 +19,7 @@ An External font comes from a stylesheet another service hosts, one that holds `
 7. Optional: under **Apply Font**, tick where the font applies.
 8. Click **Save Changes**.
 
-{% hint style="warning" %}
-Screenshot needed: Edit Font for an External font, with Font Stylesheet URL filled, two Font Variant boxes, the Fetch font variants and Add font variant buttons, and the preview on the right.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/adding-external-fonts-edit.png" alt="Edit Font for an External font with Font Stylesheet URL filled, two Font Variant boxes, the Fetch font variants and Add font variant buttons, and the preview"><figcaption><p>Edit Font: External</p></figcaption></figure>
 
 For example, to add Merriweather from Google's own stylesheet, the URL is `https://fonts.googleapis.com/css2?family=Merriweather`.
 

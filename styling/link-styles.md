@@ -10,9 +10,7 @@ This page covers the two tabs of **Styling** -> **Links**. **Styled** picks an a
 
 Go to **Appearance** -> **Customize** -> **Styling** -> **Links**.
 
-{% hint style="warning" %}
-Screenshot needed: Styling -> Links, Styled tab, with the four Link Style thumbnails (Standard, Underline, Swap, Fill) and Underline's Line Options.
-{% endhint %}
+<figure><img src="../.gitbook/assets/link-styles-styled-tab.png" alt="The Links Styled tab with the Standard, Underline, Swap and Fill thumbnails, Underline picked, and its Line Options"><figcaption><p>Styling -> Links -> Styled</p></figcaption></figure>
 
 Link colors are set by **Links** in **Styling** -> **Colors**. See [Colors](colors.md).
 

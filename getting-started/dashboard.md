@@ -8,9 +8,7 @@ The Kalium dashboard holds your license details, quick links for editing your si
 
 The top bar shows your current plan and the theme version. The Home screen tells you when an update is available and when something on your server needs attention, so you don't have to visit the Updates page to find out.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Home in Kalium 5, with the top bar (Home, Starter Sites, Template Parts, Typography, Plugins, Settings, Changelog), Quick Links and the System Status card.
-{% endhint %}
+<figure><img src="../.gitbook/assets/dashboard-home.png" alt="The Kalium Home screen with the top bar, the Welcome to Kalium 5 panel, Quick Links, the update status card and the System Status card"><figcaption><p>Kalium -> Home</p></figcaption></figure>
 
 ***
 

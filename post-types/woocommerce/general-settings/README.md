@@ -6,9 +6,7 @@ description: Store-wide options, including the mini cart, product badges, the fr
 
 General Settings holds the options that apply to the whole store, wherever a product, the cart or the checkout shows. Open it in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
 
-{% hint style="warning" %}
-Screenshot needed: WooCommerce -> General Settings, showing Mini Cart, Product Badge, Free Shipping Bar, Product Images, Checkout, Store Notice and Add to Cart Behavior.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Mini Cart, Product Badge, Free Shipping Bar, Product Images, Checkout, Store Notice and Add to Cart Behavior"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
 
 The section lists, in this order:
 
@@ -21,8 +19,6 @@ The section lists, in this order:
 | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |
 | [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
 | [**Add to Cart Behavior**](#add-to-cart-behavior) | What happens after a product is added to the cart. |
-
-`TODO(verify): the position of Product Images, Checkout and Store Notice. The code (theme-options/woocommerce/general.php, priorities 20 to 22) and KALIUM-5.md place them after Free Shipping Bar; WOOCOMMERCE.md §1.1 says "at 1 to 3, ahead of" Mini Cart.`
 
 ***
 

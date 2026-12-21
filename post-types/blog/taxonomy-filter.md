@@ -8,9 +8,7 @@ description: >-
 
 The **Taxonomy Filter** lists the terms of a taxonomy, such as your categories, as links above the posts. A click narrows the posts to that term in place. This page covers adding one, where it can go, its options and styles, and how it works with Load More.
 
-{% hint style="warning" %}
-Screenshot needed: a blog archive on the site with a Taxonomy Filter of categories above the posts, one category active and Post Count on.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/taxonomy-filter-archive.png" alt="A blog category archive with a Taxonomy Filter of categories above the posts, Magazine active and post counts shown"><figcaption><p>Taxonomy Filter on a blog archive</p></figcaption></figure>
 
 ***
 
@@ -23,9 +21,7 @@ Screenshot needed: a blog archive on the site with a Taxonomy Filter of categori
 5. Drag the filter above the **Posts Loop**.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Taxonomy Filter's Content tab in the dock, with Taxonomy set to Categories and the Behavior section below.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/taxonomy-filter-settings.png" alt="The Taxonomy Filter's Content tab in the dock, with Taxonomy set to Categories, Direction, Show All, Show All Text, Label and Child Terms"><figcaption><p>Taxonomy Filter, Content tab</p></figcaption></figure>
 
 {% hint style="info" %}
 In the Customizer preview, a click on a filter link loads the page. On your site, the posts change in place.

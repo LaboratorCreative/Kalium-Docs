@@ -8,9 +8,7 @@ description: >-
 
 **Kalium** -> **Settings** -> **Template Parts** holds three switches. The first decides whether the whole Template Parts system exists; the other two are about Snippets and only show while it is on.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Template Parts showing Template Parts Extension, Snippet Files with its folder path, and Snippets Safe Mode.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/template-parts-settings.png" alt="The Template Parts settings with Template Parts Extension, Snippet Files with its folder path marked Writable, and Snippets Safe Mode"><figcaption><p>Kalium -> Settings -> Template Parts</p></figcaption></figure>
 
 ***
 

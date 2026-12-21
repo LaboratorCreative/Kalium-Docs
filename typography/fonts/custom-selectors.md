@@ -23,9 +23,7 @@ For most text you don't need a custom selector. **Appearance** -> **Customize** 
 7. Optional: set **Text Transform**, **Font Size**, **Line Height** and **Letter Spacing**.
 8. Click **Save Changes**.
 
-{% hint style="warning" %}
-Screenshot needed: Custom Selectors on a font's edit screen, one row with a predefined entry and a typed selector in CSS Selector, a variant chosen, a Font Size set, and the device buttons above the table.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-selectors-row.png" alt="Custom Selectors with one row; Add New Selector (1), the CSS Selector holding Headings and .my-class (2), the Font Variant (3) and the Font Size (4) are marked"><figcaption><p>Custom Selectors</p></figcaption></figure>
 
 One row can hold several selectors. A row whose **CSS Selector** is empty is dropped when you save.
 

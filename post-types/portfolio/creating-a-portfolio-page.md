@@ -43,15 +43,11 @@ You can then change additional settings for that page's output.
 
 Go to your WordPress dashboard and under **Pages** from the left-hand menu, and click **Add New** **Page** to create a new page.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled, Template set to Portfolio Page in the Page panel, and Parameters and Options showing Portfolio Settings.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-template.png" alt="The block editor on a page titled Our Projects, with steps marked: 1 Template set to Portfolio Page in the Page panel, 2 the Portfolio Settings tab of Parameters and Options"><figcaption><p>Template -> Portfolio Page</p></figcaption></figure>
 
 After selecting Portfolio Page template, click on **Parameters and Options** -> **Portfolio Settings** to override the options that you need:
 
-{% hint style="warning" %}
-Screenshot needed: Parameters and Options -> Portfolio Settings, General Details tab (Show Title & Description, Custom Query, Masonry Style Portfolio, Default Filter Category).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-portfolio-settings.png" alt="Parameters and Options -> Portfolio Settings on the General Details tab, with Show Title & Description, Custom Query, Masonry Style Portfolio and Default Filter Category"><figcaption><p>Parameters and Options -> Portfolio Settings -> General Details</p></figcaption></figure>
 
 * **Show Title & Description:** Shows or hides the portfolio title and description [defined here](portfolio-page.md#title-and-description). Turn it off if you have custom content to display above the portfolio.
 * **Custom Query:** A query builder that selects the items that appear on that page only.
@@ -108,9 +104,7 @@ Go to your WordPress dashboard and under **Pages** from the left-hand menu, and 
 1. Enter a title for your portfolio page (e.g., "Portfolio" or "Our Projects").
 2. Click the **Edit with Elementor** button to start customizing your page with Elementor.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled and the Edit with Elementor button in the toolbar.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-elementor-button.png" alt="The block editor on a new page with steps marked: 1 the page title, 2 the Edit with Elementor button in the toolbar"><figcaption><p>Edit with Elementor</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -156,54 +150,44 @@ Go to your WordPress dashboard, select **Pages** from the left-hand menu, and cl
 
 Enter a title for your portfolio page (e.g., "Portfolio" or "Our Work").
 
-Click the **WPBakery** button to start customizing your page with the WPBakery Page Builder.
+Click **WPBakery Page Builder** in the editor's top bar.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled and the WPBakery Page Builder button in the toolbar.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-wpbakery-button.png" alt="The block editor on a new page with a note on the WPBakery Page Builder button in the toolbar"><figcaption><p>WPBakery Page Builder</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Choose Editor
 
-Choose between **Backend** or **Frontend** editor. For this example, we'll use the Backend editor.
+WPBakery opens in its **Backend Editor**, which this example uses. The buttons under the title switch to the **Frontend Editor** or back to the **Gutenberg Editor**. **Classic Mode** returns to the plain WordPress editor, and the button then reads **Backend Editor**.
 
-{% hint style="warning" %}
-Screenshot needed: the classic page editor with the WPBakery Backend Editor and Frontend Editor buttons.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-wpbakery-editors.png" alt="The classic page editor with the WPBakery Backend Editor, Frontend Editor and Gutenberg Editor buttons below the title"><figcaption><p>WPBakery editor buttons</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Select Layout
 
-Choose the **Default Layout** for your portfolio page.
-
-<figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Select Layout.jpg" alt=""><figcaption></figcaption></figure>
+If WPBakery asks for a layout, choose **WordPress theme**. **Blank page canvas** leaves out the theme's header and footer.
 {% endstep %}
 
 {% step %}
 ### Add Portfolio Widget
 
-Click the **+ Add Element** button.
+Click **Add element**.
 
 In the popup that appears:
 
 1. Switch to the **Laborator** tab and select **Portfolio**.
 2. Alternatively, use the search bar to find the element directly.
 
-{% hint style="warning" %}
-Screenshot needed: the WPBakery Backend Editor on an empty page with the Add Element button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-wpbakery-add-element.png" alt="The WPBakery Backend Editor on an empty page, showing the Add element and Add template buttons"><figcaption><p>WPBakery Backend Editor</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Customize the Portfolio Widget
 
-Set the options in the **Portfolio** widget to overwrite the layout and style of the **Portfolio Page** under the Customizer. Click **Save Changes** to apply your settings.
+Set the options in the **Portfolio** widget to overwrite the layout and style of the **Portfolio Page** under the Customizer. Click **Save changes** to apply your settings.
 
-{% hint style="warning" %}
-Screenshot needed: the WPBakery Portfolio Settings dialog, General tab (Portfolio, Title tag, Title, Description, Category Filter, Default filter category), over the page editor.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-portfolio-page-wpbakery-portfolio-dialog.png" alt="The WPBakery Portfolio element dialog on its General tab, with Title tag, Title, Description, Category Filter and Default filter category, over the page editor"><figcaption><p>Portfolio element -> General</p></figcaption></figure>
 
 <div><figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Settings 2.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Settings 3.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 {% endstep %}

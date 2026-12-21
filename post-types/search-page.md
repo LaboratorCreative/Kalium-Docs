@@ -8,9 +8,7 @@ description: >-
 
 When a visitor searches your site, Kalium shows the results in the Search Page layout, each result in a Search Result Card. This page covers the layout and its elements, the card, which post types a search lists, and search views.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Search Page with the builder docked under a search preview, showing the Search Title, Search Summary and Posts Loop rows, and the Search Results Loop heading with the Search Result Card link and Exclude Post Types below.
-{% endhint %}
+<figure><img src="../.gitbook/assets/search-page-overview.png" alt="The Customizer at Search Page: 1 marks Search Layout, 2 the builder docked under the search preview with the Search Title, Search Summary and Posts Loop rows, 3 the Search Results Loop heading with the Search Result Card link, 4 Exclude Post Types"><figcaption><p>Appearance -> Customize -> Search Page</p></figcaption></figure>
 
 ***
 

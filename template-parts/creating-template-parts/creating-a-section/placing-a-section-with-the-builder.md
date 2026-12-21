@@ -8,9 +8,7 @@ description: >-
 
 The builder's **Section** element prints a section at its spot in a layout. This page covers its settings, where it's offered, and placing a section on the product page.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> Product Page with the builder docked, a Section element below Add to Cart in the summary column, and its settings open showing Section, Respect Its Conditions and Use Its Container.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/placing-a-section-with-the-builder-product-page.png" alt="The Product Page layout in the builder dock with a Section element below Add to Cart (2) and its settings open, the chosen section marked (1), with Respect Its Conditions and Use Its Container"><figcaption><p>Appearance -> Customize -> WooCommerce -> Product Page</p></figcaption></figure>
 
 ***
 

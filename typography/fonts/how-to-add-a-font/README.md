@@ -23,13 +23,9 @@ For the other sources, see [Adding Adobe Fonts](adding-adobe-fonts.md), [Adding 
 7. Tick each variant you need, for example Regular and Bold.
 8. Click **Save Changes**.
 
-{% hint style="warning" %}
-Screenshot needed: Add New Font, the Font Source list with Google Fonts selected and its description under Selected Font Source.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/how-to-add-a-font-source.png" alt="Add New Font with Google Fonts selected in the Font Source list and its description under Selected Font Source"><figcaption><p>Kalium -> Typography -> Add Font</p></figcaption></figure>
 
-{% hint style="warning" %}
-Screenshot needed: Edit Font for a Google font, with Select Font on the left and Select Variants on the right, two variants ticked.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/how-to-add-a-font-google.png" alt="Edit Font for a Google font: the font search (1), Inter selected (2) and the Regular (3) and Italic (4) variants ticked"><figcaption><p>Edit Font: Google Fonts</p></figcaption></figure>
 
 The page reloads with the notice "Font updated." A Premium font, or a Google font while **Pull Google Fonts** is on, downloads its files to your server when you save.
 
@@ -68,9 +64,7 @@ Tick a box, then choose the variant it uses from the list in that box. Click **S
 
 A Sitewide or Headings font gives way to **Base Font** or **Headings Font** in the Customizer once you change that setting. See [How fonts and Customizer settings meet](../custom-selectors.md#how-fonts-and-customizer-settings-meet).
 
-{% hint style="warning" %}
-Screenshot needed: Apply Font on a font's edit screen, with its "Optional" subtitle and the Sitewide, Headings and Paragraphs boxes unticked.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/how-to-add-a-font-apply-font.png" alt="Apply Font on a font's edit screen with its Optional subtitle and the Sitewide, Headings and Paragraphs boxes"><figcaption><p>Apply Font</p></figcaption></figure>
 
 ***
 

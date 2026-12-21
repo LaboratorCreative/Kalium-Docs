@@ -16,9 +16,7 @@ A font's **Advanced Options** decide where it loads and how. This page covers wh
 
 **Conditional Loading** opens on the left, and **Other Options** on the right. Change what you need, then click **Save Changes**.
 
-{% hint style="warning" %}
-Screenshot needed: a font's Advanced Options open, with Conditional Loading holding one statement (Page Type, is, Front Page) and Other Options showing Font preload, Import font and Font status.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/advanced-settings-options.png" alt="A font's Advanced Options with one Conditional Loading statement, Page Type is Front Page, and Font preload, Import font and Font status under Other Options"><figcaption><p>Advanced Options</p></figcaption></figure>
 
 ***
 

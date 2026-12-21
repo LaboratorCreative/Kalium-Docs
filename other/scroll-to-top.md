@@ -13,9 +13,7 @@ To show it on your site:
 3. Click the arrow beside the switch to open its settings.
 4. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> General in Kalium 5, with the Scroll to Top switch turned on.
-{% endhint %}
+<figure><img src="../.gitbook/assets/scroll-to-top-switch.png" alt="The General panel with the Scroll to Top switch turned on, marked 2, and the arrow beside it, marked 3"><figcaption><p>Appearance -> Customize -> General</p></figcaption></figure>
 
 Once it's on, the button shows across the whole site whenever its trigger is met.
 
@@ -49,9 +47,7 @@ The **Style** tab groups the button's look into four sections:
 * **Border**: **Border** and **Border Radius**. The radius starts on the **Circle** token, 50%, so the button is round.
 * **Box Shadow**: **Normal** and **Hover**. A **Normal** shadow stays on hover until **Hover** sets its own.
 
-{% hint style="warning" %}
-Screenshot needed: General -> Scroll to Top, Style tab, showing the Color, Size & Spacing, Border and Box Shadow sections.
-{% endhint %}
+<figure><img src="../.gitbook/assets/scroll-to-top-style-tab.png" alt="The Scroll to Top Style tab with the Color, Size & Spacing, Border and Box Shadow sections"><figcaption><p>General -> Scroll to Top -> Style</p></figcaption></figure>
 
 {% content-ref url="../styling/style-tokens/README.md" %}
 [README.md](../styling/style-tokens/README.md)

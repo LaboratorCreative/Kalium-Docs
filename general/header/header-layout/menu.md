@@ -10,9 +10,7 @@ The **Menu** element prints a WordPress menu in a header, a footer or a menu pan
 
 The settings every element shares, such as **Visible On**, Margin and **Custom CSS**, are on [Element Settings](../../../builder/element-settings.md).
 
-{% hint style="warning" %}
-Screenshot needed: a header Menu element's settings, Content tab, showing Menu, Direction, Include Submenus and the Submenu section.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/menu-content-tab.png" alt="The Menu element's settings, Content tab, showing Menu, Direction, Include Submenus and the Submenu section"><figcaption><p>Menu element, Content tab</p></figcaption></figure>
 
 ***
 
@@ -109,9 +107,7 @@ The Style tab's **Links** section starts with **Display**:
 * **Animated**: the links take the **Link Style** set in **Appearance** -> **Customize** -> **Styling** -> **Links**, such as **Underline**, **Swap** or **Fill**. **Animation in Submenu**, on by default, applies it to the submenus too. See [Link Styles](../../../styling/link-styles.md).
 * **Buttons**: each top-level item is a button, in the theme's button colors. **Buttons in Submenu**, off by default, makes the submenu items buttons too.
 
-{% hint style="warning" %}
-Screenshot needed: the Menu's Style tab, Links section, showing the three Display wireframes.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/menu-style-links-display.png" alt="The Menu element's Style tab with the Links section open, showing the Plain, Animated and Buttons wireframes of Display"><figcaption><p>Menu element, Style tab, Links section</p></figcaption></figure>
 
 The rest of the **Links** section:
 

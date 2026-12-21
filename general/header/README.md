@@ -10,9 +10,7 @@ Every header in Kalium is built in the Customizer with the builder. This page sh
 
 To open it, go to **Appearance** -> **Customize** -> **Header**.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> Header, listing the Global Header switch, one custom header switch and the Add Header button.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/header-list.png" alt="The Header section of the Customizer, listing Global Header, a custom header named Page Header (4.x) with its switch, and the Add Header button"><figcaption><p>Appearance -> Customize -> Header</p></figcaption></figure>
 
 ***
 

@@ -8,9 +8,7 @@ description: >-
 
 The Archive Page is the layout of the pages that list your posts. This page covers its templates, its elements, how the Posts Loop picks and arranges posts, pagination, and giving some archives a layout of their own.
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer at Blog -> Archive Page, with the Archive Layout card in the sidebar, the Posts Loop heading with its Post Card link, and the builder docked under the preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/archive-page-overview.png" alt="The Customizer at Blog -> Archive Page, with the Archive Layout card in the sidebar and the builder docked under the preview"><figcaption><p>Appearance -> Customize -> Blog -> Archive Page</p></figcaption></figure>
 
 ***
 
@@ -59,9 +57,7 @@ To apply a template:
 
 A template replaces the whole layout. It doesn't change the Post Card. See [Templates](../../builder/README.md#templates).
 
-{% hint style="warning" %}
-Screenshot needed: the Templates tab of Blog -> Archive Page, showing Standard, Sidebar and Grid.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/archive-page-templates.png" alt="The Templates tab of Blog -> Archive Page, with the Templates tab marked 1 and the Standard tile marked 2, next to Sidebar and Grid"><figcaption><p>Blog -> Archive Page -> Templates</p></figcaption></figure>
 
 ***
 
@@ -124,9 +120,7 @@ The Posts Loop always holds three parts, in this order. You can't remove them or
 * **Pagination**, the links to the next pages. Click **Hide** in its settings to show no pagination.
 * **No Posts**, the message shown when there are no posts. Click **Hide** in its settings to show nothing.
 
-{% hint style="warning" %}
-Screenshot needed: the Posts Loop open in the dock, showing its Query, Pagination and No Posts parts.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/archive-page-posts-loop.png" alt="The Posts Loop in the dock, showing its Query, Pagination and No Posts parts"><figcaption><p>Posts Loop</p></figcaption></figure>
 
 ***
 

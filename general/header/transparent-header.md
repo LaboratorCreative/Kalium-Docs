@@ -20,9 +20,7 @@ A transparent header lies over the top of the page instead of sitting above it, 
 6. Check the **Display Conditions**.
 7. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a header's Transparent Header subsection, showing Spacing, Display Conditions with its General Page Is Entire Site rule, and Enable On.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/transparent-header-settings.png" alt="The Transparent Header subsection of the Global Header, showing Spacing, Display Conditions with the rule General Page, Is, Entire Site, and Enable On"><figcaption><p>Appearance -> Customize -> Header -> Global Header -> Transparent Header</p></figcaption></figure>
 
 The **Display Conditions** start on **General Page** **Is** **Entire Site**. Turning on **Transparent Header** makes the header transparent on every page until you narrow the conditions.
 
@@ -80,9 +78,7 @@ Turning on **Transparent Header** adds a **Transparent Header** section to each 
 5. Set the colors you need.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a header row's Style tab with the Transparent Header section open, showing Background, Text, Links, Menu Links and Border.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/transparent-header-row-style.png" alt="The Main row's Style tab with the Transparent Header section open, showing Background, Text, Links, Menu Links and Border"><figcaption><p>A header row's Style tab, Transparent Header section</p></figcaption></figure>
 
 | Row or element | Transparent Header options |
 | --- | --- |

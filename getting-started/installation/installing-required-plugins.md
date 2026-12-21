@@ -25,9 +25,7 @@ Each card shows the version Kalium offers, the plugin's author and a button for 
 
 Some starter sites need other plugins too, such as Elementor or WooCommerce. The starter site's install dialog installs them for you.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Plugins (Bundled Plugins), showing the four plugin cards with their Premium badges.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/installing-required-plugins-bundled-plugins.png" alt="The Bundled Plugins screen with the ACF Pro, WPB Page Builder, Slider Revolution and Layer Slider cards, each with a Premium badge"><figcaption><p>Kalium -> Plugins</p></figcaption></figure>
 
 ### Installing and Updating a Plugin
 

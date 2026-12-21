@@ -19,9 +19,7 @@ description: >-
 
 The preview loads your latest page. The view every page uses until you add another is **Default Page**.
 
-{% hint style="warning" %}
-Screenshot needed: Customize -> Pages open, with the Page Layout card in the sidebar, the dock at the bottom and a page in the preview.
-{% endhint %}
+<figure><img src="../.gitbook/assets/pages-overview.png" alt="Customize -> Pages open, with the Page Layout card in the sidebar, the dock at the bottom and a page in the preview"><figcaption><p>Appearance -> Customize -> Pages</p></figcaption></figure>
 
 How the dock, rows, columns and devices work is covered on [How the Builder Works](../builder/README.md).
 
@@ -52,9 +50,7 @@ To apply a template:
 4. Confirm *Replace current builder content?*.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the dock's Templates tab for Pages, showing the Standard, Title, Hero and Hero Image tiles.
-{% endhint %}
+<figure><img src="../.gitbook/assets/pages-templates.png" alt="The dock's Templates tab for Pages, with the Templates tab marked 1 and the Standard tile marked 2, next to Title, Hero and Hero Image"><figcaption><p>Pages -> Templates</p></figcaption></figure>
 
 In every template, the content sits in a **Full Width** group. The content's blocks keep the site's width, while full-width blocks, and the full-width rows of a page built with Elementor or WPBakery, run the full width of the window.
 
@@ -106,9 +102,7 @@ The last view that is switched on and whose conditions match wins. Pages no view
 
 Each page has a **Kalium** sidebar in the block editor. To open it, click the Kalium icon in the editor's top bar, or choose it from the editor's options menu (⋮). These panels change how the page is laid out:
 
-{% hint style="warning" %}
-Screenshot needed: the block editor on a page with the Kalium sidebar open, showing the Layout panel with Custom Container Width on and the Header and Footer panels.
-{% endhint %}
+<figure><img src="../.gitbook/assets/pages-kalium-sidebar.png" alt="The Kalium sidebar on a page, with Custom Container Width on in the Layout panel, and the Header and Footer panels"><figcaption><p>Kalium sidebar -> Layout</p></figcaption></figure>
 
 #### Layout
 

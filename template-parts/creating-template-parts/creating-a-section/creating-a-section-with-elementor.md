@@ -50,9 +50,7 @@ The **Content Section** widget places a section in an Elementor page, with no Pl
 
 <figure><img src="../../../.gitbook/assets/elementor-2.jpg" alt=""><figcaption></figcaption></figure>
 
-{% hint style="warning" %}
-Screenshot needed: the Content Section widget's Section panel in Elementor, showing Display Section, Edit Section and Check Display Conditions.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/creating-a-section-with-elementor-widget.png" alt="The Content Section widget panel in Elementor, with Display Section (1) and Check Display Conditions (2) marked and the Edit Section button"><figcaption><p>Content Section widget in Elementor</p></figcaption></figure>
 
 The widget's **Section** panel holds:
 

@@ -24,9 +24,7 @@ The shipped templates don't place it, so you add it yourself:
 4. Choose a **Style** (see below), or keep **Global**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Checkout Steps element's Content tab, with the Style choices (Global, Classic, Stepper, Progress Bar, Pills) and Completed Icon.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/checkout-steps-element.png" alt="The Checkout Steps element's Content tab, with the Style choices Global, Classic, Stepper, Progress Bar and Pills, and Completed Icon"><figcaption><p>Checkout Steps element, Content tab</p></figcaption></figure>
 
 A layout holds one Checkout Steps element. Add it to each page you want it on, since the cart, the checkout and the thank you page have layouts of their own. The element shares the settings every element has, such as **Visible On**. See [Element Settings](../../../builder/element-settings.md).
 
@@ -89,9 +87,7 @@ Two options in WooCommerce's Checkout section apply to every Checkout Steps elem
 4. Choose a **Type**: **Classic**, **Stepper**, **Progress Bar** or **Pills**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the Checkout section's Checkout Steps heading, with Step Numbers on and the four Type choices.
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/checkout-steps-options.png" alt="The Checkout section's Checkout Steps heading, with Step Numbers turned on and the Type choices Classic, Stepper, Progress Bar and Pills"><figcaption><p>WooCommerce -> General Settings -> Checkout</p></figcaption></figure>
 
 * **Step Numbers** numbers the steps of every element, whatever its Style. On by default.
 * **Type** is the look of every element whose **Style** is **Global**. **Classic** by default. It shows while **Step Numbers** is on.

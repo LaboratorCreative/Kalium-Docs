@@ -19,9 +19,7 @@ The builder works the same way in every layout. [How the Builder Works](../../bu
 
 The builder opens in a dock under the preview, showing the footer's rows. **Hide Builder**, in the sidebar, folds the dock down when you need more of the preview.
 
-{% hint style="warning" %}
-Screenshot needed: the Global Footer open, with the docked builder showing the Standard template's row with its two columns, and the Add Row or Group button under it.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/adding-editing-content-footer-builder.png" alt="The Global Footer's docked builder showing the Standard template's row, with a Text element in the first column and Global Social Icons in the second, and the Add Row or Group button under it"><figcaption><p>Footer builder</p></figcaption></figure>
 
 ***
 
@@ -73,9 +71,7 @@ A column takes any element except another column. To split a column, add a **Row
 4. Change its settings.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the add list open on a footer column, showing the Core, Site and Shop groups.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/adding-editing-content-add-list.png" alt="The add list open on a footer column, scrolled to show the last Core elements and the Site and Shop groups, with the column's plus button marked 1"><figcaption><p>Add list on a footer column</p></figcaption></figure>
 
 A column stacks its elements from top to bottom. To lay them side by side, set the column's **Direction** to **Row**, or put them in a **Group**.
 
@@ -142,9 +138,7 @@ A **Widget Area** element prints the widgets of one of the site's widget areas. 
 5. Optional: set **Widgets Per Row** for each device, from 1 to 6.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: a Widget Area element's settings in a footer, with the Widget Area list open and Widgets Per Row.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/adding-editing-content-widget-area.png" alt="A Widget Area element's settings in the footer builder, with Widget Area set to Footer Widget Area 1, its help text, and Widgets Per Row"><figcaption><p>Widget Area settings</p></figcaption></figure>
 
 {% hint style="warning" %}
 Pick an area in **Widget Area**: its **Default** choice is a page layout's own widget area, which a footer doesn't have, so it prints nothing here.
@@ -165,9 +159,7 @@ Kalium registers six areas for the footer, **Footer Widget Area 1** to **Footer 
 3. Add blocks to it.
 4. Click **Update**.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Widgets with Footer Widget Area 1 open and a few blocks inside it.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/adding-editing-content-footer-widgets.png" alt="Appearance -> Widgets with Footer Widget Area 1 open, holding a Group block with the store address"><figcaption><p>Appearance -> Widgets</p></figcaption></figure>
 
 You can also edit widgets in **Appearance** -> **Customize** -> **Widgets**. Once a widget area is placed in the footer, its content changes from the Widgets screen alone, with no change to the footer's layout.
 

@@ -10,9 +10,7 @@ When a plugin such as ACF, CPT UI or JetEngine, or your own code, registers a po
 
 Which post types Kalium lists, and the switches each one gets, are covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md) under Theme Settings.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize with the Content group listing Pages, Blog and a custom post type such as Books, and the Books section open showing Archive Page and Single Page.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-post-types-content-group.png" alt="The Customizer's Content group listing Pages, Blog, Books, Portfolio, Case Studies and Search Page"><figcaption><p>Appearance -> Customize -> Content</p></figcaption></figure>
 
 ***
 

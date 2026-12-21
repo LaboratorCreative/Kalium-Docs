@@ -9,9 +9,7 @@ description: >-
 
 This page covers the Custom Post Types section of the Kalium settings: which post types it lists, the switches each one gets, and how it shares post types with Portfolio. Designing the layouts themselves is covered in [Custom Post Types](../../post-types/custom-post-types/README.md) under Post Types.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Custom Post Types with Custom Post Types Extension on and one post type group open, showing Manage Projects and, in the box under it, Featured Video, Featured Slider, Post Likes, Archive Widget Area and Single Widget Area.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/custom-post-types-settings.png" alt="The Custom Post Types settings with Custom Post Types Extension on and the Books post type group showing Manage Books and, in the box under it, Featured Video, Featured Slider, Post Likes, Archive Widget Area and Single Widget Area"><figcaption><p>Kalium -> Settings -> Custom Post Types</p></figcaption></figure>
 
 ***
 

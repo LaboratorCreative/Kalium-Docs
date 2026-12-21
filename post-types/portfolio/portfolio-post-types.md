@@ -30,9 +30,7 @@ Nothing is shared with the Portfolio post type. Your Case Studies can use the Ca
 3. Reload the page to see the post type's own settings.
 4. Open or reload the Customizer. Its Portfolio section is there.
 
-{% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Portfolio with Portfolio Post Types holding Portfolio and a second post type such as Case Studies, and that post type's group below.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/portfolio-post-types-settings.png" alt="Kalium -> Settings -> Portfolio with steps marked: 1 the Portfolio tab, 2 Portfolio Post Types holding Portfolio and Case Studies, with the Case Studies group below"><figcaption><p>Kalium -> Settings -> Portfolio</p></figcaption></figure>
 
 **Portfolio Post Types** shows while **Portfolio Extension** is on.
 

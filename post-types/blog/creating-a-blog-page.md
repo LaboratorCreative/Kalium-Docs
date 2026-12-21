@@ -14,9 +14,7 @@ If you don't want your home page to list your posts, create a separate page for 
 2. Enter a title for your blog page, such as "Blog", "Thoughts" or "News".
 3. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled "Blog", ready to publish, with the Kalium sidebar available.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-new-page.png" alt="The block editor with a new page titled Blog, with the title marked 1 and the Publish button marked 2, and the Kalium icon in the top bar"><figcaption><p>Pages -> Add New Page</p></figcaption></figure>
 
 ### Set it as the posts page
 
@@ -49,9 +47,7 @@ The **Blog Posts** widget lists posts on any page you build with Elementor, in a
 2. Enter a title, for example "Blog" or "Latest News".
 3. Click **Edit with Elementor**.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled and the Edit with Elementor button in the toolbar.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-elementor-button.png" alt="The block editor with a new page titled Blog, with the title marked 1 and the Edit with Elementor button marked 2"><figcaption><p>Edit with Elementor</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -79,9 +75,7 @@ The widget's **Content** tab has two sections.
 
 Choose which posts show, for example by category, tag or author, how many, and in what order.
 
-{% hint style="warning" %}
-Screenshot needed: the Blog Posts widget in Elementor, Content tab, with the Layout section open showing Card Template, Columns, Gap and Masonry Mode, and the Query section below it.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-elementor-widget.png" alt="The Blog Posts widget in Elementor on the Content tab, with the Layout section open showing Card Template, Columns, Gap and Masonry Mode, and the Query section below"><figcaption><p>Elementor -> Blog Posts -> Content</p></figcaption></figure>
 
 The widget has no **Style** tab. The cards look the way their card template is built. To change a card, edit it in the builder. See [Post Card](post-card.md).
 {% endstep %}
@@ -105,50 +99,41 @@ The **Blog Posts** element lists posts on any page you build with WPBakery Page 
 
 1. Go to **Pages** -> **Add New Page**.
 2. Enter a title, for example "Blog" or "Latest News".
-3. Click the **WPBakery** button.
+3. Click **WPBakery Page Builder** in the editor's top bar.
 
-{% hint style="warning" %}
-Screenshot needed: the block editor with a new page titled, and the WPBakery Page Builder button in the toolbar
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-wpbakery-button.png" alt="The block editor with a new page titled Blog, with the title marked 1 and the WPBakery Page Builder button marked 2"><figcaption><p>WPBakery Page Builder button</p></figcaption></figure>
 
-4. Choose the **Backend** or **Frontend** editor. This example uses the Backend editor.
+4. WPBakery opens in its **Backend Editor**, which this example uses. The buttons under the title switch to the **Frontend Editor** or back to the **Gutenberg Editor**. **Classic Mode** returns to the plain WordPress editor, and the button then reads **Backend Editor**.
 
-{% hint style="warning" %}
-Screenshot needed: the page edit screen with WPBakery's Backend Editor and Frontend Editor buttons
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-wpbakery-editors.png" alt="The page edit screen with WPBakery's Backend Editor button marked 1, next to Frontend Editor and Gutenberg Editor"><figcaption><p>Backend Editor and Frontend Editor</p></figcaption></figure>
 
-5. Choose the **Default Layout**.
-
-<figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-3.jpg" alt=""><figcaption></figcaption></figure>
+5. If WPBakery asks for a layout, choose **WordPress theme**. **Blank page canvas** leaves out the theme's header and footer.
 {% endstep %}
 
 {% step %}
 ### Add the Blog Posts element
 
-1. Click **+ Add Element**.
+1. Click **Add element**.
 2. Open the **Laborator** tab, or search by name.
 3. Click **Blog Posts**.
 
-{% hint style="warning" %}
-Screenshot needed: WPBakery's Add Element dialog on the Laborator tab with Blog Posts highlighted, on a Kalium 5 site.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-wpbakery-add-element.png" alt="WPBakery's Add Element dialog with the Laborator tab marked 1 and the Blog Posts element marked 2"><figcaption><p>Add Element -> Laborator</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Configure the element
 
-* **Blog Query**: which posts show, how many, and in what order.
+The **Query** tab sets which posts show, how many, and in what order. The **General** tab holds the layout:
+
 * **Columns**: 1 to 6 columns, 3 by default.
 * **Gap**: the space between the cards, in pixels.
 * **Card Template**: **Same as Blog Archive**, one of the eight built-in card templates, or one you saved. **Lisbon** is the default.
 * **Masonry**: lays the cards out in a masonry grid.
 * **More Link**: adds a button after the posts, for example to your blog page.
 
-Click **Save Changes**.
+Click **Save changes**.
 
-{% hint style="warning" %}
-Screenshot needed: the Blog Posts element's settings in WPBakery, showing Blog Query, Columns, Gap, Card Template, Masonry and More Link.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/creating-a-blog-page-wpbakery-settings.png" alt="The Blog Posts element's settings in WPBakery on the General tab, showing Columns, Gap, Card Template, Masonry and More Link, with the Query tab beside it"><figcaption><p>Blog Posts element settings</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

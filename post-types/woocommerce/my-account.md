@@ -8,9 +8,7 @@ description: >-
 
 Kalium lays out WooCommerce's account pages in the builder, with three layouts: one for visitors who log in or register, one for logged-in customers, and one for the page that confirms an order. This page covers the three layouts, their **Layout Builder** switches, their elements and views.
 
-{% hint style="warning" %}
-Screenshot needed: Appearance -> Customize -> WooCommerce -> My Account, listing Login/Register Page, Account Page and Thank You Page.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/my-account-sections.png" alt="The Customizer's My Account group listing Login/Register Page, Account Page and Thank You Page"><figcaption><p>Appearance -> Customize -> WooCommerce -> My Account</p></figcaption></figure>
 
 ***
 
@@ -77,9 +75,7 @@ In the **Image** template, the **Image** shows Kalium's illustration until you p
 
 The image's column is visible on desktops alone, so the forms take the full width on tablets and phones. To show it there too, change the column's **Visible On**. See [Visibility per device](../../builder/element-settings.md#visibility-per-device).
 
-{% hint style="warning" %}
-Screenshot needed: the Login/Register Page with the Image template, the forms on the left and the image on the right, in the Customizer preview.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/my-account-login-image.png" alt="The Login/Register Page with the Image template in the Customizer preview: the login form on the left and an illustration on the right"><figcaption><p>Login/Register Page, Image template</p></figcaption></figure>
 
 #### The elements
 
@@ -106,9 +102,7 @@ The preview shows your own account.
 
 **Templates** has one layout, **Standard**: the **Account Navigation**, a fifth of the row wide, beside **Notices** and the **Account Content**. On tablets and phones they stack.
 
-{% hint style="warning" %}
-Screenshot needed: the Account Page's Standard template in the Customizer preview, with the profile and links on the left and the dashboard on the right.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/my-account-account-page.png" alt="The Account Page's Standard template in the Customizer preview: the profile and account links on the left, the dashboard on the right"><figcaption><p>Account Page, Standard template</p></figcaption></figure>
 
 #### The elements
 
@@ -141,9 +135,7 @@ The preview shows the confirmation of your own latest order, or the message alon
 
 The layout shows only where WooCommerce shows the order's details. Where WooCommerce asks the customer to log in, or to confirm their email address before showing the order, its own message and form show instead.
 
-{% hint style="warning" %}
-Screenshot needed: the Thank You Page's Standard template in the Customizer preview, with an order's message, overview and details.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/my-account-thank-you-page.png" alt="The Thank You Page's Standard template in the Customizer preview: the order received message, the order overview and the order details"><figcaption><p>Thank You Page, Standard template</p></figcaption></figure>
 
 #### The elements
 

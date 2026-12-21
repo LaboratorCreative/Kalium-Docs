@@ -8,9 +8,7 @@ description: >-
 
 Kalium lays out the header, the footer, pages, the blog, custom post types, the search page and the store with one drag-and-drop builder. This page covers where it opens, how a layout is put together, templates, saving and per-device editing.
 
-{% hint style="warning" %}
-Screenshot needed: the Customizer at Blog -> Archive Page, with the Builder, Templates and Hide Builder card in the sidebar and the builder docked under the preview, showing two rows with their columns and elements.
-{% endhint %}
+<figure><img src="../.gitbook/assets/builder-overview.png" alt="The Customizer at Blog -> Archive Page, with the Archive Layout card in the sidebar and the builder docked under the preview, showing rows with their columns and elements"><figcaption><p>Appearance -> Customize -> Blog -> Archive Page</p></figcaption></figure>
 
 ***
 
@@ -186,9 +184,7 @@ Click the cog on a row's title bar to open its settings. The **Content** tab hol
 | **S** | 936px wide |
 | **Custom** | As wide as **Max Container Width**, from 600 to 2600px |
 
-{% hint style="warning" %}
-Screenshot needed: a row's settings open in the dock, Content tab, showing Horizontal Gap, Vertical Gap and the Container section with the seven Container Width choices.
-{% endhint %}
+<figure><img src="../.gitbook/assets/builder-row-settings.png" alt="A row's settings in the dock on the Content tab, with the Container section open showing the seven Container Width choices"><figcaption><p>Row settings, Content tab</p></figcaption></figure>
 
 The **Style** tab sets the row's **Text**, **Headings** and **Links** colors and its **Background**. A header or footer row has a few more, such as **Menu Links**. The settings every element shares, from **Margin** to **Custom CSS**, are on [Element Settings](element-settings.md).
 
@@ -209,9 +205,7 @@ Every layout can start from a ready-made template. Applying one replaces the who
 5. Change anything you like in the **Builder** tab, which opens by itself.
 6. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: the dock's Templates tab for Blog -> Single Page, showing the template tiles.
-{% endhint %}
+<figure><img src="../.gitbook/assets/builder-templates-tab.png" alt="The dock's Templates tab for Blog -> Single Page, with the Templates tab marked 1 and the Standard tile marked 2"><figcaption><p>Blog -> Single Page -> Templates</p></figcaption></figure>
 
 {% hint style="warning" %}
 Every row, column, element and setting of the current layout is replaced. Until you click **Publish**, the site keeps the old layout.
