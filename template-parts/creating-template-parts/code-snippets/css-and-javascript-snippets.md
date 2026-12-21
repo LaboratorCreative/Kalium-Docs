@@ -119,21 +119,41 @@ Now those styles load on shop pages and nowhere else, and every other page on yo
 
 Hiding the page title on one page, here a page called "Contact" whose layout shows the title:
 
+{% stepper %}
+{% step %}
+#### Create the snippet
+
 1. Go to **Kalium** -> **Template Parts**, open the **Snippets** tab and click **Add New**.
 2. In the dialog, click **Create Snippet**.
 3. Name it **Hide title on the contact page**.
-4. Set **Snippet Type** to **CSS**.
-5. Add the code:
+{% endstep %}
+
+{% step %}
+#### Add the code
+
+1. Set **Snippet Type** to **CSS**.
+2. Add the code:
 
 ```css
 .entry-title {
 	display: none;
 }
 ```
+{% endstep %}
 
-6. Leave **Placement** as **Enqueue Scripts**. It's already set.
-7. In **Execute Conditions**, add the condition **Singular Content**, **Is**, **Single Page**, and choose the Contact page.
-8. Click **Publish**.
+{% step %}
+#### Load it on the Contact page only
+
+1. Leave **Placement** as **Enqueue Scripts**. It's already set.
+2. In **Execute Conditions**, add the condition **Singular Content**, **Is**, **Single Page**, and choose the Contact page.
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The title is hidden on that page and nowhere else. `.entry-title` is the class of the **Post Title** element, so on that page the rule also hides any other post titles, such as those in a Blog Posts element.
 

@@ -14,14 +14,35 @@ For most text you don't need a custom selector. **Appearance** -> **Customize** 
 
 ### Add a custom selector
 
+{% stepper %}
+{% step %}
+#### Open the font
+
 1. Go to **Kalium** -> **Typography**.
 2. Click the font's name to open it.
-3. Under **Custom Selectors**, click **Add New Selector**.
-4. Click the **CSS Selector** field of the new row.
-5. Choose a predefined entry from the list, or type a CSS selector, such as `.my-class`, and press Enter.
-6. In **Font Variant**, choose the variant to apply.
-7. Optional: set **Text Transform**, **Font Size**, **Line Height** and **Letter Spacing**.
-8. Click **Save Changes**.
+{% endstep %}
+
+{% step %}
+#### Add a row and its selector
+
+1. Under **Custom Selectors**, click **Add New Selector**.
+2. Click the **CSS Selector** field of the new row.
+3. Choose a predefined entry from the list, or type a CSS selector, such as `.my-class`, and press Enter.
+{% endstep %}
+
+{% step %}
+#### Set the variant and sizes
+
+1. In **Font Variant**, choose the variant to apply.
+2. Optional: set **Text Transform**, **Font Size**, **Line Height** and **Letter Spacing**.
+{% endstep %}
+
+{% step %}
+#### Save the font
+
+Click **Save Changes**.
+{% endstep %}
+{% endstepper %}
 
 <figure><img src="../../.gitbook/assets/custom-selectors-row.png" alt="Custom Selectors with one row; Add New Selector (1), the CSS Selector holding Headings and .my-class (2), the Font Variant (3) and the Font Size (4) are marked"><figcaption><p>Custom Selectors</p></figcaption></figure>
 

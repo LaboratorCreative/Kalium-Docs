@@ -18,18 +18,39 @@ To build a header with Kalium's own elements, such as the logo, menu, search and
 
 ### Build a header
 
+{% stepper %}
+{% step %}
+#### Create the header
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click the **Headers** tab.
 3. Click **Add New**. **Header** is already selected in the dialog.
 4. Click **Create Header**.
-5. Enter a title that says where it's used, for example *Pricing Page Header*.
-6. Build the header in the editor: a logo image, a menu, a button, a row of contact details.
-7. Click the Kalium icon at the top right of the editor. The **Header Settings** sidebar opens.
-8. Under **Display Conditions**, click **Add Condition** and set where the header shows.
-9. Set the **Header Settings** you need. See [Header Settings](#header-settings).
-10. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Name and build it
+
+1. Enter a title that says where it's used, for example *Pricing Page Header*.
+2. Build the header in the editor: a logo image, a menu, a button, a row of contact details.
 
 <figure><img src="../../.gitbook/assets/header-1.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set conditions and settings
+
+1. Click the Kalium icon at the top right of the editor. The **Header Settings** sidebar opens.
+2. Under **Display Conditions**, click **Add Condition** and set where the header shows.
+3. Set the **Header Settings** you need. See [Header Settings](#header-settings).
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 Visit a page your conditions match to see the new header.
 

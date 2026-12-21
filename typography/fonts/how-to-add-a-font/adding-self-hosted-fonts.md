@@ -10,22 +10,44 @@ A Self-Hosted font is one you upload. Its files are served from your own site, s
 
 ### Add the font
 
+{% stepper %}
+{% step %}
+#### Choose Self-Hosted Fonts
+
 1. Go to **Kalium** -> **Typography**.
 2. Click **Add Font**.
 3. Under **Font Source**, choose **Self-Hosted Fonts**.
 4. Click **Continue**.
-5. In **Font Face Name:**, enter the family name, for example "Inter".
-6. Click **Add font variant**.
-7. In **Font Style:**, choose **Normal** or **Italic**.
-8. In **Font Weight:**, choose the weight of the file you upload, for example **Normal (400)**.
-9. Next to **WOFF2 Font File:**, click **Browse**, then upload the file or choose it from the Media Library.
-10. Repeat steps 6 to 9 for each variant, for example Bold.
-11. Optional: under **Apply Font**, tick where the font applies.
-12. Click **Save Changes**.
+{% endstep %}
+
+{% step %}
+#### Name the font
+
+In **Font Face Name:**, enter the family name, for example "Inter".
+{% endstep %}
+
+{% step %}
+#### Add each variant
+
+1. Click **Add font variant**.
+2. In **Font Style:**, choose **Normal** or **Italic**.
+3. In **Font Weight:**, choose the weight of the file you upload, for example **Normal (400)**.
+4. Next to **WOFF2 Font File:**, click **Browse**, then upload the file or choose it from the Media Library.
+
+Repeat this step for each variant, for example Bold.
 
 <figure><img src="../../../.gitbook/assets/adding-self-hosted-fonts-edit.png" alt="Edit Font for a Self-Hosted font with Font Face Name filled and a Font Variant box showing Font Style, Font Weight and the WOFF2 and WOFF fields, with the preview"><figcaption><p>Edit Font: Self-Hosted</p></figcaption></figure>
 
 The preview on the right shows the variants you add.
+{% endstep %}
+
+{% step %}
+#### Save the font
+
+1. Optional: under **Apply Font**, tick where the font applies.
+2. Click **Save Changes**.
+{% endstep %}
+{% endstepper %}
 
 Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
 

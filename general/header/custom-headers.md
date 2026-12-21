@@ -28,17 +28,33 @@ Each header is complete on its own, with its own **Header Layout**, **Sticky Hea
 
 ### Add a header
 
+{% stepper %}
+{% step %}
+#### Open the Add Header dialog
+
 1. Go to **Appearance** -> **Customize** -> **Header**.
 2. Click **Add Header**.
-3. Enter a **Title**, for example "Shop Header".
-4. In **Start from**, choose **Blank**, **Global Header** or one of your custom headers.
-5. Optional: turn on **Copy display conditions** to give the new header the same conditions as the header you copy.
-6. Click **Create**.
-7. Set the new header's Display Conditions (see [Set where a header shows](#set-where-a-header-shows)).
-8. Change its layout in **Header Layout**.
-9. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Create the header
+
+1. Enter a **Title**, for example "Shop Header".
+2. In **Start from**, choose **Blank**, **Global Header** or one of your custom headers.
+3. Optional: turn on **Copy display conditions** to give the new header the same conditions as the header you copy.
+4. Click **Create**.
 
 <figure><img src="../../.gitbook/assets/custom-headers-add-header-dialog.png" alt="The Add Header dialog with Shop Header entered as the Title and Global Header chosen in Start from, with Title, Start from and the Create button marked 1 to 3"><figcaption><p>The Add Header dialog</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set it up and publish
+
+1. Set the new header's Display Conditions (see [Set where a header shows](#set-where-a-header-shows)).
+2. Change its layout in **Header Layout**.
+3. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The Customizer reloads into the new header's settings.
 

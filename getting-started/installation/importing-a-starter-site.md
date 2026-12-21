@@ -26,16 +26,37 @@ Each starter site card has an **Install** button and a **Preview** button. **Pre
 
 ### Installing a Starter Site
 
+{% stepper %}
+{% step %}
+#### Pick a starter site
+
 1. Go to **Kalium** -> **Starter Sites**.
 2. Find the starter site you want, and click **Install** on its card.
 3. If the starter site comes in more than one page builder, pick a builder under **Select a Page Builder for {Name}**, then click **Next Step**.
-4. In the **Install {Name}** dialog, check the parts you want under **Content**.
-5. Review the **Required Plugins** column. These plugins are installed and activated for you.
-6. Click **Install**.
-7. Answer any dialog that appears (see below). Keep the page open until the install finishes.
-8. When you see **Hooray!**, click **View your site now** to open your site.
+{% endstep %}
+
+{% step %}
+#### Choose the content
+
+1. In the **Install {Name}** dialog, check the parts you want under **Content**.
+2. Review the **Required Plugins** column. These plugins are installed and activated for you.
 
 <figure><img src="../../.gitbook/assets/importing-a-starter-site-install-dialog.png" alt="The Install Furniture dialog with the Required Plugins column on the left, the Content checkboxes on the right, and the Back and Install buttons"><figcaption><p>The install dialog</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Run the install
+
+1. Click **Install**.
+2. Answer any dialog that appears (see below). Keep the page open until the install finishes.
+{% endstep %}
+
+{% step %}
+#### Open your site
+
+When you see **Hooray!**, click **View your site now** to open your site.
+{% endstep %}
+{% endstepper %}
 
 #### The install dialog
 

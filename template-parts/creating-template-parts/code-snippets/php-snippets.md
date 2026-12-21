@@ -103,21 +103,41 @@ When that happens, **Kalium switches the snippet to Disabled on the spot**, the 
 
 Say you want to change the "Add to cart" text on your shop to "Buy now".
 
+{% stepper %}
+{% step %}
+#### Create the snippet
+
 1. Go to **Kalium** -> **Template Parts**, open the **Snippets** tab and click **Add New**.
 2. In the dialog, click **Create Snippet**.
 3. Name it **Change add to cart button text**.
-4. Leave **Snippet Type** on **PHP**, the default.
-5. Paste the code. Don't add `<?php`, it's already there:
+{% endstep %}
+
+{% step %}
+#### Add the code
+
+1. Leave **Snippet Type** on **PHP**, the default.
+2. Paste the code. Don't add `<?php`, it's already there:
 
 ```php
 add_filter( 'woocommerce_product_single_add_to_cart_text', function () {
 	return 'Buy now';
 } );
 ```
+{% endstep %}
 
-6. Leave **Placement** empty. This registers a filter, so it belongs early.
-7. Leave **Execution Scope** on **Frontend**.
-8. Click **Publish**.
+{% step %}
+#### Set where it runs
+
+1. Leave **Placement** empty. This registers a filter, so it belongs early.
+2. Leave **Execution Scope** on **Frontend**.
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 Open a product page and the button reads "Buy now".
 

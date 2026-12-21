@@ -16,14 +16,35 @@ The builder's **Section** element prints a section at its spot in a layout. This
 
 This example adds a section, such as a delivery notice, below **Add to Cart** on every product.
 
-1. Create and publish the section in **Kalium** -> **Template Parts**. See [Creating a Section](README.md). It needs no Placement, and no display conditions unless you turn on **Respect Its Conditions**.
-2. Go to **Appearance** -> **Customize** -> **WooCommerce**.
-3. Click **Product Page**.
-4. In the dock, click the **+** at the top of the column that holds **Add to Cart**.
-5. Click **Section**. It's added at the end of the column, and its settings open.
-6. In **Section**, choose your section.
-7. Drag the element to just below **Add to Cart**.
-8. Click **Publish**.
+{% stepper %}
+{% step %}
+#### Create the section
+
+Create and publish the section in **Kalium** -> **Template Parts**. See [Creating a Section](README.md). It needs no Placement, and no display conditions unless you turn on **Respect Its Conditions**.
+{% endstep %}
+
+{% step %}
+#### Open Product Page
+
+1. Go to **Appearance** -> **Customize** -> **WooCommerce**.
+2. Click **Product Page**.
+{% endstep %}
+
+{% step %}
+#### Add the Section element
+
+1. In the dock, click the **+** at the top of the column that holds **Add to Cart**.
+2. Click **Section**. It's added at the end of the column, and its settings open.
+3. In **Section**, choose your section.
+{% endstep %}
+
+{% step %}
+#### Move it and publish
+
+1. Drag the element to just below **Add to Cart**.
+2. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The section now shows below **Add to Cart** on every product that uses this layout. In the dock, the element takes the name of the section it shows.
 

@@ -14,17 +14,33 @@ Footers work like the views of a page layout. The rules they share are on [Views
 
 ### Add a footer
 
+{% stepper %}
+{% step %}
+#### Open the Add Footer dialog
+
 1. Go to **Appearance** -> **Customize** -> **Footer**.
 2. Click **Add Footer**.
-3. Enter a **Title**, for example "Shop Footer".
-4. In **Start from**, choose **Blank**, **Global Footer** or a footer you added.
-5. Optional: turn on **Copy display conditions** to give the new footer the same conditions as the one you copy.
-6. Click **Create**.
-7. Set the new footer's Display Conditions (see [Set where a footer shows](#set-where-a-footer-shows)).
-8. Change its layout in the builder under the preview.
-9. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Create the footer
+
+1. Enter a **Title**, for example "Shop Footer".
+2. In **Start from**, choose **Blank**, **Global Footer** or a footer you added.
+3. Optional: turn on **Copy display conditions** to give the new footer the same conditions as the one you copy.
+4. Click **Create**.
 
 <figure><img src="../../.gitbook/assets/custom-footers-add-footer-dialog.png" alt="The Add Footer dialog with the Title "Shop Footer", Start from set to Blank, and the Cancel and Create buttons"><figcaption><p>Add Footer</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set it up and publish
+
+1. Set the new footer's Display Conditions (see [Set where a footer shows](#set-where-a-footer-shows)).
+2. Change its layout in the builder under the preview.
+3. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The Customizer reloads into the new footer's settings.
 

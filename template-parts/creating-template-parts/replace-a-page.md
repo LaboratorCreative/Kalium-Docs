@@ -16,20 +16,41 @@ A Page template part replaces the content completely, where a Section adds to it
 
 ### Build a 404 page
 
+{% stepper %}
+{% step %}
+#### Create the page
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click the **Pages** tab.
 3. Click **Add New**. **Page** is already selected in the dialog.
 4. Click **Create Page**.
-5. Enter a title, for example *Custom 404 Page*.
-6. Build the page in the editor: a heading, a line of text, a search form and a button back to the home page.
-7. Click the Kalium icon at the top right of the editor. The **Page Settings** sidebar opens.
-8. Under **Display Conditions**, click **Add Condition**.
-9. Set the condition to **General Page** -> **Is** -> **404 Error Page**.
-10. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Name and build it
+
+1. Enter a title, for example *Custom 404 Page*.
+2. Build the page in the editor: a heading, a line of text, a search form and a button back to the home page.
 
 <figure><img src="../../.gitbook/assets/replace-page.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set the display condition
+
+1. Click the Kalium icon at the top right of the editor. The **Page Settings** sidebar opens.
+2. Under **Display Conditions**, click **Add Condition**.
+3. Set the condition to **General Page** -> **Is** -> **404 Error Page**.
 
 <figure><img src="../../.gitbook/assets/replace-page-1.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 To test it, open an address on your site that doesn't exist, such as `yoursite.com/this-page-is-not-real`.
 

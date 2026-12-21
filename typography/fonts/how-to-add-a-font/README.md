@@ -14,18 +14,34 @@ For the other sources, see [Adding Adobe Fonts](adding-adobe-fonts.md), [Adding 
 
 ### Add the font
 
+{% stepper %}
+{% step %}
+#### Choose the font source
+
 1. Go to **Kalium** -> **Typography**.
 2. Click **Add Font**, next to the page title.
 3. Under **Font Source**, choose **Google Fonts**, **Premium Fonts** or **System Fonts**.
 4. Click **Continue**. The **Edit Font** screen opens.
-5. Under **Select Font**, find the font. Type in **Search fonts...**, or, for Google and Premium fonts, narrow the list with the **Category** filter.
-6. Click the font. Its variants appear under **Select Variants**, on the right.
-7. Tick each variant you need, for example Regular and Bold.
-8. Click **Save Changes**.
 
 <figure><img src="../../../.gitbook/assets/how-to-add-a-font-source.png" alt="Add New Font with Google Fonts selected in the Font Source list and its description under Selected Font Source"><figcaption><p>Kalium -> Typography -> Add Font</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Pick the font and its variants
+
+1. Under **Select Font**, find the font. Type in **Search fonts...**, or, for Google and Premium fonts, narrow the list with the **Category** filter.
+2. Click the font. Its variants appear under **Select Variants**, on the right.
+3. Tick each variant you need, for example Regular and Bold.
 
 <figure><img src="../../../.gitbook/assets/how-to-add-a-font-google.png" alt="Edit Font for a Google font: the font search (1), Inter selected (2) and the Regular (3) and Italic (4) variants ticked"><figcaption><p>Edit Font: Google Fonts</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Save the font
+
+Click **Save Changes**.
+{% endstep %}
+{% endstepper %}
 
 The page reloads with the notice "Font updated." A Premium font, or a Google font while **Pull Google Fonts** is on, downloads its files to your server when you save.
 

@@ -10,18 +10,34 @@ Template parts open in Elementor like any page, so you can design a section with
 
 ### Build the section
 
+{% stepper %}
+{% step %}
+#### Create the section
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click **Add New**.
 3. Click **Section**, then **Create Section**.
-4. Enter a title, for example *30% Off Banner*.
-5. Click **Publish**.
-6. Click **Edit with Elementor**.
-7. Build the section in Elementor.
-8. Click **Publish** in Elementor.
+{% endstep %}
+
+{% step %}
+#### Publish and open Elementor
+
+1. Enter a title, for example *30% Off Banner*.
+2. Click **Publish**.
+3. Click **Edit with Elementor**.
 
 <figure><img src="../../../.gitbook/assets/elementor.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Build it in Elementor
+
+1. Build the section in Elementor.
+2. Click **Publish** in Elementor.
 
 <figure><img src="../../../.gitbook/assets/elementorr-1.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 **Display Conditions**, **Placement** and **Container Settings** work the same as for a section built in the block editor. Set them in the block editor's **Section Settings** sidebar, before or after you build. See [Creating a Section](README.md).
 

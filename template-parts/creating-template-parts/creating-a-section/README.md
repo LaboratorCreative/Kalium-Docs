@@ -14,22 +14,48 @@ A section is content you build once and show at a spot you choose, such as after
 
 This example builds a sale banner that shows after the header on every page.
 
+{% stepper %}
+{% step %}
+#### Create the section
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click the **Sections** tab.
 3. Click **Add New**. **Section** is already selected in the dialog.
 4. Click **Create Section**.
-5. Enter a title, for example *30% Off Summer Sale Banner*.
-6. Build the banner in the editor: a message, a button, an image, or a layout of blocks.
-7. Click the Kalium icon at the top right of the editor. The **Section Settings** sidebar opens.
-8. Under **Display Conditions**, click **Add Condition**.
-9. Set the condition to **General Page** -> **Is** -> **Entire Site**.
-10. Under **Placement**, click **Add New Location**.
-11. In **Location**, choose **Header After**.
-12. Click **Publish**.
+{% endstep %}
 
-<figure><img src="../../../.gitbook/assets/creating-a-section-editor.png" alt="A section open in the block editor with the Section Settings sidebar; the Kalium icon (1), a display condition (2), the Placement location set to Header After (3) and Publish (4) are marked"><figcaption><p>Section Settings in the block editor</p></figcaption></figure>
+{% step %}
+#### Name and build the banner
+
+1. Enter a title, for example *30% Off Summer Sale Banner*.
+2. Build the banner in the editor: a message, a button, an image, or a layout of blocks.
+{% endstep %}
+
+{% step %}
+#### Show it on every page
+
+1. Click the Kalium icon at the top right of the editor. The **Section Settings** sidebar opens.
+2. Under **Display Conditions**, click **Add Condition**.
+3. Set the condition to **General Page** -> **Is** -> **Entire Site**.
 
 <div><figure><img src="../../../.gitbook/assets/conditions.jpg" alt="" width="276"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/conditions-1.jpg" alt="" width="275"><figcaption></figcaption></figure></div>
+{% endstep %}
+
+{% step %}
+#### Place it after the header
+
+1. Under **Placement**, click **Add New Location**.
+2. In **Location**, choose **Header After**.
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+
+<figure><img src="../../../.gitbook/assets/creating-a-section-editor.png" alt="A section open in the block editor with the Section Settings sidebar; the Kalium icon (1), a display condition (2), the Placement location set to Header After (3) and Publish (4) are marked"><figcaption><p>Section Settings in the block editor</p></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 The banner now shows after the header on every page.
 

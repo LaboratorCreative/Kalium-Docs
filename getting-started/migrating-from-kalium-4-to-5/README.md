@@ -206,14 +206,30 @@ The copy is kept in the database, once for each theme the upgrade runs on, and t
 
 Version Control installs a Kalium 4 version, and Kalium 4 then restores the settings from the backup.
 
+{% stepper %}
+{% step %}
+#### Pick a Kalium 4 version
+
 1. In Kalium 5, go to **Kalium** -> **Settings** -> **Version Control**.
 2. Select **4.8.2** or a later Kalium 4 version.
-3. Click **Revert**.
-4. In the dialog, click **Revert** followed by the version number.
-5. Wait until the screen reports that the theme was updated.
-6. Open any admin page. Kalium 4 shows the **Restore Kalium 4 Settings** notice.
-7. Click **Restore Settings**.
-8. Wait until the button reads **Settings restored!**.
+{% endstep %}
+
+{% step %}
+#### Revert the theme
+
+1. Click **Revert**.
+2. In the dialog, click **Revert** followed by the version number.
+3. Wait until the screen reports that the theme was updated.
+{% endstep %}
+
+{% step %}
+#### Restore your settings
+
+1. Open any admin page. Kalium 4 shows the **Restore Kalium 4 Settings** notice.
+2. Click **Restore Settings**.
+3. Wait until the button reads **Settings restored!**.
+{% endstep %}
+{% endstepper %}
 
 TODO(verify): that Version Control's list offers 4.8.2, and which released Kalium 4 package first ships Restore Kalium 4 Settings.
 

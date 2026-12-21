@@ -10,18 +10,34 @@ WPBakery Page Builder, bundled with Kalium, can build template parts. This page 
 
 ### Build the section
 
+{% stepper %}
+{% step %}
+#### Create the section
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click **Add New**.
 3. Click **Section**, then **Create Section**.
-4. Enter a title, for example *Summer Sale - 20% Off*.
-5. Click **Publish**.
-6. Click **WPBakery Page Builder** to switch the section to WPBakery.
-7. Build the section.
-8. Click **Update**.
+{% endstep %}
+
+{% step %}
+#### Publish and switch to WPBakery
+
+1. Enter a title, for example *Summer Sale - 20% Off*.
+2. Click **Publish**.
+3. Click **WPBakery Page Builder** to switch the section to WPBakery.
 
 <figure><img src="../../../.gitbook/assets/wpb.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Build it in WPBakery
+
+1. Build the section.
+2. Click **Update**.
 
 <figure><img src="../../../.gitbook/assets/wpb2.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 **Display Conditions**, **Placement** and **Container Settings** work the same as for a section built in the block editor. See [Creating a Section](README.md).
 

@@ -18,18 +18,39 @@ To build a footer with Kalium's builder instead, add a custom footer in the Cust
 
 ### Build a footer
 
+{% stepper %}
+{% step %}
+#### Create the footer
+
 1. Go to **Kalium** -> **Template Parts**.
 2. Click the **Footers** tab.
 3. Click **Add New**. **Footer** is already selected in the dialog.
 4. Click **Create Footer**.
-5. Enter a title that says where it's used, for example *Minimal Landing Footer*.
-6. Build the footer in the block editor, Elementor or WPBakery: columns of links, a newsletter form, a logo, a copyright line.
-7. Click the Kalium icon at the top right of the editor. The **Footer Settings** sidebar opens.
-8. Under **Display Conditions**, click **Add Condition** and set where the footer shows.
-9. Set the **Footer Settings** you need. See [Footer Settings](#footer-settings).
-10. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Name and build it
+
+1. Enter a title that says where it's used, for example *Minimal Landing Footer*.
+2. Build the footer in the block editor, Elementor or WPBakery: columns of links, a newsletter form, a logo, a copyright line.
 
 <figure><img src="../../.gitbook/assets/footer-1.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set conditions and settings
+
+1. Click the Kalium icon at the top right of the editor. The **Footer Settings** sidebar opens.
+2. Under **Display Conditions**, click **Add Condition** and set where the footer shows.
+3. Set the **Footer Settings** you need. See [Footer Settings](#footer-settings).
+{% endstep %}
+
+{% step %}
+#### Publish
+
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 Visit a page your conditions match to see the new footer.
 
