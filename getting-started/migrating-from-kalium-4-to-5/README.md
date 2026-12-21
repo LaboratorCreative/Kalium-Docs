@@ -236,3 +236,5 @@ The upgrade carries your Kalium 4 site into Kalium 5's builder layouts and setti
 {% content-ref url="what-changes.md" %}
 [what-changes.md](what-changes.md)
 {% endcontent-ref %}
+
+New to how Kalium 5 works? [Finding Your Way in Kalium 5](finding-your-way.md) walks you through it.
