@@ -4,81 +4,97 @@ description: When you need a child theme, and how to set one up.
 
 # Child Theme
 
-A child theme lets you add extra code or make your own modifications without editing the Kalium theme files. Your customizations stay unchanged when you update the main theme, and you still get Kalium’s latest features.
+A child theme lets you add your own code and changes without editing Kalium's files. Your changes survive every Kalium update, and you still get Kalium's new features.
 
 ### What is a Child Theme?
 
-A child theme is a theme that builds on the features and style of another theme, known as the parent theme. Here, Kalium is the parent. You make your changes in the child theme instead of in Kalium’s files, so they aren't lost when Kalium is updated.
+A child theme builds on another theme, the parent. Here, Kalium is the parent. You make your changes in the child theme instead of in Kalium's files, so an update to Kalium doesn't overwrite them.
 
 ### Benefits of Using a Child Theme
 
-1. Changes made in a child theme are kept separate from the Kalium parent theme, so they are preserved when the parent theme is updated.
-2. Updating the parent theme stays straightforward, since your changes are stored in the child theme. You get the latest features and security updates without losing your custom work.
-3. Your customizations stay organized in one place, apart from the parent theme’s code.
-4. If issues arise, you can switch back to the default settings of the Kalium parent theme to troubleshoot them.
+* **Updates keep your work.** Your changes live in the child theme, so updating Kalium brings new features and security fixes without losing them.
+* **Your changes stay in one place**, apart from Kalium's own code.
+* **Troubleshooting is easier.** Switch back to the Kalium parent theme to see whether a problem comes from your changes.
 
 ### How to Install the Kalium Child Theme
 
-{% hint style="info" %}
-**Note:** The child theme will not work if the [Kalium parent theme](installing-theme-via-wordpress.md) is not installed first. Make sure that you have the Kalium parent theme installed and activated before setting up and using the child theme.
-{% endhint %}
-
-To install the Kalium child theme:
-
-1. [**Download Kalium Child Theme**](https://api.kaliumtheme.com/downloads/kalium-child.zip) :arrow\_down:&#x20;
-2. Log in to your **WordPress dashboard**.
-3.  Go to **Appearance** -> **Themes**\
-    &#x20;
-
-    <figure><img src="../../.gitbook/assets/install-step-1.jpg" alt=""><figcaption></figcaption></figure>
-4.  Click on the **Add New Theme** button at the top of the page<br>
-
-    <figure><img src="../../.gitbook/assets/child-theme-1.jpg" alt=""><figcaption></figcaption></figure>
-5.  Click the **Upload Theme** button in the same place<br>
-
-    <figure><img src="../../.gitbook/assets/install-step-3.jpg" alt=""><figcaption></figcaption></figure>
-6. Click **Choose File**, then select the **kalium-child.zip** file you just downloaded.&#x20;
-7. Click **Install Now**.
-8.  When the installation completes, click **Activate** to enable the Kalium child theme on your site<br>
-
-    <figure><img src="../../.gitbook/assets/child-theme-2.jpg" alt=""><figcaption></figcaption></figure>
-
-
-Once you have installed and activated the Kalium child theme, your WordPress dashboard's **Appearance** -> **Themes** section should display both the Kalium parent theme and the Kalium child theme. The Kalium child theme should be listed as the active theme, with the Kalium parent theme shown as an inactive theme. This setup confirms that the child theme is properly installed and ready for customization.
-
-<figure><img src="../../.gitbook/assets/child-theme-3.jpg" alt=""><figcaption></figcaption></figure>
-
-### Migrating from Parent Theme to Child Theme
-
-If you have already built your site with the Kalium parent theme, you can switch to the child theme without losing your customizations.
-
-These steps carry your theme options over to the child theme, so you don't start from scratch:
-
-{% hint style="info" %}
-**There is a one-step shortcut.** After activating the child theme, **Appearance** -> **Customize** -> **Manage Options** offers **Transfer Options**, which brings the parent theme's options across directly. The export and import route below does the same thing and is worth knowing if you are also moving to another site.
+{% hint style="warning" %}
+**Install Kalium first.** The child theme doesn't work without the Kalium parent theme. Install it as described in [Installing theme via WordPress](installing-theme-via-wordpress.md) before you add the child theme.
 {% endhint %}
 
 {% stepper %}
 {% step %}
-### Export Parent Theme Options
+### Download the child theme
 
-* Before activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
-* Export the options of the parent theme by clicking the **Export Theme Options** button.
-* A **yoursite-export.json** file should automatically start downloading to your computer.
+Download [**kalium-child.zip**](https://api.kaliumtheme.com/downloads/kalium-child.zip) to your computer. Keep it zipped.
 {% endstep %}
 
 {% step %}
-### Activate the Child Theme
+### Open Themes
 
-* Go to **Appearance** -> **Themes** and activate the **Kalium - Child Theme**. If you have not installed it yet, follow the [guide above](child-theme.md#how-to-install-the-kalium-child-theme).
+Log in to your WordPress dashboard and go to **Appearance** -> **Themes**.
+
+<figure><img src="../../.gitbook/assets/install-step-1.jpg" alt="The WordPress admin menu with Appearance -> Themes"><figcaption><p>Appearance -> Themes</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Import Your Theme Options to Child Theme
+### Upload the zip
 
-* After activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
-* In the Import Options section select the **yoursite-export.json** file you just downloaded and click the **Import Theme Options** button.
+1. Click **Add New Theme** at the top of the page.
+
+<figure><img src="../../.gitbook/assets/child-theme-1.jpg" alt="The Themes screen with the Add New Theme button"><figcaption><p>Add New Theme</p></figcaption></figure>
+
+2. Click **Upload Theme** in the same place.
+
+<figure><img src="../../.gitbook/assets/install-step-3.jpg" alt="The Add Themes screen with the Upload Theme button"><figcaption><p>Upload Theme</p></figcaption></figure>
+
+3. Click **Choose File** and select **kalium-child.zip**.
+4. Click **Install Now**.
+{% endstep %}
+
+{% step %}
+### Activate it
+
+When the installation completes, click **Activate**.
+
+<figure><img src="../../.gitbook/assets/child-theme-2.jpg" alt="The installed child theme with the Activate link"><figcaption><p>Activate the child theme</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
-Your theme options are now inherited by the child theme, with all your customizations.
+**Appearance** -> **Themes** now lists both themes: the Kalium child theme as active, and the Kalium parent theme as inactive. That is the setup you want. Keep the parent installed and up to date.
+
+<figure><img src="../../.gitbook/assets/child-theme-3.jpg" alt="Appearance -> Themes with the Kalium child theme active and Kalium inactive"><figcaption><p>The child theme active, Kalium installed</p></figcaption></figure>
+
+### Migrating from Parent Theme to Child Theme
+
+If you built your site on the Kalium parent theme, bring your settings to the child theme so you don't start from scratch. Pick one way:
+
+{% tabs %}
+{% tab title="Transfer Options" %}
+The quickest way, on the same site.
+
+1. Go to **Appearance** -> **Themes** and activate the Kalium child theme. If it isn't installed yet, follow [How to Install the Kalium Child Theme](child-theme.md#how-to-install-the-kalium-child-theme).
+2. Go to **Appearance** -> **Customize** -> **Manage Options**.
+3. Under **Transfer Options**, click **Copy from Parent Theme**.
+4. Confirm the prompt.
+{% endtab %}
+
+{% tab title="Export and import" %}
+The same result through a file. Use this when you also move to another site.
+
+1. Before you activate the child theme, go to **Appearance** -> **Customize** -> **Manage Options** and click **Export Theme Options**. A **yoursite-export.json** file downloads to your computer.
+2. Go to **Appearance** -> **Themes** and activate the Kalium child theme. If it isn't installed yet, follow [How to Install the Kalium Child Theme](child-theme.md#how-to-install-the-kalium-child-theme).
+3. Go to **Appearance** -> **Customize** -> **Manage Options** again.
+4. Under **Import Options**, select **yoursite-export.json** and click **Import Theme Options**.
+{% endtab %}
+{% endtabs %}
+
+The child theme now has your settings and customizations.
+
+{% content-ref url="../../troubleshooting/manage-options-in-customizer.md" %}
+[manage-options-in-customizer.md](../../troubleshooting/manage-options-in-customizer.md)
+{% endcontent-ref %}
+
+{% content-ref url="../../troubleshooting/child-theme-problems.md" %}
+[child-theme-problems.md](../../troubleshooting/child-theme-problems.md)
+{% endcontent-ref %}
