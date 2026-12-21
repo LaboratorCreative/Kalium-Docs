@@ -60,6 +60,7 @@ The single templates are the blog's, so [Single Page](../blog/single-page.md) de
 * The **Post Card** offers the post elements a card can hold, such as **Post Image**, **Post Title**, **Post Excerpt** and **Read More**, with **Row**, **Column**, **Group**, **Text** and **Overlay**.
 * **Archive Layout** and **Single Layout** offer the Core elements, such as **Group**, **Heading**, **Text** and **Widget Area**.
 * While **Post Likes** is on for the post type, its **Single Layout** and **Post Card** also offer the **Like Button**. See [Post Likes](post-likes.md).
+* While **Featured Video** or **Featured Slider** is on for the post type, the **Post Image** of its **Single Layout** and **Post Card** holds a **Featured Video** or **Featured Slider** part, shown by default. See [Featured Video](featured-video.md) and [Featured Slider](featured-slider.md).
 
 Every element is listed in [Elements](../../builder/elements.md). The archive elements work as on the blog's [Archive Page](../blog/archive-page.md), and the filter is covered in [Taxonomy Filter](../blog/taxonomy-filter.md).
 
@@ -122,7 +123,7 @@ Turn off **Manage Post Type** for a post type, or **Custom Post Types Extension*
 
 ### Per-post settings
 
-In the block editor, the Kalium sidebar gives a custom post type's posts the **Layout** panel, and only when the post type supports custom fields and is shown in the REST API. Most post type plugins offer both as options. The **Header**, **Footer** and **Custom CSS** panels are for posts, pages, products and portfolio items. See [Kalium Sidebar](../../other/kalium-sidebar.md).
+In the block editor, the Kalium sidebar gives a custom post type's posts the **Layout** panel, and only when the post type supports custom fields and is shown in the REST API. Most post type plugins offer both as options, and turning on **Featured Video** or **Featured Slider** adds custom fields. Those two add their own panels before **Layout**. The **Header**, **Footer** and **Custom CSS** panels are for posts, pages, products and portfolio items. See [Kalium Sidebar](../../other/kalium-sidebar.md).
 
 ***
 

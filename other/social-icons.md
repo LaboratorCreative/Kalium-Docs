@@ -32,7 +32,7 @@ To change an icon later, click its name. Drag icons to change their order. You c
 
 * **Label**: the text shown when an element shows labels. Empty, it's the network's name.
 * **Link**: the profile's address. For **Email** it's the email address, and for **Phone** the phone number.
-* **Brand Color**: the network's color, used wherever an element's color is set to **Brand**. It starts on the network's official color.
+* **Brand Color**: the network's color, used wherever an element's **Brand Color** covers a color, or a shortcode's color is `brand`. It starts on the network's official color.
 
 More than 40 networks are listed. If yours isn't, pick **Custom Icon** at the end of the list, then choose **Upload Icon** to use an image or SVG from the media library, or **Inline HTML** to paste SVG code.
 
@@ -107,11 +107,14 @@ Each group has a number, shown as **Social Icons Group** below its icons, with a
 
 Add a **Social Icons** element in the builder, then set it up:
 
-* **Content** tab: **Group**, **Icon** (on by default) and **Label**. The **Links** section has **Open in New Tab** (on by default) and **Nofollow**.
-* **Style** tab, **Icons** section: **Gap**, **Icon Size**, **Shape** (**None**, **Circle**, **Square** or **Custom**), **Radius** for a **Custom** shape, and **Fill** (**Solid** or **Outline**) for a shaped icon.
-* **Style** tab, **Color**, **Label Color** and **Shape Color** sections: each color is **Inherit**, **Brand** or **Custom**, with a hover color beside it.
+* **Content** tab: **Group** and **Display**, what each network shows: **Icon** (the default), **Label** or **Both**. The **Links** section has **Open in New Tab** (on by default) and **Nofollow**.
+* **Style** tab, **Icons** section: **Gap**, and **Icon Size** while the icon shows.
+* **Style** tab, **Color** section: **Color** and, while labels show, **Label Color**, each with a **Normal** and a **Hover** color. **Brand Color** uses each icon's **Brand Color** in the states you pick: **None**, **Normal**, **Hover** or **Both**.
+* **Style** tab, **Shape** section, while the icon shows: **Shape** (**None**, **Circle** or **Square**), **Radius** for a **Square**, and for a shaped icon **Padding**, **Fill** (**Solid** or **Outline**), **Shape Color** and its own **Brand Color**.
 
-**Inherit** takes the color around the element, **Brand** uses each icon's **Brand Color**, and **Custom** shows a color picker.
+**Padding** is the space between the icon and the edge of its shape. Left empty, it's 0.55em, so it grows with **Icon Size**.
+
+A color left empty takes the color around the element, and an empty **Label Color** the icons' color. With no **Shape Color**, a **Solid** shape is filled with the page background color and an **Outline** ring takes the icon's color.
 
 In a header, the **Style** tab adds **Sticky Header** and **Transparent Header** sections while that header's sticky or transparent header is on.
 
@@ -119,7 +122,9 @@ In a header, the **Style** tab adds **Sticky Header** and **Transparent Header**
 Screenshot needed: a Social Icons element selected in the footer builder, with the Style tab open on the Icons section.
 {% endhint %}
 
-With **Icon** and **Label** both off, or a group without icons, the element shows nothing.
+A group without icons shows nothing.
+
+An element saved in Kalium 4 is read in these settings. Two of its looks have none: **Icon** and **Label** both off now shows the icons, and a **Brand** label color follows the icons' color.
 
 The settings every element shares are covered in [Element Settings](../builder/element-settings.md), and the element in [Elements](../builder/elements.md#social-icons).
 
@@ -132,7 +137,7 @@ In the block editor, add the **Social Icons** block from the **Kalium** category
 `[kalium_social_icons]` shows the **Global Social Icons**. Add `group` with a group's number to show that group:
 
 ```
-[kalium_social_icons group="2" icon="yes" label="no" radius="rounded" color="brand"]
+[kalium_social_icons group="2" shape="circle" color="brand"]
 ```
 
-The attributes set the look, like the element's settings. They're listed in [Shortcodes](shortcodes.md).
+The attributes set the look, like the element's settings. They're listed in [Shortcodes](shortcodes.md), with the Kalium 4 attributes that still work.

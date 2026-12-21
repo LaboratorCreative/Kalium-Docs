@@ -1,7 +1,8 @@
 ---
 description: >-
   The block editor's Kalium sidebar, where one post, page or portfolio item
-  sets its own layout, header, footer, CSS and post format content.
+  sets its own layout, header, footer, CSS, post format content and featured
+  video or slider.
 ---
 
 # Kalium Sidebar
@@ -40,13 +41,13 @@ The sidebar is part of the block editor. A post edited in the classic editor, or
 | **Pages** | **Layout**, **Header**, **Footer**, **Custom CSS** |
 | **Portfolio items**, and every post type assigned to the portfolio | **Layout**, **Header**, **Footer**, **Custom CSS** |
 | **Products** | **Layout**, **Header**, **Footer**, **Custom CSS** are registered for products. See the note below. |
-| **Custom post types** | **Layout**, when the post type supports custom fields and is shown in the REST API |
+| **Custom post types** | **Layout**, when the post type supports custom fields and is shown in the REST API. **Featured Video** and **Featured Slider**, while each is on for the post type |
 
-The panels show in this order: **Layout**, **Header**, **Footer**, **Custom CSS**, then the format panel. **Custom CSS** starts closed.
+The panels show in this order: **Featured Video**, **Featured Slider**, **Layout**, **Header**, **Footer**, **Custom CSS**, then the format panel. **Custom CSS** starts closed.
 
 TODO(verify): whether the product edit screen shows these panels. The code registers them for products, but WooCommerce edits products in the classic editor, which has no Kalium sidebar (conflict C4). A product keeps any values it has saved.
 
-A custom post type comes from a plugin or your own code. Most post type plugins offer custom fields and the REST API as options. See [Custom Post Types](../post-types/custom-post-types/README.md).
+A custom post type comes from a plugin or your own code. Most post type plugins offer custom fields and the REST API as options. Turning on **Featured Video** or **Featured Slider** for a post type, in **Kalium** -> **Settings** -> **Custom Post Types**, gives it custom fields. See [Custom Post Types](../post-types/custom-post-types/README.md).
 
 ***
 
@@ -137,6 +138,12 @@ For CSS that applies to the whole site, or to more than one page, see [Adding Cu
 
 ***
 
+### Featured Video and Featured Slider
+
+The posts of a custom post type with **Featured Video** on show a **Featured Video** panel: **Video**, **Poster** and **Aspect Ratio**. With **Featured Slider** on, a **Featured Slider** panel: **Slides** and **Include Featured Image**. Each setting is described on [Featured Video](../post-types/custom-post-types/featured-video.md) and [Featured Slider](../post-types/custom-post-types/featured-slider.md).
+
+***
+
 ### Post format panels
 
 A post shows one more panel, for its format. Change the post's **Format** in the editor's settings sidebar and the panel changes with it.
@@ -161,7 +168,7 @@ A standard post, or one in another format, shows no format panel. Each setting i
 
 ### Where the settings apply
 
-* **On the post or page itself.** In a list of posts, only the format settings apply, where the card's **Post Image** has **Post Format Content** on.
+* **On the post or page itself.** In a list of posts, only the format settings apply, where the card's **Post Image** has **Post Format Content** on, and the **Featured Video** and **Featured Slider** settings, through the card's **Post Image**.
 * **On the Shop page's archives.** The settings of the page set as your WooCommerce Shop page also apply to the shop's product category and tag archives. The same goes for the page set as your posts page and the blog. See [In-Page Options](../general/header/in-page-options.md#where-these-settings-apply) for the header settings there.
 * **Translations.** With WPML, a translation takes the original's values. Change them on the original: a change made on a translation is replaced when it's saved.
 

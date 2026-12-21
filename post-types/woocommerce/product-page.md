@@ -84,7 +84,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
 | **Product Meta** | The SKU, categories, brands and tags |
 | **Product Share** | Links that share the product |
-| **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with the tabs plugins add |
+| **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with Custom Tabs of your own and the tabs plugins add |
 | **Product Reviews** | The reviews and the review form, on their own |
 | **Upsells** | The product's upsells |
 | **Related Products** | Products related to this one |
@@ -211,8 +211,6 @@ In the **Tabs** section, for **Tabs**:
 * **Style**: **Pills** (the default) or **Underline**.
 * **Orientation**: **Horizontal** (the default) or **Vertical**.
 
-WooCommerce's three tabs, **Description**, **Additional Information** and **Reviews**, are listed inside it. **Hide**, in a tab's settings, hides the tab, and a tab's **Title** replaces its label, WooCommerce's when empty. **Reviews** also has the **Rating** options. Tabs that plugins add show after the three.
-
 The **Style** tab has two sections:
 
 * **Labels**, the tabs or accordion toggles: **Typography**, **Alignment** (for horizontal tabs), **Radius**, then **Normal**, **Hover** and **Active** tabs, each with a **Color**, a **Background** for **Pills**, and a **Border**. **Underline** adds an **Indicator** and a **Line**, and **Accordions** add **Dividers**.
@@ -221,6 +219,31 @@ The **Style** tab has two sections:
 <div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-pills.jpg" alt="" width="375"><figcaption><p>Tabs, Pills</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-underline.jpg" alt="" width="375"><figcaption><p>Tabs, Underline</p></figcaption></figure></div>
 
 <div><figure><img src="../../.gitbook/assets/woocommerce-product-tabs-vertical.jpg" alt="" width="375"><figcaption><p>Tabs, Vertical</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-accordions.jpg" alt="" width="375"><figcaption><p>Accordions</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-tabs-stacked.jpg" alt="" width="375"><figcaption><p>Stacked</p></figcaption></figure></div>
+
+**The tabs**
+
+The tabs are listed inside **Product Details** in the dock, in the order they print. A new **Product Details** starts with WooCommerce's three, **Description**, **Additional Information** and **Reviews**, in WooCommerce's order.
+
+* **Reorder** a tab by dragging it up or down in the list.
+* **Hide** a tab with its eye. A hidden tab keeps its place for when you show it again.
+* **Remove** a tab, and add it back with **Add Tab**. **Description**, **Additional Information** and **Reviews** go in once each, and only inside **Product Details**.
+* **Title** replaces the tab's label and its heading, WooCommerce's when empty. **Reviews** also has the **Rating** options.
+* **Display Conditions**, on the tab's **Advanced** tab, show the tab only where they match, for example on the products of one category. A tab whose conditions don't match isn't printed. See [Show When](../../builder/element-settings.md#show-when).
+
+Tabs that plugins add keep their place among these by the priority the plugin gives them. With the three in WooCommerce's order, they print where WooCommerce would print them.
+
+**Custom Tab**
+
+A **Custom Tab** is a tab of your own, built from elements. Add as many as you need.
+
+1. In the dock, click **Add Tab** under **Product Details**.
+2. Pick **Custom Tab**. Its settings open.
+3. Enter its **Title**, the tab's label and its panel's heading. Untitled, it reads **Custom Tab**.
+4. Add elements inside it, such as a **Text**, an **Image**, a **Section** or a **Row** of columns.
+5. Drag it to its place among the tabs.
+6. Click **Publish**.
+
+A Custom Tab holds what a **Group** holds and has a Group's settings, such as **Direction** and **Gap**. One with nothing to show prints no tab. Unlike the other tabs, a Custom Tab can be duplicated. With all three of WooCommerce's tabs in, **Add Tab** adds a Custom Tab at once.
 
 To show the reviews somewhere else, hide the **Reviews** tab and add a **Product Reviews** element.
 

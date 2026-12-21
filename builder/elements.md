@@ -170,12 +170,13 @@ It also takes a **Background**. See [Breadcrumbs](../other/breadcrumbs.md).
 One of the social icons groups you add in **Appearance** -> **Customize** -> **General** -> **Social Icons**.
 
 * **Group**: which group it shows.
-* **Icon** and **Label**: what each network shows.
+* **Display**: what each network shows, **Icon**, **Label** or **Both**.
 * **Links** section: **Open in New Tab** (on by default) and **Nofollow**.
-* **Icons** section (**Style** tab): **Gap**, **Icon Size**, **Shape** (**None**, **Circle**, **Square** or **Custom**), **Radius** for a **Custom** shape, and **Fill** (**Solid** or **Outline**) for a shaped icon.
-* **Color**, **Label Color** and **Shape Color** sections: each color is **Inherit**, **Brand** or **Custom**, with a hover twin.
+* **Icons** section (**Style** tab): **Gap**, and **Icon Size** while the icon shows.
+* **Color** section: **Color** and **Label Color**, each with a **Normal** and a **Hover** color, and **Brand Color** for each network's own color in the states you pick.
+* **Shape** section, while the icon shows: **Shape** (**None**, **Circle** or **Square**), **Radius** for a **Square**, and **Padding**, **Fill** (**Solid** or **Outline**), **Shape Color** and **Brand Color** for a shaped icon.
 
-With **Icon** and **Label** both off, or a group without icons, it prints nothing. See [Social Icons](../other/social-icons.md).
+A group without icons prints nothing. See [Social Icons](../other/social-icons.md).
 
 #### Search
 
@@ -245,7 +246,7 @@ These show a post: each post in a card, or the page's own post in a single layou
 
 | Element | What it shows | Offered in |
 | --- | --- | --- |
-| Post Image | The featured image. Its three parts, **Placeholder**, **Hover Layer** and **Post Format Icon**, start hidden | Cards and single layouts |
+| Post Image | The featured image. Its three parts, **Placeholder**, **Hover Layer** and **Post Format Icon**, start hidden. A post type with **Featured Video** or **Featured Slider** on adds that part, shown by default | Cards and single layouts |
 | Post Title | The title | Cards, single layouts, and the Cart, Checkout and My Account layouts |
 | Post Excerpt | The excerpt | Cards and single layouts |
 | Post Date | The date | Cards and single layouts |
@@ -269,6 +270,7 @@ Each goes in a card or layout once, except **Post Taxonomy** and **Post Custom F
 * [Post Card](../post-types/blog/post-card.md)
 * [Single Page](../post-types/blog/single-page.md)
 * [Post Likes](../post-types/custom-post-types/post-likes.md)
+* [Featured Video](../post-types/custom-post-types/featured-video.md) and [Featured Slider](../post-types/custom-post-types/featured-slider.md)
 
 ***
 
@@ -297,7 +299,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 
 **Product Catalog:** Page Title, Archive Description, Notices, Free Shipping Bar, Results Count, Sorting Dropdown, Columns Switcher, Filters Toggle, Product Categories, Products Loop (with Query, Product Categories, Pagination and No Products as its parts) and WooCommerce Hook. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md).
 
-**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information and Reviews tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
 
 **Cart Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Cart Table, Cart Totals, Cross-sells and WooCommerce Hook.
 

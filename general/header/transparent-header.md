@@ -92,7 +92,7 @@ Screenshot needed: a header row's Style tab with the Transparent Header section 
 | Language Switcher | **Link** |
 | Menu Trigger | **Color** |
 | Search | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
-| Social Icons | **Color**, **Hover Color**, **Label Color**, **Label Hover Color**, **Background**, **Hover Background** |
+| Social Icons | **Color**, **Label Color**, **Shape Color**, each **Normal** and **Hover** |
 | Button | **Background**, **Text** |
 | My Account, Cart | **Icon Color**, **Label Color** |
 | Breadcrumb | **Link Color**, **Current Page Color**, **Separator Color** |

@@ -94,12 +94,13 @@ Shows the icons of a social icons group from **Appearance** -> **Customize** -> 
 | Attribute | Values | Default |
 | --- | --- | --- |
 | `group` | A group's number, for example `2` | The **Global Social Icons** |
-| `icon` | `yes` / `no` | `yes` |
-| `label` | `yes` / `no` | `no` |
-| `spacing` | The gap between icons: a number in pixels, or a value with a unit such as `1.5em` | The theme's gap |
-| `size` | The icon size: a number in pixels, or a value with a unit | The theme's size |
-| `radius` | `rounded` (a circle), `square`, or a value such as `8px` for a custom radius | No shape |
-| `outline` | `yes` / `no`, an outlined shape in place of a solid one | `no` |
+| `display` | `icon`, `label` or `both` | `icon` |
+| `gap` | The gap between icons: a number in pixels, or a value with a unit such as `1.5em` | The theme's gap |
+| `icon_size` | The icon size: a number in pixels, or a value with a unit | The theme's size |
+| `shape` | `circle` or `square` | No shape |
+| `shape_radius` | A square's corner radius: a number in pixels, or a value with a unit | Square corners |
+| `shape_padding` | The space around the icon in its shape: a number in pixels, or a value with a unit | `0.55em`, which grows with the icon |
+| `shape_fill` | `solid` or `outline` | `solid` |
 | `new_tab` | `yes` / `no` | `yes` |
 | `no_follow` | `yes` / `no` | `no` |
 
@@ -109,21 +110,32 @@ Six color attributes take `brand`, each icon's **Brand Color**, or any CSS color
 | --- | --- |
 | `color` | The icons |
 | `color_hover` | The icons on hover |
-| `label_color` | The labels |
-| `label_hover` | The labels on hover. TODO(verify): this attribute has no effect in the current code (the shortcode passes `label_hover`, while `kalium_social_networks()` reads `label_hover_color`). |
-| `background` | The shapes |
-| `background_hover` | The shapes on hover. Empty, it follows `background` |
+| `label_color` | The labels. Empty, they take the icons' color |
+| `label_color_hover` | The labels on hover |
+| `shape_color` | The shapes. Empty, a solid shape takes the page background and an outline the icon's color |
+| `shape_color_hover` | The shapes on hover. Empty, it follows `shape_color` |
 
 ```
-[kalium_social_icons group="2" radius="rounded" background="brand"]
+[kalium_social_icons group="2" shape="circle" shape_color="brand" color="#ffffff"]
 ```
 
 Each group shows its number, and a shortcode example, below its icons in the Customizer. A deleted group's number shows the **Global Social Icons**.
 
-{% hint style="info" %}
-**Nothing appears?** The group has no icons, or `icon` and `label` are both `no`.
+Shortcodes written for Kalium 4 keep working. Their attributes are read as the new ones, and a new attribute wins over its old one:
 
-**`background` or `outline` is ignored?** They need a shape. Set `radius` first.
+| Kalium 4 | Read as |
+| --- | --- |
+| `icon` and `label`, `yes` / `no` | `display`. With both `no`, nothing shows |
+| `spacing` and `size` | `gap` and `icon_size` |
+| `radius` | `rounded` is `shape="circle"`, `square` is `shape="square"`, and a value such as `8px` a square with that `shape_radius` |
+| `outline="yes"` | `shape_fill="outline"` |
+| `label_hover` | `label_color_hover` |
+| `background` and `background_hover` | `shape_color` and `shape_color_hover`. On a shape, `background="brand"` also turns the icons the page background color, or brand with `outline="yes"`, and the labels brand, as in Kalium 4 |
+
+{% hint style="info" %}
+**Nothing appears?** The group has no icons.
+
+**`shape_color`, `shape_fill` or `shape_padding` is ignored?** They need a shape. Set `shape` first.
 {% endhint %}
 
 {% content-ref url="social-icons.md" %}

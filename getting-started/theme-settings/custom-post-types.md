@@ -1,7 +1,8 @@
 ---
 description: >-
   Choose which post types from plugins or custom code get Kalium's archive and
-  single layouts, widget areas and features.
+  single layouts, widget areas and features: likes, featured videos and
+  featured sliders.
 ---
 
 # Custom Post Types
@@ -74,6 +75,20 @@ Adds a widget area named for a single post, for example **Single Project**, to *
 Lets visitors like a post. It adds a **Like Button** element for the single layout and the post card, and a **Likes** column in the post type's list of posts.
 
 It starts on only if the post type's own code already supports Kalium's post likes. Otherwise it starts off.
+
+#### Featured Video
+
+**Off by default.**
+
+Leads each post with a video in place of its featured image. It adds a **Featured Video** panel to the post's Kalium sidebar and a **Featured Video** part to the **Post Image** of the single layout and the post card. See [Featured Video](../../post-types/custom-post-types/featured-video.md).
+
+#### Featured Slider
+
+**Off by default.**
+
+Leads each post with a slider of photos and videos in place of its featured image. It adds a **Featured Slider** panel to the post's Kalium sidebar and a **Featured Slider** part to the **Post Image** of the single layout and the post card. See [Featured Slider](../../post-types/custom-post-types/featured-slider.md).
+
+Either one also gives the post type custom fields, which the Kalium sidebar needs.
 
 ***
 

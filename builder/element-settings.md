@@ -40,7 +40,8 @@ The Advanced tab holds the same sections on almost every element, in this order:
 
 A few elements carry less:
 
-* **Query** (inside a Posts Loop), the Post Image's three parts and the Product Details tabs have no Advanced tab. They print nothing of their own.
+* **Query** (inside a Posts Loop) and the Post Image's parts have no Advanced tab. They print nothing of their own.
+* Product Details' **Description**, **Additional Information** and **Reviews** tabs carry only **Display Conditions**. A **Custom Tab** has a Group's Advanced tab.
 * The Overlay's **Content** slot carries only **Display Conditions** and **Custom CSS**.
 * The Overlay's **Layer** has no **Layout** or **Size**, and its **Effects** have no Hover tab.
 

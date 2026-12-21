@@ -98,6 +98,9 @@ Kalium adds several attributes WordPress doesn't have, including `playsinline` (
 **Every video on my site autoplays.**\
 That's **Autoplay Videos** here, not the individual videos.
 
+**A featured video ignores Autoplay Videos and Auto Repeat.**\
+Expected. The **Playback** of a custom post type's **Featured Video** decides when it starts and whether it repeats. See [Featured Video](../post-types/custom-post-types/featured-video.md).
+
 **A video won't autoplay.**\
 Browsers block audible autoplay. Kalium mutes an autoplaying video so it can start, unless the shortcode sets a `muted` attribute of its own. Audio with sound may not autoplay at all. Prefer **When Visible on Viewport**.
 

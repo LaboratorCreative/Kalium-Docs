@@ -185,7 +185,7 @@ Usually specificity rather than a conflict.
 
 ### Kalium's blocks are missing from the inserter
 
-Kalium adds four blocks to the inserter. **Blog Posts** and **Social Icons** are always there. The other two depend on a switch in **Kalium** -> **Settings**:
+Kalium adds six blocks to the inserter. **Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always there. The other two depend on a switch in **Kalium** -> **Settings**:
 
 * **Portfolio Items** appears only while the **Portfolio Extension** is on.
 * **Content Section** appears only while the **Template Parts Extension** is on.

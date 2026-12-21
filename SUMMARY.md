@@ -92,6 +92,8 @@
   * [Portfolio Post Types](post-types/portfolio/portfolio-post-types.md)
 * [Custom Post Types](post-types/custom-post-types/README.md)
   * [Post Likes](post-types/custom-post-types/post-likes.md)
+  * [Featured Video](post-types/custom-post-types/featured-video.md)
+  * [Featured Slider](post-types/custom-post-types/featured-slider.md)
 * [WooCommerce](post-types/woocommerce/README.md)
   * [General Settings](post-types/woocommerce/general-settings/README.md)
     * [Mini Cart](post-types/woocommerce/general-settings/mini-cart.md)
