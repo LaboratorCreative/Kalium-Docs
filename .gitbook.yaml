@@ -51,3 +51,13 @@ redirects:
   other/custom-css: other/custom-css.md
   other/performance: other/performance.md
   other/integrations: other/integrations.md
+  troubleshooting/settings-not-applying: troubleshooting/settings-not-applying.md
+  troubleshooting/header-and-menus: troubleshooting/header-and-menus.md
+  troubleshooting/mobile-problems: troubleshooting/mobile-problems.md
+  troubleshooting/image-problems: troubleshooting/image-problems.md
+  troubleshooting/shop-problems: troubleshooting/shop-problems.md
+  troubleshooting/starter-site-imports: troubleshooting/starter-site-imports.md
+  troubleshooting/license-and-activation: troubleshooting/license-and-activation.md
+  troubleshooting/child-theme-problems: troubleshooting/child-theme-problems.md
+  troubleshooting/plugin-conflicts: troubleshooting/plugin-conflicts.md
+  troubleshooting/manage-options-in-customizer: troubleshooting/manage-options-in-customizer.md

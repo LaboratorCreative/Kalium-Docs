@@ -21,6 +21,15 @@
   * [Activation Scope](getting-started/license/activation-scope.md)
   * [Prorating Plan Updates](getting-started/license/prorating-plan-updates.md)
 
+## Upgrading
+
+* [Updating Kalium](getting-started/installation/updating-kalium.md)
+* [Migrating from Kalium 4 to 5](getting-started/migrating-from-kalium-4-to-5/README.md)
+  * [What Changes in Kalium 5](getting-started/migrating-from-kalium-4-to-5/what-changes.md)
+* [Migrating from Kalium 3 to 4](getting-started/migrating-from-kalium-3-to-4/README.md)
+  * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
+  * [Migrating Manually](getting-started/migrating-from-kalium-3-to-4/migrating-manually.md)
+
 ## Theme Admin
 
 * [Dashboard](getting-started/dashboard.md)
@@ -33,15 +42,6 @@
   * [White Label](getting-started/theme-settings/white-label.md)
 * [AI Assistant](getting-started/ai-assistant.md)
   * [Connect Claude or ChatGPT](getting-started/connect-ai-apps.md)
-
-## Upgrading
-
-* [Updating Kalium](getting-started/installation/updating-kalium.md)
-* [Migrating from Kalium 4 to 5](getting-started/migrating-from-kalium-4-to-5/README.md)
-  * [What Changes in Kalium 5](getting-started/migrating-from-kalium-4-to-5/what-changes.md)
-* [Migrating from Kalium 3 to 4](getting-started/migrating-from-kalium-3-to-4/README.md)
-  * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
-  * [Migrating Manually](getting-started/migrating-from-kalium-3-to-4/migrating-manually.md)
 
 ## Builder
 
@@ -214,14 +214,20 @@
 * [Where to Start](troubleshooting/README.md)
 * [Problems After Updating](troubleshooting/after-an-update.md)
 * [Critical Errors and Blank Pages](troubleshooting/critical-errors.md)
-* [Starter Site Import Problems](troubleshooting/starter-site-imports.md)
+* [Bad Hosting Environment](troubleshooting/bad-hosting-environment.md)
+
+## Display Problems
+
 * [A Setting Isn't Working](troubleshooting/settings-not-applying.md)
 * [Header and Menu Problems](troubleshooting/header-and-menus.md)
 * [Mobile and Responsive Problems](troubleshooting/mobile-problems.md)
 * [Image Problems](troubleshooting/image-problems.md)
 * [Shop Problems](troubleshooting/shop-problems.md)
-* [Plugin Problems and Conflicts](troubleshooting/plugin-conflicts.md)
+
+## Setup and Plugins
+
+* [Starter Site Import Problems](troubleshooting/starter-site-imports.md)
 * [License and Activation Problems](troubleshooting/license-and-activation.md)
 * [Child Theme Problems](troubleshooting/child-theme-problems.md)
+* [Plugin Problems and Conflicts](troubleshooting/plugin-conflicts.md)
 * [Manage Options in Customizer](troubleshooting/manage-options-in-customizer.md)
-* [Bad Hosting Environment](troubleshooting/bad-hosting-environment.md)
