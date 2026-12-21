@@ -32,3 +32,22 @@ redirects:
   getting-started/migrating-from-kalium-3-to-4: getting-started/migrating-from-kalium-3-to-4/README.md
   getting-started/migrating-from-kalium-3-to-4/migrating-automatically: getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md
   getting-started/migrating-from-kalium-3-to-4/migrating-manually: getting-started/migrating-from-kalium-3-to-4/migrating-manually.md
+  other/kalium-sidebar: other/kalium-sidebar.md
+  other/parameters-and-options: other/parameters-and-options.md
+  other/responsive-settings: other/responsive-settings.md
+  other/page-builders: other/page-builders/README.md
+  other/page-builders/block-editor: other/page-builders/block-editor.md
+  other/page-builders/elementor: other/page-builders/elementor.md
+  other/page-builders/wpbakery: other/page-builders/wpbakery.md
+  other/shortcodes: other/shortcodes.md
+  other/breadcrumbs: other/breadcrumbs.md
+  other/image-placeholder: other/image-placeholder.md
+  other/lightbox: other/lightbox.md
+  other/maintenance-mode: other/maintenance-mode.md
+  other/scroll-to-top: other/scroll-to-top.md
+  other/social-icons: other/social-icons.md
+  other/video-and-audio: other/video-and-audio.md
+  other/custom-code: other/custom-code.md
+  other/custom-css: other/custom-css.md
+  other/performance: other/performance.md
+  other/integrations: other/integrations.md

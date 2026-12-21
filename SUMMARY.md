@@ -175,26 +175,32 @@
 * [Adding a Language Switcher](translation/adding-a-language-switcher.md)
 * [RTL Languages](translation/rtl-languages.md)
 
-## Other
+## Editing Content
 
 * [Kalium Sidebar](other/kalium-sidebar.md)
-* [Parameters and Options](other/parameters-and-options.md)
+  * [Parameters and Options](other/parameters-and-options.md)
 * [Responsive Settings](other/responsive-settings.md)
 * [Page Builders](other/page-builders/README.md)
   * [The WordPress Block Editor](other/page-builders/block-editor.md)
   * [Elementor](other/page-builders/elementor.md)
   * [WPBakery](other/page-builders/wpbakery.md)
-* [Adding Custom Code](other/custom-code.md)
 * [Shortcodes](other/shortcodes.md)
-* [Performance](other/performance.md)
-* [Social Icons](other/social-icons.md)
-* [Image Placeholder](other/image-placeholder.md)
-* [Video and Audio](other/video-and-audio.md)
+
+## Features
+
 * [Breadcrumbs](other/breadcrumbs.md)
-* [Scroll to Top](other/scroll-to-top.md)
-* [Maintenance Mode](other/maintenance-mode.md)
+* [Image Placeholder](other/image-placeholder.md)
 * [Lightbox](other/lightbox.md)
-* [Custom CSS](other/custom-css.md)
+* [Maintenance Mode](other/maintenance-mode.md)
+* [Scroll to Top](other/scroll-to-top.md)
+* [Social Icons](other/social-icons.md)
+* [Video and Audio](other/video-and-audio.md)
+
+## Advanced
+
+* [Adding Custom Code](other/custom-code.md)
+  * [Custom CSS](other/custom-css.md)
+* [Performance](other/performance.md)
 * [Integrations](other/integrations.md)
 
 ## WP CLI API
