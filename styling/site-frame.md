@@ -22,7 +22,7 @@ layout:
 
 # Site Frame
 
-Site frame is an optional feature that can be added to your site where it adds a border around your entire site. It is usually used by creative sites which want to have an unique experience of showcasing their services / products.
+Site Frame is an optional border around your entire site. It is usually used by creative sites that want a distinctive way to present their services or products.
 
 To enable the Site Frame go to **Appearance** -> **Customize** -> **Styling** -> **Site Frame** and click the toggle on the right to enable it:
 
@@ -30,15 +30,15 @@ To enable the Site Frame go to **Appearance** -> **Customize** -> **Styling** ->
 Screenshot needed: the Styling panel's list of sections, with the Site Frame switch turned on.
 {% endhint %}
 
-There are a variety of options that allow you to customize the look of the frame, and the changes show in the preview while you edit them:
+These options set the look of the frame, and the preview shows each change as you make it:
 
-* **Color** - The color of the border.
-* **Width** - The width of the border, responsive value. It starts at 25px.
-* **Radius** - The radius of the border, responsive value.
-* **Animation** - The entrance animation when the page first loads: **No Animation**, **Fade In** (the default) or **Slide In**.
-* **Duration** - The duration of animation (_in seconds_). Shown while an animation is set.
-* **Delay** - The time to wait before animation starts (_in seconds_). Shown while an animation is set.
-* **Visible On** - Toggle the device viewports where the site frame / border will be shown. Desktop and Tablet are on by default, so the frame is hidden on mobile until you turn it on.
+* **Color**: The color of the border.
+* **Width**: The width of the border, responsive value. It starts at 25px.
+* **Radius**: The radius of the border, responsive value.
+* **Animation**: The entrance animation when the page first loads: **No Animation**, **Fade In** (the default) or **Slide In**.
+* **Duration**: The duration of animation (_in seconds_). Shown while an animation is set.
+* **Delay**: The time to wait before animation starts (_in seconds_). Shown while an animation is set.
+* **Visible On**: Toggle the device viewports where the site frame / border will be shown. Desktop and Tablet are on by default, so the frame is hidden on mobile until you turn it on.
 
 **Width** can follow a **Border Width** token, and **Radius** a **Radius** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
 

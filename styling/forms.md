@@ -4,7 +4,7 @@ description: The look of every form field, from contact forms to checkout.
 
 # Forms
 
-Manage the appearance and layout of forms across your entire site to maintain a consistent design. This applies to all forms, including contact forms, search forms, comment sections, checkout pages, and more. You can customize the form styles under **Appearance** -> **Customize** -> **Styling** -> **Forms**.
+These settings set the look and layout of every form on your site, including contact forms, search forms, comment sections, checkout pages and more. Find them under **Appearance** -> **Customize** -> **Styling** -> **Forms**.
 
 {% hint style="warning" %}
 Screenshot needed: Styling -> Forms, General tab, with Form Layout and Legacy Form Style, the Style Guide's sample form in the preview.
@@ -12,25 +12,25 @@ Screenshot needed: Styling -> Forms, General tab, with Form Layout and Legacy Fo
 
 ### General
 
-The General tab lets you control the overall layout and style of forms across your site. This tab includes options to choose the layout type and activate the legacy form style if needed.
+The General tab sets the layout type of your forms and holds the switch for the legacy form style.
 
 #### Form Layout
 
-This section lets you select the basic structure of your forms. You can choose between two layout types:
+The basic structure of your forms, with two layout types:
 
 <figure><img src="../.gitbook/assets/forms-layout.jpg" alt="" width="345"><figcaption></figcaption></figure>
 
 #### Type 1
 
-The default form layout option. This style features a boxed layout, providing a traditional and structured appearance for your forms.
+The default layout. Form fields are boxed.
 
 #### Type 2
 
-A more minimalistic layout option where form fields appear as underlined rather than boxed. This style gives your forms a modern and sleek look.
+A more minimal layout, where form fields are underlined instead of boxed.
 
 {% hint style="info" %}
 **Legacy Form Style**\
-This toggle is available for users who have migrated from Kalium 3 and want to continue using the old Kalium forms. However, it's not recommended to use this option as it is considered legacy and will be removed in future updates.
+This toggle is for sites migrated from Kalium 3 that want to keep the old Kalium forms. It's not recommended: the option is legacy and will be removed in future updates.
 {% endhint %}
 
 ***
@@ -57,7 +57,7 @@ Screenshot needed: Styling -> Forms, Style tab, the Input & Textarea settings fr
 
 #### Box Shadow
 
-Add a shadow effect to the form fields to give them depth and make them stand out, available for the three states (Normal, Hover and Focus).
+A shadow around the form fields, for the three states (Normal, Hover and Focus).
 
 {% hint style="warning" %}
 Screenshot needed: Styling -> Forms, Style tab, the Box Shadow settings Normal, Hover and Focus.
@@ -86,7 +86,7 @@ Screenshot needed: Styling -> Forms, Style tab, the Checkbox & Radio settings Ch
 
 Kalium has been tested with the most widely used form plugins. The theme styles the form fields themselves, so its styling reaches any plugin's fields as long as the plugin is not painting over them.&#x20;
 
-That is what the plugin's own setting decides. Select the **Theme Styled** option, or the nearest equivalent, in your form plugin settings so it stops applying its own field styles and Kalium's come through.
+In your form plugin's settings, select the **Theme Styled** option, or the nearest equivalent, so the plugin stops applying its own field styles and Kalium's come through.
 
 The supported plugins include&#x20;
 

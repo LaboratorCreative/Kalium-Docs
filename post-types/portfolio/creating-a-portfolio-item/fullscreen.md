@@ -4,13 +4,13 @@ description: A gallery that fills the viewport, for image-led projects.
 
 # Fullscreen
 
-Fullscreen item type offers an immersive viewing experience by allowing the gallery to occupy the entire viewport, creating a strong focus on the visual content. This layout is particularly effective for showcasing high-impact images or videos where every detail matters.
+The Fullscreen item type lets the gallery fill the entire viewport, for projects where the images or videos come first.
 
-In this layout, the description can be set to be collapsed or expanded by default, or hidden entirely, depending on your preference. It’s fully responsive, ensuring that the same impactful experience is maintained across all devices, including mobile.
+The description can be collapsed or expanded by default, or hidden entirely. The layout is responsive on all devices, including mobile.
 
 ## Fullscreen Options
 
-Here, you can adjust the visibility and display of the description and project information. Available options include:
+These options control the visibility and display of the description and project information:
 
 {% hint style="warning" %}
 Screenshot needed: Parameters and Options on a portfolio item with the Fullscreen tab open (Item Description Visibility, Show Project Info Text, Hide Project Description).
@@ -26,7 +26,7 @@ You can also customize the text for the expand handle in the **Show Project Info
 
 ## Project Gallery
 
-You can customize your Project Gallery with several options, including:
+The Project Gallery options include:
 
 * **Auto Play:** Set the number of seconds for automatic slide transitions. Leave empty to disable.
 
@@ -38,4 +38,4 @@ The Project Gallery supports images and videos only.
 
 To add a gallery item, click **Add New** and select from the available media types (image or video).
 
-Each gallery item type has its own set of options with inline explanations for their functionality and usage.
+Each gallery item type has its own options, and each option explains what it does.

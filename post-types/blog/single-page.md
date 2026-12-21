@@ -23,7 +23,7 @@ The preview loads your latest post. The layout is called **Single Layout**, and 
 Screenshot needed: Blog -> Single Page open in the Customizer, with the Single Layout card in the sidebar, the dock at the bottom and the latest post in the preview.
 {% endhint %}
 
-How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
+For how the dock, rows, columns and devices work, see [How the Builder Works](../../builder/README.md).
 
 {% hint style="info" %}
 **Single Page** lays out more than blog posts. Attachment pages, and the posts of any post type Kalium doesn't manage, also use it. A custom post type you manage in **Kalium** -> **Settings** -> **Custom Post Types** gets a **Single Page** of its own, with the same templates and elements. See [Custom Post Types](../custom-post-types/README.md).

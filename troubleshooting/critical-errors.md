@@ -118,7 +118,7 @@ A missing Advanced Custom Fields Pro doesn't cause a critical error on portfolio
 An error mentioning a PHP version, or a `TypeError`, usually means your host upgraded PHP underneath you.
 
 1. Check your PHP version in **Tools** -> **Site Health** -> **Info** -> **Server**. The **System Status** card shows **PHP version is too old** when WordPress reports that your version no longer receives security updates.
-2. Update Kalium and all its bundled plugins, the latest versions carry the compatibility fixes
+2. Update Kalium and all its bundled plugins: the latest versions carry the compatibility fixes
 3. If the site is down and you can't reach the admin, ask your host to move PHP back one version temporarily, then update
 
 ***

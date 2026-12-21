@@ -11,7 +11,7 @@ This page covers setting a page as your blog, the posts page WordPress fills wit
 If you don't want your home page to list your posts, create a separate page for them:
 
 1. In the WordPress sidebar, go to **Pages** -> **Add New**.
-2. Enter a title for your blog page, such as **"Blog"**, **"Thoughts"** or **"News"**.
+2. Enter a title for your blog page, such as "Blog", "Thoughts" or "News".
 3. Click **Publish**.
 
 {% hint style="warning" %}

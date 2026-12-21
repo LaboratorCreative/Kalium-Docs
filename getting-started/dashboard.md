@@ -36,9 +36,7 @@ This is also where you activate your license. If the **Kalium** menu has no sub-
 
 #### Starter Sites
 
-Ready-made websites you can install in a few clicks: a complete design with pages, menus and demo content, which you then replace with your own.
-
-The fastest way to get a site that looks finished.
+Ready-made websites you can install in a few clicks: a complete design with pages, menus and demo content, which you then replace with your own. It's the fastest way to get a site that looks finished.
 
 {% content-ref url="installation/importing-a-starter-site.md" %}
 [importing-a-starter-site.md](installation/importing-a-starter-site.md)
@@ -106,7 +104,7 @@ Settings has nine sections:
 
 #### Changelog
 
-What changed in each release. Worth a look before updating, and again if something behaves differently afterwards.
+What changed in each release. Worth a look before updating, and again if something behaves differently afterward.
 
 ***
 

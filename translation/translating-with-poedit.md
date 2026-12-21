@@ -4,16 +4,16 @@ description: Create or edit a .po file when your language is not bundled.
 
 # Translating with Poedit
 
-If your language is not included in Kalium's pre-translated languages, or if you want to modify existing translations, you can easily do so by creating or editing a **.po** file. The process involves translating text strings and saving the translations so that WordPress can read them. The steps below cover both starting a new translation and editing an existing one.
+If your language is not included in Kalium's pre-translated languages, or if you want to modify existing translations, create or edit a **.po** file: translate the text strings and save the translations so that WordPress can read them.
 
-You don’t have to translate every string; you can choose which parts of Kalium to translate, making this method flexible and tailored to your needs.
+You don't have to translate every string. Translate only the parts of Kalium you need.
 
 {% embed url="https://poedit.net/" %}
 
 <figure><img src="../.gitbook/assets/poedit.jpg" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Although Poedit is a viable method for translation, [using Loco Translate](translating-with-loco-translate.md) is generally recommended as it offers a more user-friendly and integrated approach for translating and managing theme strings directly within your WordPress dashboard.
+[Using Loco Translate](translating-with-loco-translate.md) is generally recommended over Poedit, since it translates and manages theme strings from your WordPress dashboard.
 {% endhint %}
 
 ### Starting a New Translation

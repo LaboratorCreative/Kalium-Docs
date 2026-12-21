@@ -177,7 +177,3 @@ A view, custom header or custom footer with no conditions shows on no page, just
 {% content-ref url="../../builder/element-settings.md" %}
 [element-settings.md](../../builder/element-settings.md)
 {% endcontent-ref %}
-
-***
-
-Combined with Placement and Container Settings, Display Conditions control when and where your content appears, without any custom code.

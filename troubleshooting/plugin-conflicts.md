@@ -10,7 +10,7 @@ This page covers the plugins bundled with Kalium, the conflicts that come up mos
 
 Kalium bundles four premium plugins: **ACF Pro**, **WPB Page Builder** (WPBakery), **Slider Revolution** and **Layer Slider**. They're licensed through your Kalium license, so you install and update them from **Kalium** -> **Plugins**, not the usual WordPress plugin screen.
 
-Two things follow from that, and between them they explain most plugin problems: **the theme supplies the download**, and **an inactive license means no downloads at all**.
+Most plugin problems follow from that: the theme supplies the download, and an inactive license means no downloads at all.
 
 ***
 
@@ -62,7 +62,7 @@ ACF Pro is needed only for the Portfolio Extension and for starter sites that us
 
 ### My widgets disappeared
 
-WordPress replaced the classic widget screen with a block-based one. Your widget areas still exist, the new screen just may not show them as you expect.
+WordPress replaced the classic widget screen with a block-based one. Your widget areas still exist, but the new screen may not show them as you expect.
 
 1. Install and activate the **Classic Widgets** plugin.
 2. Open **Appearance** -> **Widgets**. Your widget areas and their content are there.
@@ -88,7 +88,7 @@ Do this on a staging copy if you have one.
 
 ### Caching and optimization plugins
 
-**The most frequent conflict of all.** Combining, deferring or delaying the theme's JavaScript breaks menus, sliders and galleries, and can leave images hidden behind their placeholder.
+This is the most frequent conflict. Combining, deferring or delaying the theme's JavaScript breaks menus, sliders and galleries, and can leave images hidden behind their placeholder.
 
 1. Switch off **minify JS**, **combine JS** and **delay JavaScript execution**.
 2. Clear all caches and test.

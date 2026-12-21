@@ -43,7 +43,7 @@ Screenshot needed: the Install {Name} dialog, with the Required Plugins column a
 
 #### The install dialog
 
-* **Content** lists the parts the starter site brings, for example **Content**, **Widgets**, **Site Options** and **Sliders**. The list depends on the starter site. Parts that are already installed show checked and greyed out.
+* **Content** lists the parts the starter site brings, for example **Content**, **Widgets**, **Site Options** and **Sliders**. The list depends on the starter site. Parts that are already installed show checked and grayed out.
 * **Required Plugins** follows your selection. Clearing a part can drop the plugin it needs from the list. When nothing in your selection needs a plugin, the column says **No plugins are required for this selection**.
 * **Back** returns to the page builder choice, for starter sites that come in more than one builder.
 
@@ -81,7 +81,7 @@ Starter sites built with Elementor Pro install **PRO Elements** instead, a free 
 
 #### Installing over another starter site
 
-Only one starter site is installed at a time. If one is already installed, the install dialog's **Content** list starts with **Remove current starter site**, checked and greyed out. Kalium removes the current starter site first, then installs the new one. If the removal fails, the install stops before anything new is installed, and you can retry.
+Only one starter site is installed at a time. If one is already installed, the install dialog's **Content** list starts with **Remove current starter site**, checked and grayed out. Kalium removes the current starter site first, then installs the new one. If the removal fails, the install stops before anything new is installed, and you can retry.
 
 ***
 
@@ -111,7 +111,7 @@ Any change you made to the starter site's content is removed with it. Copy anyth
 1. Go to **Kalium** -> **Starter Sites**.
 2. Click **Uninstall** on the Installed card, or on the starter site's card in the grid.
 3. Review the **Uninstall {Name}** dialog.
-4. Clear **Deactivate required plugins** if you want to keep the starter site's plugins active afterwards.
+4. Clear **Deactivate required plugins** if you want to keep the starter site's plugins active afterward.
 5. Click **Uninstall**.
 6. When you see **Uninstall complete**, close the dialog. The page reloads.
 

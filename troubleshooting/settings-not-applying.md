@@ -7,7 +7,7 @@ description: >-
 
 # A Setting Isn't Working
 
-This page covers settings that seem to change nothing. You've set the option, and nothing changed on the site. In almost every case the setting is fine, and something else is taking priority over it.
+This page covers settings that seem to change nothing on the site. In almost every case the setting is fine, and something else is taking priority over it.
 
 Here are the usual causes, in the order they're worth checking.
 
@@ -157,7 +157,7 @@ See [Adding a Language Switcher](../translation/adding-a-language-switcher.md), 
 
 ### 10. The page is stale
 
-The change is published. You're just not seeing it.
+The change is published, but you're seeing an older copy of the page.
 
 1. **Clear every cache**, hosting, plugin and CDN
 2. **Check CSS/JavaScript optimization** isn't serving an older combined file
@@ -175,7 +175,7 @@ The change is published. You're just not seeing it.
 
 Permalinks need rebuilding after the portfolio slug or its assigned post types change.
 
-Go to **Settings** -> **Permalinks** and click **Save Changes** once. Nothing needs altering, saving is what rebuilds them.
+Go to **Settings** -> **Permalinks** and click **Save Changes** once. Nothing needs changing: saving rebuilds them.
 
 #### The sidebar doesn't show, or shows the wrong widgets
 
@@ -197,7 +197,7 @@ Elementor Pro templates whose conditions match an archive address replace Kalium
 
 ### If a setting has vanished from the screen
 
-That's a different problem. Many settings are hidden until a related setting is switched on. For example, a header row's **Sticky Header** section shows only while that header's **Sticky Header** is on.
+Many settings are hidden until a related setting is switched on. For example, a header row's **Sticky Header** section shows only while that header's **Sticky Header** is on.
 
 Check the setting directly above the one you're looking for. If a whole section is missing:
 

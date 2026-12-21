@@ -65,7 +65,7 @@ Each setting offers only the fields its text can use:
 
 #### Base Font
 
-The font of your body text. When its **Font Size** is empty, the field shows the theme's size, 18px, in grey.
+The font of your body text. When its **Font Size** is empty, the field shows the theme's size, 18px, in gray.
 
 #### Headings Font
 

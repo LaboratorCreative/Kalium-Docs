@@ -12,8 +12,6 @@ This page explains what belongs in **Kalium** -> **Settings** rather than the Cu
 
 **Theme Settings**, **Kalium** -> **Settings**, decides which features _exist_. Whether Template Parts is available at all, whether the portfolio module is loaded, which custom post types get Kalium layouts.
 
-Put simply: the Customizer styles a feature, Theme Settings decides whether there is a feature to style.
-
 {% hint style="warning" %}
 Screenshot needed: Kalium -> Settings with the section list showing all nine sections, Template Parts through White Label.
 {% endhint %}
@@ -88,7 +86,7 @@ To connect Claude, ChatGPT or Codex to your site with **MCP**, follow the steps 
 
 ### Why a menu or a screen might be missing
 
-Most "where did that go?" questions about the Kalium admin are answered on this screen. Before assuming something is broken, check here:
+When part of the Kalium admin seems to be missing, the cause is usually a setting on this screen:
 
 **The Template Parts menu is gone.**\
 **Template Parts Extension** is off, or **Hide Template Parts** is on under White Label.

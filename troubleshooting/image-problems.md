@@ -4,7 +4,7 @@ description: Blurry, cropped, invisible or slow-loading images, and the image pl
 
 # Image Problems
 
-This page covers images that look blurry, cropped or stretched, that load slowly, that stay hidden behind the placeholder, or that don't load at all. Most come down to three things: **which saved size is loaded**, **the aspect ratio**, and **thumbnails that were never regenerated** after a size changed.
+This page covers images that look blurry, cropped or stretched, that load slowly, that stay hidden behind the placeholder, or that don't load at all. Most come down to three things: which saved size is loaded, the aspect ratio, and thumbnails that were never regenerated after a size changed.
 
 {% hint style="warning" %}
 **Changing the dimensions of an image size doesn't resize images you've already uploaded.** That covers **Settings** -> **Media** in WordPress, WooCommerce's [Product Images](../post-types/woocommerce/product-images.md) and **JPEG Image Quality**. Regenerate your thumbnails afterwards, with a plugin such as Regenerate Thumbnails, or nothing visibly changes.
@@ -119,7 +119,7 @@ WordPress recompresses JPEG uploads. Kalium lets you control how much.
 2. Under **Images**, raise **JPEG Image Quality**. It saves as soon as you change it.
 3. Regenerate your thumbnails.
 
-The setting applies only to new uploads and regenerated sizes, which is why the last step matters.
+The setting applies only to new uploads and regenerated sizes.
 
 {% content-ref url="../other/performance.md" %}
 [performance.md](../other/performance.md)
@@ -163,5 +163,5 @@ Media is imported last and is the slowest step, so a stall leaves you with conte
 
 * **Upload at a reasonable size.** 2000px on the longest edge is plenty for most sites. Straight-from-camera files are far larger than any screen needs.
 * **Use consistent shapes** within a grid: set an aspect ratio and let the theme crop.
-* **Regenerate thumbnails** after changing the dimensions of an image size. It's the step everyone forgets.
+* **Regenerate thumbnails** after changing the dimensions of an image size.
 * **Compress before uploading**, or use an optimization plugin. It's the single biggest thing you can do for page speed.

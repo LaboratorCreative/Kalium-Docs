@@ -14,9 +14,9 @@ This page covers creating a popup and every popup setting: triggers, display fre
 2. Click **Add New**.
 3. In the **Add New Template Part** dialog, choose **Popup** and click **Create Popup**.
 4. Design your popup content using your preferred editor:
-   * **Gutenberg** (default) - WordPress block editor
-   * **Elementor** - If installed and active
-   * **WPBakery** - If installed and active
+   * **Gutenberg** (default): WordPress block editor
+   * **Elementor**: if installed and active
+   * **WPBakery**: if installed and active
 5. Configure the popup settings in the sidebar panels
 6. **Publish** when ready
 
@@ -65,9 +65,9 @@ Shows the popup when the visitor scrolls to a certain position on the page.
 
 The scroll position supports different units:
 
-* **Percentage (%)** - Percentage of total page height
-* **Pixels (px)** - Fixed pixel distance
-* **Viewport Height (vh)** - Percentage of screen height
+* **Percentage (%)**: percentage of total page height
+* **Pixels (px)**: fixed pixel distance
+* **Viewport Height (vh)**: percentage of screen height
 
 **Use case:** Show a newsletter signup after visitors have engaged with your content.
 
@@ -113,7 +113,7 @@ Shows the popup after the visitor has been idle for a period of time (no mouse m
 
 #### On Page Exit Intent
 
-Shows the popup when the visitor moves their mouse toward the browser's close/back buttons (top of the viewport). This detects when someone is about to leave your page.
+Shows the popup when the visitor moves their mouse toward the browser's close/back buttons (top of the viewport).
 
 This trigger has no additional options.
 
@@ -144,7 +144,7 @@ All activity types also support an optional **Delay** setting to wait before sho
 
 ### Display Frequency
 
-Control how often the popup reappears after a visitor closes it. This prevents annoying repeat displays while still ensuring your message reaches visitors.
+Control how often the popup reappears after a visitor closes it.
 
 | Option               | Behavior                                                    |
 | -------------------- | ----------------------------------------------------------- |
@@ -290,9 +290,9 @@ All devices are enabled by default. Disable any device type to hide the popup on
 
 ### Best Practices
 
-1. **Don't be intrusive** - Use appropriate display frequencies and consider user experience
-2. **Time your triggers** - Let visitors engage with your content before showing popups
-3. **Keep it focused** - Each popup should have one clear purpose and call-to-action
-4. **Test on all devices** - Ensure your popup looks good on desktop, tablet, and mobile
-5. **Provide easy exit** - Always allow visitors to close the popup easily
-6. **Match your brand** - Use colors and styling consistent with your website design
+1. **Don't be intrusive**: use appropriate display frequencies and consider user experience
+2. **Time your triggers**: let visitors engage with your content before showing popups
+3. **Keep it focused**: each popup should have one clear purpose and call-to-action
+4. **Test on all devices**: check that your popup looks good on desktop, tablet, and mobile
+5. **Provide easy exit**: always allow visitors to close the popup easily
+6. **Match your brand**: use colors and styling consistent with your website design

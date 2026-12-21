@@ -49,7 +49,7 @@ The first five are about content. **Snippet** is about code: it's where Kalium p
 * A **Footer** does the same for the footers in **Appearance** -> **Customize** -> **Footer**.
 * A **Page** takes the place of the whole page's content.
 
-That difference explains most surprises. If your Customizer header settings stop applying on some pages, a Header template part is very likely matching them. [Custom Headers](../general/header/custom-headers.md) covers the order Kalium uses to pick a page's header.
+If your Customizer header settings stop applying on some pages, a Header template part is very likely matching them. [Custom Headers](../general/header/custom-headers.md) covers the order Kalium uses to pick a page's header.
 
 ***
 

@@ -28,7 +28,7 @@ Kalium handles this for you: **when you switch a snippet to CSS or JavaScript an
 
 ### CSS vs. Additional CSS
 
-WordPress already has a box for custom CSS at **Appearance** -> **Customize** -> **Additional CSS**. So when should you use a snippet instead?
+WordPress already has a box for custom CSS at **Appearance** -> **Customize** -> **Additional CSS**.
 
 **Use Additional CSS** for a handful of quick tweaks. It's fewer clicks and it previews live in the Customizer.
 
@@ -39,7 +39,7 @@ WordPress already has a box for custom CSS at **Appearance** -> **Customize** ->
 * **A separate file**: better for browser caching on a large stylesheet
 * **Media targeting**: styles only for print, or only below a screen width
 
-Neither is more "correct". For three lines, use Additional CSS.
+For three lines, use Additional CSS.
 
 {% content-ref url="../../../other/custom-css.md" %}
 [custom-css.md](../../../other/custom-css.md)
@@ -87,12 +87,12 @@ How the browser should handle the script. **Blocking** is the default.
 
 * **Blocking**: the page waits for the script before continuing. Only for code that must run before anything renders.
 * **Async**: the script loads alongside the page and runs as soon as it's ready. Order is not guaranteed.
-* **Defer**: the script loads alongside the page and runs after it's built. **This is the safest choice** for most scripts.
+* **Defer**: the script loads alongside the page and runs after it's built. This is the safest choice for most scripts.
 
 Turning on **ES Module** switches _Blocking_ to _Defer_ automatically, because a module cannot block.
 
 **Dependencies**\
-Script handles that must load before yours, separated by commas. The one you'll actually use is `jquery`: if your code starts with `jQuery(` or `$(`, put `jquery` here.
+Script handles that must load before yours, separated by commas. The one you'll most likely use is `jquery`: if your code starts with `jQuery(` or `$(`, put `jquery` here.
 
 <figure><img src="../../../.gitbook/assets/js-snippet.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -100,7 +100,7 @@ Script handles that must load before yours, separated by commas. The one you'll 
 
 ### Loading styles only where you need them
 
-The real advantage of a snippet over Additional CSS is that it doesn't have to load everywhere.
+Unlike Additional CSS, a snippet doesn't have to load everywhere.
 
 Say you have a long stylesheet that only applies to your shop. Add **Execute Conditions**:
 

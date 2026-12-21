@@ -44,13 +44,13 @@ If the **Kalium** -> **Template Parts** menu is missing from your dashboard, thi
 
 **On by default.**
 
-With this on, each snippet is saved to a file in `wp-content/uploads/kalium-snippets/` as well as to the database. There are real benefits to this:
+With this on, each snippet is saved to a file in `wp-content/uploads/kalium-snippets/` as well as to the database. Saving to a file has these benefits:
 
 * **PHP snippets run from the file**, so your server caches them like any other PHP file
 * **CSS and JavaScript snippets gain the Enqueue as File option**, letting browsers cache them across page views
 * When something fails, WordPress points at the snippet file rather than blaming the theme
 
-The line underneath the setting tells you **whether the folder is writable**. If it isn't, snippets run from the database instead, whatever this switch says, everything still works, you just lose the caching benefits and the **Enqueue as File** option disappears.
+The line underneath the setting tells you **whether the folder is writable**. If it isn't, snippets run from the database instead, whatever this switch says. Everything still works, but you lose the caching benefits and the **Enqueue as File** option disappears.
 
 Snippet files stay in place while a snippet is disabled or in the trash. They are removed when a snippet is deleted permanently, or when you switch a part's Type away from Snippet.
 

@@ -6,7 +6,7 @@ description: The cart drawer, and how it opens.
 
 The mini cart lets customers see their cart without leaving the page they're on. Its settings, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart**, control how it looks and opens.
 
-There are two types of mini cart, and they are:
+There are two types of mini cart:
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-mini-cart-type.jpg" alt="" width="335"><figcaption></figcaption></figure>
 
@@ -32,12 +32,12 @@ Most of these apply to both types:
 * **Background**: Select the background color.
 * **Titles**: Pick the color for headings.
 * **Text**: Choose the color for text.
-* **Padding**: Adjust the inner padding, with responsive options to ensure it looks good on all devices.
+* **Padding**: Adjust the inner padding, with responsive options.
 * **Border**: Define the border style, including responsive options.
 * **Border Radius**: Set the border radius to create rounded corners, with responsive options available.
-* **Box Shadow**: Add a shadow effect for a more pronounced appearance.
+* **Box Shadow**: Add a shadow effect.
 
 Two are for the Drawer only:
 
 * **Separators**: Choose the color of the separators within the drawer.
-* **Offset**: Adjust the drawer’s position relative to the edges of the browser window. This includes vertical and horizontal offsets, allowing you to fine-tune where the drawer appears on the screen.
+* **Offset**: Adjust the drawer’s position relative to the edges of the browser window, with vertical and horizontal offsets.

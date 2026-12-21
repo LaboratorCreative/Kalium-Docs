@@ -6,7 +6,7 @@ description: The six types, how a new template part gets one, and why this setti
 
 This page covers the six template part types, how you choose one when you create a part, and what changes when you switch it later.
 
-At the top of the settings panel, you'll see the **Type** dropdown. It defines the kind of Template Part you're working on, and it is the most important setting on the panel: **it decides which other settings appear below it.**
+At the top of the settings panel, you'll see the **Type** dropdown. It defines the kind of Template Part you're working on and decides which other settings appear below it.
 
 * **Section**: content placed at a theme location, or anywhere with a shortcode.
 * **Header**: replaces the site header wherever its conditions match.
@@ -38,9 +38,9 @@ The editor opens with that type already set. If you click **Add New** while one 
 
 ### Adding to a page, or replacing part of it
 
-The six types divide into two groups, and knowing which is which saves a lot of confusion later.
+Some types add to a page and others replace part of it.
 
-**Sections and Popups add to a page.** The page renders as normal and your content is placed into it: a banner after the header, a notice above the checkout button, a popup over the top. Nothing is taken away.
+**Sections and Popups add to a page.** The page renders as normal and your content is placed into it: a banner after the header, a notice above the checkout button, a popup over the top.
 
 **Headers, Footers and Pages replace.** Where one of these applies, it takes the place of what was there. A Header template part replaces the **Global Header** and any header you added in **Appearance** -> **Customize** -> **Header** on the pages it matches. A Footer template part does the same for footers.
 

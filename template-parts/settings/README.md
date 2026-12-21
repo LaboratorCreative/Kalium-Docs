@@ -6,7 +6,7 @@ description: The panel beside the editor, and which settings each type shows.
 
 This page covers the settings panel beside the template part editor: how to open it, and which settings each type shows.
 
-Template Parts in Kalium have a dedicated settings panel that lets you control how and where your content appears on your site. Depending on the type of Template Part you're creating (Section, Header, Footer, Page, Popup, or Snippet), the available settings vary.
+The panel controls how and where a template part appears on your site. Its settings depend on the part's type: Section, Header, Footer, Page, Popup or Snippet.
 
 ***
 
@@ -14,7 +14,7 @@ Template Parts in Kalium have a dedicated settings panel that lets you control h
 
 To open the Template Part settings, click the **Kalium icon** in the top-right corner while editing a Template Part.
 
-This toggles the settings panel on the right side of the editor. The panel is named after the type, for example **Section Settings** or **Snippet Settings**. From here, you can configure all available options for your Template Part.
+This toggles the settings panel on the right side of the editor. The panel is named after the type, for example **Section Settings** or **Snippet Settings**.
 
 {% hint style="warning" %}
 Screenshot needed: the template part editor with the Kalium icon in the top bar and the Section Settings panel open (Type, Display Conditions, Placement, Container Settings).

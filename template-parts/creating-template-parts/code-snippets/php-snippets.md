@@ -12,7 +12,7 @@ Writing PHP snippets requires an **administrator** account.
 
 ### Where a PHP snippet runs
 
-This is the setting that decides everything, and it is worth understanding before you write anything.
+**Placement** decides when your code runs. Read this section before you write anything.
 
 #### With no Placement: the usual choice
 
@@ -89,9 +89,7 @@ Some servers block a site from making requests to itself. If yours does, the che
 
 Code that publishes cleanly can still fail later, when it meets a page or a situation you didn't test.
 
-When that happens, **Kalium switches the snippet to Disabled on the spot**, the page carries on loading, and the list shows an **Error** status. Hover it for the message and the line. A notice also appears in your admin.
-
-Your site stays up. That's the whole design.
+When that happens, **Kalium switches the snippet to Disabled on the spot**, the page carries on loading, and the list shows an **Error** status. Hover it for the message and the line. A notice also appears in your admin, and your site stays up.
 
 {% content-ref url="troubleshooting-snippets.md" %}
 [troubleshooting-snippets.md](troubleshooting-snippets.md)

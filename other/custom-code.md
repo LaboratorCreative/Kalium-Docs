@@ -14,7 +14,7 @@ Sooner or later you'll be handed a piece of code (from a support reply, a plugin
 
 **Never edit the theme's files directly.**
 
-Files in the Kalium theme folder are replaced every time the theme updates, taking your changes with them. A change made there is a change you will lose.
+Files in the Kalium theme folder are replaced every time the theme updates, taking your changes with them.
 
 Everything below is a way of adding code that survives updates.
 
@@ -66,7 +66,7 @@ The styles apply to that page and nowhere else. Posts, pages and portfolio items
 
 **Snippets** are Kalium's home for custom code. A snippet is a template part that holds code instead of a layout. It lives in your database rather than a theme file, which means updates can't touch it, you can switch it off from a list, and, for PHP, **it switches itself off if it breaks**, so a bad snippet can't take your site down.
 
-This is the answer whenever someone tells you to "add this to your functions.php file". Same result, no risk.
+Use one whenever someone tells you to "add this to your functions.php file". The result is the same, without the risk.
 
 1. Go to **Kalium** -> **Template Parts**.
 2. Switch to the **Snippets** tab.

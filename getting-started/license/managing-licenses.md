@@ -6,11 +6,11 @@ description: Moving, deactivating and reviewing your license through Freemius.
 
 Licensing is managed by our partner, [Freemius](https://freemius.com).
 
-This account management system allows you to view, update, and renew your licenses with ease. Additionally, it provides an overview of your license status, renewal dates, theme download, and access to any related documentation.
+This account management system lets you view, update, and renew your licenses. It also provides an overview of your license status, renewal dates, theme download, and access to any related documentation.
 
 ### Account Dashboard
 
-The Account page is your central hub for managing licenses, subscription and billing details, and for downloading theme files.
+The Account page is where you manage licenses, subscription and billing details, and download theme files.
 
 To access the account dashboard visit this link:
 
@@ -30,7 +30,7 @@ Access your licenses by clicking **Licenses** link in the menu:
 
 ### License Details
 
-In the list of licenses above, click on your desired license to view more details and perform additional tasks, such as viewing/copy **License Key,** **White Labeling**, **Restricting Sites**, or upgrading or downgrading your license. In case of upgrading or downgrading its important to read the [prorating-plan-updates.md](prorating-plan-updates.md "mention")
+In the list of licenses above, click on your desired license to view more details and perform additional tasks, such as viewing/copy **License Key,** **White Labeling**, **Restricting Sites**, or upgrading or downgrading your license. Before upgrading or downgrading, read [prorating-plan-updates.md](prorating-plan-updates.md "mention")
 
 ### Other Ways
 

@@ -48,7 +48,7 @@ Your colors are in Elementor's **Global Colors** when you pick a color in a widg
 * **Theme Color 1** to **Theme Color 8**, and any color you added, from **Appearance** -> **Customize** -> **Styling** -> **Style Tokens** -> **Colors**.
 * The heading colors you changed in **Appearance** -> **Customize** -> **Styling** -> **Colors**, such as **Theme Headings (H1 - H6)**.
 
-Pick a global color in place of a hex value. When you change the token later, every widget that uses it changes too, with no sync step.
+Pick a global color in place of a hex value. When you change the token later, every widget that uses it changes with it.
 
 {% content-ref url="../../styling/style-tokens/README.md" %}
 [Style Tokens](../../styling/style-tokens/README.md)

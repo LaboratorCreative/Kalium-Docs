@@ -4,7 +4,7 @@ description: Choosing a host and domain that will not cause problems later.
 
 # Hosting and Domain
 
-Choosing the right hosting provider is crucial for getting the most out of our themes. It’s important to pick a WordPress-friendly host that fits your needs in terms of location, pricing, and services.
+Your hosting provider affects how well our themes run. Pick a WordPress-friendly host that fits your needs in terms of location, pricing, and services.
 
 While we don’t offer hosting services ourselves, we can recommend some great options. Check out our [Recommendations Page](https://kaliumtheme.com/recommendations/) to find a hosting provider that works for you.
 

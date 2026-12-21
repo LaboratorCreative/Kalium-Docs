@@ -4,7 +4,7 @@ description: What your server needs, and how to ask your host for it.
 
 # Server Requirements
 
-This page lists what your hosting needs to run Kalium, how to check your current limits, and what to ask your host to change. To get the most out of Kalium and have a smooth experience with WordPress, make sure your hosting meets the following requirements:
+To run Kalium, make sure your hosting meets the following requirements:
 
 * Using the latest version of [WordPress](https://wordpress.org/).
 * [PHP](https://www.php.net/) version 7.4 or greater. _(Note: Kalium is compatible with PHP 8.2)_ TODO(verify): PHP 8.2 compatibility.
@@ -60,7 +60,7 @@ Kalium reports your server environment in two places:
 * **Tools** -> **Site Health** -> **Info**. WordPress's **Server** section lists your PHP version and limits, such as the memory limit, time limit, upload size and input variables. The **Kalium Theme** section shows whether Laborator's server can be reached (**API server**) and your **Server IP address**, along with your license and **Database upgrades**.
 * **Kalium** -> **Home**. The **System Status** card flags problems: a memory limit under 128 MB, a PHP version WordPress considers too old, error messages shown to visitors, an unreachable theme server and an outdated theme. When nothing needs attention, it shows **No issues detected**.
 
-If you need help, you can also contact your hosting provider to find out your current settings and ask them to make adjustments if needed. Remember, you're paying for your hosting service, so make sure you're getting the full value.
+If you need help, you can also contact your hosting provider to find out your current settings and ask them to make adjustments if needed.
 
 {% hint style="warning" %}
 Screenshot needed: Tools -> Site Health -> Info with the Kalium Theme section open, or the System Status card on Kalium -> Home.

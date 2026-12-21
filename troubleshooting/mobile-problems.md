@@ -17,7 +17,7 @@ This page covers things that look fine on a computer and wrong on a phone or tab
 **Check first, in this order:**
 
 1. **Clear all caches.** Mobile is often served a separately cached version of the page, so it can be stale when desktop isn't.
-2. **Switch off CSS and JavaScript optimization** temporarily, minify, combine, delay JavaScript. **Combining files is the single most common cause of mobile-only breakage.**
+2. **Switch off CSS and JavaScript optimization** temporarily: minify, combine, delay JavaScript. **Combining files is the single most common cause of mobile-only breakage.**
 3. **Test on a real device**, not just a narrowed browser window. Some issues only appear with real touch input.
 
 If turning optimization off fixes it, re-enable the settings one at a time until the problem returns.
@@ -82,7 +82,7 @@ Almost always a transparent header without enough spacing on small screens.
 4. Click the **mobile** device icon beside **Spacing** and increase the value.
 5. Click **Publish**.
 
-This setting is per device, so your desktop value doesn't apply to phones. That's exactly why the problem shows up on mobile only.
+This setting is per device, so your desktop value doesn't apply to phones.
 
 To keep the header from being transparent on phones at all, turn off **Mobile** under **Enable On** in the same settings.
 
@@ -116,7 +116,7 @@ Something on the page is wider than the screen, usually a fixed width or a negat
 
 ### Hover effects don't work on touch screens
 
-This is expected, phones have no hover. Effects that show on hover show on tap instead, which means one tap to reveal and a second to follow the link.
+This is expected: phones have no hover. Effects that show on hover show on tap instead, which means one tap to reveal and a second to follow the link.
 
 **On a product card**, each element's **Visibility**, in its **Advanced** tab, is set per device. Set it to **Always** on **Mobile** to show the element without a hover. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 
@@ -153,7 +153,7 @@ Font sizes are per device.
 3. Click the **mobile** device icon in the setting's label and set the size there.
 4. Click **Publish**.
 
-Headings are the usual offender. A 56px display heading that looks striking on a desktop overwhelms a phone screen, 28 to 32px is more typical.
+Headings are the usual offender. A 56px display heading that looks striking on a desktop overwhelms a phone screen. 28 to 32px is more typical.
 
 Text inside the header, the footer and the builder layouts is sized on each element, in its **Typography** setting, which is per device too.
 

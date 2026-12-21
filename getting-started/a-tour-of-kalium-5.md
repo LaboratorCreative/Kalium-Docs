@@ -6,7 +6,7 @@ description: >-
 
 # A Tour of Kalium 5
 
-This page takes you through Kalium 5: the ideas behind it, the places you work in, and how a page comes together. If you come from Kalium 4, it ends with the habits to change, since Kalium 5 changes how you work with the theme more than how your site looks.
+Kalium 5 mostly changes how you work with the theme. Below are the ideas behind it, the places you work in and how a page comes together, followed by the Kalium 4 habits to change if you're upgrading.
 
 To upgrade a Kalium 4 site, see [Migrating from Kalium 4 to 5](migrating-from-kalium-4-to-5/README.md). For the full list of what moved, see [What Changes in Kalium 5](migrating-from-kalium-4-to-5/what-changes.md).
 
@@ -14,17 +14,17 @@ To upgrade a Kalium 4 site, see [Migrating from Kalium 4 to 5](migrating-from-ka
 
 ### The ideas behind Kalium 5
 
-#### Pages are layouts you build, not lists of options
+#### Pages are layouts you build
 
 In Kalium 4, the header, the blog, the shop and the search results each had a panel of options, such as **Blog Page** and **Post Page**, and the theme drew the page from your choices. In Kalium 5, each of them is a layout: rows, columns and elements you arrange yourself in the Customizer, starting from a template.
 
-You don't lose your work. The upgrade builds each layout from your Kalium 4 settings, and the templates and cards it creates carry **(4.x)** in their names.
+The upgrade builds each layout from your Kalium 4 settings, and the templates and cards it creates carry **(4.x)** in their names.
 
 <figure><img src="../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the layout built in the dock under the preview"><figcaption><p>The blog's archive in Kalium 5: a layout in the Customizer, with the preview above it</p></figcaption></figure>
 
 #### One builder everywhere
 
-The same builder lays out the header, the footer, pages, the blog, custom post types, the search page and the store. Once you know it in one place, you know it in all of them. Start with [Builder Anatomy](../builder/anatomy.md) for the screen, then [How the Builder Works](../builder/README.md) for the tasks.
+The same builder lays out the header, the footer, pages, the blog, custom post types, the search page and the store. Start with [Builder Anatomy](../builder/anatomy.md) for the screen, then [How the Builder Works](../builder/README.md) for the tasks.
 
 #### Exceptions are views and conditions
 
@@ -49,7 +49,7 @@ Text sizes and fonts for the whole site are in **Styling** -> **Typography**, wh
 
 See [Theme Settings](theme-settings/README.md).
 
-#### Nothing goes live until you publish
+#### Changes go live when you publish
 
 Every layout is a Customizer setting. You see each change in the preview, and your visitors see it only after you click **Publish**. A few actions save at once: adding, duplicating, renaming, deleting and reordering views, headers and footers.
 
@@ -103,13 +103,13 @@ Go to **Kalium** -> **Settings**. **Performance** and the Google Maps API key, u
 
 ### How a page comes together
 
-When a visitor opens a page, Kalium builds it from these parts, in this order of decision:
+When a visitor opens a page, Kalium decides these parts in order:
 
-1. **The header.** A Header template part whose conditions match replaces every header. Otherwise the last switched-on custom header whose conditions match wins, and the Global Header covers the rest. The page's **Header** panel in the Kalium sidebar can hide the header or change its logo, transparency and stickiness on that page.
-2. **The layout.** The page's section picks a view: the last switched-on view whose conditions match, or the default view. The view's layout lays out the content.
-3. **Template parts.** Sections print at the locations you placed them, including locations inside the layouts, such as before the loop.
-4. **The footer.** Chosen the same way as the header.
-5. **The styling.** Style Tokens, **Styling** settings and each element's own settings decide how it all looks.
+1. The header: a Header template part whose conditions match replaces every header. Otherwise the last switched-on custom header whose conditions match wins, and the Global Header covers the rest. The page's **Header** panel in the Kalium sidebar can hide the header or change its logo, transparency and stickiness on that page.
+2. The layout: the page's section picks the last switched-on view whose conditions match, or else the default view. The view's layout lays out the content.
+3. Template parts: sections print at the locations you placed them, including locations inside the layouts, such as before the loop.
+4. The footer: chosen the same way as the header.
+5. The styling: Style Tokens, **Styling** settings and each element's own settings decide how it all looks.
 
 So when something on a page isn't what you expect, ask which header, which view and which template parts matched it. [Which header shows](../general/header/custom-headers.md#which-header-shows) and [Which view shows](../builder/views.md#which-view-shows) explain the rules.
 

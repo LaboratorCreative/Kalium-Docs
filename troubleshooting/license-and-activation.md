@@ -14,7 +14,7 @@ An active license is needed for **theme updates**, **bundled plugin downloads**,
 
 ### The Kalium menu has no sub-items
 
-Not a broken installation: the sub-menu appears only once the theme is registered.
+The sub-menu appears only once the theme is registered.
 
 Click **Kalium** in the admin menu. With nothing to expand, it opens the activation screen. Enter your license key there.
 
@@ -119,8 +119,6 @@ If several unrelated things have stopped at once, check the **Theme License** ca
 * **Bundled plugins** can't install or update: "Update package not available".
 * **Starter sites** don't install. TODO(verify): whether an expired license, as opposed to none, stops a starter site install.
 * **Version Control** can't download a version.
-
-One inactive license explains all of them.
 
 **White Label** appears only when your plan includes it, whatever the license's state. See [White Label](../getting-started/theme-settings/white-label.md).
 

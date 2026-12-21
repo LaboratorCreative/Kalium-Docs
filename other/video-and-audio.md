@@ -6,9 +6,9 @@ description: >-
 
 # Video and Audio
 
-Kalium replaces WordPress's plain media player with a themed one, so video and audio match the rest of your site rather than looking like a browser default.
+Kalium replaces WordPress's plain media player with a themed one, so video and audio match the rest of your site.
 
-The settings are at **Appearance** -> **Customize** -> **General** -> **Media**, and they apply to **every** video and audio on your site at once.
+The settings are at **Appearance** -> **Customize** -> **General** -> **Media**, and they apply to every video and audio on your site at once.
 
 <figure><img src="../.gitbook/assets/video-audio.jpg" alt="" width="349"><figcaption></figcaption></figure>
 
@@ -17,7 +17,7 @@ The settings are at **Appearance** -> **Customize** -> **General** -> **Media**,
 ### Media Player
 
 **Video.js**\
-Kalium's themed player. This is the default, and it's what makes video match your site's styling. It is loaded on demand, only where the page actually holds a video or audio element, so it costs nothing on pages without one.
+Kalium's themed player. This is the default, and it's what makes video match your site's styling. It is loaded on demand, only where the page holds a video or audio element, so it costs nothing on pages without one.
 
 **Browser Native**\
 The player built into the visitor's browser. It differs from browser to browser, but it is the lightest option.
@@ -47,10 +47,10 @@ Videos wait for the visitor to press play. This is the default, and the safest.
 Videos start on page load.
 
 **When Visible on Viewport**\
-Videos start when they scroll into view. **This is the one to use** if you want autoplay at all.
+Videos start when they scroll into view. This is the one to use if you want autoplay at all.
 
 {% hint style="warning" %}
-**Browsers block autoplay with sound.** Kalium mutes an autoplaying video for you so it will actually start, otherwise browsers would simply refuse. Audio is never muted, since muted audio would play in silence. TODO(verify): whether a video autoplayed by the site-wide **When Visible on Viewport** setting is muted too; the theme mutes **Always** and the `autoplay` attribute.
+**Browsers block autoplay with sound.** Kalium mutes an autoplaying video for you so the browser lets it start. Audio is never muted, since muted audio would play in silence. TODO(verify): whether a video autoplayed by the site-wide **When Visible on Viewport** setting is muted too; the theme mutes **Always** and the `autoplay` attribute.
 
 **Always** frequently doesn't work as expected, because a browser may decline to play a video the visitor hasn't scrolled to yet. **When Visible on Viewport** is far more reliable.
 {% endhint %}
@@ -61,7 +61,7 @@ Videos start when they scroll into view. **This is the one to use** if you want 
 
 Restarts video or audio from the beginning when it finishes.
 
-Good for a short background clip. Irritating for anything with sound.
+It suits a short background clip, and is irritating for anything with sound.
 
 ***
 
@@ -79,7 +79,7 @@ YouTube videos use Kalium's player, matching everything else on your site.
 
 ### Overriding these on one video
 
-The site-wide settings apply everywhere, but **an attribute on an individual shortcode always wins**. So you can autoplay one video without autoplaying all of them:
+The site-wide settings apply everywhere, but an attribute on an individual shortcode always wins. So you can autoplay one video without autoplaying all of them:
 
 ```
 [video src="film.mp4" autoplay="on-viewport" playsinline="yes"]

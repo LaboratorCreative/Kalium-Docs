@@ -41,4 +41,4 @@ To start, you’ll need an FTP client. Popular options include [FileZilla](https
 
 <figure><img src="../../.gitbook/assets/activate-kalium.jpg" alt=""><figcaption></figcaption></figure>
 
-By following these steps, you’ll have Kalium installed and activated on your WordPress site. If you run into any issues, make sure to check that all files were uploaded correctly and that you’re using the latest version of the theme.
+If you run into any issues, check that all files were uploaded correctly and that you’re using the latest version of the theme.

@@ -44,8 +44,6 @@ Popular plugins for this purpose include:
 * **All-in-One WP Migration:** Provides an easy way to export and import your site for staging purposes.
 * **UpdraftPlus:** Offers staging features in its premium version.
 
-These plugins handle the duplication process and set up a staging environment efficiently.
-
 {% hint style="info" %}
 When creating a staging site from the WordPress admin dashboard, ensure that the necessary PHP limits are configured to prevent the process from failing. This includes increasing the **memory limit**, **max execution time**, and **upload size**.
 {% endhint %}
@@ -110,7 +108,7 @@ Step-by-Step Process:
     wp search-replace 'my-live-site.com' 'staging.my-live-site.com'
     ```
 
-And that’s it! Your staging site should now be up and running with the copied content and database from your live site.
+Your staging site should now be up and running with the copied content and database from your live site.
 {% endtab %}
 {% endtabs %}
 
@@ -120,7 +118,7 @@ There are two ways to transfer your license and update the theme: automatic and 
 
 **Automatic Migration** runs from your WordPress dashboard. You transfer your license and update your theme in a few clicks.&#x20;
 
-On the other hand, **Manual Migration** offers a more hands-on approach for those who may need or prefer to handle the upgrade process manually. This method involves several steps, including transferring your license and updating the theme manually.&#x20;
+**Manual Migration** is for those who need or prefer to handle the upgrade by hand: you transfer your license and update the theme yourself, in several steps.&#x20;
 
 {% content-ref url="migrating-automatically.md" %}
 [migrating-automatically.md](migrating-automatically.md)
@@ -160,4 +158,4 @@ After transferring your license, you will receive an additional 3 months of supp
 **Important:** Only users who purchased Kalium from ThemeForest **before October 1, 2024**, are eligible to receive an extra 3 months of free support and updates when transferring their license to Kalium 4.
 {% endhint %}
 
-After your 3 months of support expire, you can choose to renew your license to continue receiving future updates and support. It’s important to note that renewing your license is not required for your website to continue functioning. Websites built with Kalium will remain fully operational without any issues. However, renewing your license is recommended to maintain access to updates, starter sites, and dedicated support. Without renewal, you may miss out on these benefits, but your website itself will continue to operate smoothly.
+After your 3 months of support expire, you can choose to renew your license to continue receiving future updates and support. Renewing isn't required for your website to keep working: websites built with Kalium stay fully operational without it. We recommend renewing to keep access to updates, starter sites, and dedicated support.

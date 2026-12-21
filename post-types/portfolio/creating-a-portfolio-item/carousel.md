@@ -4,15 +4,15 @@ description: A full-width sliding gallery for a project.
 
 # Carousel
 
-The Carousel item type offers a dynamic full-width gallery experience by showcasing images in a carousel format. This layout allows you to feature images in a slideshow that spans the entire width of the page.&#x20;
+The Carousel item type shows the project's images in a slideshow that spans the entire width of the page.&#x20;
 
-You can customize various carousel settings to control the display and behavior of the carousel. This layout type supports images only as gallery items.
+Its settings control how the carousel looks and behaves. The gallery takes images only.
 
 <figure><img src="../../../.gitbook/assets/Carousel - Preview.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Carousel Options
 
-Here, you can configure the layout options for the carousel, which can be set to either **Default Layout** or **Centered Content Layout**, apart from other project gallery options.
+This tab sets the carousel's layout to **Default Layout** or **Centered Content Layout**. The other gallery options are under **Project Gallery**.
 
 {% hint style="warning" %}
 Screenshot needed: Parameters and Options on a portfolio item with the Carousel tab open (Layout Type).
@@ -20,13 +20,13 @@ Screenshot needed: Parameters and Options on a portfolio item with the Carousel 
 
 ### Content Alignment
 
-You can choose between two layout types: **Default Layout** and **Centered Content Layout**. These options allow you to align the content either to the left or center it within the page.
+There are two layout types: **Default Layout** aligns the content to the left, and **Centered Content Layout** centers it on the page.
 
 <div><figure><img src="../../../.gitbook/assets/Carousel - Content Alignment - Start.jpg" alt="" width="375"><figcaption><p>Left alignment (Right in RTL)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/Carousel - Content Alignment - Center.jpg" alt="" width="375"><figcaption><p>Centered content alignment</p></figcaption></figure></div>
 
 ### Carousel Items Alignment
 
-The gallery items can have a starting position that can be either **Center** (preselected on a new item) or **Left**, set in **Carousel Start Position**:
+**Carousel Start Position** sets where the gallery items start: **Center** (preselected on a new item) or **Left**.
 
 {% hint style="warning" %}
 Screenshot needed: Parameters and Options -> Project Gallery on a Carousel item, showing Carousel Start Position.
@@ -37,7 +37,7 @@ The starting position of gallery items determines the placement of the first ima
 <div><figure><img src="../../../.gitbook/assets/Carousel - Carousel Items Alignment - Start.jpg" alt="" width="375"><figcaption><p>Left start position</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/Carousel - Carousel Items Alignment - Center.jpg" alt="" width="375"><figcaption><p>Center start position</p></figcaption></figure></div>
 
 {% hint style="info" %}
-Note that setting **Carousel Start Position** to **Center** and having **Infinite Loop Slides** enabled will not work.
+Setting **Carousel Start Position** to **Center** does not work while **Infinite Loop Slides** is enabled.
 {% endhint %}
 
 ## Project Gallery
@@ -59,4 +59,4 @@ Screenshot needed: Parameters and Options -> Project Gallery on a Carousel item 
 
 To insert a new carousel item, click **Add New** and select the **Image** type.&#x20;
 
-Each field contains the information regarding its functionality, making it easy to add and configure your images for the carousel.
+Each field explains what it does.

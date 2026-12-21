@@ -14,10 +14,10 @@ Kalium's portfolio module isn't tied to the Portfolio post type. This page cover
 
 Add a post type under **Portfolio Post Types** and it receives the complete module:
 
-* **Its taxonomies attached automatically**, so filters work.
-* **Its own Portfolio options** in the Customizer, in a section named after the post type, with its own **Portfolio Page** and **Project Page**.
-* **The Parameters and Options box** on its items: Project Layout, Project Gallery, Checklists and the rest.
-* **Its own Preselected Item Type and Default Archive Page.**
+* Its taxonomies, attached automatically, so filters work.
+* Its own Portfolio options in the Customizer, in a section named after the post type, with its own **Portfolio Page** and **Project Page**.
+* The **Parameters and Options** box on its items: Project Layout, Project Gallery, Checklists and the rest.
+* Its own **Preselected Item Type** and **Default Archive Page**.
 
 Nothing is shared with the Portfolio post type. Your Case Studies can use the Carousel layout while your Portfolio uses Columned.
 

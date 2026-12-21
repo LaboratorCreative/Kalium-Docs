@@ -6,7 +6,7 @@ description: Activating your license to get updates, plugins and starter sites.
 
 {% embed url="https://www.youtube.com/watch?v=RbeiFrC1jp0" %}
 
-Now that you've successfully installed and activated the Kalium theme, you need to activate the license to start enjoying all the features and updates. Follow these simple steps to activate your license:
+After you install and activate the Kalium theme, activate your license to get all the features and updates:
 
 ### Step 1: Log In to Your Account
 
@@ -22,7 +22,7 @@ Click on the "**Licenses**" tab on the left side of the page to see the licenses
 
 ### Step 3: Activate License
 
-Navigate to your WordPress admin dashboard and on the left side click **Kalium**, a license activation page should appear. Paste the license code you copied into the input field and click on the **Activate License** button to activate your license..
+Navigate to your WordPress admin dashboard and on the left side click **Kalium**, a license activation page should appear. Paste the license code you copied into the input field and click on the **Activate License** button to activate your license.
 
 <figure><img src="../../.gitbook/assets/license-2.jpg" alt=""><figcaption></figcaption></figure>
 

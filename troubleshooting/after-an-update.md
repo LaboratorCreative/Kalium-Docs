@@ -14,11 +14,11 @@ This page covers problems that start right after a theme update, and the ones pa
 
 Most problems on this page are solved before you reach the specific sections below.
 
-1. **Clear every cache**, your caching plugin, your host's cache, and any CDN such as Cloudflare. Then hard refresh (**Ctrl+Shift+R** / **Cmd+Shift+R**).
+1. **Clear every cache**: your caching plugin, your host's cache, and any CDN such as Cloudflare. Then hard refresh (**Ctrl+Shift+R** / **Cmd+Shift+R**).
 2. **Update the plugins too.** Go to **Kalium** -> **Plugins** and update anything with a newer version. A theme update often expects newer plugins.
 3. **Check the update finished.** The top bar of **Kalium** -> **Home** shows the theme version. Does it match what you expected? A failed update can leave a half-written theme folder.
 4. **Look for a Database Upgrade Required notice** in the admin. If you see one, run it before you check anything else (see below).
-5. **Turn off CSS/JS optimization** temporarily, minify, combine and delay JavaScript. Reload. If that fixes it, re-enable one setting at a time to find which.
+5. **Turn off CSS/JS optimization** temporarily: minify, combine and delay JavaScript. Reload. If that fixes it, re-enable one setting at a time to find which.
 
 ***
 
@@ -79,7 +79,7 @@ The upgrade rebuilds your site from your Kalium 4 settings, but a few things hav
 * **A page's own full width header or fixed footer** has no replacement.
 * **A header shows on pages it didn't before**, or stops showing. The transparent header's **Day of Month**, **Month** and **Year** rules were dropped. Check its conditions and those of your custom headers. See [Header and Menu Problems](header-and-menus.md#the-wrong-header-shows).
 * **Content you added beside the WooCommerce shortcode** on the Cart, Checkout or My Account page no longer shows while that page's **Layout Builder** is on.
-* **Your own CSS stopped matching.** Custom CSS written against Kalium 4's markup, theme icons or `!important` overrides may no longer apply. Converted elements keep Kalium 4's class names, new layouts don't.
+* **Your own CSS stopped matching.** Custom CSS written against Kalium 4's markup, theme icons or `!important` overrides may no longer apply. Converted elements keep Kalium 4's class names; new layouts don't.
 * **Editing a style token doesn't move a converted layout.** The layouts the upgrade built hold pixel values. See [Settings That Follow a Token](../styling/style-tokens/settings-that-follow-a-token.md).
 
 Everything the upgrade converts, and what it doesn't, is listed by area:
@@ -243,7 +243,7 @@ The update is exceeding your server's limits.
 
 1. Ask your host to raise the memory limit to 256 MB and max execution time to 120 seconds
 2. Try the update again
-3. If it still fails, update by FTP instead, download the theme from your account and upload it manually
+3. If it still fails, update by FTP instead: download the theme from your account and upload it manually
 
 {% content-ref url="../getting-started/installation/installing-theme-via-ftp.md" %}
 [installing-theme-via-ftp.md](../getting-started/installation/installing-theme-via-ftp.md)

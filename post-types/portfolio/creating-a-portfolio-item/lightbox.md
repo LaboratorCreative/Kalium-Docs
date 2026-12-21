@@ -4,19 +4,19 @@ description: Open media straight in an overlay, with no project page.
 
 # Lightbox
 
-The Lightbox item type displays your media directly in a lightbox view, offering an engaging way to showcase images or videos with overlay effects. Users can view content in a larger, focused format.
+The Lightbox item type shows your images or videos directly in a lightbox, where visitors see them larger, over the page.
 
-This item type is designed to open directly from the [Portfolio Page](../portfolio-page.md) (portfolio archive) and can also be accessed on a single portfolio item page through portfolio item link.
+It opens directly from the [Portfolio Page](../portfolio-page.md) (portfolio archive), and also from a single portfolio item page through the portfolio item link.
 
 <figure><img src="../../../.gitbook/assets/Lightbox - Preview.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Lightbox Options
 
-This type supports both images and videos in lightbox. You can customize the lightbox behavior by displaying the _featured image_, _a custom assigned image_, _a set of images and/or videos_, or _a single video_ from sources like _YouTube_, _Vimeo_, or _self-hosted_.
+The lightbox can show images and videos: the _featured image_, _a custom assigned image_, _a set of images and/or videos_, or _a single video_ from sources like _YouTube_, _Vimeo_, or _self-hosted_.
 
 ### Featured Image
 
-By default, this item type uses the featured image assigned for the lightbox, requiring no additional configuration.
+By default, the lightbox shows the item's featured image, with nothing else to configure.
 
 {% hint style="warning" %}
 Screenshot needed: Parameters and Options on a portfolio item with the Lightbox tab open, Content to Show set to Featured Image.

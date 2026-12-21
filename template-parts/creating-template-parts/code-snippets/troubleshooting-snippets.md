@@ -6,7 +6,7 @@ description: >-
 
 # When a Snippet Goes Wrong
 
-Snippets are built on the assumption that code sometimes breaks. Kalium has several layers of protection, and knowing them means you never have to panic about a bad snippet.
+Snippets are built on the assumption that code sometimes breaks, and Kalium has several layers of protection against a bad snippet.
 
 **Start here:** in almost every case, the fix is to open **Kalium** -> **Template Parts**, switch to the **Snippets** tab and click **Disable** under the offending snippet. Nothing is deleted and your site returns to normal immediately.
 
@@ -44,7 +44,7 @@ Turn it on and confirm the problem goes away. Then disable your snippets in the 
 
 ### If you can't reach your admin at all
 
-This is the situation people worry about, so here is the way out. It needs access to your site's files, through your hosting file manager or FTP.
+Getting back in needs access to your site's files, through your hosting file manager or FTP.
 
 1. Open the file `wp-config.php` in your site's main folder
 2. Add this line **above** the line that says `/* That's all, stop editing! */`:

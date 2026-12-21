@@ -4,7 +4,7 @@ description: The Sale, Featured, Out of Stock and Backorder labels on your produ
 
 # Product Badges
 
-Customize these badges to fit your store's design and effectively draw attention to important product details. You can find these settings under **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Product Badge**. The options are explained below.
+These settings control the look of your product badges and which ones show. You can find them under **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Product Badge**.
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-1.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -14,7 +14,7 @@ On the product page, the **Product Gallery** element's **Badge** has a **Badge S
 
 ## Badge Style
 
-Customize the appearance of your product badges by selecting from the following styles:
+Choose one of these styles for your product badges:
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-layout.jpg" alt="" width="340"><figcaption></figcaption></figure>
 
@@ -50,7 +50,7 @@ Options related only to the sale badge
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-percentage.jpg" alt="" width="338"><figcaption></figcaption></figure>
 
-**Show as Percentage**: Toggle this option to display the sale discount as a percentage instead of the default "SALE!" text. This provides a clear view of the discount offered.
+**Show as Percentage**: Toggle this option to display the sale discount as a percentage instead of the default "SALE!" text.
 
 Here is an example of how they look:
 

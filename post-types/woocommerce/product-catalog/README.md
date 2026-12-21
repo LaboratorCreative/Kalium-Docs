@@ -245,7 +245,7 @@ The section then lists **Default Catalog**, each view with its switch, and **Add
 A copy of **Default Catalog** takes the layout but not the Grid Product Card. Its card starts from the default template. Copy a view you added to carry its card along.
 {% endhint %}
 
-How views are added, ordered and matched is covered once, on Views:
+How views are added, ordered and matched is covered on Views:
 
 {% content-ref url="../../../builder/views.md" %}
 [views.md](../../../builder/views.md)

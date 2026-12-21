@@ -32,7 +32,7 @@ Kalium shows the notice as a bar along the bottom of the window, in your theme's
 
 ### Writing a good notice
 
-**Keep it to one line.** It's a bar, not a paragraph. "Free shipping on orders over $50" works; three sentences about your shipping policy don't.
+**Keep it to one line.** The notice is a single bar. "Free shipping on orders over $50" works; three sentences about your shipping policy don't.
 
 **Say what it means for the customer**, not what happened internally. "Orders placed after 20 December ship in January" beats "Our warehouse is closed for the holidays."
 
@@ -81,7 +81,7 @@ A section placed at a WooCommerce location inside these layouts, such as **Cart 
 [placing-a-section-with-the-builder.md](../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
 {% endcontent-ref %}
 
-For something that needs attention rather than a passing glance, a popup may suit better:
+For something that needs the visitor's attention, a popup may suit better:
 
 {% content-ref url="../../template-parts/creating-template-parts/popups.md" %}
 [popups.md](../../template-parts/creating-template-parts/popups.md)

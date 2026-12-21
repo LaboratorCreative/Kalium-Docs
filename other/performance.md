@@ -8,7 +8,7 @@ description: >-
 
 This page covers the seven settings on Kalium's Performance screen, where the font loading settings are, and what to fix first when a site is slow.
 
-The settings are finishing touches. **Your images, your hosting and the number of plugins you run** make a far bigger difference, so get those right first (see [The things that matter more](#the-things-that-matter-more)).
+The settings are finishing touches. Your images, your hosting and the number of plugins you run make a far bigger difference, so get those right first (see [The things that matter more](#the-things-that-matter-more)).
 
 To open the screen:
 
@@ -94,7 +94,7 @@ If your site is slow, these make a far bigger difference than any setting above.
 
 #### 1. Your images
 
-**Usually the single biggest cause of a slow site.**
+Images are usually the biggest cause of a slow site.
 
 * **Resize before uploading.** 2000px on the longest edge is plenty. A photo straight from a phone is several times larger than any screen needs.
 * **Compress them**, with an image optimization plugin or before uploading.

@@ -8,7 +8,7 @@ description: >-
 
 A custom header is a second header, shown only on the pages its Display Conditions match. This page covers adding, duplicating and ordering headers, which header a page gets, the Global Header's switch, Header template parts, and the per-page **Header** setting.
 
-Headers follow the same rules as the views of other layouts. [Views](../../builder/views.md) covers those rules for every layout. This page covers what is particular to headers.
+Headers follow the same rules as the views of other layouts, described for every layout on [Views](../../builder/views.md).
 
 ***
 

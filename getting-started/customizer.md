@@ -6,21 +6,21 @@ description: Where you change how the site looks, and how its settings behave.
 
 The Customizer is where you edit how Kalium looks and behaves: colors, typography, headers, footers, page layouts and more. You see each change in a live preview before it reaches your site.
 
-Changes made in the Customizer can be scheduled and drafted according to your preferences, or published immediately. This feature enables you to plan and prepare updates in advance, ensuring that your site reflects the desired changes at the right time without immediate publication.
+You can publish Customizer changes immediately, save them as a draft, or schedule them, so you can prepare updates in advance and have them go live at the right time.
 
 ### How to Start Customizing
 
-To access the Customizer, simply go to **Appearance** -> **Customize** from the WordPress Admin menu.
+To access the Customizer, go to **Appearance** -> **Customize** from the WordPress Admin menu.
 
 {% hint style="warning" %}
 Screenshot needed: the Kalium 5 Customizer start screen, with the General Options, Content and Other groups on the left and the site preview on the right.
 {% endhint %}
 
-You can use the search function to quickly navigate to your desired sections or options.
+Use the search function to go straight to a section or option.
 
-Each control option is self-explanatory, and for additional information, you can hover over the question mark icon <img src="../.gitbook/assets/Customizer Questionmark.jpg" alt="" data-size="line">  to read more about the function of that setting.
+Each control option is self-explanatory. For more about a setting, hover over the question mark icon <img src="../.gitbook/assets/Customizer Questionmark.jpg" alt="" data-size="line">  to read what it does.
 
-Responsive controls are located at the bottom of the Customizer, allowing you to switch between device viewports and preview changes within the site frame.
+The responsive controls at the bottom of the Customizer switch between device viewports, so you can preview changes within the site frame.
 
 ***
 
@@ -79,11 +79,11 @@ Most **Styling** sections (all but **Site Frame**) and **General** -> **Brand** 
 
 ### Responsive Controls
 
-Responsive controls feature an icon representing different device screens.&#x20;
+Responsive controls have an icon representing different device screens.&#x20;
 
-Clicking this icon allows you to switch between viewports such as _Desktop_, _Tablet_, and _Mobile_. Any values you enter are applied specifically to the selected viewport.&#x20;
+Click this icon to switch between viewports such as _Desktop_, _Tablet_, and _Mobile_. The values you enter apply to the selected viewport.&#x20;
 
-Values are inherited from _Desktop_ -> _Tablet_ -> _Mobile_, meaning that if you set a value for _Desktop_, it will also apply to _Mobile_ unless you specify a different value for _Mobile_. However, setting a value for _Mobile_ will not override the _Desktop_ or _Tablet_ settings.
+Values are inherited from _Desktop_ -> _Tablet_ -> _Mobile_: a value you set for _Desktop_ also applies to _Mobile_ unless you set a different value for _Mobile_. A value set for _Mobile_ doesn't override the _Desktop_ or _Tablet_ settings.
 
 {% content-ref url="../other/responsive-settings.md" %}
 [responsive-settings.md](../other/responsive-settings.md)
@@ -94,8 +94,6 @@ Values are inherited from _Desktop_ -> _Tablet_ -> _Mobile_, meaning that if you
 ### Nothing is saved until you publish
 
 Everything you change is a preview until you click **Publish** at the top. Close the Customizer without publishing and your changes are discarded.
-
-That makes it safe to experiment: open it, change whatever you like, and if you don't like the result, close without publishing.
 
 Some changes you accept in the AI Assistant are the exception: template parts, code snippets, fonts, **Kalium** -> **Settings**, a page's own settings, and adding or deleting a header, footer or similar entry are saved when you accept them. See [What Accept does](ai-assistant.md#what-accept-does).
 
@@ -127,7 +125,7 @@ Kalium hides settings that don't apply yet, which keeps the panels manageable bu
 
 ### The Customizer vs. everything else
 
-Kalium has several places that change how your site looks, and knowing which does what saves a lot of searching:
+Kalium has several places that change how your site looks:
 
 | Where | What it controls |
 | --- | --- |

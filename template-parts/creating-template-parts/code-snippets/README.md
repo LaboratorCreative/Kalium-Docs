@@ -6,9 +6,9 @@ description: Add PHP, CSS or JavaScript to your site without touching a single t
 
 This page covers what snippets are, how to create one, and the settings that apply to every snippet: Execute Conditions, placeholders, the shortcode, the list screen, and the **Snippet Files** and **Snippets Safe Mode** settings.
 
-Sooner or later, someone tells you to "add this to your functions.php file." It's common advice, and it's a bad idea: theme files are replaced when the theme updates, taking your changes with them, and one typo in that file can take the whole site offline.
+A common piece of advice is to "add this to your functions.php file." Theme files are replaced when the theme updates, taking your changes with them, and one typo in that file can take the whole site offline.
 
-**Snippets** are Kalium's answer. A Snippet is a Template Part that holds code instead of layout: a few lines of PHP, a stylesheet, or a script. It lives in your database rather than a theme file, which means:
+A **Snippet** is a Template Part that holds code instead of layout: a few lines of PHP, a stylesheet, or a script. It lives in your database rather than a theme file, which means:
 
 * **Updates don't touch it.** Update Kalium as often as you like.
 * **You can switch it off** from a list, without editing anything.
@@ -23,11 +23,11 @@ Screenshot needed: Kalium -> Template Parts on the Snippets tab, with a PHP, a C
 
 ### Before you start
 
-Snippets run real code on your site. That is the point of them, and it is also the reason for a few sensible habits:
+Snippets run real code on your site, so a few habits help:
 
 * **Only add code you understand or trust.** Code from a support reply or the Kalium documentation is fine. Code from a random forum thread deserves more caution.
 * **Add one snippet at a time** and check your site after each. If something breaks, you know which one did it.
-* **Writing PHP and JavaScript requires an administrator account** (the `manage_options` capability). Other users who can edit Template Parts see those options grayed out and can write CSS only. This is deliberate.
+* **Writing PHP and JavaScript requires an administrator account** (the `manage_options` capability). Other users who can edit Template Parts see those options grayed out by design and can write CSS only.
 
 {% hint style="info" %}
 Snippets are part of the Template Parts system, so they need **Template Parts Extension** switched on at **Kalium** -> **Settings** -> **Template Parts**. If the **Kalium** -> **Template Parts** menu is missing entirely, that's the place to look.
@@ -44,7 +44,7 @@ Snippets are part of the Template Parts system, so they need **Template Parts Ex
 3. Click **Add New**.
 4. In the **Add New Template Part** dialog, **Snippet** is already selected. Click **Create Snippet**.
 
-The editor opens differently from other Template Parts: instead of a blank canvas, you get a single code block with a header that names the language, such as **PHP Snippet**, and a language badge on the right. Nothing else can be added. A snippet holds code and only code.
+The editor opens differently from other Template Parts: instead of a blank canvas, you get a single code block with a header that names the language, such as **PHP Snippet**, and a language badge on the right. Nothing else can be added.
 
 <figure><img src="../../../.gitbook/assets/snippet-1.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -52,7 +52,7 @@ The editor opens differently from other Template Parts: instead of a blank canva
 
 #### 2. Name it
 
-Give it a name that describes what the code does, not what it is. **Hide prices for logged-out visitors** will still make sense in a year. **Snippet 3** will not.
+Give it a name that describes what the code does. **Hide prices for logged-out visitors** will still make sense in a year; **Snippet 3** will not.
 
 ***
 
@@ -66,7 +66,7 @@ Open the Template Part Settings panel with the **Kalium icon** in the top-right 
 
 You can also click the badge on the code block itself to switch. Your code is kept when you change language.
 
-Not sure which you need? A rule of thumb: if it changes how something _looks_, it's CSS. If it changes what your site _does_, it's PHP.
+As a rule of thumb, if it changes how something _looks_, it's CSS. If it changes what your site _does_, it's PHP.
 
 <figure><img src="../../../.gitbook/assets/snippet-2.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -106,13 +106,13 @@ This step depends on the language, and it's the part that most often goes wrong.
 
 Click **Publish**.
 
-For PHP snippets, Kalium runs a safety check first: it quietly loads a page of your site in the background with the new code active. If the site loads, the snippet is published. **If it doesn't, the snippet stays switched off and you're shown the error and the line number.** Your site is never left broken.
+For PHP snippets, Kalium runs a safety check first: it loads a page of your site in the background with the new code active. If the site loads, the snippet is published. **If it doesn't, the snippet stays switched off and you're shown the error and the line number.** Your site is never left broken.
 
 ***
 
 ### Execute Conditions
 
-Every Template Part has Display Conditions. On a Snippet they're called **Execute Conditions**, and they work the same way with one important difference:
+Every Template Part has Display Conditions. On a Snippet they're called **Execute Conditions**, and they work the same way with one difference:
 
 **An empty condition list means "no restriction", not "never".** A Section with no conditions never shows. A Snippet with no conditions runs everywhere it's allowed to.
 

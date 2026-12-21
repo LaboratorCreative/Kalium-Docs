@@ -38,7 +38,7 @@ To translate any content on your website with PTC, start by going to **WPML** ->
 * Menus
 * And more…
 
-To automatically translate your content with PTC, simply select all the items you want to translate.
+To automatically translate your content with PTC, select all the items you want to translate.
 
 <figure><img src="../.gitbook/assets/image8.png" alt=""><figcaption></figcaption></figure>
 
@@ -60,7 +60,7 @@ While WPML’s automatic translations are highly accurate, you can always edit t
 
 <figure><img src="../.gitbook/assets/image2.png" alt=""><figcaption></figcaption></figure>
 
-Simply go to the **Translation Dashboard**, select the content you want to edit, and choose **Translate myself** in **Step 2**. Your translations will wait for you in **WPML** -> **Translations**.
+Go to the **Translation Dashboard**, select the content you want to edit, and choose **Translate myself** in **Step 2**. Your translations will wait for you in **WPML** -> **Translations**.
 
 #### **Translating texts from Kalium theme, plugins and other places**
 

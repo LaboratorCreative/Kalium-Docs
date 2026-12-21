@@ -77,4 +77,4 @@ Kalium doesn't keep copies of earlier theme versions on your server. If an updat
 
 #### Clear the caches
 
-It is always recommended to clear your browser cache, any caching plugins, and server cache after updating. Old cached files can cause visual issues or other problems following an update. Clearing your cache ensures that these issues are avoided and that your site reflects the latest changes.
+It is always recommended to clear your browser cache, any caching plugins, and server cache after updating. Old cached files can cause visual issues or other problems following an update.

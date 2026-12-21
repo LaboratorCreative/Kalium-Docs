@@ -14,11 +14,9 @@ When you purchase the Kalium theme, your license comes with specific terms and r
 
 This license controls how you can use the theme, including updates, installing starter sites, installing or updating bundled plugins, reinstalling earlier theme versions, and getting support.&#x20;
 
-Understanding these restrictions and the number of allowed activations is essential for effectively managing your licenses.&#x20;
-
 ### License Activations
 
-The number of license activations allowed is subject of the plan you selected at the time of purchase. Each plan specifies how many sites you can activate the theme on, and it’s [important to understand these limits](activation-scope.md). Be sure to review the details of your chosen plan to understand the activation limits and manage your licenses accordingly.
+The number of license activations allowed depends on the plan you selected at the time of purchase. Each plan specifies how many sites you can activate the theme on. [Activation Scope](activation-scope.md) explains what counts toward these limits.
 
 ### Feature Restrictions
 

@@ -82,4 +82,4 @@ You can also confirm that each upgrade was applied under **Tools** -> **Site Hea
 Screenshot needed: Tools -> Site Health -> Info, with the Kalium Theme section open on its Database upgrades row.
 {% endhint %}
 
-Once everything is complete and you have confirmed that your staging site is functioning correctly, you can proceed to migrate the updates from staging to your live site. Follow the same steps used for the staging environment to ensure a smooth transition. This will help you apply the latest changes to your live site with minimal disruption and ensure that everything remains consistent and functional.​
+Once everything is complete and you have confirmed that your staging site is functioning correctly, you can proceed to migrate the updates from staging to your live site. Follow the same steps you used for the staging environment.​

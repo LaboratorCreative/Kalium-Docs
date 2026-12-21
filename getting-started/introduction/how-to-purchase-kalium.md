@@ -4,7 +4,7 @@ description: Buying Kalium, and what you get with it.
 
 # How To Purchase Kalium
 
-Kalium is available for purchase exclusively through our website, it is a quite simple and straightforward process. Our payment processing platform, managed by [Freemius](https://freemius.com), provides a secure and flexible payment option. Let’s get started with the purchase process by visiting the pricing page:&#x20;
+Kalium is available for purchase only through our website. Payments are processed by [Freemius](https://freemius.com), which provides a secure and flexible payment option. The purchase starts on the pricing page:&#x20;
 
 {% embed url="https://kaliumtheme.com/pricing" %}
 
@@ -21,11 +21,11 @@ Kalium offers three plans to suit different needs:
 Each plan is available in two payment options:
 
 * **Annual:** Provides access to the theme and support for one year, allowing you to receive updates, starter sites, and support for that duration.
-* **Lifetime:** Offers lifetime access to the theme, including 3 years of support. The Lifetime plan ensures that you always have access to the theme and its features without worrying about annual renewals, providing long-term value and peace of mind.
+* **Lifetime:** Offers lifetime access to the theme, including 3 years of support. With the Lifetime plan you keep access to the theme and its features without annual renewals.
 
 After checking which plan fits you best, click the "**Buy Now**" button to continue with the purchasing journey.
 
-If you change your mind about the plan you selected, don’t worry! You can easily upgrade or downgrade your license later on to better fit your needs.
+If you change your mind about the plan you selected, you can upgrade or downgrade your license later.
 
 ### Step 2: Checkout
 
@@ -33,7 +33,7 @@ If you change your mind about the plan you selected, don’t worry! You can easi
 
 During the checkout process, you will need to provide the following information:
 
-* **Email Address:** This is crucial as the license key will be sent to this email, and an account will automatically be created in our system.
+* **Email Address:** The license key will be sent to this email, and an account will automatically be created in our system.
 * **First Name**
 * **Last Name**
 * **Phone Number (Optional)**
@@ -42,7 +42,7 @@ After entering your personal details, proceed to enter your billing information.
 
 #### Select Your Payment Method
 
-We support a variety of payment methods for flexibility and convenience:
+We support these payment methods:
 
 * **Card:** You can pay using all major credit cards such as Visa, MasterCard, American Express, and Discover.
 * **PayPal:** Alternatively, you can use your PayPal account for purchasing Kalium.
@@ -69,4 +69,4 @@ After completing your purchase, check your email to confirm that your transactio
 
 <figure><img src="../../.gitbook/assets/email.jpg" alt=""><figcaption></figcaption></figure>
 
-Thank you for choosing Kalium! Enjoy exploring the features of your new theme. We’re excited to see what you create!
+Thank you for choosing Kalium!

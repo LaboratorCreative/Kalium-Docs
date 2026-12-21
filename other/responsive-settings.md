@@ -6,9 +6,9 @@ description: >-
 
 # Responsive Settings
 
-Your site reflows to fit whatever screen it's viewed on, but "fits the screen" and "looks right on the screen" aren't the same thing. This page covers the settings that hold a value per device, and where to change columns, text size, visibility and the mobile menu for phones and tablets.
+Your site reflows to fit whatever screen it's viewed on, but a layout that fits a phone can still look wrong on it. This page covers the settings that hold a value per device, and where to change columns, text size, visibility and the mobile menu for phones and tablets.
 
-**Many Kalium settings can hold a different value per device.** A heading that's 48px on a desktop can be 28px on a phone. A grid that's four columns wide can be one.
+Many Kalium settings can hold a different value per device. A heading that's 48px on a desktop can be 28px on a phone. A grid that's four columns wide can be one.
 
 ***
 
@@ -76,7 +76,7 @@ One column is usually right for phones. Two can work for a product grid if the i
 
 Phones get their own size and your desktop layout is untouched.
 
-Headings are the usual culprit. A 56px display heading that looks striking on a desktop is overwhelming on a phone, 28 to 32px is more typical.
+Headings are the usual culprit. A 56px display heading that looks striking on a desktop is overwhelming on a phone, where 28 to 32px is more typical.
 
 {% content-ref url="../styling/typography.md" %}
 [typography.md](../styling/typography.md)
@@ -105,7 +105,7 @@ Where no such control exists, a CSS snippet with a media query will do it.
 
 Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
 
-**Visible On** uses its own fixed widths: **Desktop** is 1200px and wider, **Tablet** 768px to 1199px, and **Mobile** narrower than 768px. It doesn't follow the breakpoint either. If you change **Breakpoint**, an element hidden on **Mobile** doesn't follow it.
+**Visible On** uses its own fixed widths: **Desktop** is 1200px and wider, **Tablet** 768px to 1199px, and **Mobile** narrower than 768px. These widths don't follow **Breakpoint**, so changing it doesn't move where an element hidden on **Mobile** disappears.
 
 {% content-ref url="../general/header/mobile-menu.md" %}
 [mobile-menu.md](../general/header/mobile-menu.md)
@@ -115,7 +115,7 @@ Raise it if your menu has many items and starts wrapping on tablets. Lower it if
 
 ### Making images fit better on mobile
 
-When a grid reflows to one column, images with different shapes can make the page look untidy, one portrait, one landscape, one square.
+When a grid reflows to one column, images with different shapes can make the page look untidy: one portrait, one landscape, one square.
 
 Set an **Aspect Ratio** on the card's **Post Image** element. Every image is then shown in the same shape, and the grid stays even at any width. **Aspect Ratio** holds a value per device too. See [Post Card](../post-types/blog/post-card.md).
 
@@ -123,7 +123,7 @@ Set an **Aspect Ratio** on the card's **Post Image** element. Every image is the
 
 ### Checking your work
 
-The Customizer has device preview buttons at the bottom of the panel, desktop, tablet and mobile. They're the quickest way to check a change without leaving the screen.
+The Customizer has device preview buttons at the bottom of the panel, for desktop, tablet and mobile. They're the quickest way to check a change without leaving the screen.
 
 They're a preview, not a real phone. Before launching, open the site on an actual device: real phones have different fonts, a different scrollbar and a browser bar that takes up space.
 

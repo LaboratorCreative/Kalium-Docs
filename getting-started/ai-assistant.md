@@ -126,7 +126,7 @@ These are different:
 * **Font Preload**, **Pull Google Fonts** and **Font Face Rendering**, in **Kalium** -> **Settings** -> **Typography**, don't show, because saving them changes your font files.
 * **A chat you open again** waits for **Show in preview**.
 
-**Changed a setting yourself while AI worked?** Your edit stays. The proposed change reads **Not in the preview** and **You changed this during the run.** Open the list and click **Show in preview** under it to see it in place of your edit, and **Discard** to bring your edit back.
+If you change a setting yourself while AI works, your edit stays. The proposed change reads **Not in the preview** and **You changed this during the run.** Open the list and click **Show in preview** under it to see it in place of your edit, and **Discard** to bring your edit back.
 
 #### What Accept does
 

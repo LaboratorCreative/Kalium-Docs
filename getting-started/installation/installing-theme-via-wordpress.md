@@ -6,7 +6,7 @@ description: The quickest install, straight from your dashboard.
 
 {% embed url="https://www.youtube.com/watch?v=RbeiFrC1jp0" %}
 
-Installing the Kalium theme via WordPress is the simplest and most efficient method. This approach allows you to upload and activate the theme directly from your WordPress dashboard, making it quick and straightforward. Just follow the steps below to get Kalium up and running with minimal hassle.
+Installing the Kalium theme via WordPress is the simplest method: you upload and activate the theme directly from your WordPress dashboard. Follow the steps below.
 
 ### Step 1: Download Kalium
 

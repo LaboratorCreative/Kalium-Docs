@@ -7,7 +7,7 @@ description: >-
 
 # Starter Site Import Problems
 
-This page covers what goes wrong while installing or uninstalling a starter site, and how to fix it. Installing a starter site asks a lot of a server: it creates pages and posts, downloads the media and installs several plugins. Almost every problem comes down to one of three things: **server limits**, **an inactive license**, or **a server that can't reach Laborator**.
+This page covers what goes wrong while installing or uninstalling a starter site, and how to fix it. Installing a starter site asks a lot of a server: it creates pages and posts, downloads the media and installs several plugins. Almost every problem comes down to one of three things: server limits, an inactive license, or a server that can't reach Laborator.
 
 How to install and uninstall a starter site is covered on its own page:
 
@@ -149,8 +149,6 @@ Other things to know:
 ***
 
 ### Giving the install the best chance
-
-If you're about to install and want it to go smoothly:
 
 * **Install into a fresh WordPress install** where possible. Starter sites are designed for that, and it avoids clashing with content you already have.
 * **Ask your host to raise the memory limit** to 256 MB before you start, and make sure PHP's Zip extension is on.

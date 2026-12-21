@@ -4,31 +4,31 @@ description: A grid of gallery items beside the project content.
 
 # Columned
 
-The Columned item type organizes gallery items into columns, forming a grid to showcase gallery content effectively. Similar to the [Side Portfolio](side-portfolio.md) type, it shares many common options, but the gallery can be displayed either above or below the content.&#x20;
+The Columned item type arranges the gallery items in a grid of columns. It shares many options with the [Side Portfolio](side-portfolio.md) type, but its gallery shows either above or below the content.&#x20;
 
-This layout also supports a centered style where the title and description are text-centered. Additionally, it offers a full-width option for the gallery container and supports a masonry layout for a more dynamic arrangement of gallery items.
+The layout also has a centered style, with the title and description text-centered, a full-width option for the gallery container, and a masonry layout for the gallery items.
 
 <figure><img src="../../../.gitbook/assets/Columned Portfolio - Preview.jpg" alt=""><figcaption><p>Columned item type preview</p></figcaption></figure>
 
 ## Columned Options
 
-After selecting the **Columned** item type, a new section will appear in **Parameters and Options** called **Columned**, offering custom **Project Gallery** options for organizing your gallery items into columns.
+When you select the **Columned** item type, a **Columned** section appears in **Parameters and Options**, with the **Project Gallery** options for arranging your gallery items in columns.
 
 {% hint style="warning" %}
 Screenshot needed: Parameters and Options on a portfolio item with the Columned tab open (Layout Type, Gallery Position, Share and Like Position, Full-width Gallery, Show Featured Image, Masonry Mode Gallery).
 {% endhint %}
 
-These options are specific to this portfolio type and allow further customization of the layout.
+These options apply to this item type only.
 
 ### Content Alignment
 
-You can choose between two layout types: **Default Layout** and **Centered Content Layout**. These can be set in the **Layout Type** option, allowing you to align the content either to the left or center it within the page.
+**Layout Type** has two choices: **Default Layout** aligns the content to the left, and **Centered Content Layout** centers it on the page.
 
 <div><figure><img src="../../../.gitbook/assets/Columned Portfolio - Default Alignment.jpg" alt="" width="375"><figcaption><p>Left alignment (Right in RTL)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/Columned Portfolio - Centered Alignment.jpg" alt="" width="375"><figcaption><p>Centered content alignment</p></figcaption></figure></div>
 
 Setting the **Centered Content Layout** also changes the placement of the _checklists_ and _project link_.
 
-You can adjust the placement of the content to be either above or below the gallery, and position social network links either before or after the gallery. This can be done by setting **Gallery Position** to _Below description_ or _Above description_, and **Share and Like Position** to _Before gallery_ or _After gallery_.
+**Gallery Position** places the gallery _Below description_ or _Above description_, and **Share and Like Position** places the social network links _Before gallery_ or _After gallery_.
 
 ### Featured Image
 
@@ -38,13 +38,13 @@ This portfolio item type supports inserting the featured image above the content
 
 ### Gallery Columns Layout
 
-The gallery columns layout can be adjusted to use Masonry style by enabling the **Masonry Mode Gallery**. This will align the items and remove any unused gaps:
+Enable **Masonry Mode Gallery** to arrange the gallery columns in Masonry style, which aligns the items and removes unused gaps:
 
 <figure><img src="../../../.gitbook/assets/Columned Portfolio - Masonry Mode Gallery.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Project Gallery
 
-You can customize your Project Gallery with several options, including:
+The Project Gallery options include:
 
 * **Images Reveal Effect**: _None_, _Fade_ or _Slide and Fade_ as gallery items come into view.
 * **Image Spacing**: _Default spacing_ or _No spacing (merged)_.
@@ -55,19 +55,17 @@ You can customize your Project Gallery with several options, including:
 Screenshot needed: Parameters and Options -> Project Gallery on a Columned item (Images Reveal Effect, Image Spacing, Image Captions Position, Gallery Columns Gap, Gallery).
 {% endhint %}
 
-The Project Gallery section lets you add various media types, including:
+The Project Gallery can hold several media types, including:
 
-* **Image**: Display a single image in your gallery. This is ideal for showcasing individual visuals or key elements of your project.
-* **Images Slider**: Add a slider containing multiple images. This allows viewers to scroll through a series of images, which is useful for showing different angles or stages of your project.
-* **Comparison Images**: Use an interactive slider to compare two images side by side. This is particularly effective for before-and-after shots or contrasting different design options.
-* **YouTube Video**, **Vimeo Video** and **Self-Hosted Video**: Embed a video, whether hosted on one of those platforms or uploaded to your site. Videos can include project demonstrations, tutorials, or any other relevant content.
-* **Text Quote**: Insert a text quote or message. This can be used to highlight key feedback, project descriptions, or significant statements related to your work.
-* **HTML**: Add custom HTML to include additional elements such as interactive widgets, forms, or any other bespoke features that enhance your gallery.
-
-These options allow you to create a versatile and engaging gallery for each portfolio item, showcasing your work in a dynamic and interactive manner.
+* **Image**: A single image.
+* **Images Slider**: A slider of several images that viewers scroll through, for example to show different angles or stages of your project.
+* **Comparison Images**: Two images compared side by side with an interactive slider, such as before-and-after shots or two design options.
+* **YouTube Video**, **Vimeo Video** and **Self-Hosted Video**: A video hosted on one of those platforms or uploaded to your site, such as a project demonstration or a tutorial.
+* **Text Quote**: A quote or message, such as client feedback or a project description.
+* **HTML**: Custom HTML, for elements such as interactive widgets or forms.
 
 To add a gallery item, click **Add New** and select from the available media types:
 
 <figure><img src="../../../.gitbook/assets/Side Portfolio - Project Gallery - Add New.jpg" alt="" width="212"><figcaption></figcaption></figure>
 
-Each gallery item type has its own set of options with inline explanations for their functionality and usage.
+Each gallery item type has its own options, and each option explains what it does.

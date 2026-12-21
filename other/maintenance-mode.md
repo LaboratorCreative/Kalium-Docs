@@ -14,11 +14,11 @@ Screenshot needed: Appearance -> Customize -> General in Kalium 5, with the Main
 
 There are several options you can set for this mode:
 
-* **Title** - The title display both on browser title bar and as main heading in the page.
-* **Description** - Optional explaining text for the maintenance mode.
-* **Logo** - Adds your logo above the title, if no logo is assigned it will use current logo from your brand. Turning it on reveals **Custom Logo Image** and **Max. Width**.
-* **Countdown Timer** - An interactive timer that counts down to the date of launch of your site. Turning it on reveals **Date** and **Time**.
-* **Social Networks** - Shows your defined social networks in the bottom of the page.
-* **Style Options** - **Text Color** and **Background Color**, plus a **Background Image** with its **Background Fill** (_Cover_ or _Contain_) and a **Color Overlay** over the top.
+* **Title**: The title display both on browser title bar and as main heading in the page.
+* **Description**: Optional explaining text for the maintenance mode.
+* **Logo**: Adds your logo above the title, if no logo is assigned it will use current logo from your brand. Turning it on reveals **Custom Logo Image** and **Max. Width**.
+* **Countdown Timer**: An interactive timer that counts down to the date of launch of your site. Turning it on reveals **Date** and **Time**.
+* **Social Networks**: Shows your defined social networks in the bottom of the page.
+* **Style Options**: **Text Color** and **Background Color**, plus a **Background Image** with its **Background Fill** (_Cover_ or _Contain_) and a **Color Overlay** over the top.
 
 <figure><img src="../.gitbook/assets/Maintenance Mode Options.jpg" alt=""><figcaption><p>Options for the Maintenance Mode page</p></figcaption></figure>

@@ -6,7 +6,7 @@ description: >-
 
 # WP CLI API
 
-Kalium can be managed from the command line as well as from the WordPress admin. If you've never used a command line, **you don't need this section**, everything here can also be done from your dashboard.
+Kalium can be managed from the command line as well as from the WordPress admin. If you've never used a command line, **you don't need this section**: everything here can also be done from your dashboard.
 
 It exists for two groups of people:
 
@@ -43,7 +43,7 @@ List, check, install, verify and remove starter sites. Useful for setting up a n
 [license-management.md](license-management.md)
 {% endcontent-ref %}
 
-Activate and deactivate the theme license. This is the one agencies use most, activating a license as part of a deployment, or releasing it when a staging site is torn down.
+Activate and deactivate the theme license. This is the one agencies use most: activating a license as part of a deployment, or releasing it when a staging site is torn down.
 
 ***
 
