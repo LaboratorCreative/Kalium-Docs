@@ -113,6 +113,7 @@ The image has three parts, **Placeholder**, **Hover Layer** and **Post Format Ic
 
 * **Tag**: **Heading 1** to **Heading 6**, or **Paragraph**. A single layout starts at **Heading 1**.
 * **Link to Post**: off in a single layout.
+* **Apply Link Style**: shown while **Link to Post** is on. The title's link takes your site's link style, from **Styling** -> **Links**. Off by default.
 * **Color**, in the **Style** tab: **Normal** and **Hover**.
 
 #### Post Date, Post Author, Post Taxonomy and Comment Count

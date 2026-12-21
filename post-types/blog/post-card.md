@@ -145,6 +145,7 @@ The global placeholder settings are on [Image Placeholder](../../other/image-pla
 
 * **Tag**: **Heading 2** to **Heading 6**, or **Paragraph**. **Heading 2** for a new Post Title. The blog's templates use **Heading 3**.
 * **Link to Post**: on by default.
+* **Apply Link Style**: shown while **Link to Post** is on. The title's link takes your site's link style, from **Styling** -> **Links**. Off by default.
 * **Color** (**Style** tab): **Normal** and **Hover**.
 
 A post without a title shows no Post Title.

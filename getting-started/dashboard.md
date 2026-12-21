@@ -14,7 +14,7 @@ The top bar shows your current plan and the theme version. The Home screen tells
 
 ### The screens
 
-Everything Kalium adds to your admin lives under the **Kalium** menu. The top bar of the dashboard lists **Home**, **Starter Sites**, **Template Parts**, **Typography**, **Plugins**, **Settings** and **Changelog**.
+Everything Kalium adds to your admin lives under the **Kalium** menu. The top bar of the dashboard lists **Home**, **Starter Sites**, **Template Parts**, **Typography**, **Settings**, **Plugins** and **Changelog**.
 
 {% tabs %}
 {% tab title="Home" %}
@@ -63,18 +63,6 @@ Font sizes, and which font the body text, headings, buttons and forms use, are s
 {% endcontent-ref %}
 {% endtab %}
 
-{% tab title="Plugins" %}
-Where you install and update the plugins Kalium works with, including four premium plugins bundled with your license: **ACF Pro**, **WPB Page Builder**, **Slider Revolution** and **Layer Slider**.
-
-{% hint style="warning" %}
-**Install and update the bundled plugins from here.** They aren't in the WordPress plugin directory, and their updates need an active license.
-{% endhint %}
-
-{% content-ref url="installation/installing-required-plugins.md" %}
-[installing-required-plugins.md](installation/installing-required-plugins.md)
-{% endcontent-ref %}
-{% endtab %}
-
 {% tab title="Settings" %}
 Where whole features are switched on and off. **Settings decides whether a feature exists, the Customizer decides how it looks.**
 
@@ -101,6 +89,18 @@ Settings has nine sections:
 {% endcontent-ref %}
 {% endtab %}
 
+{% tab title="Plugins" %}
+Where you install and update the plugins Kalium works with, including four premium plugins bundled with your license: **ACF Pro**, **WPB Page Builder**, **Slider Revolution** and **Layer Slider**.
+
+{% hint style="warning" %}
+**Install and update the bundled plugins from here.** They aren't in the WordPress plugin directory, and their updates need an active license.
+{% endhint %}
+
+{% content-ref url="installation/installing-required-plugins.md" %}
+[installing-required-plugins.md](installation/installing-required-plugins.md)
+{% endcontent-ref %}
+{% endtab %}
+
 {% tab title="Changelog" %}
 What changed in each release. Worth a look before updating, and again if something behaves differently afterward.
 {% endtab %}
@@ -110,7 +110,7 @@ What changed in each release. Worth a look before updating, and again if somethi
 
 ### The Kalium menu in the admin bar
 
-When you view your site while logged in, the site name menu in the admin bar holds a **Kalium** menu. It links to **Dashboard**, **Template Parts**, **Typography**, **Plugins** and **Settings**, so you can reach them straight from the page you're looking at.
+When you view your site while logged in, the site name menu in the admin bar holds a **Kalium** menu. It links to **Dashboard**, **Template Parts**, **Typography**, **Settings** and **Plugins**, so you can reach them straight from the page you're looking at.
 
 The menu shows only on the front end, and only for users who can edit theme options. A screen hidden by White Label is also gone from this menu.
 

@@ -133,6 +133,7 @@ The image is WooCommerce's **Thumbnail** size. See [Product Images](../product-i
 
 * **HTML Tag**: **H1** to **H4**, or **Span**. **H3** by default.
 * **Link to Product**: on by default.
+* **Apply Link Style**: shown while **Link to Product** is on. The title's link takes your site's link style, from **Styling** -> **Links**. Off by default.
 
 #### Price
 

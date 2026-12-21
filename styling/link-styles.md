@@ -18,7 +18,7 @@ Link colors are set by **Links** in **Styling** -> **Colors**. See [Colors](colo
 
 ### Styled
 
-**Link Style** applies to links in running text: the text of posts, pages, excerpts and comments, and elements that use it, such as a **Text** element with **Apply Link Style** on. Pick a style from its thumbnails:
+**Link Style** applies to links in running text: the text of posts, pages, excerpts and comments, and elements that use it, such as a **Text**, **Post Title** or product card **Title** element with **Apply Link Style** on. Pick a style from its thumbnails:
 
 | Link Style | What it does |
 | --- | --- |
