@@ -16,13 +16,13 @@ Screenshot needed: the Style Guide page, with its sticky menu and the Colors and
 
 ### Open the Style Guide
 
-From the dashboard:
-
+{% tabs %}
+{% tab title="From the dashboard" %}
 1. Go to **Kalium** -> **Home**.
 2. Under **Quick Links**, click **Style Guide**.
+{% endtab %}
 
-From the Customizer:
-
+{% tab title="From the Customizer" %}
 1. Go to **Appearance** -> **Customize** -> **Styling**.
 2. Open a section, for example **Typography**.
 3. Click **Preview Style Guide** (the book icon) in the section's title bar.
@@ -38,11 +38,15 @@ The preview loads the Style Guide at that section, so you see your changes there
 * **Layout**
 * **General** -> **Brand**
 
-You can also type the address yourself: your site's address followed by `/?style-guide`, for example `https://example.com/?style-guide`. Add a section name to open the page there, for example `/?style-guide=buttons`.
-
 {% hint style="warning" %}
 Screenshot needed: the Typography section's title bar in the Customizer, with the Preview Style Guide button.
 {% endhint %}
+{% endtab %}
+
+{% tab title="By its address" %}
+You can also type the address yourself: your site's address followed by `/?style-guide`, for example `https://example.com/?style-guide`. Add a section name to open the page there, for example `/?style-guide=buttons`.
+{% endtab %}
+{% endtabs %}
 
 ***
 

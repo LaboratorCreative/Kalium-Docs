@@ -127,14 +127,34 @@ Polylang and TranslatePress have switchers of their own as well. The **Language 
 
 ### When the switcher doesn't behave
 
-**The element is grayed out.**\
+<details>
+
+<summary>The element is grayed out</summary>
+
 No multilingual plugin is active. Activate WPML, Polylang or TranslatePress.
 
-**The element shows nothing on the site.**\
+</details>
+
+<details>
+
+<summary>The element shows nothing on the site</summary>
+
 The plugin returned no languages for that page. Check that the plugin has more than one language set up. With **Missing Translations** on **Skip**, a page translated into no other language lists only the current one. In a design that lists every language, **Hide Current Language** then leaves nothing to show.
 
-**A language links to the home page instead of the page.**\
+</details>
+
+<details>
+
+<summary>A language links to the home page instead of the page</summary>
+
 The page has no translation in that language. Translate the page, or set **Missing Translations** to **Skip**.
 
-**My changes aren't on the site.**\
+</details>
+
+<details>
+
+<summary>My changes aren't on the site</summary>
+
 Click **Publish**. The preview updates as you work, but nothing is saved until you publish.
+
+</details>

@@ -24,17 +24,19 @@ Choose how each project card shows its title:
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout.jpg" alt="" width="325"><figcaption></figcaption></figure>
 
-#### Type 1
-
+{% tabs %}
+{% tab title="Type 1" %}
 The title and subtitle sit below the image.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout Type 1.jpg" alt="" width="375"><figcaption></figcaption></figure>
+{% endtab %}
 
-#### Type 2
-
+{% tab title="Type 2" %}
 The title and subtitle show on top of the image when the visitor hovers over it.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout Type 2.jpg" alt="" width="375"><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 ***
 
@@ -49,17 +51,19 @@ Screenshot needed: the Grid Options group of Portfolio Page (Items per Page, Col
 * **Columns Gap:** The space between projects, per device. It starts at 30px. You can also pick a style token with the toggle beside the label.
 * **Layout Mode:** **Masonry** or **Fit Rows**.
 
-#### Masonry
-
+{% tabs %}
+{% tab title="Masonry" %}
 Projects pack together in columns, so images of different heights leave no gaps.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout - Masonry.jpg" alt=""><figcaption></figcaption></figure>
+{% endtab %}
 
-#### Fit Rows
-
+{% tab title="Fit Rows" %}
 Projects line up in rows, and each row starts below the tallest card of the row above.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout - Fit Rows.jpg" alt=""><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 ***
 
@@ -71,11 +75,11 @@ Projects line up in rows, and each row starts below the tallest card of the row 
 
 Opens the image settings of the card. This screen has its own **General** and **Style** tabs.
 
+{% tabs %}
+{% tab title="General" %}
 {% hint style="warning" %}
 Screenshot needed: Portfolio Page -> Featured Image, General tab (Hover Overlay, Offset with its style token toggle, Icon, Eye Icon, Image Size, Aspect Ratio).
 {% endhint %}
-
-On the **General** tab:
 
 * **Hover Overlay:** Turns the colored layer shown on hover on or off.
 * **Offset:** The distance between the overlay and the edges of the image, per device. It can take a style token.
@@ -89,9 +93,9 @@ On the **General** tab:
 * **Aspect Ratio:** A predefined ratio, or a custom one.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Featured Image Size.jpg" alt="" width="329"><figcaption></figcaption></figure>
+{% endtab %}
 
-On the **Style** tab:
-
+{% tab title="Style" %}
 {% hint style="warning" %}
 Screenshot needed: Portfolio Page -> Featured Image, Style tab (Border Radius with its style token toggle, Hover Overlay Background, Background Color, Text Color).
 {% endhint %}
@@ -102,6 +106,8 @@ Screenshot needed: Portfolio Page -> Featured Image, Style tab (Border Radius wi
   * **Background Color:** The overlay color, when Background is **Color**.
   * **Color Opacity:** The opacity of the dominant color, when Background is **Dominant Color**.
   * **Text Color:** **Auto**, or **Custom Color** with a **Custom Text Color** field.
+{% endtab %}
+{% endtabs %}
 
 ***
 

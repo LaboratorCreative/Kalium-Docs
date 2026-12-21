@@ -29,7 +29,9 @@ While editing a Template Part:
 7. If the choice asks for more, such as specific posts, a taxonomy or a date, fill in the fields that appear below it.
 8. Publish or update the Template Part.
 
+{% hint style="warning" %}
 **A part with no conditions is never shown.** Add at least one. On a Snippet, an empty **Execute Conditions** list means the code runs everywhere it's allowed to.
+{% endhint %}
 
 ***
 
@@ -61,6 +63,8 @@ Example:
 
 There are nine groups, listed here in the order the first field shows them.
 
+{% tabs %}
+{% tab title="General Page" %}
 | **General Page** | **Where it applies** |
 | --- | --- |
 | Entire Site | Every page of your site |
@@ -70,20 +74,26 @@ There are nine groups, listed here in the order the first field shows them.
 | Search Page | Search results pages |
 | Any Single Entry | Any single post, page, portfolio item, product or other entry. **Is Not** **Any Single Entry** matches every other page, such as archives, the search page and the 404 page |
 | Maintenance Mode Page | The maintenance page, while Maintenance Mode is on |
+{% endtab %}
 
+{% tab title="Archive" %}
 | **Archive** | **Where it applies** |
 | --- | --- |
 | Blog Archive | The blog page and the blog's category, tag, date and author archives |
 | Date Archive | Archives by day, month or year |
 | Author Archive | Pages listing posts by an author |
 | Custom Post Type Archive | The archive of a post type you choose, for example Portfolio or Products |
+{% endtab %}
 
+{% tab title="Taxonomy" %}
 | **Taxonomy** | **Where it applies** |
 | --- | --- |
 | Category Archive | Blog category archives. Choose categories, or leave the field empty for any category |
 | Tag Archive | Blog tag archives. Choose tags, or leave the field empty for any tag |
 | Custom Taxonomy Archive | Choose a taxonomy, such as Product Categories or Portfolio Categories, then the terms, or leave them empty for any term |
+{% endtab %}
 
+{% tab title="Singular Content" %}
 | **Singular Content** | **Where it applies** |
 | --- | --- |
 | Single Post | Single blog posts. Choose posts, or leave the field empty for any post |
@@ -92,7 +102,9 @@ There are nine groups, listed here in the order the first field shows them.
 | Attachment | Media attachment pages |
 
 Singular Content only matches on a single entry. On an archive, a Singular Content rule doesn't match with either operator, so **Single Page** **Is Not** "Contact" doesn't match the blog's archive. Use **General Page** -> **Any Single Entry** when you need "every single entry" or "every page that isn't one".
+{% endtab %}
 
+{% tab title="Current Post" %}
 | **Current Post** | **Where it applies** |
 | --- | --- |
 | Featured Image | Whether the current post has a featured image |
@@ -106,13 +118,17 @@ Singular Content only matches on a single entry. On an archive, a Singular Conte
 | Sticky | Whether the post is sticky |
 
 **Current Post reads the post being shown at that moment, not the page.** On a single post or page, that's the page's own entry. Inside a list of posts it's each card's post: a part placed at **Loop Card Before**, or an element inside a card, tests each card's post with Current Post, while Singular Content still tests the page. For example, a part at **Loop Card Before** with **Current Post** -> **Sticky** **Is** shows only above sticky posts' cards.
+{% endtab %}
 
+{% tab title="User" %}
 | **User** | **Where it applies** |
 | --- | --- |
 | Logged In | Visitors who are logged in |
 | Logged Out | Visitors who are not logged in |
 | User Role | Logged-in users with a role you choose, such as Administrator, Editor, Subscriber or Customer |
+{% endtab %}
 
+{% tab title="WooCommerce" %}
 | **WooCommerce** | **Where it applies** |
 | --- | --- |
 | Product Page | Single product pages |
@@ -126,7 +142,9 @@ Singular Content only matches on a single entry. On an archive, a Singular Conte
 {% hint style="info" %}
 The WooCommerce group is always listed, but its conditions only match while WooCommerce is active. With WooCommerce deactivated, a WooCommerce condition doesn't match with either operator, so a rule such as **Cart Page** **Is Not** hides the part everywhere.
 {% endhint %}
+{% endtab %}
 
+{% tab title="Date & Time" %}
 | **Date & Time** | **Where it applies** |
 | --- | --- |
 | Specific Date | Compares today's date with the date you pick. Use **Is** for that day only, or **Before**, **After**, **On or Before** and **On or After** for a range |
@@ -134,12 +152,16 @@ The WooCommerce group is always listed, but its conditions only match while WooC
 | Specific Days | The weekdays you choose, for example Saturday and Sunday |
 
 Dates and times use your site's timezone from **Settings** -> **General**.
+{% endtab %}
 
+{% tab title="Custom Condition" %}
 | **Custom Condition** | **Where it applies** |
 | --- | --- |
 | PHP Callback | Enter the name of a PHP function. The condition matches when it returns true |
 | URL Query String | A query key and value in the page address, for example `utm_campaign` and `summer` for `?utm_campaign=summer` |
 | Referrer URL | The address of the page or site the visitor came from |
+{% endtab %}
+{% endtabs %}
 
 ***
 

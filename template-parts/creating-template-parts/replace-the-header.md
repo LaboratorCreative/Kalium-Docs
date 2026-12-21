@@ -89,10 +89,28 @@ A **Page** template part can hide it: a matching Page part with **Show Header** 
 
 ### Things to know
 
-**Your Customizer header stops applying on those pages.** If you change the logo in **Appearance** -> **Customize** -> **Header** and one page doesn't change, a Header template part is very likely matching it.
+<details>
 
-**The wrong header shows.** When more than one Header template part matches a page, only the first one shows. Narrow the conditions so each one matches its own pages.
+<summary>Your Customizer header stops applying on those pages</summary>
 
-**The header is missing.** The conditions match no page, or there are none. Check that the part is published, not **Disabled**.
+If you change the logo in **Appearance** -> **Customize** -> **Header** and one page doesn't change, a Header template part is very likely matching it.
+
+</details>
+
+<details>
+
+<summary>The wrong header shows</summary>
+
+When more than one Header template part matches a page, only the first one shows. Narrow the conditions so each one matches its own pages.
+
+</details>
+
+<details>
+
+<summary>The header is missing</summary>
+
+The conditions match no page, or there are none. Check that the part is published, not **Disabled**.
+
+</details>
 
 To stop a header without deleting it, point at it in the Template Parts list and click **Disable**. The Customizer's header comes back on its pages. **Enable** turns it on again.

@@ -47,8 +47,8 @@ The **Content** section:
 
 The **Submenu** section changes with **Direction**.
 
-#### Dropdowns, in a horizontal menu
-
+{% tabs %}
+{% tab title="Dropdowns, in a horizontal menu" %}
 * **Opens On**: **Hover**, **Click**, or **Hover, Click on Mobile** (the default). "Mobile" means at and below the mobile menu's **Breakpoint**.
 * **Parent Link**: what a click on an item with a submenu does, where a click opens the submenu. See [What a parent link does](#what-a-parent-link-does).
 * **Alignment**: where the dropdown sits under the item that opens it: **Start** (the default), **Center** or **End**. It moves the first level. Deeper levels open beside their parent.
@@ -59,15 +59,17 @@ How a dropdown opens:
 * **On hover**, it opens after a short pause, and stays open while the pointer crosses the gap to it.
 * **Keyboard focus** opens it at once.
 * **On a touch screen**, the first tap on a parent item opens its submenu instead of following the link.
+{% endtab %}
 
-#### Accordions, in a vertical menu
-
+{% tab title="Accordions, in a vertical menu" %}
 * **Submenus**: **Always Open** (the default, except in the mobile menu and the Off-Canvas Side Menu), **Accordion**, or **Accordion, One at a Time**, which closes the other submenus of the same list when one opens. An accordion starts closed and opens in the flow.
 * **Opens On**: for an accordion, **Hover**, **Click** (the default) or **Hover, Click on Mobile**.
 * **Animate Opening**: on by default. The submenu slides open. Hidden while the accordion opens on hover.
 * **Parent Link**: for an accordion. See below.
 
 In the mobile menu and the Off-Canvas Side Menu, a Menu starts **Vertical**, with **Submenus** set to **Accordion** and the **Arrow** caret.
+{% endtab %}
+{% endtabs %}
 
 #### What a parent link does
 

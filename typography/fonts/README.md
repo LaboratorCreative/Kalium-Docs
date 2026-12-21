@@ -42,10 +42,7 @@ When you add a font, you first choose its **Font Source**:
 
 How to add each one:
 
-* **Google Fonts**, **Premium Fonts** and **System Fonts**: [How to Add a Font](how-to-add-a-font/README.md).
-* **Adobe Fonts**: [Adding Adobe Fonts](how-to-add-a-font/adding-adobe-fonts.md).
-* **Self-Hosted Fonts**: [Adding Self-Hosted Fonts](how-to-add-a-font/adding-self-hosted-fonts.md).
-* **External Fonts**: [Adding External Fonts](how-to-add-a-font/adding-external-fonts.md).
+<table data-column-title-hidden data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Google Fonts, Premium Fonts and System Fonts</strong></td><td><a href="how-to-add-a-font/README.md">README.md</a></td></tr><tr><td><strong>Adobe Fonts</strong></td><td><a href="how-to-add-a-font/adding-adobe-fonts.md">adding-adobe-fonts.md</a></td></tr><tr><td><strong>Self-Hosted Fonts</strong></td><td><a href="how-to-add-a-font/adding-self-hosted-fonts.md">adding-self-hosted-fonts.md</a></td></tr><tr><td><strong>External Fonts</strong></td><td><a href="how-to-add-a-font/adding-external-fonts.md">adding-external-fonts.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
 A Premium font can be installed only while your license is active. Without one, the font list shows a lock beside the font's name. See [License Activation](../../getting-started/installation/license-activation.md).

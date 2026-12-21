@@ -8,7 +8,9 @@ Kalium is available for purchase only through our website. Payments are processe
 
 {% embed url="https://kaliumtheme.com/pricing" %}
 
-### Step 1: Choose a Plan
+{% stepper %}
+{% step %}
+### Choose a Plan
 
 <figure><img src="../../.gitbook/assets/purchasing-kalium-1.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -25,9 +27,13 @@ Each plan is available in two payment options:
 
 After checking which plan fits you best, click the "**Buy Now**" button to continue with the purchasing journey.
 
+{% hint style="info" %}
 If you change your mind about the plan you selected, you can upgrade or downgrade your license later.
+{% endhint %}
+{% endstep %}
 
-### Step 2: Checkout
+{% step %}
+### Checkout
 
 <figure><img src="../../.gitbook/assets/purchasing-kalium-3.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -48,25 +54,33 @@ We support these payment methods:
 * **PayPal:** Alternatively, you can use your PayPal account for purchasing Kalium.
 
 Once you have provided the necessary information and selected your payment method, click on the "**Review Order**" button to continue to the next step.
+{% endstep %}
 
-### Step 3: Review Your Order
+{% step %}
+### Review Your Order
 
 <figure><img src="../../.gitbook/assets/purchasing-kalium-2.jpg" alt=""><figcaption></figcaption></figure>
 
 After you have provided your personal and billing details, you will be directed to a new step where you can review your order. Here, you will see a summary of the information you’ve entered and the plan you’ve selected.
 
 Take a moment to review the details, and once you’re satisfied, click on the **"Pay & Subscribe"** button to finalize your purchase.
+{% endstep %}
 
-### Step 4: Confirmation
+{% step %}
+### Confirmation
 
 Upon successful payment, a new screen will appear confirming that your subscription was successful. This screen will provide you with a confirmation message, as shown in the image below:
 
 <figure><img src="../../.gitbook/assets/purchasing-kalium-4.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-### Step 5: Check Your E-mail
+{% step %}
+### Check Your E-mail
 
 After completing your purchase, check your email to confirm that your transaction was successful. The email will include all the important information as seen in the image below:
 
 <figure><img src="../../.gitbook/assets/email.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 Thank you for choosing Kalium!

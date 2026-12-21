@@ -260,8 +260,8 @@ Unlike the admin's uninstall, the command doesn't install or activate the starte
 
 ### Typical Workflow
 
-#### Quick Installation
-
+{% tabs %}
+{% tab title="Quick Installation" %}
 ```bash
 # 1. List the starter sites
 wp kalium starter-site list
@@ -272,9 +272,9 @@ wp kalium starter-site check bookstore
 # 3. Install the starter site
 wp kalium starter-site install bookstore --regenerate-thumbnails
 ```
+{% endtab %}
 
-#### Step-by-Step Installation
-
+{% tab title="Step-by-Step Installation" %}
 ```bash
 # 1. Install the required plugins
 wp kalium starter-site install-plugins bookstore --builder=wpb
@@ -288,14 +288,16 @@ wp kalium starter-site regenerate-thumbnails bookstore --builder=wpb
 # 4. Compare the result with the starter site (optional)
 wp kalium starter-site verify bookstore --builder=wpb
 ```
+{% endtab %}
 
-#### Cleanup
-
+{% tab title="Cleanup" %}
 ```bash
 # Activate the plugins so their content is removed too, then uninstall
 wp kalium starter-site install-plugins bookstore
 wp kalium starter-site uninstall bookstore
 ```
+{% endtab %}
+{% endtabs %}
 
 ***
 

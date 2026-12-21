@@ -172,13 +172,37 @@ Snippets can use all 98 locations, the 20 snippet-only store locations included.
 
 ### When a Section appears in the wrong place
 
-**Nothing appears at all.** Placement decides _where_, conditions decide _whether_. A Section with a placement but no display conditions is never shown on any page.
+<details>
 
-**It doesn't appear on a store page.** Add the builder's **Section** element to the store page's layout instead. See [Store pages](#store-pages).
+<summary>Nothing appears at all</summary>
 
-**It doesn't appear on a post, a card or a single page.** Check that the location fits the page. A **Single Page** location does nothing on a product page, and a location inside an element prints only where the layout holds that element.
+Placement decides _where_, conditions decide _whether_. A Section with a placement but no display conditions is never shown on any page.
 
-**It shows above something it should be below.** Raise the Priority number.
+</details>
+
+<details>
+
+<summary>It doesn't appear on a store page</summary>
+
+Add the builder's **Section** element to the store page's layout instead. See [Store pages](#store-pages).
+
+</details>
+
+<details>
+
+<summary>It doesn't appear on a post, a card or a single page</summary>
+
+Check that the location fits the page. A **Single Page** location does nothing on a product page, and a location inside an element prints only where the layout holds that element.
+
+</details>
+
+<details>
+
+<summary>It shows above something it should be below</summary>
+
+Raise the Priority number.
+
+</details>
 
 Placements are chosen and explained in context in the section walkthrough:
 

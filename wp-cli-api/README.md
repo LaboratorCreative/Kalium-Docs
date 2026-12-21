@@ -91,14 +91,29 @@ If you're here because you want to extend Kalium rather than automate it, the co
 
 ### If a command isn't found
 
-**`wp: command not found`**\
+<details>
+
+<summary>wp: command not found</summary>
+
 WP-CLI isn't installed, or isn't on your path. Check with your host.
 
-**`'kalium' is not a registered wp command`**\
+</details>
+
+<details>
+
+<summary>'kalium' is not a registered wp command</summary>
+
 The Kalium theme isn't active on that site, or you're running the command from outside the WordPress installation. Change to the site's root folder first.
 
-**A command fails with "Please register the theme in order to download starter site files!"**\
+</details>
+
+<details>
+
+<summary>A command fails with "Please register the theme in order to download starter site files!"</summary>
+
 Starter site files download only for a registered theme. Activate the license first, from the admin or with `wp kalium license activate`.
+
+</details>
 
 {% content-ref url="../troubleshooting/license-and-activation.md" %}
 [license-and-activation.md](../troubleshooting/license-and-activation.md)

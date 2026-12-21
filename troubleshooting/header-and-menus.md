@@ -30,7 +30,9 @@ A page gets one header. Kalium picks it in this order:
 3. Each custom header's **Display Conditions**: a header with none shows nowhere, and **General Page** **Is** **Entire Site** matches every page.
 4. The page's own setting: in the block editor, open the Kalium sidebar's **Header** panel. **Hide** removes the header, and **Show** shows the Global Header even while it's switched off.
 
+{% hint style="warning" %}
 **Reordering saves at once**, without **Publish**, and changes the live site right away. Switches and Display Conditions save with **Publish**.
+{% endhint %}
 
 To see which header a page gets, browse the Customizer preview to that page. The preview shows the header that wins there.
 
@@ -124,13 +126,37 @@ The mobile menu shows the Menu in its own **Layout**, which starts on **Mobile M
 3. **The page's own setting:** the Kalium sidebar's **Header** panel can set **Sticky Header** to **Off** for that page.
 4. **Offset**: the header sticks only after the page scrolls that far.
 
-**The header disappears as I scroll down.** **Mode** is **Auto Hide**, which hides the bar while visitors scroll down and brings it back as they scroll up. Set it to **Standard** to keep it on screen.
+<details>
 
-**Only part of the header sticks.** **Sticky Rows** sets which rows stick. A row that doesn't stick scrolls away with the page.
+<summary>The header disappears as I scroll down</summary>
 
-**The sticky colors or logo don't change.** They're set on each row and element, in the **Sticky Header** section of its settings, and an empty one changes nothing. The sticky logo is on the **Logo** element's **Content** tab.
+**Mode** is **Auto Hide**, which hides the bar while visitors scroll down and brings it back as they scroll up. Set it to **Standard** to keep it on screen.
 
-**It stops sticking while a panel is open.** An **Off-Canvas Top Menu** with **Reveal Mode** set to **Push** unsticks the header while it's open.
+</details>
+
+<details>
+
+<summary>Only part of the header sticks</summary>
+
+**Sticky Rows** sets which rows stick. A row that doesn't stick scrolls away with the page.
+
+</details>
+
+<details>
+
+<summary>The sticky colors or logo don't change</summary>
+
+They're set on each row and element, in the **Sticky Header** section of its settings, and an empty one changes nothing. The sticky logo is on the **Logo** element's **Content** tab.
+
+</details>
+
+<details>
+
+<summary>It stops sticking while a panel is open</summary>
+
+An **Off-Canvas Top Menu** with **Reveal Mode** set to **Push** unsticks the header while it's open.
+
+</details>
 
 {% content-ref url="../general/header/sticky-header.md" %}
 [sticky-header.md](../general/header/sticky-header.md)
@@ -144,7 +170,9 @@ The mobile menu shows the Menu in its own **Layout**, which starts on **Mobile M
 
 ### The transparent header doesn't work
 
-**The header is never transparent.**
+<details>
+
+<summary>The header is never transparent</summary>
 
 1. Check that **Transparent Header** is on for the header that shows on the page.
 2. Check its **Display Conditions**. With no conditions at all, it's transparent nowhere.
@@ -153,11 +181,31 @@ The mobile menu shows the Menu in its own **Layout**, which starts on **Mobile M
 
 The header is never transparent on a password-protected post or page, or while maintenance mode is on.
 
-**The header is transparent on every page.** Its **Display Conditions** start on **General Page** **Is** **Entire Site**. Narrow them, for example to **Front Page**.
+</details>
 
-**The links are invisible.** A transparent header starts with white text and links, which disappear over a light page. Set the row's colors in its **Transparent Header** section, or keep the header transparent only on pages with a dark top.
+<details>
 
-**The content is hidden behind the header.** Set **Spacing** in the header's **Transparent Header** settings. It's per device, so set it for each device you need. The page's own **Spacing** in the Kalium sidebar replaces it on that page.
+<summary>The header is transparent on every page</summary>
+
+Its **Display Conditions** start on **General Page** **Is** **Entire Site**. Narrow them, for example to **Front Page**.
+
+</details>
+
+<details>
+
+<summary>The links are invisible</summary>
+
+A transparent header starts with white text and links, which disappear over a light page. Set the row's colors in its **Transparent Header** section, or keep the header transparent only on pages with a dark top.
+
+</details>
+
+<details>
+
+<summary>The content is hidden behind the header</summary>
+
+Set **Spacing** in the header's **Transparent Header** settings. It's per device, so set it for each device you need. The page's own **Spacing** in the Kalium sidebar replaces it on that page.
+
+</details>
 
 {% content-ref url="../general/header/transparent-header.md" %}
 [transparent-header.md](../general/header/transparent-header.md)

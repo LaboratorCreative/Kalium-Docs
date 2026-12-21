@@ -150,11 +150,19 @@ The new order saves at once, without **Publish**, and changes which view your li
 
 ### Rename, switch off or delete a view
 
-**Rename.** Open the view and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% tabs %}
+{% tab title="Rename" %}
+Open the view and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% endtab %}
 
-**Switch off.** Turn off the view's switch in the page's list, then click **Publish**. The view keeps its layout and conditions, and its pages show the next view that matches, or the default.
+{% tab title="Switch off" %}
+Turn off the view's switch in the page's list, then click **Publish**. The view keeps its layout and conditions, and its pages show the next view that matches, or the default.
+{% endtab %}
 
-**Delete.** Open the view and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the page's list.
+{% tab title="Delete" %}
+Open the view and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the page's list.
+{% endtab %}
+{% endtabs %}
 
 The default view can't be renamed, switched off or deleted.
 

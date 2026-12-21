@@ -231,11 +231,26 @@ You can mix builders across a site, as long as each page uses one. If a page was
 
 ### Common questions
 
-**I don't see a Kalium category in the inserter.**\
+<details>
+
+<summary>I don't see a Kalium category in the inserter.</summary>
+
 **Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always offered. If those are missing too, reload the editor. If only **Portfolio Items** or **Content Section** is missing, turn on its extension in **Kalium** -> **Settings**.
 
-**A block shows "This block has encountered an error".**\
+</details>
+
+<details>
+
+<summary>A block shows "This block has encountered an error".</summary>
+
 A caching or optimization plugin is often interfering with the editor. Clear your caches and reload.
 
-**The block looks different on the site than in the editor.**\
+</details>
+
+<details>
+
+<summary>The block looks different on the site than in the editor.</summary>
+
 Check the page itself before you change anything. The editor shows a preview, and the theme's full styles apply only on the live page.
+
+</details>

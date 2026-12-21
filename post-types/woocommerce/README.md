@@ -49,15 +49,19 @@ After you activate WooCommerce, it offers its setup guide. The guide creates the
 
 If you skipped the guide, create and assign the Shop page yourself.
 
-#### Create the Shop page
+{% stepper %}
+{% step %}
+### Create the Shop page
 
 1. Go to **Pages** -> **Add New Page**.
 2. Name the page "Shop", or another name you prefer.
 3. Click **Publish**.
 
 <figure><img src="../../.gitbook/assets/woocommerce-create.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-#### Assign the Shop page
+{% step %}
+### Assign the Shop page
 
 1. Go to **WooCommerce** -> **Settings**.
 2. Click the **Products** tab.
@@ -65,6 +69,8 @@ If you skipped the guide, create and assign the Shop page yourself.
 4. Click **Save changes**.
 
 <figure><img src="../../.gitbook/assets/woocommerce-assign.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 WooCommerce now shows your products on that page. The Cart, Checkout and My Account pages are assigned the same way, in **WooCommerce** -> **Settings** -> **Advanced**.
 

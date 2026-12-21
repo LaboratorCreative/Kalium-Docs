@@ -95,23 +95,53 @@ Kalium adds several attributes WordPress doesn't have, including `playsinline` (
 
 ### Common questions
 
-**Every video on my site autoplays.**\
+<details>
+
+<summary>Every video on my site autoplays</summary>
+
 That's **Autoplay Videos** here, not the individual videos.
 
-**A featured video ignores Autoplay Videos and Auto Repeat.**\
+</details>
+
+<details>
+
+<summary>A featured video ignores Autoplay Videos and Auto Repeat</summary>
+
 Expected. The **Playback** of a custom post type's **Featured Video** decides when it starts and whether it repeats. See [Featured Video](../post-types/custom-post-types/featured-video.md).
 
-**A video won't autoplay.**\
+</details>
+
+<details>
+
+<summary>A video won't autoplay</summary>
+
 Browsers block audible autoplay. Kalium mutes an autoplaying video so it can start, unless the shortcode sets a `muted` attribute of its own. Audio with sound may not autoplay at all. Prefer **When Visible on Viewport**.
 
-**The video looks different in the editor than on the site.**\
+</details>
+
+<details>
+
+<summary>The video looks different in the editor than on the site</summary>
+
 Expected. Kalium deliberately leaves the editor's media preview alone, so you see the plain player there and the themed one on your site. Check the front end.
 
-**My audio player is tiny.**\
+</details>
+
+<details>
+
+<summary>My audio player is tiny</summary>
+
 Without a poster image, audio defaults to a narrow bar. Give it a `width`, or a `poster`.
 
-**Videos are slow to load.**\
+</details>
+
+<details>
+
+<summary>Videos are slow to load</summary>
+
 Host long videos on YouTube or Vimeo rather than uploading them to your site. Self-hosted video is the heaviest thing most sites serve.
+
+</details>
 
 {% content-ref url="performance.md" %}
 [performance.md](performance.md)

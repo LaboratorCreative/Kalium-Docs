@@ -75,7 +75,9 @@ When the Type is **Page**, a notice under the dropdown reminds you to set condit
 
 You can change the Type at any time, and the settings below update immediately. Your content is kept.
 
+{% hint style="danger" %}
 The one exception is **Snippet**. Because a Snippet holds a single locked code block rather than normal content, switching a part to or from Snippet asks you to confirm first. The content is replaced, not converted: switching to Snippet deletes the current content, and switching away deletes the snippet's code.
+{% endhint %}
 
 {% hint style="warning" %}
 Changing Type can make a part stop appearing. A part that worked as a Section may show nothing as a Page until you set a condition that matches a real page. If something disappears after a Type change, the conditions are the first place to look.

@@ -8,7 +8,9 @@ description: >-
 
 A breadcrumb is the trail of links from the home page to the page a visitor is on. Kalium builds the trail itself, and you place it with the **Breadcrumb** builder element. This page covers where to add it, its settings, what the trail holds, and how the Breadcrumb NavXT plugin fits in.
 
+{% hint style="info" %}
 There is no site-wide breadcrumb bar and no breadcrumb switch in the Customizer. A breadcrumb shows only where a layout holds a **Breadcrumb** element.
+{% endhint %}
 
 ***
 

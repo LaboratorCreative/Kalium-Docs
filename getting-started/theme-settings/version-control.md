@@ -44,7 +44,9 @@ The list holds every released version of Kalium, newest first, as the Kalium ser
 
 ### What a revert changes
 
+{% hint style="success" %}
 **Only the theme files.** Your settings, content and uploads are not touched. A child theme isn't touched either.
+{% endhint %}
 
 The install runs the same way as a WordPress theme update:
 

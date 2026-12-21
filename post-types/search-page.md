@@ -147,15 +147,30 @@ Visitors need somewhere to search from. Add a **Search** element to your header,
 
 ### Common questions
 
-**Products don't appear in search results.**\
+<details>
+
+<summary>Products don't appear in search results.</summary>
+
 Check that **Products** isn't ticked under **Exclude Post Types**. A search from WooCommerce's own product search shows on the **Product Catalog** instead.
 
-**The result images are the wrong shape or size.**\
+</details>
+
+<details>
+
+<summary>The result images are the wrong shape or size.</summary>
+
 Open the **Search Result Card** and select its **Post Image**. **Aspect Ratio** is per device, so check tablets and phones too. After raising **Image Size**, regenerate your thumbnails.
 
 {% content-ref url="../troubleshooting/image-problems.md" %}
 [image-problems.md](../troubleshooting/image-problems.md)
 {% endcontent-ref %}
 
-**The sidebar on the search page is empty.**\
+</details>
+
+<details>
+
+<summary>The sidebar on the search page is empty.</summary>
+
 The **Sidebar** template shows the **Blog Archive** widget area. Add widgets to it in **Appearance** -> **Widgets**.
+
+</details>

@@ -297,17 +297,42 @@ What a request costs depends on your provider, the effort and the request.
 
 ### If something is missing
 
-**There's no AI Assistant in the Customizer.**\
+<details>
+
+<summary>There's no AI Assistant in the Customizer</summary>
+
 Check that your site runs WordPress 7.2 or later, and that **AI** and **AI Assistant** are on under **Kalium** -> **Settings** -> **AI & MCP**. If that section is missing too, the WordPress version is the reason. If everything is on, a plugin or your host may have turned AI off for WordPress.
 
-**The builders have no wand.**\
+</details>
+
+<details>
+
+<summary>The builders have no wand</summary>
+
 Connect an AI provider in **Settings** -> **Connectors**, then load the Customizer again.
 
-**Typography and Code Snippets aren't listed under Scope.**\
+</details>
+
+<details>
+
+<summary>Typography and Code Snippets aren't listed under Scope</summary>
+
 Only administrators get them.
 
-**The assistant says it can't change something.**\
+</details>
+
+<details>
+
+<summary>The assistant says it can't change something</summary>
+
 Open **Chat Settings** and check that the area is checked under **Scope**.
 
-**An accepted change isn't on the site.**\
+</details>
+
+<details>
+
+<summary>An accepted change isn't on the site</summary>
+
 Read the line under the answer. **Goes live when you publish** waits for **Publish**, and **Saved as a draft** waits in **Kalium** -> **Template Parts**. If it reads **Live on your site.**, clear your caches. See [A Setting Isn't Working](../troubleshooting/settings-not-applying.md).
+
+</details>

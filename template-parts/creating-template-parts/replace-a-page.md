@@ -51,7 +51,9 @@ For a Page part, the display condition is the choice of page:
 | Author archives | **Archive** -> **Is** -> **Author Archive** |
 | A custom post type's archive | **Archive** -> **Is** -> **Custom Post Type Archive** |
 
+{% hint style="warning" %}
 Set conditions carefully: a Page part replaces every page they match, including pages laid out with the builder, such as the Search Page or the store's pages.
+{% endhint %}
 
 {% content-ref url="../settings/display-conditions.md" %}
 [display-conditions.md](../settings/display-conditions.md)
@@ -84,8 +86,26 @@ The Search Page has its own layout and settings in **Appearance** -> **Customize
 
 ### Things to know
 
-**Nothing changed.** Check that the part is published, not **Disabled**, its **Type** is **Page**, and it has a condition.
+<details>
 
-**The page still shows its old content under yours.** The **Type** is **Section**, which adds to a page. Set it to **Page**.
+<summary>Nothing changed</summary>
 
-**Two Page parts match the same page.** Only the first one shows. Narrow the conditions so each one matches its own pages.
+Check that the part is published, not **Disabled**, its **Type** is **Page**, and it has a condition.
+
+</details>
+
+<details>
+
+<summary>The page still shows its old content under yours</summary>
+
+The **Type** is **Section**, which adds to a page. Set it to **Page**.
+
+</details>
+
+<details>
+
+<summary>Two Page parts match the same page</summary>
+
+Only the first one shows. Narrow the conditions so each one matches its own pages.
+
+</details>

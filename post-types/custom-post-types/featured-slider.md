@@ -41,8 +41,8 @@ Turning on **Featured Slider** gives the post type custom fields, so its posts a
 
 The part sits inside the **Post Image** of the post type's **Single Layout** and **Post Card**. Click it under the **Post Image** in the dock to change it.
 
-**Content tab**
-
+{% tabs %}
+{% tab title="Content tab" %}
 | Setting | Choices | Default |
 | --- | --- | --- |
 | **Navigation Arrows** | On or off | On |
@@ -56,13 +56,15 @@ The part sits inside the **Post Image** of the post type's **Single Layout** and
 **Adapt Height** follows each slide's shape while the Post Image's **Aspect Ratio** is **Original**. Off, every slide takes the first slide's shape, so cards keep one shape.
 
 **Video Playback** plays a video slide as the [Featured Video](featured-video.md) part does: **Player** with a play button, controls and sound, **Silent Loop** muted and on repeat.
+{% endtab %}
 
-**Style tab**
-
+{% tab title="Style tab" %}
 * **Navigation Arrows** section, while the arrows are on: **Visible on Hover** (off in the single layout, on in the card), **Arrows Size** (**S**, **M** or **L**, **M** by default), and **Normal** and **Hover** tabs with **Background Color** and **Arrow Color**.
 * **Pagination** section, while **Pagination** isn't **None**: **Pagination Color**.
 
 Left unset, the arrows and the pagination take the page's background color, and the arrows have no background.
+{% endtab %}
+{% endtabs %}
 
 #### What the Post Image's settings do
 

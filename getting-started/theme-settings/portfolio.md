@@ -78,7 +78,9 @@ Remove it from **Portfolio Post Types**.
 
 The post type keeps all its posts. It stops using the portfolio module, and its Portfolio option screens disappear. If it qualifies as a custom post type, it moves to [Custom Post Types](custom-post-types.md), which gives it Kalium's archive and single layouts.
 
+{% hint style="success" %}
 **Your settings are kept**, so adding it again restores everything as it was.
+{% endhint %}
 
 ***
 

@@ -86,7 +86,9 @@ Footer colors are set on each footer's **Style** tab. See [Footer Styling](../ge
 
 The color tokens are also the palette of Elementor and the block editor. Change a token in the Customizer, and both editors show the new color, with no sync step.
 
-**Elementor.** When you pick a color in an Elementor widget, the **Global Colors** list includes:
+{% tabs %}
+{% tab title="Elementor" %}
+When you pick a color in an Elementor widget, the **Global Colors** list includes:
 
 * **Theme Color 1** to **Theme Color 8**, and every color you added, named after its token, for example **Theme Custom Color 1**.
 * The heading colors you changed in **Styling** -> **Colors**, such as **Theme Headings (H1 - H6)** and **Theme Heading 1 (H1)**. A heading color left on its default isn't listed.
@@ -94,8 +96,12 @@ The color tokens are also the palette of Elementor and the block editor. Change 
 <figure><img src="../.gitbook/assets/Elementor Base Palette.jpg" alt="" width="295"><figcaption><p>Kalium's colors in Elementor's Global Colors</p></figcaption></figure>
 
 A widget that uses one of these global colors follows the token, so a later change to the token reaches the widget too. See [Elementor](../other/page-builders/elementor.md).
+{% endtab %}
 
-**The block editor.** The color palette of blocks lists the same colors, named **Theme Color 1** and on. See [Block Editor](../other/page-builders/block-editor.md).
+{% tab title="Block editor" %}
+The color palette of blocks lists the same colors, named **Theme Color 1** and on. See [Block Editor](../other/page-builders/block-editor.md).
+{% endtab %}
+{% endtabs %}
 
 ***
 

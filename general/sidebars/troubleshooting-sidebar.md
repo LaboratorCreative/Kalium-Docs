@@ -14,7 +14,9 @@ This page lists the common sidebar problems, each with its cause and fix. A side
 
 Work through these causes in order.
 
-#### The layout has no Widget Area element
+<details>
+
+<summary>The layout has no Widget Area element</summary>
 
 **Cause:** **Sidebars** in the Customizer only styles sidebars. A page shows a sidebar only when its layout holds a **Widget Area** element. The default templates, such as **Standard** for the blog's **Archive Page** and **Single Page**, have none.
 
@@ -28,19 +30,31 @@ Work through these causes in order.
 
 Applying a template replaces the whole layout. To keep your layout, add a **Widget Area** element to it instead. See [Place a widget area in a layout](widget-areas.md#place-a-widget-area-in-a-layout).
 
-#### The widget area has no widgets
+</details>
+
+<details>
+
+<summary>The widget area has no widgets</summary>
 
 **Cause:** a **Widget Area** whose area has no widgets prints nothing, and a column holding nothing else isn't printed either.
 
 **Fix:** add widgets to the area the element shows, in **Appearance** -> **Widgets**. With **Widget Area** on **Default**, that's the page's own area, for example **Blog Archive** on the blog. See [Add widgets to a widget area](widget-areas.md#add-widgets-to-a-widget-area).
 
-#### The Widget Area is on Default where the page has no widget area
+</details>
+
+<details>
+
+<summary>The Widget Area is on Default where the page has no widget area</summary>
 
 **Cause:** **Default** shows the page layout's own widget area. **Pages**, the store's Cart, Checkout and My Account pages, the footer and the menu panels have none, and a custom post type has one only after you switch it on. There, **Default** shows nothing.
 
 **Fix:** open the element's settings and pick an area in **Widget Area**. For a custom post type, you can instead turn on **Archive Widget Area** or **Single Widget Area** in **Kalium** -> **Settings** -> **Custom Post Types**. See [Custom post type widget areas](widget-areas.md#custom-post-type-widget-areas).
 
-#### The element or its column is hidden
+</details>
+
+<details>
+
+<summary>The element or its column is hidden</summary>
 
 **Cause:** one of these hides it:
 
@@ -50,13 +64,21 @@ Applying a template replaces the whole layout. To keep your layout, add a **Widg
 
 **Fix:** check the element, its column and its row for each of these. A funnel beside an element's name in the dock means it has **Show When** rules. See [Element Settings](../../builder/element-settings.md#visibility-per-device).
 
-#### Another view shows on that page
+</details>
+
+<details>
+
+<summary>Another view shows on that page</summary>
 
 **Cause:** a page can have more than one view, each with its own layout. The view that wins on that page may have no **Widget Area**.
 
 **Fix:** browse the Customizer preview to the page, then open its section. Open the view whose conditions match the page and add the **Widget Area** there. See [Views](../../builder/views.md#which-view-shows).
 
-#### The shop's sidebar is hidden behind Show Filters
+</details>
+
+<details>
+
+<summary>The shop's sidebar is hidden behind Show Filters</summary>
 
 **Cause:** on the **Product Catalog**, a **Filters Toggle** element shows and hides the layout's Widget Area:
 
@@ -64,6 +86,8 @@ Applying a template replaces the whole layout. To keep your layout, add a **Widg
 * On tablets and phones the widget area always opens off-canvas, from the **Show Filters** button, whatever **Toggle Action** says.
 
 **Fix:** this is expected on tablets and phones. On desktops, set the Filters Toggle's **Default State** to **Show Sidebar**, or remove the Filters Toggle to show the widget area all the time.
+
+</details>
 
 ***
 

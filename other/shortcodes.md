@@ -121,6 +121,10 @@ Six color attributes take `brand`, each icon's **Brand Color**, or any CSS color
 
 Each group shows its number, and a shortcode example, below its icons in the Customizer. A deleted group's number shows the **Global Social Icons**.
 
+<details>
+
+<summary>Shortcodes written for Kalium 4</summary>
+
 Shortcodes written for Kalium 4 keep working. Their attributes are read as the new ones, and a new attribute wins over its old one:
 
 | Kalium 4 | Read as |
@@ -131,6 +135,8 @@ Shortcodes written for Kalium 4 keep working. Their attributes are read as the n
 | `outline="yes"` | `shape_fill="outline"` |
 | `label_hover` | `label_color_hover` |
 | `background` and `background_hover` | `shape_color` and `shape_color_hover`. On a shape, `background="brand"` also turns the icons the page background color, or brand with `outline="yes"`, and the labels brand, as in Kalium 4 |
+
+</details>
 
 {% hint style="info" %}
 **Nothing appears?** The group has no icons.
@@ -280,14 +286,34 @@ The site-wide settings are in **Appearance** -> **Customize** -> **General** -> 
 
 ### When a shortcode doesn't work
 
-**It prints as plain text.**\
+<details>
+
+<summary>It prints as plain text</summary>
+
 The field doesn't run shortcodes. Move it to page content, a text widget or a builder **Text** element.
 
-**`[acf]` does nothing.**\
+</details>
+
+<details>
+
+<summary><code>[acf]</code> does nothing</summary>
+
 Kalium turns off ACF's shortcode. Use a builder element or a template part to show a custom field.
 
-**`[kalium_section]` or `[kalium_snippet]` shows nothing.**\
+</details>
+
+<details>
+
+<summary><code>[kalium_section]</code> or <code>[kalium_snippet]</code> shows nothing</summary>
+
 Check that **Template Parts Extension** is on, that the ID is right, and that the template part has the right **Type** and is enabled. A PHP snippet that prints nothing shows nothing, and that isn't an error.
 
-**`[kalium_ajax_like_button]` shows nothing.**\
+</details>
+
+<details>
+
+<summary><code>[kalium_ajax_like_button]</code> shows nothing</summary>
+
 The post's type has no likes. See [Likes and sharing](#likes-and-sharing).
+
+</details>

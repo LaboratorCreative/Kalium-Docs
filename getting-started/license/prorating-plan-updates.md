@@ -22,6 +22,10 @@ proration_discount = min(prev_lifetime_payment, new_lifetime_price)
 * If a user purchased a single-site lifetime starter license for $150 and after 6 days upgrades to a single-site lifetime business plan for $400, they are only charged $250 for the upgrade.
 * If a user purchased a single-site lifetime pro license for $300 and after 2 months upgrades to a 5-site lifetime pro plan for $600, they are charged the full $600.
 
+<details>
+
+<summary>Why lifetime upgrades aren’t just the difference in price</summary>
+
 To understand why lifetime upgrades aren’t just calculated as the difference in price, regardless of how long ago the original purchase was, the following two scenarios may help:
 
 > A customer purchases a lifetime license for $300. Then, after 5 years (intentionally exaggerated time for emphasis) decides to upgrade for a higher $500 plan. If you discount them with $300 it basically means that they’ve used your product/license/support for free for 5 years. If a different customer purchase that same lifetime plan for $500 at the same time the other user upgrades from the $300 to the $500 plan, they both end up paying the exact same amount in total ($500), yet, the 1st customer already been using the product for 5 years.
@@ -29,6 +33,8 @@ To understand why lifetime upgrades aren’t just calculated as the difference i
 > Or another example, to drive it home (pun intended!). Let’s say you buy a car and then after 5 years decide to buy a more expensive one from the same brand. Would you expect to get your money back? No, because you’ve already used the product, which is analogous to receiving support (aka warranty).
 
 Therefore, we have the 30-day time limit in place to protect from this edge case.
+
+</details>
 
 ### Proration from a Subscription <a href="#proration_from_a_subscription_monthly_or_annual" id="proration_from_a_subscription_monthly_or_annual"></a>
 

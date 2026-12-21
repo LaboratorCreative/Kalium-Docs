@@ -34,7 +34,9 @@ wp kalium license activate <license-key>
 wp kalium license activate 'sk_abc123def456ghi789'
 ```
 
-> **Important:** Always wrap the license key in single quotes to prevent shell escaping issues.
+{% hint style="warning" %}
+Always wrap the license key in single quotes to prevent shell escaping issues.
+{% endhint %}
 
 **Behavior**
 
@@ -84,15 +86,15 @@ wp kalium license deactivate
 
 ### Typical Workflow
 
-#### New Installation
-
+{% tabs %}
+{% tab title="New Installation" %}
 ```bash
 # Activate license on a fresh installation
 wp kalium license activate 'sk_abc123def456ghi789'
 ```
+{% endtab %}
 
-#### Migration Between Environments
-
+{% tab title="Migration Between Environments" %}
 ```bash
 # Deactivate license on old server
 wp kalium license deactivate
@@ -100,13 +102,15 @@ wp kalium license deactivate
 # Activate license on new server
 wp kalium license activate 'sk_abc123def456ghi789'
 ```
+{% endtab %}
 
-#### CI/CD Pipeline
-
+{% tab title="CI/CD Pipeline" %}
 ```bash
 # Activate license during deployment (using environment variable)
 wp kalium license activate "$KALIUM_LICENSE_KEY"
 ```
+{% endtab %}
+{% endtabs %}
 
 ***
 

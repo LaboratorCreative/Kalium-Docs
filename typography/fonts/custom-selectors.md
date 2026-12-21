@@ -99,11 +99,26 @@ Between two of your fonts, the one printed later wins. Fonts print in order of s
 
 ### Common questions
 
-**My font doesn't show.**\
+<details>
+
+<summary>My font doesn't show</summary>
+
 Check that the font is **Active**, that the row's **Font Variant** isn't **- Inherit -**, and that a Customizer setting isn't styling the same text. Then clear your caches.
 
-**My size is ignored.**\
+</details>
+
+<details>
+
+<summary>My size is ignored</summary>
+
 A Customizer setting you changed, another row, or an element's own **Typography** is styling the same text after it. An element's **Typography** in the builder is the simpler place to change that element.
 
-**Mobile sizes don't apply.**\
+</details>
+
+<details>
+
+<summary>Mobile sizes don't apply</summary>
+
 Switch to **Mobile** with the device buttons and set the value there. An empty Mobile field takes the Tablet value, and an empty Tablet field the General one.
+
+</details>

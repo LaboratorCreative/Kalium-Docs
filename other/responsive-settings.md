@@ -45,14 +45,19 @@ Getting this wrong is the most common cause of "it looks fine on my computer but
 
 Lists of posts and products are laid out in the builder, and their **Columns** setting is on the list's element. It holds a value per device, from 1 to 6.
 
-**Blog, search and custom post type archives**\
+{% tabs %}
+{% tab title="Blog, search and custom post type archives" %}
 The **Posts Loop** element of the layout, for example in **Appearance** -> **Customize** -> **Blog** -> **Archive Page**. A new Posts Loop has 3 columns on desktop, 2 on tablet and 1 on mobile. See [Archive Page](../post-types/blog/archive-page.md#posts-loop).
+{% endtab %}
 
-**Shop**\
+{% tab title="Shop" %}
 The **Products Loop** element in **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog**. If the page has a **Columns Switcher**, a customer's pick there overrides the desktop **Columns** for that customer. See [Products Loop](../post-types/woocommerce/product-catalog/README.md#products-loop).
+{% endtab %}
 
-**Portfolio**\
+{% tab title="Portfolio" %}
 **Columns** under **Grid Options** in **Appearance** -> **Customize** -> **Portfolio** -> **Portfolio Page**. See [Portfolio Page](../post-types/portfolio/portfolio-page.md).
+{% endtab %}
+{% endtabs %}
 
 To change an element's columns per device:
 

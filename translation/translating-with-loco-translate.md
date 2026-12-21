@@ -30,11 +30,15 @@ Once installed, Loco Translate will appear in your WordPress dashboard menu.
 2. Select **Kalium** from the list of themes.
 3. If your desired language is not listed, click on **New Language**.
    * Choose the language you want to translate Kalium into.
-   * Select the **location** where the translation file will be saved. Don't pick the theme's own `languages` folder: a theme update replaces it.
+   * Select the **location** where the translation file will be saved.
    * Click **Start Translating**.
 4. You'll see a list of text strings used in Kalium. Click on any string to translate it.
    * Enter the translation in the text box below.
    * Save your progress frequently by clicking the **Save** button.
+
+{% hint style="warning" %}
+Don't pick the theme's own `languages` folder: a theme update replaces it.
+{% endhint %}
 
 ### Saving and Applying Translations
 

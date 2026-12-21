@@ -16,17 +16,23 @@ Most problems with a WordPress site come from a small number of causes. Working 
 
 Do these first, in this order. They fix more problems than everything else on this page combined.
 
-#### 1. Clear every cache
+{% stepper %}
+{% step %}
+#### Clear every cache
 
 Your caching plugin, your host's own cache, and any CDN such as Cloudflare. Then reload the page with a hard refresh (**Ctrl+Shift+R**, or **Cmd+Shift+R** on a Mac).
 
 A surprising number of "the theme is broken" reports are a browser or a CDN showing yesterday's files.
+{% endstep %}
 
-#### 2. Update your plugins
+{% step %}
+#### Update your plugins
 
 Open **Kalium** -> **Plugins** and update anything with a newer version available. A theme update often expects newer plugins than you have installed.
+{% endstep %}
 
-#### 3. Check the System Status card
+{% step %}
+#### Check the System Status card
 
 Go to **Kalium** -> **Home** and look at the **System Status** card. It lists anything on your server that needs attention, such as **Memory limit is too low** or **Theme API server is inaccessible**, or reads **No issues detected**. Each issue links to where you can fix it.
 
@@ -41,8 +47,10 @@ Screenshot needed: the System Status card on Kalium -> Home, listing one issue.
 {% content-ref url="../getting-started/dashboard.md" %}
 [dashboard.md](../getting-started/dashboard.md)
 {% endcontent-ref %}
+{% endstep %}
 
-#### 4. Turn off CSS and JavaScript optimization
+{% step %}
+#### Turn off CSS and JavaScript optimization
 
 In WP Rocket, Autoptimize, LiteSpeed Cache or similar, temporarily switch off **minify**, **combine** and **delay JavaScript**, then reload.
 
@@ -51,6 +59,8 @@ If the problem disappears, turn the settings back on one at a time until it retu
 {% hint style="info" %}
 These optimization features work by rewriting your site's code, and sometimes they rewrite it wrongly. They're the most common cause of "it worked yesterday" problems that aren't caching.
 {% endhint %}
+{% endstep %}
+{% endstepper %}
 
 ***
 
@@ -118,7 +128,9 @@ When you can't tell what's causing something, this finds it quickly:
 2. If yes, turn them back on **one at a time**, checking after each. The one that brings the problem back is your answer.
 3. If no, switch to a default WordPress theme like Twenty Twenty-Four. If the problem persists there too, it isn't the theme.
 
+{% hint style="warning" %}
 Do this on a staging copy if you have one. If you don't, do it at a quiet time: visitors will see the site change while you work.
+{% endhint %}
 
 ***
 

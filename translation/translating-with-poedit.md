@@ -16,23 +16,25 @@ You don't have to translate every string. Translate only the parts of Kalium you
 [Using Loco Translate](translating-with-loco-translate.md) is generally recommended over Poedit, since it translates and manages theme strings from your WordPress dashboard.
 {% endhint %}
 
-### Starting a New Translation
-
+{% tabs %}
+{% tab title="Starting a New Translation" %}
 1. Download and install Poedit, a free software available for Windows, macOS, and Linux.
 2. Open Poedit and select **Create new**
 3. Navigate to the **kalium.pot** file, in the theme's `kalium/languages` folder. Select the file to load all English text strings into Poedit.
 4. In the left column, you'll see the original English text (Source Text). To translate, select a line, and in the lower right section of the window, enter your translation in the **Translation** field.
 5. Once you've translated all necessary strings, save the file with the format `kalium-[language_code].po` (e.g., `kalium-de_DE.po` for German, find the full list of language codes [below](translating-with-poedit.md#wordpress-locale-codes)) Poedit will automatically create the corresponding **.mo** file.
 6. Upload the **.po** and **.mo** files to the `wp-content/languages/themes` directory on your WordPress site.
+{% endtab %}
 
-### Editing an Existing Translation
-
+{% tab title="Editing an Existing Translation" %}
 1. Open Poedit and click **Browse files**.
 2. Open your `kalium-[language_code].po` file.
 3. Use the search function (`CMD+F` on macOS or `CTRL+F` on Windows) to find the string you want to edit.
 4. In the **Translation** field, replace the current translation with your preferred text.
 5. Save the file, and Poedit will update the **.po** and **.mo** file automatically.
 6. Upload the **.po** and **.mo** files to the `wp-content/languages/themes` directory on your WordPress site.
+{% endtab %}
+{% endtabs %}
 
 ### WordPress Locale Codes
 

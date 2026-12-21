@@ -18,31 +18,32 @@ Choose one of these styles for your product badges:
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-layout.jpg" alt="" width="340"><figcaption></figcaption></figure>
 
-#### Normal
-
+{% tabs %}
+{% tab title="Normal" %}
 A standard badge shape.
 
 * **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
 * **Outline**: Toggle to switch between an outlined version or a filled badge.
 
 <div><figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badge-default.jpg" alt="" width="334"><figcaption><p>Default Badge</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badge-default-outline.jpg" alt="" width="336"><figcaption><p>Outlined Badge</p></figcaption></figure></div>
+{% endtab %}
 
-#### Circle
-
+{% tab title="Circle" %}
 A circular badge style.
 
 * **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
 * **Size**: Adjust the size range of the badge.
 * **Radius**: Set the border radius for a more rounded badge.
 * **Square Size**: Toggle to keep the badge square, so it does not stretch with longer text such as "Out of stock."
+{% endtab %}
 
-
-#### Triangle&#x20;
-
+{% tab title="Triangle" %}
 A triangular badge that can be used on the edges of the image.
 
 * **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
 * **Size**: Adjust the size range for the badge.
+{% endtab %}
+{% endtabs %}
 
 ### Sale Badge
 

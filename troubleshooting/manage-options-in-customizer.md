@@ -105,11 +105,26 @@ Every Kalium setting in the Customizer goes back to its default, every layout an
 
 ### Common questions
 
-**I imported a file and nothing changed.**\
+<details>
+
+<summary>I imported a file and nothing changed</summary>
+
 Check that the file is a Kalium Customizer export. Any other file is refused with *This is not a valid Kalium Theme Options file!* Then clear your caches, including your CDN, and reload the site.
 
-**My fonts look different after an import.**\
+</details>
+
+<details>
+
+<summary>My fonts look different after an import</summary>
+
 The fonts weren't moved. Export them on the other site with **Export Fonts** and import them with **Import Fonts**.
 
-**My Google Map or performance settings didn't come across.**\
+</details>
+
+<details>
+
+<summary>My Google Map or performance settings didn't come across</summary>
+
 They're in **Kalium** -> **Settings**, which an export doesn't carry. Set them again on this site.
+
+</details>

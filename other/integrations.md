@@ -19,7 +19,9 @@ Settings on this screen save as soon as you change them. There is no Save button
 Screenshot needed: Kalium -> Settings -> Integrations, showing the Google Maps API Key field and the Slider Revolution 7 switch.
 {% endhint %}
 
+{% hint style="info" %}
 These settings aren't theme options, so a Customizer export doesn't carry them to another site. Enter them again on each site.
+{% endhint %}
 
 ***
 
@@ -43,7 +45,9 @@ Kalium uses the key for the **Map** element in WPBakery and for Google Map field
 Google also requires billing details on the account, though normal traffic for a small site typically falls within its free monthly allowance.
 {% endhint %}
 
-#### If your map shows a gray box
+<details>
+
+<summary>If your map shows a gray box</summary>
 
 Work down this list:
 
@@ -53,6 +57,8 @@ Work down this list:
 4. **Is billing set up** on the Google Cloud account? Google disables keys without it.
 
 The exact reason is usually printed on the gray box itself, or in your browser's developer console.
+
+</details>
 
 {% content-ref url="page-builders/wpbakery.md" %}
 [wpbakery.md](page-builders/wpbakery.md)

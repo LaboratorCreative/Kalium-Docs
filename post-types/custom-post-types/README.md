@@ -18,20 +18,46 @@ Screenshot needed: Appearance -> Customize with the Content group listing Pages,
 
 ### Lay out a new post type
 
+{% stepper %}
+{% step %}
+### Register the post type
+
 1. Register the post type in your plugin or code.
 2. To give it an archive page, turn on its archive in the plugin, or attach a taxonomy to it.
-3. Go to **Kalium** -> **Settings** -> **Custom Post Types**.
-4. Check that **Custom Post Types Extension** and the post type's **Manage** switch, for example **Manage Projects**, are on. Both are on by default.
-5. Go to **Appearance** -> **Customize**.
-6. In the **Content** group, click the post type's section. It carries the post type's name, for example **Books**.
-7. Click **Archive Page**.
-8. Click **Templates** and pick **Grid**, **Standard** or **Sidebar**.
-9. Change the layout in the builder.
-10. Under **Books Loop**, click **Post Card**.
-11. Pick a card template and change its elements.
-12. Go back to the post type's section and click **Single Page**.
-13. Pick a template and change the layout.
-14. Click **Publish**.
+{% endstep %}
+
+{% step %}
+### Check the Kalium settings
+
+1. Go to **Kalium** -> **Settings** -> **Custom Post Types**.
+2. Check that **Custom Post Types Extension** and the post type's **Manage** switch, for example **Manage Projects**, are on. Both are on by default.
+{% endstep %}
+
+{% step %}
+### Lay out the archive
+
+1. Go to **Appearance** -> **Customize**.
+2. In the **Content** group, click the post type's section. It carries the post type's name, for example **Books**.
+3. Click **Archive Page**.
+4. Click **Templates** and pick **Grid**, **Standard** or **Sidebar**.
+5. Change the layout in the builder.
+{% endstep %}
+
+{% step %}
+### Design the post card
+
+1. Under **Books Loop**, click **Post Card**.
+2. Pick a card template and change its elements.
+{% endstep %}
+
+{% step %}
+### Lay out the single page
+
+1. Go back to the post type's section and click **Single Page**.
+2. Pick a template and change the layout.
+3. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The builder itself is covered in [How the Builder Works](../../builder/README.md), and the card in [Post Card](../blog/post-card.md).
 

@@ -8,16 +8,19 @@ description: The quickest install, straight from your dashboard.
 
 Installing the Kalium theme via WordPress is the simplest method: you upload and activate the theme directly from your WordPress dashboard. Follow the steps below.
 
-### Step 1: Download Kalium
+{% stepper %}
+{% step %}
+### Download Kalium
 
 1. Log in to your [**Kalium Account**](https://kaliumtheme.com/account) page.
 2. Go to the "**Downloads"** tab.
 3. Click “**Download**” button next to the Kalium theme to download the **kalium.zip** file.
 
 <figure><img src="../../.gitbook/assets/download-kalium.jpg" alt="Download Kalium from My Account page"><figcaption><p>My acount page with the Downloads tab active</p></figcaption></figure>
+{% endstep %}
 
-
-### Step 2: Install the Theme
+{% step %}
+### Install the Theme
 
 1. Log in to your **WordPress dashboard**.
 2.  Go to **Appearance** -> **Themes**\
@@ -35,3 +38,5 @@ Installing the Kalium theme via WordPress is the simplest method: you upload and
 7.  The installation is complete, click **Activate** to enable Kalium theme on your site<br>
 
     <figure><img src="../../.gitbook/assets/install-step-4.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}

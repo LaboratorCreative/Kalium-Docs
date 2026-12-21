@@ -21,7 +21,9 @@ Settings on this screen save as soon as you change them. There is no Save button
 Screenshot needed: Kalium -> Settings -> Performance, showing the Theme, WordPress Libraries and Images groups.
 {% endhint %}
 
+{% hint style="info" %}
 These settings aren't theme options, so a Customizer export doesn't carry them to another site. Set them again on each site.
+{% endhint %}
 
 ***
 

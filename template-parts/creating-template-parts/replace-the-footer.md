@@ -74,12 +74,36 @@ A **Page** template part can hide it: a matching Page part with **Show Footer** 
 
 ### Things to know
 
-**Your Customizer footer stops applying on those pages.** If a footer change in the Customizer doesn't show on some pages, a Footer template part is very likely matching them.
+<details>
 
-**The footer shows on more pages than expected.** Conditions joined with **OR** widen the match; **AND** narrows it. Check which one joins your conditions.
+<summary>Your Customizer footer stops applying on those pages</summary>
 
-**The wrong footer shows.** When more than one Footer template part matches a page, only the first one shows.
+If a footer change in the Customizer doesn't show on some pages, a Footer template part is very likely matching them.
 
-**Nothing shows.** Check that the part is published, not **Disabled**, and has at least one condition.
+</details>
+
+<details>
+
+<summary>The footer shows on more pages than expected</summary>
+
+Conditions joined with **OR** widen the match; **AND** narrows it. Check which one joins your conditions.
+
+</details>
+
+<details>
+
+<summary>The wrong footer shows</summary>
+
+When more than one Footer template part matches a page, only the first one shows.
+
+</details>
+
+<details>
+
+<summary>Nothing shows</summary>
+
+Check that the part is published, not **Disabled**, and has at least one condition.
+
+</details>
 
 To stop a footer without deleting it, point at it in the Template Parts list and click **Disable**. **Enable** turns it on again.

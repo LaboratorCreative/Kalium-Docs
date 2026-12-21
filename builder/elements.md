@@ -291,27 +291,45 @@ See [Archive Page](../post-types/blog/archive-page.md), [Taxonomy Filter](../pos
 
 The WooCommerce elements are listed by the layout that offers them. Their options are described on each layout's page. The store's page layouts also offer the Core elements. The product cards also offer Row, Column, Group, Text (Grid only) and Overlay, and the Category Card Group, Text and Overlay.
 
+{% tabs %}
+{% tab title="Header, footer and panels" %}
 **In the header, footer and menu panels:** My Account, Cart Totals and Cart. They're grayed out while WooCommerce isn't active. See [Header Elements](../general/header/header-layout/elements.md).
+{% endtab %}
 
+{% tab title="Product cards" %}
 **Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Attribute, Wishlist, Swap on Hover and Hover Block. **Wishlist** needs the YITH Wishlist plugin. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+{% endtab %}
 
+{% tab title="Category Card" %}
 **Category Card:** Category Image, Category Name, Product Count, Category Description and Category Button. See [Category Card](../post-types/woocommerce/product-catalog/category-card.md).
+{% endtab %}
 
+{% tab title="Product Catalog" %}
 **Product Catalog:** Page Title, Archive Description, Notices, Free Shipping Bar, Results Count, Sorting Dropdown, Columns Switcher, Filters Toggle, Product Categories, Products Loop (with Query, Product Categories, Pagination and No Products as its parts) and WooCommerce Hook. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md).
+{% endtab %}
 
+{% tab title="Product Page" %}
 **Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+{% endtab %}
 
+{% tab title="Cart" %}
 **Cart Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Cart Table, Cart Totals, Cross-sells and WooCommerce Hook.
 
 **Empty Cart Page:** Post Title, Notices, Free Shipping Bar, Empty Cart Message, Return to Shop and WooCommerce Hook. See [Cart](../post-types/woocommerce/cart.md).
+{% endtab %}
 
+{% tab title="Checkout" %}
 **Checkout Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Login Toggle, Login Form, Checkout Form, Billing Details, Shipping Details, Order Review and WooCommerce Hook. See [Checkout](../post-types/woocommerce/checkout.md).
+{% endtab %}
 
+{% tab title="My Account" %}
 **Login/Register Page:** Post Title, Notices and Login/Register Form.
 
 **Account Page:** Post Title, Notices, Free Shipping Bar, Account Navigation and Account Content.
 
 **Thank You Page:** Post Title, Checkout Steps, Notices, Order Received, Order Overview, Order Details and WooCommerce Hook. See [My Account](../post-types/woocommerce/my-account.md).
+{% endtab %}
+{% endtabs %}
 
 * **Free Shipping Bar:** see [Free Shipping Bar](../post-types/woocommerce/general-settings/free-shipping-bar.md).
 * **Checkout Steps:** see [Checkout Steps](../post-types/woocommerce/general-settings/checkout-steps.md).

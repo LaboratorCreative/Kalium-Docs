@@ -46,20 +46,24 @@ Turning on **Featured Video** gives the post type custom fields, so its posts al
 
 The part sits inside the **Post Image** of the post type's **Single Layout** and **Post Card**. Click it under the **Post Image** in the dock to change it.
 
-**Content tab**
-
+{% tabs %}
+{% tab title="Content tab" %}
 **Playback**:
 
 * **Player**: the poster with a play button. A click plays the video with sound and the player's controls. The default in the single layout.
 * **Silent Loop**: the video plays muted and on repeat while it's in view, with no controls. The default in the card.
 * **On Hover**: the video plays muted while the pointer is over it, and stops when it leaves. On a touch screen it plays as **Silent Loop**.
+{% endtab %}
 
-**Style tab**, **Play Button** section, for **Player**:
+{% tab title="Style tab" %}
+**Play Button** section, for **Player**:
 
 * **Color** and **Background**, each with **Normal** and **Hover**.
 * **Size** (per device).
 
 Left unset, the button is a circle in the page's background color with the play mark in the headings' color.
+{% endtab %}
+{% endtabs %}
 
 #### What the Post Image's settings do
 

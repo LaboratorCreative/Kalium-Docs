@@ -171,13 +171,19 @@ The change is published, but you're seeing an older copy of the page.
 
 ### Specific cases
 
-#### Project or portfolio URLs return 404
+<details>
+
+<summary>Project or portfolio URLs return 404</summary>
 
 Permalinks need rebuilding after the portfolio slug or its assigned post types change.
 
 Go to **Settings** -> **Permalinks** and click **Save Changes** once. Nothing needs changing: saving rebuilds them.
 
-#### The sidebar doesn't show, or shows the wrong widgets
+</details>
+
+<details>
+
+<summary>The sidebar doesn't show, or shows the wrong widgets</summary>
 
 A layout shows a widget area only where it holds a **Widget Area** element. Check the layout of that page, then the widgets in that widget area.
 
@@ -185,13 +191,19 @@ A layout shows a widget area only where it holds a **Widget Area** element. Chec
 [troubleshooting-sidebar.md](../general/sidebars/troubleshooting-sidebar.md)
 {% endcontent-ref %}
 
-#### An Elementor template replaced my archive
+</details>
+
+<details>
+
+<summary>An Elementor template replaced my archive</summary>
 
 Elementor Pro templates whose conditions match an archive address replace Kalium's archive entirely, the same way Kalium's own Template Parts do.
 
 {% content-ref url="plugin-conflicts.md" %}
 [plugin-conflicts.md](plugin-conflicts.md)
 {% endcontent-ref %}
+
+</details>
 
 ***
 

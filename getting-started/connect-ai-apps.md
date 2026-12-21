@@ -161,29 +161,74 @@ Go to **Users** -> **Profile** -> **Application Passwords** and click **Revoke**
 
 ### If it doesn't connect
 
-**There are no Connect over MCP steps.**\
+<details>
+
+<summary>There are no Connect over MCP steps</summary>
+
 They show while **AI** is on. If **AI & MCP** is missing too, the site runs a WordPress version older than 7.2.
 
-**"Application passwords are not available on this site."**\
+</details>
+
+<details>
+
+<summary>"Application passwords are not available on this site."</summary>
+
 WordPress needs `https://` for them. Some security plugins and hosts also turn them off: check the plugin's settings, or ask your host.
 
-**"401" or "Unauthorized".**\
+</details>
+
+<details>
+
+<summary>"401" or "Unauthorized"</summary>
+
 Check that the value you copied doesn't still read `APPLICATION_PASSWORD` or `BASE64_CODE`. If it does, paste the password into **Connect over MCP** and copy it again. Then check that the password hasn't been revoked. If all that is right, your server may be removing the sign-in details from the request. Ask your host to pass the `Authorization` header to PHP.
 
-**"rest_no_route", or a web page instead of an answer.**\
+</details>
+
+<details>
+
+<summary>"rest_no_route", or a web page instead of an answer</summary>
+
 Check that MCP Adapter is active. Then go to **Settings** -> **Permalinks**, click **Save Changes** and copy the values from **Connect over MCP** again.
 
-**It connects, but lists nothing from Kalium.**\
+</details>
+
+<details>
+
+<summary>It connects, but lists nothing from Kalium</summary>
+
 Check that **AI** is on, then start a new chat.
 
-**It can read the site but not change it.**\
+</details>
+
+<details>
+
+<summary>It can read the site but not change it</summary>
+
 Your Kalium license isn't active, or the user you connected isn't an administrator.
 
-**A button does nothing.**\
+</details>
+
+<details>
+
+<summary>A button does nothing</summary>
+
 Paste the application password first. Claude Code, Cursor and VS Code must also be installed on this computer. **Add to Claude Code** works only after you have sent at least one message in Claude Code on this computer.
 
-**Claude Desktop says "npx" wasn't found.**\
+</details>
+
+<details>
+
+<summary>Claude Desktop says "npx" wasn't found</summary>
+
 Install [Node.js](https://nodejs.org), then quit and reopen Claude Desktop.
 
-**Your site runs on your own computer.**\
+</details>
+
+<details>
+
+<summary>Your site runs on your own computer</summary>
+
 Claude on the web can't reach it. Use one of the apps on your computer instead.
+
+</details>

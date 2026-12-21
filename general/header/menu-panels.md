@@ -70,8 +70,10 @@ Screenshot needed: the Fullscreen Menu's Templates tab in the dock, showing Left
 
 ***
 
-### Fullscreen Menu
+### Panel options
 
+{% tabs %}
+{% tab title="Fullscreen Menu" %}
 Fades in over the whole page, inside the site frame. A click on empty space or on a menu link closes it.
 
 **General** tab:
@@ -86,11 +88,9 @@ Fades in over the whole page, inside the site frame. A click on empty space or o
 * **Background**: Color 1 at 90% opacity by default. A color, a gradient or an image.
 * **Padding** (per device): the **L** Spacing token, 30px, on every side.
 * **Close Button**: **Color** (**Normal** and **Hover**), white by default, and **Size** (per device), 25px.
+{% endtab %}
 
-***
-
-### Off-Canvas Side Menu
-
+{% tab title="Off-Canvas Side Menu" %}
 Slides in from the side of the window, over a dimmed page, and moves the page aside a little.
 
 **General** tab:
@@ -109,11 +109,9 @@ Slides in from the side of the window, over a dimmed page, and moves the page as
 * **Padding** (per device): the **M** Spacing token, 20px, on every side.
 * **Shift Wrapper**: how far the page moves aside, as a share of the panel's width. 30% by default. Set it to 0 to keep the page still.
 * **Close Button**: **Color**, the link hover color by default, and **Size** (per device), 23px.
+{% endtab %}
 
-***
-
-### Off-Canvas Top Menu
-
+{% tab title="Off-Canvas Top Menu" %}
 Opens from the top of the window.
 
 **General** tab:
@@ -130,6 +128,8 @@ Opens from the top of the window.
 * **Background**: the link color by default.
 * **Padding** (per device): the **XL** Spacing token, 40px, above and below, and nothing at the sides.
 * **Close Button**: **Color** (**Normal** and **Hover**), white by default, and **Size** (per device), 23px.
+{% endtab %}
+{% endtabs %}
 
 ***
 

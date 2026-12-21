@@ -63,16 +63,16 @@ The Store Notice is one message, everywhere. When that isn't enough, a Template 
 
 Where you place the section depends on where it should show.
 
-#### Above every page's content
-
+{% tabs %}
+{% tab title="Above every page's content" %}
 Place the section at the **Header After** location, with Display Conditions for the pages it belongs on, for example **WooCommerce** -> **Cart Page**. It shows below the header, outside the page's layout, on the store's pages and everywhere else alike.
 
 {% content-ref url="../../template-parts/settings/placement.md" %}
 [placement.md](../../template-parts/settings/placement.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Inside a store page
-
+{% tab title="Inside a store page" %}
 To show the section inside the Product Catalog, a product page, the cart, the checkout or the account, for example right above the cart's table, add a **Section** element to that page's layout and pick the section in it. Turn on **Respect Its Conditions** to let the section's own Display Conditions decide where it shows.
 
 A section placed at a WooCommerce location inside these layouts, such as **Cart Before**, doesn't show while the layout is in use. The **Section** element is the way in.
@@ -80,6 +80,8 @@ A section placed at a WooCommerce location inside these layouts, such as **Cart 
 {% content-ref url="../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md" %}
 [placing-a-section-with-the-builder.md](../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
 {% endcontent-ref %}
+{% endtab %}
+{% endtabs %}
 
 For something that needs the visitor's attention, a popup may suit better:
 
@@ -91,14 +93,34 @@ For something that needs the visitor's attention, a popup may suit better:
 
 ### Common questions
 
-**The notice doesn't appear.**\
+<details>
+
+<summary>The notice doesn't appear.</summary>
+
 Check that **Enable store notice** is ticked. If you dismissed the notice yourself, try a private browsing window. The notice doesn't show on the Maintenance Mode page.
 
-**The notice shows "This is a demo store for testing purposes".**\
+</details>
+
+<details>
+
+<summary>The notice shows "This is a demo store for testing purposes".</summary>
+
 **Store notice** is empty, so WooCommerce shows its default text. Enter your own message.
 
-**The WooCommerce section is missing from the Customizer.**\
+</details>
+
+<details>
+
+<summary>The WooCommerce section is missing from the Customizer.</summary>
+
 WooCommerce isn't active.
 
-**I want a different notice on different pages.**\
+</details>
+
+<details>
+
+<summary>I want a different notice on different pages.</summary>
+
 The Store Notice shows one message everywhere. Use a Section template part instead, as described above.
+
+</details>

@@ -10,31 +10,35 @@ The manual migration covers the same steps as the automatic one, done by hand: y
 
 With Kalium 4, we moved to a new licensing platform, Freemius. To receive updates, you need to transfer your existing ThemeForest license to Freemius.
 
-***
-
-### Step 1: Go to the Transfer License page.
+{% stepper %}
+{% step %}
+### Go to the Transfer License page.
 
 {% embed url="https://kaliumtheme.com/transfer-license/" %}
+{% endstep %}
 
-***
-
-### Step 2: Enter your email address
+{% step %}
+### Enter your email address
 
 Enter the email address you want to use for your account. If you already have a Freemius account, please use the same email address. If you don’t have an account yet, this process will create one for you.
+{% endstep %}
 
-***
-
-### Step 3: Enter your theme Purchase Code
+{% step %}
+### Enter your theme Purchase Code
 
 You will need to use your Kalium 3 purchase code from ThemeForest, this can be obtained from ThemeForest by going to the top right area <mark style="color:blue;">Profile -> Downloads</mark>, in the Downloads page locate Kalium and choose any of the <mark style="color:blue;">License Certificate & Purchase Code</mark>. A file will be downloaded, where you can copy the purchase code.
 
 <div><figure><img src="../../.gitbook/assets/transfer-purchase-code.jpg" alt="" width="375"><figcaption><p>How to get the Purchase Code</p></figcaption></figure> <figure><img src="../../.gitbook/assets/transfer-purchase-code-2.jpg" alt="" width="375"><figcaption><p>Purchase code can be found here</p></figcaption></figure></div>
+{% endstep %}
 
-### Step 4: Click "Transfer License"
+{% step %}
+### Click "Transfer License"
 
 Once you click the "**Transfer License**" button, an account will be created for you automatically. You will receive an email with important information, with the login link, where you can download the latest Kalium.&#x20;
 
 You’ll also be able to set up your password for this account later on.
+{% endstep %}
+{% endstepper %}
 
 ## 2. Install the latest Kalium
 

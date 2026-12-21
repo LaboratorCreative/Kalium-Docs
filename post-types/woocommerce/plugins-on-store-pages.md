@@ -65,7 +65,9 @@ Which layouts offer it:
 
 ### Why plugin output may not show
 
-#### Its element is missing or hidden
+<details>
+
+<summary>Its element is missing or hidden</summary>
 
 Output with no element beside it shows only through a **WooCommerce Hook** of that hook. Without one, it shows nowhere. This happens when you delete or hide the element the output sat next to, and every element after it.
 
@@ -75,25 +77,43 @@ On the Product Catalog and the Product Page, some output never has an element be
 Kalium 4 printed this output on its own. The layouts of a site updated from Kalium 4 hold no Hook for it either, so add one if a plugin's output is missing after the update.
 {% endhint %}
 
-#### The plugin switches off a WooCommerce piece
+</details>
+
+<details>
+
+<summary>The plugin switches off a WooCommerce piece</summary>
 
 A plugin that removes one of WooCommerce's own pieces removes it from the layout too. The element that stands for that piece shows nothing. For example, a plugin that removes the product's price leaves **Product Price** empty, and one that removes the cross-sells leaves **Cross-sells** empty. This is intended.
 
-#### The plugin uses its own template file
+</details>
+
+<details>
+
+<summary>The plugin uses its own template file</summary>
 
 A child theme's copy of a WooCommerce template that a layout prints in place of, such as `cart/cart.php` or `single-product.php`, no longer loads. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**, and the Kalium dashboard's System Status card warns about them.
 
 A template a plugin loads from its own folder still loads. The page then shows as it does with **Layout Builder** off.
 
-#### The content is in the page itself
+</details>
+
+<details>
+
+<summary>The content is in the page itself</summary>
 
 While **Layout Builder** is on, the Cart, Checkout and My Account pages show their layout in place of the page's content. A plugin's shortcode or block added to the page's content doesn't show. A note below **Layout Builder** tells you when the page holds content of its own.
 
 The cart and checkout layouts run WooCommerce's classic cart and checkout, not WooCommerce's Cart and Checkout blocks. A plugin that adds only to those blocks doesn't show in the layout.
 
-#### It's a Section template part
+</details>
+
+<details>
+
+<summary>It's a Section template part</summary>
 
 A Section template part placed at a WooCommerce location that a layout prints, such as **Cart Before** or **Product Summary**, doesn't show while the layout is in use. Code snippets at those locations still run. Place a section with the **Section** element instead (see below).
+
+</details>
 
 ***
 
@@ -101,11 +121,23 @@ A Section template part placed at a WooCommerce location that a layout prints, s
 
 Try these in order.
 
-**1. Add a WooCommerce Hook element.** Pick the hook the plugin uses, as described above. The plugin's documentation usually names its hook, such as `woocommerce_after_add_to_cart_button` or `woocommerce_single_product_summary`. Hooks that run inside an element aren't in the list, since their output already shows.
+{% stepper %}
+{% step %}
+### Add a WooCommerce Hook element
 
-**2. Put back the element the output sat next to.** If you deleted or hid, for example, **Add to Cart**, output that stood after it has moved. Show the element again, or place a **WooCommerce Hook** where the output should go.
+Pick the hook the plugin uses, as described above. The plugin's documentation usually names its hook, such as `woocommerce_after_add_to_cart_button` or `woocommerce_single_product_summary`. Hooks that run inside an element aren't in the list, since their output already shows.
+{% endstep %}
 
-**3. Use the plugin's shortcode or block in the layout.** Many plugins offer a shortcode or a block for the same output:
+{% step %}
+### Put back the element the output sat next to
+
+If you deleted or hid, for example, **Add to Cart**, output that stood after it has moved. Show the element again, or place a **WooCommerce Hook** where the output should go.
+{% endstep %}
+
+{% step %}
+### Use the plugin's shortcode or block in the layout
+
+Many plugins offer a shortcode or a block for the same output:
 
 * **A shortcode:** add a **Text** element to the layout and enter the shortcode in its **Content**. The **Text** element runs shortcodes.
 * **A block:** create a Section template part, add the plugin's block to it, and place the section with a **Section** element in the layout.
@@ -113,8 +145,12 @@ Try these in order.
 {% content-ref url="../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md" %}
 [placing-a-section-with-the-builder.md](../../template-parts/creating-template-parts/creating-a-section/placing-a-section-with-the-builder.md)
 {% endcontent-ref %}
+{% endstep %}
 
-**4. Turn off Layout Builder for that page.** The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch. Off, the page shows its own content and WooCommerce's own template, and every plugin shows as it does on WooCommerce's page. The Product Catalog and the Product Page have no switch.
+{% step %}
+### Turn off Layout Builder for that page
+
+The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch. Off, the page shows its own content and WooCommerce's own template, and every plugin shows as it does on WooCommerce's page. The Product Catalog and the Product Page have no switch.
 
 1. Go to **Appearance** -> **Customize** -> **WooCommerce**.
 2. Open the page, for example **Checkout Page**, or **Cart** -> **Cart Page**.
@@ -122,6 +158,8 @@ Try these in order.
 4. Click **Publish**.
 
 See [Cart](cart.md), [Checkout](checkout.md) and [My Account](my-account.md).
+{% endstep %}
+{% endstepper %}
 
 ***
 
@@ -137,14 +175,29 @@ Kalium supports the YITH WooCommerce Wishlist plugin:
 
 ### Common questions
 
-**A plugin's button disappeared from the product page after I removed an element.**\
+<details>
+
+<summary>A plugin's button disappeared from the product page after I removed an element.</summary>
+
 The button sat next to that element. Show the element again, or add a **WooCommerce Hook** for the plugin's hook where the button should go.
 
-**A plugin's output shows twice, or in the wrong place.**\
+</details>
+
+<details>
+
+<summary>A plugin's output shows twice, or in the wrong place.</summary>
+
 Check the layout for a **WooCommerce Hook** of that hook, and for a **Section** or **Text** element that shows the same thing.
 
-**A plugin's checkout fields don't show.**\
+</details>
+
+<details>
+
+<summary>A plugin's checkout fields don't show.</summary>
+
 They show inside **Billing Details** or **Shipping Details**, which show only inside the **Checkout Form**. If the plugin works only with WooCommerce's Checkout block, turn off the **Checkout Page**'s **Layout Builder** and keep the block on the page.
+
+</details>
 
 {% content-ref url="../../troubleshooting/plugin-conflicts.md" %}
 [plugin-conflicts.md](../../troubleshooting/plugin-conflicts.md)

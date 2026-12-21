@@ -38,8 +38,8 @@ How many cards sit in a row is the Products Loop's **Columns**, set in the Catal
 
 The Grid Product Card starts from **London**, the List Product Card from **Lisbon**.
 
-#### Grid templates
-
+{% tabs %}
+{% tab title="Grid templates" %}
 | Template | What it shows |
 | --- | --- |
 | **London** | The image with the wishlist button (on hover) and the sale badge on it, then the title, category and price. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
@@ -54,9 +54,9 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 | **Prague** | The image with the wishlist button and **Add to Cart** on it on hover, and the sale badge. Below, the title, category and price. |
 | **Copenhagen** | The image with the title on it, and the price that turns into an **Add to Cart** link on hover. |
 | **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist button on hover. Below, the title and category beside the price. |
+{% endtab %}
 
-#### List templates
-
+{% tab title="List templates" %}
 | Template | What it shows |
 | --- | --- |
 | **Lisbon** | The image with the sale badge and the wishlist button (on hover), beside the title, category, description, price, an attribute and **Add to Cart**. |
@@ -64,6 +64,8 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 | **Helsinki** | The image beside the sale badge, title, category, description and **Add to Cart**. |
 | **Tallinn** | The sale badge, title, category, description, price and **Add to Cart**, with the image on the right. |
 | **Pristina** | The image, showing the second image on hover, beside the title, category, an attribute, the sale badge, and the price that turns into an **Add to Cart** link on hover. |
+{% endtab %}
+{% endtabs %}
 
 What shows on hover on desktop shows all the time on tablets and phones.
 

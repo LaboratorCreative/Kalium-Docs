@@ -26,7 +26,9 @@ The change saves on its own. A **Portfolio** menu appears in the WordPress sideb
 Screenshot needed: Kalium -> Settings -> Portfolio with Portfolio Extension on.
 {% endhint %}
 
+{% hint style="warning" %}
 Turn it on before you import projects with **Tools** -> **Import** -> **WordPress**. The importer skips portfolio items while the extension is off.
+{% endhint %}
 
 {% content-ref url="../../getting-started/theme-settings/portfolio.md" %}
 [portfolio.md](../../getting-started/theme-settings/portfolio.md)

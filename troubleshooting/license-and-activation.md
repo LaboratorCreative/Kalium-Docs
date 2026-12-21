@@ -86,20 +86,45 @@ This is a conflict between the licensing system Kalium uses and another product 
 
 **Kalium** -> **Settings** -> **Version Control** reinstalls any released version of Kalium. It downloads that version from Kalium's server, so it depends on your license and your theme folder. When something is missing, the list and the **Revert** button are disabled, and a message under them says why.
 
-**The license is expired.**\
+<details>
+
+<summary>The license is expired</summary>
+
 The list still shows, but the download is refused when you confirm, and the progress screen shows the reason the server gave. Theme updates follow the same rule. Renew the license, then try again.
 
-**No license is activated.**\
+</details>
+
+<details>
+
+<summary>No license is activated</summary>
+
 The message reads "Activate the theme license to revert to another version." Activate your license on **Kalium** -> **Home**.
 
-**The theme folder isn't named `kalium`.**\
+</details>
+
+<details>
+
+<summary>The theme folder isn't named kalium</summary>
+
 Every release unpacks to a folder called `kalium`. If yours is named otherwise, for example `kalium-1` after a second upload, rename it to `kalium` by FTP. A child theme's `Template:` line must name the new folder too. See [Child Theme Problems](child-theme-problems.md).
 
-**The theme folder contains a `.git` folder.**\
+</details>
+
+<details>
+
+<summary>The theme folder contains a .git folder</summary>
+
 Installing a version would delete the folder along with its repository, so Version Control stays disabled. Switch versions with Git instead.
 
-**Your user can't update themes.**\
+</details>
+
+<details>
+
+<summary>Your user can't update themes</summary>
+
 Only users who can update themes, administrators by default, can install a version.
+
+</details>
 
 {% hint style="info" %}
 Kalium doesn't save a copy of the theme before each update. To keep a copy of your whole site before an update, use a backup plugin or your host's backup tool.

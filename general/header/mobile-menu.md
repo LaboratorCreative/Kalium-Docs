@@ -163,14 +163,29 @@ The **Style** tab of the Mobile Menu section:
 
 ### Common questions
 
-**The menu shows at the wrong screen width.**\
+<details>
+
+<summary>The menu shows at the wrong screen width</summary>
+
 Change **Breakpoint** in the header's Mobile Menu section. On a header you added, check **Inherit from Global Header**: while it's on, the Global Header's breakpoint applies.
 
-**There's no toggle on mobile.**\
+</details>
+
+<details>
+
+<summary>There's no toggle on mobile</summary>
+
 Check that the header holds a Menu Trigger, or a Menu set to **Hide** on mobile and visible on **Mobile**. A header switched off, or no header at all on a page, means no mobile menu either.
 
-**The bottom items sit in the middle of the panel.**\
+</details>
+
+<details>
+
+<summary>The bottom items sit in the middle of the panel</summary>
+
 They're in a second root group. Move them into the Menu's group and set its **Horizontal Alignment** to **Space Between**.
+
+</details>
 
 {% content-ref url="../../troubleshooting/header-and-menus.md" %}
 [header-and-menus.md](../../troubleshooting/header-and-menus.md)

@@ -33,7 +33,9 @@ Screenshot needed: Edit Font for a Google font, with Select Font on the left and
 
 The page reloads with the notice "Font updated." A Premium font, or a Google font while **Pull Google Fonts** is on, downloads its files to your server when you save.
 
+{% hint style="info" %}
 **Select only the variants you use.** Each variant is a separate download for your visitors. Most sites need Regular and Bold.
+{% endhint %}
 
 For a System font, the variants are fixed and can't be unticked.
 

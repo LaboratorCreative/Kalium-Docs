@@ -14,8 +14,8 @@ Writing PHP snippets requires an **administrator** account.
 
 **Placement** decides when your code runs. Read this section before you write anything.
 
-#### With no Placement: the usual choice
-
+{% tabs %}
+{% tab title="With no Placement: the usual choice" %}
 Leave **Placement** empty and your snippet runs as the theme loads, before the page is built. This is the right moment for code that **registers** something:
 
 * Adding hooks and filters
@@ -24,9 +24,9 @@ Leave **Placement** empty and your snippet runs as the theme loads, before the p
 * Adding an image size or a menu location
 
 Most code you'll be given belongs here. **If you're unsure, leave Placement empty.**
+{% endtab %}
 
-#### With a Placement: for code that outputs something
-
+{% tab title="With a Placement: for code that outputs something" %}
 Give the snippet a placement and the code runs at that exact spot on the page, each time it's reached. Use it when the snippet needs to _print_ something in a particular place, a notice above the checkout button, a line of text after every blog post.
 
 {% content-ref url="../../settings/placement.md" %}
@@ -36,6 +36,8 @@ Give the snippet a placement and the code runs at that exact spot on the page, e
 {% hint style="warning" %}
 Some locations fire very early, while the theme is still loading. A snippet placed on one of those will never run. If a placed snippet does nothing at all, try removing the placement.
 {% endhint %}
+{% endtab %}
+{% endtabs %}
 
 ***
 
@@ -125,17 +127,42 @@ If you later want the old text back, click **Disable** under the snippet in the 
 
 ### Common questions
 
-**My snippet does nothing.**\
+<details>
+
+<summary>My snippet does nothing.</summary>
+
 Check it's Published and not showing **Error**. Then check **Execution Scope**, a _Frontend_ snippet never runs in the admin, and an _Admin_ one never runs on your site.
 
-**It runs twice.**\
+</details>
+
+<details>
+
+<summary>It runs twice.</summary>
+
 Two placements are firing on the same page. Turn on **Run Once**.
 
-**I can't choose PHP.**\
+</details>
+
+<details>
+
+<summary>I can't choose PHP.</summary>
+
 PHP and JavaScript need an administrator account.
 
-**Publishing is refused.**\
+</details>
+
+<details>
+
+<summary>Publishing is refused.</summary>
+
 Either a syntax error on the line named in the message, or safe activation found your site doesn't load with the code. The message tells you which.
 
-**The code was supposed to add a post type and didn't.**\
+</details>
+
+<details>
+
+<summary>The code was supposed to add a post type and didn't.</summary>
+
 An unplaced snippet with Execute Conditions waits until the page is known before running, which is too late to register a post type. Remove the conditions.
+
+</details>

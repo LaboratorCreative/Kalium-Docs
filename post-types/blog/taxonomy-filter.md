@@ -27,7 +27,9 @@ Screenshot needed: a blog archive on the site with a Taxonomy Filter of categori
 Screenshot needed: the Taxonomy Filter's Content tab in the dock, with Taxonomy set to Categories and the Behavior section below.
 {% endhint %}
 
+{% hint style="info" %}
 In the Customizer preview, a click on a filter link loads the page. On your site, the posts change in place.
+{% endhint %}
 
 ***
 

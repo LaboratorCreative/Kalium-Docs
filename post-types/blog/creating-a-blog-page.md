@@ -41,7 +41,9 @@ The posts page is laid out by the blog's **Archive Page**, in **Appearance** -> 
 
 The **Blog Posts** widget lists posts on any page you build with Elementor, in a card template you pick. Use it on a regular page, not on the page you set as **Posts page**: the posts page shows the Archive Page layout, and prints the page's own content only through an **Archive Description** element.
 
-#### Create the page
+{% stepper %}
+{% step %}
+### Create the page
 
 1. Go to **Pages** -> **Add New Page**.
 2. Enter a title, for example "Blog" or "Latest News".
@@ -50,15 +52,19 @@ The **Blog Posts** widget lists posts on any page you build with Elementor, in a
 {% hint style="warning" %}
 Screenshot needed: the block editor with a new page titled and the Edit with Elementor button in the toolbar.
 {% endhint %}
+{% endstep %}
 
-#### Add the Blog Posts widget
+{% step %}
+### Add the Blog Posts widget
 
 1. In Elementor's widget panel, find the **Kalium** group.
 2. Drag the **Blog Posts** widget onto the page.
 
 <figure><img src="../../.gitbook/assets/add-blog-page-elementor-2.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-#### Configure the widget
+{% step %}
+### Configure the widget
 
 The widget's **Content** tab has two sections.
 
@@ -78,10 +84,14 @@ Screenshot needed: the Blog Posts widget in Elementor, Content tab, with the Lay
 {% endhint %}
 
 The widget has no **Style** tab. The cards look the way their card template is built. To change a card, edit it in the builder. See [Post Card](post-card.md).
+{% endstep %}
 
-#### Publish the page
+{% step %}
+### Publish the page
 
 Click **Publish** to make the page live.
+{% endstep %}
+{% endstepper %}
 
 ***
 
@@ -89,7 +99,9 @@ Click **Publish** to make the page live.
 
 The **Blog Posts** element lists posts on any page you build with WPBakery Page Builder. As with Elementor, use it on a regular page, not on the page you set as **Posts page**.
 
-#### Create the page
+{% stepper %}
+{% step %}
+### Create the page
 
 1. Go to **Pages** -> **Add New Page**.
 2. Enter a title, for example "Blog" or "Latest News".
@@ -108,8 +120,10 @@ Screenshot needed: the page edit screen with WPBakery's Backend Editor and Front
 5. Choose the **Default Layout**.
 
 <figure><img src="../../.gitbook/assets/add-blog-page-wpbakery-3.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-#### Add the Blog Posts element
+{% step %}
+### Add the Blog Posts element
 
 1. Click **+ Add Element**.
 2. Open the **Laborator** tab, or search by name.
@@ -118,8 +132,10 @@ Screenshot needed: the page edit screen with WPBakery's Backend Editor and Front
 {% hint style="warning" %}
 Screenshot needed: WPBakery's Add Element dialog on the Laborator tab with Blog Posts highlighted, on a Kalium 5 site.
 {% endhint %}
+{% endstep %}
 
-#### Configure the element
+{% step %}
+### Configure the element
 
 * **Blog Query**: which posts show, how many, and in what order.
 * **Columns**: 1 to 6 columns, 3 by default.
@@ -133,7 +149,11 @@ Click **Save Changes**.
 {% hint style="warning" %}
 Screenshot needed: the Blog Posts element's settings in WPBakery, showing Blog Query, Columns, Gap, Card Template, Masonry and More Link.
 {% endhint %}
+{% endstep %}
 
-#### Publish the page
+{% step %}
+### Publish the page
 
 Click **Publish**.
+{% endstep %}
+{% endstepper %}

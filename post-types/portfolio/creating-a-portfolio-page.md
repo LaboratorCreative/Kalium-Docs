@@ -95,10 +95,14 @@ This option sets which portfolio items the page displays, independent of the def
 
 Elementor's page builder lets you design a portfolio page beyond the default layout.
 
+{% stepper %}
+{% step %}
 ### Create a New Page
 
 Go to your WordPress dashboard and under **Pages** from the left-hand menu, and click **Add New** **Page** to create a new page.
+{% endstep %}
 
+{% step %}
 ### Set Up the Page
 
 1. Enter a title for your portfolio page (e.g., "Portfolio" or "Our Projects").
@@ -107,13 +111,17 @@ Go to your WordPress dashboard and under **Pages** from the left-hand menu, and 
 {% hint style="warning" %}
 Screenshot needed: the block editor with a new page titled and the Edit with Elementor button in the toolbar.
 {% endhint %}
+{% endstep %}
 
+{% step %}
 ### Add the Portfolio Items Widget
 
 From the left widget area of Elementor, under the **Kalium** section, drag or click the **Portfolio Items** widget onto your page (right area).
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio - Elementor Widget.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
+{% step %}
 ### Configure the Portfolio Items Widget
 
 Under the **Content** tab, adjust the basic options to fit your needs. These settings will override the default [Portfolio Page](portfolio-page.md) options.
@@ -123,19 +131,27 @@ Under the **Content** tab, adjust the basic options to fit your needs. These set
 Switch to the Layout tab in the widget settings. You can choose to inherit layout settings from the Customizer or configure new layout options directly in Elementor.
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio - Elementor - Portfolio Items - Layout.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
+{% step %}
 ### Publish Your Page <a href="#publish-your-page" id="publish-your-page"></a>
 
 Once you're satisfied with the setup, click the **Publish** button in the top right corner to make your portfolio page live.
+{% endstep %}
+{% endstepper %}
 
 ## WPBakery Widget
 
 With WPBakery Page Builder, you build a portfolio page from scratch instead of using the default WordPress portfolio archive.
 
+{% stepper %}
+{% step %}
 ### Create a New Page
 
 Go to your WordPress dashboard, select **Pages** from the left-hand menu, and click **Add New Page** to create a new page.
+{% endstep %}
 
+{% step %}
 ### Set Up the Page
 
 Enter a title for your portfolio page (e.g., "Portfolio" or "Our Work").
@@ -145,7 +161,9 @@ Click the **WPBakery** button to start customizing your page with the WPBakery P
 {% hint style="warning" %}
 Screenshot needed: the block editor with a new page titled and the WPBakery Page Builder button in the toolbar.
 {% endhint %}
+{% endstep %}
 
+{% step %}
 ### Choose Editor
 
 Choose between **Backend** or **Frontend** editor. For this example, we'll use the Backend editor.
@@ -153,13 +171,17 @@ Choose between **Backend** or **Frontend** editor. For this example, we'll use t
 {% hint style="warning" %}
 Screenshot needed: the classic page editor with the WPBakery Backend Editor and Frontend Editor buttons.
 {% endhint %}
+{% endstep %}
 
+{% step %}
 ### Select Layout
 
 Choose the **Default Layout** for your portfolio page.
 
 <figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Select Layout.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
+{% step %}
 ### Add Portfolio Widget
 
 Click the **+ Add Element** button.
@@ -172,7 +194,9 @@ In the popup that appears:
 {% hint style="warning" %}
 Screenshot needed: the WPBakery Backend Editor on an empty page with the Add Element button.
 {% endhint %}
+{% endstep %}
 
+{% step %}
 ### Customize the Portfolio Widget
 
 Set the options in the **Portfolio** widget to overwrite the layout and style of the **Portfolio Page** under the Customizer. Click **Save Changes** to apply your settings.
@@ -182,7 +206,11 @@ Screenshot needed: the WPBakery Portfolio Settings dialog, General tab (Portfoli
 {% endhint %}
 
 <div><figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Settings 2.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Creating a Portfolio - WPBakery - Settings 3.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+{% endstep %}
 
+{% step %}
 ### Publish Your Page
 
 When you're done customizing the portfolio page, click the **Publish** button on the right side to make your portfolio page live.
+{% endstep %}
+{% endstepper %}

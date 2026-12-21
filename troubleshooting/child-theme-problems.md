@@ -41,7 +41,9 @@ Uploading a theme twice often produces a folder like `kalium-2`. If you've reins
 
 ### My theme settings vanished when I activated the child theme
 
+{% hint style="success" %}
 **Your settings aren't lost.** Customizer settings are stored **per theme**, so switching from parent to child starts with an empty set. The old settings still belong to the parent.
+{% endhint %}
 
 **To bring them across:**
 

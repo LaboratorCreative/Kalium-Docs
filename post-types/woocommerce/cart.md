@@ -204,18 +204,33 @@ With **Layout Builder** off, the views are hidden, and WooCommerce shows the pag
 
 ### Common questions
 
-**My child theme's `cart/cart.php` no longer loads.**\
+<details>
+
+<summary>My child theme's `cart/cart.php` no longer loads.</summary>
+
 The layout prints in its place while **Layout Builder** is on. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**. Turn **Layout Builder** off to use your copy, or rebuild its changes in the layout.
 
 {% content-ref url="../../troubleshooting/child-theme-problems.md" %}
 [child-theme-problems.md](../../troubleshooting/child-theme-problems.md)
 {% endcontent-ref %}
 
-**The text I added to the Cart page doesn't show.**\
+</details>
+
+<details>
+
+<summary>The text I added to the Cart page doesn't show.</summary>
+
 The layout shows in place of the page's content. Move the text into the layout, or turn **Layout Builder** off.
 
-**The order box doesn't stay in view.**\
+</details>
+
+<details>
+
+<summary>The order box doesn't stay in view.</summary>
+
 Check **Position** on the **Cart Totals**' **Advanced** tab, for each device. It sticks only inside a column taller than itself.
+
+</details>
 
 {% content-ref url="../../troubleshooting/shop-problems.md" %}
 [shop-problems.md](../../troubleshooting/shop-problems.md)

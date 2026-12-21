@@ -132,14 +132,29 @@ A Premium font, or a Google font while **Pull Google Fonts** is on, keeps the va
 
 ### Common questions
 
-**My font doesn't appear anywhere.**\
+<details>
+
+<summary>My font doesn't appear anywhere</summary>
+
 Check that it's **Active**, and that a Customizer setting, an element, **Apply Font** or **Custom Selectors** uses it. A font nothing uses loads nowhere. Then clear your caches.
 
-**My font still loads on pages I excluded.**\
+</details>
+
+<details>
+
+<summary>My font still loads on pages I excluded</summary>
+
 Conditional Loading can't exclude. See ["is not" adds every other page](#is-not-adds-every-other-page).
 
-**Preload makes no difference.**\
+</details>
+
+<details>
+
+<summary>Preload makes no difference</summary>
+
 Check the font's source first: Adobe, External and System fonts aren't preloaded. A font used only through the Customizer or the builder isn't preloaded either.
+
+</details>
 
 {% content-ref url="../../troubleshooting/settings-not-applying.md" %}
 [settings-not-applying.md](../../troubleshooting/settings-not-applying.md)

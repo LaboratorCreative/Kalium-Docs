@@ -6,7 +6,9 @@ description: White screens, PHP errors, and getting back into a site you can't r
 
 This page covers a white screen, the message "There has been a critical error on this website", and pages that come up empty. A critical error means PHP stopped running. The message alone almost never says why, so the job is to narrow it down quickly.
 
+{% hint style="success" %}
 **None of this deletes anything.** Everything below is reversible.
+{% endhint %}
 
 ***
 
@@ -39,14 +41,18 @@ If you can reach your admin, also check the **System Status** card on **Kalium**
 
 You'll need FTP access or your host's file manager for this.
 
-**Step 1, rule out plugins**
+{% stepper %}
+{% step %}
+#### Rule out plugins
 
 1. Rename the folder `wp-content/plugins` to `plugins-off`
 2. Reload your site
 
 **If the site comes back**, a plugin is the cause. Rename the folder back to `plugins`, then go to **Plugins** in your admin and disable them one at a time until the problem returns.
+{% endstep %}
 
-**Step 2, rule out the theme**
+{% step %}
+#### Rule out the theme
 
 If the site is still down:
 
@@ -54,6 +60,8 @@ If the site is still down:
 2. Download a fresh copy of the theme from your Laborator account
 3. Upload it as `kalium`
 4. Reload
+{% endstep %}
+{% endstepper %}
 
 {% hint style="info" %}
 Renaming the plugins folder disables everything at once. It's the fastest way to answer "is it a plugin?" Nothing is lost; your settings are all in the database and come back when you rename the folder.

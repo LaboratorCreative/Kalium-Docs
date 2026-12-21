@@ -70,10 +70,19 @@ One of your social icons groups. See [Social Icons](../social-icons.md).
 
 ### Installing a builder
 
-1. For WPBakery, go to **Kalium** -> **Plugins** and install **WPB Page Builder**.
-2. For Elementor, go to **Plugins** -> **Add New Plugin**, search for Elementor and install it.
+{% tabs %}
+{% tab title="WPBakery" %}
+Go to **Kalium** -> **Plugins** and install **WPB Page Builder**.
+{% endtab %}
 
+{% tab title="Elementor" %}
+Go to **Plugins** -> **Add New Plugin**, search for Elementor and install it.
+{% endtab %}
+
+{% tab title="Block editor" %}
 The block editor needs no install.
+{% endtab %}
+{% endtabs %}
 
 {% content-ref url="../../getting-started/installation/installing-required-plugins.md" %}
 [installing-required-plugins.md](../../getting-started/installation/installing-required-plugins.md)
@@ -83,14 +92,34 @@ The block editor needs no install.
 
 ### If a Kalium element is missing
 
-**Portfolio Items (or WPBakery's Portfolio) isn't there.**\
+<details>
+
+<summary>Portfolio Items (or WPBakery's Portfolio) isn't there.</summary>
+
 **Portfolio Extension** is off in **Kalium** -> **Settings** -> **Portfolio**.
 
-**Content Section isn't there.**\
+</details>
+
+<details>
+
+<summary>Content Section isn't there.</summary>
+
 **Template Parts Extension** is off in **Kalium** -> **Settings** -> **Template Parts**.
 
-**WPBakery's Products Carousel isn't there.**\
+</details>
+
+<details>
+
+<summary>WPBakery's Products Carousel isn't there.</summary>
+
 WooCommerce isn't active.
 
-**No Kalium elements at all.**\
+</details>
+
+<details>
+
+<summary>No Kalium elements at all.</summary>
+
 Check that the builder plugin is active and up to date, then reload the editor.
+
+</details>

@@ -59,45 +59,59 @@ Every layout is a Customizer setting. You see each change in the preview, and yo
 
 On a site upgraded from Kalium 4, take the tour on your staging copy, right after the database upgrade finishes.
 
-#### 1. Start from the page
+{% stepper %}
+{% step %}
+### Start from the page
 
 1. Go to **Appearance** -> **Customize**.
 2. In the preview, point at the header.
 3. Click the **Edit** button that appears, for example **Edit Global Header**.
 
 The Customizer opens the section that styles that part of the page. It works for the header and footer, the menu panels, sidebars, and the layout of the page you're looking at. When you don't know where a setting lives, start here.
+{% endstep %}
 
-#### 2. Look at your header
+{% step %}
+### Look at your header
 
 Your header is the **Global Header**, in **Header** -> **Global Header**. On an upgraded site, it was built from your Kalium 4 header. Its layout has three fixed rows, **Top**, **Main** and **Bottom**, with your logo, menus and buttons as elements. Each header has its own sticky and transparent behavior, mobile menu and menu panels, in its own settings. See [Header](../general/header/README.md).
+{% endstep %}
 
-#### 3. Look at your blog
+{% step %}
+### Look at your blog
 
 1. Open **Blog** -> **Archive Page**. This is the layout of the posts page and the blog's archives.
 2. Under **Posts Loop**, click **Post Card**. This is the card each post shows in, as a template you edit in the builder.
 3. Go back and open **Single Page**, the layout of each post.
 
 The shop, the search page and pages work the same way, each in its own section. See [Blog](../post-types/blog/README.md).
+{% endstep %}
 
-#### 4. Check your styling
+{% step %}
+### Check your styling
 
 1. Open **Styling** -> **Style Tokens** -> **Colors**. **Color 1** to **Color 8** are the site's palette. On an upgraded site, they hold your Kalium 4 Theme Colors.
 2. Open **Styling** -> **Typography** and check the body, heading and button sizes.
 3. Click **Preview Style Guide**, the book icon in the section's title bar. The preview shows your colors, type, links, buttons and forms on one page.
 
 See [Style Guide](../styling/style-guide.md).
+{% endstep %}
 
-#### 5. Open one page's own settings
+{% step %}
+### Open one page's own settings
 
 1. Edit a page in the block editor.
 2. Click the **Kalium** icon in the editor's top bar.
 3. Open its panels: **Layout**, **Header**, **Footer** and **Custom CSS**.
 
 On an upgraded site, this is where Kalium 4's per-page header settings, custom container width and page CSS went. A page starts on **Inherit** in the **Header** and **Footer** panels, which means it follows the site.
+{% endstep %}
 
-#### 6. Visit Theme Settings
+{% step %}
+### Visit Theme Settings
 
 Go to **Kalium** -> **Settings**. **Performance** and the Google Maps API key, under **Integrations**, moved here from the Customizer.
+{% endstep %}
+{% endstepper %}
 
 ***
 

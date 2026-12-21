@@ -68,7 +68,9 @@ The page used as that post type's listing.
 
 Remove it from **Portfolio Post Types**.
 
+{% hint style="success" %}
 **Nothing is deleted.** The post type keeps all its posts. It stops using the portfolio module, and its Portfolio section leaves the Customizer.
+{% endhint %}
 
 The post type then shows under **Kalium** -> **Settings** -> **Custom Post Types**, which lays out its archive and single pages with Kalium's builder.
 
@@ -98,7 +100,9 @@ Both sections now have the full module, their own settings and their own names.
 
 If your site has no use for a portfolio, switch **Portfolio Extension** off at **Kalium** -> **Settings** -> **Portfolio**. That removes the module, the Portfolio post type and the Customizer sections.
 
+{% hint style="success" %}
 Nothing is deleted. Your projects stay in the database and come back when you switch it on again.
+{% endhint %}
 
 The other post types you added to Portfolio then show under **Kalium** -> **Settings** -> **Custom Post Types**. TODO(verify): whether their single and archive pages take the Custom Post Types layouts while Portfolio is off (KALIUM-5.md, Minor, says they're laid out from Custom Post Types; `kalium_portfolio_template_include()` and PORTFOLIO.md §2.5 still route their single and archive pages to the portfolio templates).
 
@@ -110,17 +114,37 @@ The other post types you added to Portfolio then show under **Kalium** -> **Sett
 
 ### Common questions
 
-**A post type I added has no Portfolio options.**\
+<details>
+
+<summary>A post type I added has no Portfolio options.</summary>
+
 Reload the Customizer.
 
-**My items return a 404 error.**\
+</details>
+
+<details>
+
+<summary>My items return a 404 error.</summary>
+
 Go to **Settings** -> **Permalinks** and click **Save Changes** once.
 
-**My Portfolio options disappeared from the Customizer.**\
+</details>
+
+<details>
+
+<summary>My Portfolio options disappeared from the Customizer.</summary>
+
 Either **Portfolio Extension** is off, or the post type was removed from **Portfolio Post Types**.
 
-**The post type I want isn't in the list.**\
+</details>
+
+<details>
+
+<summary>The post type I want isn't in the list.</summary>
+
 It isn't public, it's built into WordPress, its name is one the theme reserves, or it's on the theme's ignore list of plugin-owned types.
+
+</details>
 
 {% content-ref url="../../troubleshooting/settings-not-applying.md" %}
 [settings-not-applying.md](../../troubleshooting/settings-not-applying.md)

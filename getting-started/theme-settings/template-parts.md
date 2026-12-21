@@ -28,7 +28,9 @@ Turning it **off**:
 * Removes the **Content Section** element from Elementor, WPBakery and the block editor, and the **Snippet** block
 * Disables the builder's **Section** element
 
+{% hint style="success" %}
 **Nothing is deleted.** Your template parts stay in the database exactly as they were and come back the moment you switch it on again.
+{% endhint %}
 
 {% hint style="info" %}
 If the **Kalium** -> **Template Parts** menu is missing from your dashboard, this setting is the first place to look. The second is **Hide Template Parts** under [White Label](white-label.md).

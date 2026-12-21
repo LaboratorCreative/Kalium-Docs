@@ -185,14 +185,29 @@ Once an order is placed, the Checkout page confirms it. That page has its own la
 
 ### Common questions
 
-**The login link and form don't show.**\
+<details>
+
+<summary>The login link and form don't show.</summary>
+
 They show only to visitors who aren't logged in, and only while **Enable log-in during checkout** is on in **WooCommerce** -> **Settings** -> **Accounts & Privacy**.
 
-**The fields or the order review don't show.**\
+</details>
+
+<details>
+
+<summary>The fields or the order review don't show.</summary>
+
 **Billing Details**, **Shipping Details** and **Order Review** show only inside the **Checkout Form**. Move them into it.
 
-**My child theme's `checkout/form-checkout.php` no longer loads.**\
+</details>
+
+<details>
+
+<summary>My child theme's `checkout/form-checkout.php` no longer loads.</summary>
+
 The layout prints in its place while **Layout Builder** is on. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**. Turn **Layout Builder** off to use your copy.
+
+</details>
 
 {% content-ref url="../../troubleshooting/shop-problems.md" %}
 [shop-problems.md](../../troubleshooting/shop-problems.md)

@@ -114,7 +114,9 @@ Effects aren't set per device.
 }
 ```
 
+{% hint style="warning" %}
 A rule without `:self` isn't limited to the element. It applies to the whole page, as any CSS does.
+{% endhint %}
 
 ***
 

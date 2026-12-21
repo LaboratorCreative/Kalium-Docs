@@ -146,7 +146,11 @@ A **Widget Area** element prints the widgets of one of the site's widget areas. 
 Screenshot needed: a Widget Area element's settings in a footer, with the Widget Area list open and Widgets Per Row.
 {% endhint %}
 
-Pick an area in **Widget Area**: its **Default** choice is a page layout's own widget area, which a footer doesn't have, so it prints nothing here. In the dock, the element is named by the area it shows.
+{% hint style="warning" %}
+Pick an area in **Widget Area**: its **Default** choice is a page layout's own widget area, which a footer doesn't have, so it prints nothing here.
+{% endhint %}
+
+In the dock, the element is named by the area it shows.
 
 Kalium registers six areas for the footer, **Footer Widget Area 1** to **Footer Widget Area 6**. A Widget Area element can show any of the site's widget areas, those six included.
 
@@ -173,20 +177,37 @@ If you need help adding widgets, see [Adding widgets to your sidebar](../sidebar
 
 A widget area stacks its widgets by default. **Widgets Per Row** lays them out in columns instead, a separate number for each device. For example, a widget area holding four **Group** blocks with **Widgets Per Row** at 4 on desktops shows them side by side, then two per row on tablets with a value of 2.
 
+{% hint style="info" %}
 Don't confuse these with the footer's **Column** elements. Columns divide a row of the footer, while **Widgets Per Row** arranges the widgets inside one widget area.
+{% endhint %}
 
 ***
 
 ### Common questions
 
-**My footer is empty.**\
+<details>
+
+<summary>My footer is empty.</summary>
+
 A row prints nothing until a column in it holds an element. If the footer uses a **Widget Area**, check that the area has widgets in **Appearance** -> **Widgets**, and that the element has an area chosen in **Widget Area**.
 
-**My footer doesn't appear at all.**\
+</details>
+
+<details>
+
+<summary>My footer doesn't appear at all.</summary>
+
 Check that the **Global Footer**'s switch is on, or that a footer you added matches the page. Then check the page's own **Footer** setting in the Kalium sidebar, and whether a Footer template part replaces the footer there. See [Which footer shows](custom-footers.md#which-footer-shows).
 
-**My changes show on some pages but not others.**\
+</details>
+
+<details>
+
+<summary>My changes show on some pages but not others.</summary>
+
 Another footer is winning on those pages: a footer you added whose conditions match, or a Footer template part. See [Custom Footers](custom-footers.md).
+
+</details>
 
 {% content-ref url="../../template-parts/creating-template-parts/replace-the-footer.md" %}
 [replace-the-footer.md](../../template-parts/creating-template-parts/replace-the-footer.md)

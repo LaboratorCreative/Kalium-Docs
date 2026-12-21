@@ -31,8 +31,8 @@ Link colors are set by **Links** in **Styling** -> **Colors**. See [Colors](colo
 
 Each style except **Standard** has its own options below the thumbnails.
 
-#### Underline
-
+{% tabs %}
+{% tab title="Underline" %}
 Under **Line Options**:
 
 * **Type**: **Static** or **Animated** (the default).
@@ -42,17 +42,17 @@ Under **Line Options**:
 * **Line Color**: the line's color. Empty, it follows the link color.
 
 <figure><img src="../.gitbook/assets/Link Style - Underline.jpg" alt="" width="348"><figcaption><p>Underline link style options</p></figcaption></figure>
+{% endtab %}
 
-#### Swap
-
+{% tab title="Swap" %}
 Under **Swap Options**, **Direction** sets where the text moves: **Top** or **Bottom**.
 
 {% hint style="info" %}
 Swap doesn't support links that wrap onto more than one line. They may look distorted.
 {% endhint %}
+{% endtab %}
 
-#### Fill
-
+{% tab title="Fill" %}
 Under **Fill Options**, **Type** is **Background** or **Text**:
 
 * **Background** fills the link's background. Its **Direction** is **Top**, **Right**, **Bottom** or **Left**.
@@ -61,6 +61,8 @@ Under **Fill Options**, **Type** is **Background** or **Text**:
 With **Background** and **Direction** set to **Top**, **Show Underline** appears. Turn it on to keep a line under the link at rest, and set its **Thickness**.
 
 <figure><img src="../.gitbook/assets/Link Style - Fill.jpg" alt="" width="343"><figcaption><p>Fill link style options</p></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
 #### Reverse State
 

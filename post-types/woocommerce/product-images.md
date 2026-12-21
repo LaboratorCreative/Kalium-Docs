@@ -76,14 +76,29 @@ To change how product images are shown rather than the size they're saved at:
 
 ### Common questions
 
-**I changed a setting and nothing happened.**\
+<details>
+
+<summary>I changed a setting and nothing happened.</summary>
+
 Regenerate your thumbnails. Existing images keep the sizes they were saved at.
 
-**My product images are blurry.**\
+</details>
+
+<details>
+
+<summary>My product images are blurry.</summary>
+
 Raise **Main image width** or **Thumbnail width**, then regenerate thumbnails. If the original upload is small, no setting will help.
 
-**Images look stretched or oddly cropped.**\
+</details>
+
+<details>
+
+<summary>Images look stretched or oddly cropped.</summary>
+
 That's **Thumbnail cropping**. Try **1:1** for consistency, or **Uncropped** to stop cropping entirely.
+
+</details>
 
 {% content-ref url="../../troubleshooting/image-problems.md" %}
 [image-problems.md](../../troubleshooting/image-problems.md)

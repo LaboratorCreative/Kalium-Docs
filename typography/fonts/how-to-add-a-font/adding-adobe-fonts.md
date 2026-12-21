@@ -8,7 +8,9 @@ Kalium reads the fonts in your Adobe Fonts web projects through an API token. Th
 
 ***
 
-### 1. Add the font to a web project
+{% stepper %}
+{% step %}
+### Add the font to a web project
 
 1. Sign in at [Adobe Fonts](https://fonts.adobe.com) and open the font you want.
 2. Click **Add to Web Project**.
@@ -21,10 +23,10 @@ Kalium reads the fonts in your Adobe Fonts web projects through an API token. Th
 <figure><img src="../../../.gitbook/assets/typography-adobe-fonts-7.jpg" alt=""><figcaption><p>Naming the project and choosing its variants</p></figcaption></figure>
 
 The variants you tick here are the ones Kalium loads. To change them later, edit the web project at Adobe Fonts.
+{% endstep %}
 
-***
-
-### 2. Copy your API token
+{% step %}
+### Copy your API token
 
 1. At Adobe Fonts, click your profile picture, top right.
 2. Click **API Tokens**.
@@ -33,10 +35,10 @@ The variants you tick here are the ones Kalium loads. To change them later, edit
 <figure><img src="../../../.gitbook/assets/typography-adobe-fonts-5.jpg" alt=""><figcaption><p>API Tokens, in the profile menu</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/typography-adobe-fonts-4.jpg" alt=""><figcaption><p>Copying the token</p></figcaption></figure>
+{% endstep %}
 
-***
-
-### 3. Connect Kalium
+{% step %}
+### Connect Kalium
 
 1. Go to **Kalium** -> **Settings** -> **Typography**.
 2. Under **Adobe Fonts**, paste the token into **Adobe Fonts API Token**.
@@ -46,10 +48,10 @@ The setting saves on its own. The **Get your Adobe Fonts API token** link below 
 {% hint style="warning" %}
 Screenshot needed: Kalium -> Settings -> Typography, the Adobe Fonts heading with the Adobe Fonts API Token field filled.
 {% endhint %}
+{% endstep %}
 
-***
-
-### 4. Add the font in Kalium
+{% step %}
+### Add the font in Kalium
 
 1. Go to **Kalium** -> **Typography**.
 2. Click **Add Font**.
@@ -66,11 +68,15 @@ Screenshot needed: Edit Font for an Adobe font, with Select Font on the left and
 The variants on the right come from the web project, and all of them load. Below them are the **Kit ID**, **Kit Name** and **Last Modified** date, and a refresh icon, **Reload Adobe Fonts**. Click it after you change the project at Adobe Fonts.
 
 Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
+{% endstep %}
+{% endstepper %}
 
-***
+<details>
 
-### When no fonts show
+<summary>When no fonts show</summary>
 
 If the token is missing or wrong, the edit screen shows Adobe's error in a notice, and **Select Font** stays empty. Check the token in **Kalium** -> **Settings** -> **Typography**.
 
 Kalium keeps the list of your web projects for a month. Click **Reload Adobe Fonts** to read it again sooner.
+
+</details>

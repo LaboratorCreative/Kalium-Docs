@@ -96,7 +96,9 @@ A staging domain doesn't count toward your license's activation limit. See [Acti
 2. Back up the site's database.
 3. Store both copies outside the site.
 
+{% hint style="warning" %}
 Kalium 5 doesn't back up the theme before an update, as Kalium 4's Theme Backups did. The upgrade keeps a copy of your Kalium 4 settings (see [The Kalium 4 settings backup](#the-kalium-4-settings-backup)), but that copy doesn't cover your content, uploads or files.
+{% endhint %}
 
 ### 3. Update to Kalium 5
 
@@ -128,7 +130,9 @@ The notice appears only on a site that ran Kalium 4 (or Kalium 3) before, and on
 **Coming from Kalium 3?** The notice shows the upgrades one at a time. It offers the Kalium 4 upgrade first, then runs Kalium 4's automatic upgrades, then offers the Kalium 5 upgrade. Read [Migrating from Kalium 3 to 4](../migrating-from-kalium-3-to-4/README.md) before you start.
 {% endhint %}
 
-#### What each step converts
+<details>
+
+<summary>What each step converts</summary>
 
 The upgrade runs in 13 steps, each a request of its own. The notice and Site Health name them:
 
@@ -149,6 +153,8 @@ The upgrade runs in 13 steps, each a request of its own. The notice and Site Hea
 | `finish` | Marks the theme as converted |
 
 Nothing converts before `backup` succeeds, and `finish` runs only after every other step has.
+
+</details>
 
 ### If a Step Fails
 

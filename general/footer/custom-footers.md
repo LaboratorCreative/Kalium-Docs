@@ -111,11 +111,19 @@ The new order saves at once, without **Publish**, and changes which footer your 
 
 ### Switch off, rename or delete a footer
 
-**Switch off.** Turn off the footer's switch in the **Footer** list, then click **Publish**. The footer keeps its layout and conditions, and its pages show the next footer that matches. While a footer is off, clicking its name doesn't open it. Turn it back on to edit it.
+{% tabs %}
+{% tab title="Switch off" %}
+Turn off the footer's switch in the **Footer** list, then click **Publish**. The footer keeps its layout and conditions, and its pages show the next footer that matches. While a footer is off, clicking its name doesn't open it. Turn it back on to edit it.
+{% endtab %}
 
-**Rename.** Open the footer and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% tab title="Rename" %}
+Open the footer and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% endtab %}
 
-**Delete.** Open the footer and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the **Footer** list.
+{% tab title="Delete" %}
+Open the footer and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the **Footer** list.
+{% endtab %}
+{% endtabs %}
 
 Rename and Delete, like Add, Duplicate and reordering, save at once. The switch and the Display Conditions save with **Publish**, like the layout.
 

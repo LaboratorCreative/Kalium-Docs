@@ -14,33 +14,39 @@ TODO(verify): which Kalium version the automatic transfer installs today (Kalium
 
 {% embed url="https://www.youtube.com/watch?v=iN4sqbo59T0" %}
 
-### Step 1: Go to WordPress Dashboard
+{% stepper %}
+{% step %}
+### Go to WordPress Dashboard
 
 Start by logging into the WordPress dashboard on the site where you have Kalium installed. This is where you will initiate the license transfer and upgrade process.
+{% endstep %}
 
-***
-
-### Step 2: Navigate to Laborator -> Kalium 4
+{% step %}
+### Navigate to Laborator -> Kalium 4
 
 In the WordPress dashboard, look for the Laborator section in the left-hand menu. Click on the **Kalium 4** button to proceed to the license transfer section. Once you’re on the Kalium 4 page, scroll down to find the “**Transfer Your License & Upgrade to Kalium 4**” section. This area will guide you through the steps needed to migrate your license and update your theme.
+{% endstep %}
 
-***
-
-### Step 3: Enter your theme Purchase Code
+{% step %}
+### Enter your theme Purchase Code
 
 You will need to use your Kalium 3 purchase code from ThemeForest, this can be obtained from ThemeForest by going to the top right area <mark style="color:blue;">Profile -> Downloads</mark>, in the Downloads page locate Kalium and choose any of the <mark style="color:blue;">License Certificate & Purchase Code</mark>. A file will be downloaded, where you can copy the purchase code.
 
 <div><figure><img src="../../.gitbook/assets/transfer-purchase-code.jpg" alt="" width="375"><figcaption><p>How to get the Purchase Code</p></figcaption></figure> <figure><img src="../../.gitbook/assets/transfer-purchase-code-2.jpg" alt="" width="375"><figcaption><p>Purchase code can be found here</p></figcaption></figure></div>
+{% endstep %}
 
-### Step 4: Transfer License and Upgrade
+{% step %}
+### Transfer License and Upgrade
 
 Go back to your WordPress dashboard. Under the “**Transfer Your License**” section, enter the email address you want to use for your Freemius account. Paste the Item **Purchase Code** you copied into the appropriate field.&#x20;
 
 After entering your email and purchase code, a pop-up will appear asking if you have reviewed the migration steps. Confirm your understanding and click “**Upgrade Now**” to start the license transfer process.
 
 The license transfer and theme upgrade will now proceed in the background. This process may take a few moments. Once the transfer is complete and your theme is updated, you will be automatically redirected to the new Kalium dashboard.
+{% endstep %}
 
-### Step 5: Run the Database Upgrade
+{% step %}
+### Run the Database Upgrade
 
 Upon being redirected to the new dashboard, you will see a **Database Upgrade Required** notice. Kalium detects that the site ran an earlier version of the theme, and the notice offers a **Run Upgrade** button. Run it to convert your settings:
 
@@ -56,6 +62,8 @@ Screenshot needed: the Kalium 5 **Database Upgrade Required** notice for the Kal
 {% endhint %}
 
 If a step doesn't finish, the notice lists it and keeps its button, so you can run the upgrade again to retry it.
+{% endstep %}
+{% endstepper %}
 
 **On Kalium 5, a second notice follows.** Once the Kalium 4 upgrade completes, a **Database Upgrade Required** notice for Kalium 5 appears. Read what it converts before you run it:
 

@@ -37,8 +37,8 @@ To show the button on the archive too, open **Archive Page** -> **Post Card** an
 
 The **Like Button** is a post element. It's offered in the **Single Layout** and the **Post Card** of a post type with likes, and nowhere else.
 
-**Content tab**
-
+{% tabs %}
+{% tab title="Content tab" %}
 | Setting | Choices | Default |
 | --- | --- | --- |
 | **Icon** | **Heart**, **Thumb**, **Star** | **Heart** |
@@ -47,11 +47,13 @@ The **Like Button** is a post element. It's offered in the **Single Layout** and
 * **Always** shows the count beside the icon.
 * **On Hover** reveals the count when the pointer rests on the button.
 * **None** shows the icon alone.
+{% endtab %}
 
-**Style tab**
-
+{% tab title="Style tab" %}
 * **Icon Size** (per device): the size of the icon.
 * **Color**: the button's color, with **Normal** and **Hover**.
+{% endtab %}
+{% endtabs %}
 
 The **Advanced** tab holds the settings every element shares. See [Element Settings](../../builder/element-settings.md).
 

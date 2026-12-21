@@ -234,6 +234,10 @@ Kalium 4 set sizes in **Kalium** -> **Typography** -> **Font Sizes**. That scree
 
 When you upgrade from Kalium 4, the v5 updater moves your saved Font Sizes for you. It writes each one only where the Kalium 5 setting is still empty, so it never overwrites a value you've set.
 
+<details>
+
+<summary>Where each 4.x Font Sizes group went</summary>
+
 | 4.x Font Sizes group | Where it is in Kalium 5 |
 | --- | --- |
 | **Base Font** | **Styling** -> **Typography** -> **Base Font** (size and line height) |
@@ -255,6 +259,8 @@ When you upgrade from Kalium 4, the v5 updater moves your saved Font Sizes for y
 | **Project Page**, **Navigation** | **Project Page** -> **Navigation**: **Title** and **Arrows** |
 | **Project Page**, the other four | No setting. Additional CSS |
 | **Search Results** | No setting. Additional CSS |
+
+</details>
 
 Sizes with no setting left go into **Appearance** -> **Customize** -> **Additional CSS**, in one block between these two lines:
 

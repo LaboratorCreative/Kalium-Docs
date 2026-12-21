@@ -18,8 +18,8 @@ Screenshot needed: Kalium -> Home in Kalium 5, with the top bar (Home, Starter S
 
 Everything Kalium adds to your admin lives under the **Kalium** menu. The top bar of the dashboard lists **Home**, **Starter Sites**, **Template Parts**, **Typography**, **Plugins**, **Settings** and **Changelog**.
 
-#### Home
-
+{% tabs %}
+{% tab title="Home" %}
 The first screen of the dashboard. It holds:
 
 * **Quick Links**: direct links to the Customizer sections you'll use most, such as **Site Brand**, **Header**, **Footer**, **Style Tokens**, **Colors**, **Blog Options** and **Custom CSS**, plus the **Style Guide** (see [Style Guide](#style-guide) below). On WordPress 7.2 or later, **Design with AI** comes first and opens the [AI Assistant](ai-assistant.md), while **AI** and **AI Assistant** are on under **Settings** -> **AI & MCP**.
@@ -33,25 +33,25 @@ This is also where you activate your license. If the **Kalium** menu has no sub-
 {% content-ref url="installation/license-activation.md" %}
 [license-activation.md](installation/license-activation.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Starter Sites
-
+{% tab title="Starter Sites" %}
 Ready-made websites you can install in a few clicks: a complete design with pages, menus and demo content, which you then replace with your own. It's the fastest way to get a site that looks finished.
 
 {% content-ref url="installation/importing-a-starter-site.md" %}
 [importing-a-starter-site.md](installation/importing-a-starter-site.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Template Parts
-
+{% tab title="Template Parts" %}
 Reusable pieces of your site you build once and place anywhere: custom sections, replacement headers and footers, popups, and code snippets. This item opens the Template Parts list.
 
 {% content-ref url="../template-parts/what-are-template-parts.md" %}
 [what-are-template-parts.md](../template-parts/what-are-template-parts.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Typography
-
+{% tab title="Typography" %}
 The fonts on your site. Here you add fonts and choose how they load.
 
 Font sizes, and which font the body text, headings, buttons and forms use, are set in **Appearance** -> **Customize** -> **Styling** -> **Typography**, from the fonts you add here.
@@ -63,9 +63,9 @@ Font sizes, and which font the body text, headings, buttons and forms use, are s
 {% content-ref url="../styling/typography.md" %}
 [typography.md](../styling/typography.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Plugins
-
+{% tab title="Plugins" %}
 Where you install and update the plugins Kalium works with, including four premium plugins bundled with your license: **ACF Pro**, **WPB Page Builder**, **Slider Revolution** and **Layer Slider**.
 
 {% hint style="warning" %}
@@ -75,9 +75,9 @@ Where you install and update the plugins Kalium works with, including four premi
 {% content-ref url="installation/installing-required-plugins.md" %}
 [installing-required-plugins.md](installation/installing-required-plugins.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Settings
-
+{% tab title="Settings" %}
 Where whole features are switched on and off. **Settings decides whether a feature exists, the Customizer decides how it looks.**
 
 Settings has nine sections:
@@ -101,10 +101,12 @@ Settings has nine sections:
 {% content-ref url="theme-settings/version-control.md" %}
 [version-control.md](theme-settings/version-control.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### Changelog
-
+{% tab title="Changelog" %}
 What changed in each release. Worth a look before updating, and again if something behaves differently afterward.
+{% endtab %}
+{% endtabs %}
 
 ***
 

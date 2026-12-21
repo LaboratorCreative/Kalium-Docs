@@ -29,24 +29,28 @@ Some starter sites need other plugins too, such as Elementor or WooCommerce. The
 Screenshot needed: Kalium -> Plugins (Bundled Plugins), showing the four plugin cards with their Premium badges.
 {% endhint %}
 
-### Installing a Plugin
+### Installing and Updating a Plugin
 
+{% tabs %}
+{% tab title="Install" %}
 1. Log in to your **WordPress Admin** dashboard.
 2. Go to **Kalium** -> **Plugins**.
 3. Click **Install** on the plugin's card.
 
 The plugin is installed and activated. If a plugin is installed but not active, its button reads **Activate** instead.
+{% endtab %}
 
-On a multisite network, only network administrators can install and update plugins.
-
-### Updating a Plugin
-
+{% tab title="Update" %}
 1. Log in to your **WordPress Admin** dashboard.
 2. Go to **Kalium** -> **Plugins**.
 3. Find the card that shows **New version available** with the version number.
 4. Click **Update**.
 
 The plugin is updated and stays active.
+{% endtab %}
+{% endtabs %}
+
+On a multisite network, only network administrators can install and update plugins.
 
 {% hint style="info" %}
 With your license active, you can also install a bundled plugin with WP-CLI by its slug, for example `wp plugin install advanced-custom-fields-pro --activate`. The slugs are `advanced-custom-fields-pro`, `js_composer`, `revslider` and `LayerSlider`.
@@ -62,7 +66,9 @@ Kalium bundles Slider Revolution 6 by default. You can opt in to version 7:
 4. Go to **Kalium** -> **Plugins**.
 5. Click **Update** on the **Slider Revolution** card.
 
+{% hint style="warning" %}
 Turning the switch off again doesn't downgrade the plugin. Once version 7 is installed, Kalium no longer offers version 6 as an update.
+{% endhint %}
 
 ***
 

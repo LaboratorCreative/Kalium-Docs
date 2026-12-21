@@ -57,6 +57,8 @@ The site's logo image, with the site title and tagline beside it if you turn the
 Screenshot needed: the Logo element's settings, Content tab, with Image set to Site Logo and the Logo Width field.
 {% endhint %}
 
+{% tabs %}
+{% tab title="Content" %}
 **Content** section:
 
 * **Image**: **Site Logo** (the default), **Custom** or **None**. **Site Logo** draws the logo set in **Appearance** -> **Customize** -> **General** -> **Brand**. Without a site logo there, the site title shows instead.
@@ -86,13 +88,15 @@ Screenshot needed: the Logo element's settings, Content tab, with Image set to S
 * **Logo Width** (per device): its width while transparent.
 
 **Responsive** section: **Title Visible On** and **Tagline Visible On** hide the title or the tagline on a device while the image still shows there.
+{% endtab %}
 
-**Style** tab:
-
+{% tab title="Style" %}
 * **Layout** section: **Image Position** (**Left**, **Right** or **Top**) and **Gap** place the image and the text. **Horizontal Alignment** and **Vertical Alignment** line them up.
 * **Site Title** section: **Title Typography** and **Title Color** (**Normal** and **Hover**).
 * **Tagline** section: **Tagline Typography** and **Tagline Color**.
 * **Sticky Header** and **Transparent Header** sections: **Title Color** and **Tagline Color** for each state. The transparent ones start white.
+{% endtab %}
+{% endtabs %}
 
 How the width works:
 
@@ -127,6 +131,8 @@ The hamburger icon, with an optional label. It opens a menu panel, or reveals th
 Screenshot needed: the Menu Trigger element's settings, Content tab, with the Opens list open.
 {% endhint %}
 
+{% tabs %}
+{% tab title="Content" %}
 **Content** section:
 
 * **Opens**: what a click opens.
@@ -145,8 +151,10 @@ Screenshot needed: the Menu Trigger element's settings, Content tab, with the Op
 * **Text**: the label, *Menu* by default.
 * **Text when Open**: the label while the menu is open, *Close* by default.
 * **Label Position**: **Before** or **After** the icon. **After** by default.
+{% endtab %}
 
-**Style** tab, **Icon** section:
+{% tab title="Style" %}
+**Icon** section:
 
 * **Icon**: **Bars** (the default) or **None**, for a text-only trigger. Shown while **Label** is on.
 * **Color**: **Normal**, **Hover** and **Active**, for the icon and the label. Empty, they follow the header's **Links** color.
@@ -154,6 +162,8 @@ Screenshot needed: the Menu Trigger element's settings, Content tab, with the Op
 * **Width**, **Height** and **Thickness**: the icon's size, 23, 18 and 2 pixels by default.
 
 The **Sticky Header** and **Transparent Header** sections each have a **Color** for that state. The transparent one starts white.
+{% endtab %}
+{% endtabs %}
 
 Things to know:
 
@@ -185,15 +195,19 @@ The element is described in full here:
 
 A link to the WooCommerce account page, with an icon.
 
+{% tabs %}
+{% tab title="Content" %}
 * **Guest Label**: the text for visitors who aren't logged in, *Login or Register* by default.
 * **Customer Label**: the text for logged-in customers, *My Account* by default. `{name}` prints the customer's first name.
 * **Label Visible On** (**Responsive** section): hides the label on a device while the icon still shows.
+{% endtab %}
 
-**Style** tab:
-
+{% tab title="Style" %}
 * **Icon** section: **Icon**, **Avatar** (logged-in customers see their profile picture in place of the icon), **Icon Size**, **Icon Gap** and **Icon Color** (**Normal** and **Hover**).
 * **Label** section: **Apply Link Style** and **Label Color** (**Normal** and **Hover**).
 * **Sticky Header** and **Transparent Header** sections: **Icon Color** and **Label Color**. The transparent ones start white.
+{% endtab %}
+{% endtabs %}
 
 ***
 
@@ -211,6 +225,8 @@ The cart's amount as text.
 
 A cart icon with the number of items. A click opens the mini cart or goes to the cart page.
 
+{% tabs %}
+{% tab title="Content" %}
 **Content** section:
 
 * **Label**: optional text beside the icon.
@@ -224,13 +240,15 @@ A cart icon with the number of items. A click opens the mini cart or goes to the
 * **Alignment**: **Left**, **Center** or **Right** of the cart.
 
 Whether the mini cart is a drawer or a popup is set in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart**. See [Mini Cart](../../../post-types/woocommerce/general-settings/mini-cart.md).
+{% endtab %}
 
-**Style** tab:
-
+{% tab title="Style" %}
 * **Icon** section: **Icon**, a shopping bag by default with other bags, a cart and a basket suggested, then **Icon Size** and **Icon Color** (**Normal** and **Hover**).
 * **Label** section: **Label Color**.
 * **Badge** section: **Background** and **Text**.
 * **Sticky Header** and **Transparent Header** sections: the icon's and the label's colors for that state. The transparent ones start white.
+{% endtab %}
+{% endtabs %}
 
 ***
 

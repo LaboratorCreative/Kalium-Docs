@@ -31,8 +31,8 @@ Screenshot needed: Styling -> Style Tokens, with its intro and the five group li
 
 Each group holds one or more sets. A set is a list of tokens of one kind, for example the **Radius** set in **Shape**. The tokens below are what Kalium ships. You can change any of them and add your own.
 
-#### Colors
-
+{% tabs %}
+{% tab title="Colors" %}
 The **Colors** group opens with the **Palette** chooser (see [Palettes](#palettes)), then two sets:
 
 * **Colors**: **Color 1** to **Color 8**, the site's palette.
@@ -50,9 +50,9 @@ The **Colors** group opens with the **Palette** chooser (see [Palettes](#palette
 | **Color 8** | `#EEEEEE` | `--k-color-8` |
 
 The **Colors** settings in **Styling** start on these tokens, for example links on **Color 1** and text on **Color 3**. See [Colors](../colors.md).
+{% endtab %}
 
-#### Typography
-
+{% tab title="Typography" %}
 | Set | Tokens |
 | --- | --- |
 | **Font Families** | **Primary** (the system font stack), **Secondary** (Georgia, Times, serif), **Monospace** |
@@ -64,26 +64,26 @@ The **Colors** settings in **Styling** start on these tokens, for example links 
 A **Font Families** token takes any font in the list, including the fonts you added in **Kalium** -> **Typography** (under **Theme Fonts**). Kalium loads the font for you. See [Fonts](../../typography/fonts/README.md).
 
 The settings in **Styling** -> **Typography** start on these tokens. For example, **Base Font** uses **Primary**, and **H1** to **H6** start from **4XL** down to **M** on desktop. See [Typography](../typography.md).
+{% endtab %}
 
-#### Spacing
-
+{% tab title="Spacing" %}
 | Set | Tokens |
 | --- | --- |
 | **Spacing** | **None** 0, **2XS** 5px, **XS** 10px, **S** 15px, **M** 20px, **L** 30px, **XL** 40px, **2XL** 60px |
 
 The spacing values are stored in rem (for example **M** is 1.25rem), so the pixels above are at the browser's default 16px root size. **XS**, **M**, **L** and **XL** are the theme's own spacing steps: change one and the theme's gaps and paddings built on it change too.
+{% endtab %}
 
-#### Shape
-
+{% tab title="Shape" %}
 | Set | Tokens |
 | --- | --- |
 | **Radius** | **Base** 3px, **None** 0px, **M** 6px, **L** 12px, **Full** 999px, **Circle** 50% |
 | **Border Width** | **Base** 1px, **None** 0px, **Medium** 2px, **Thick** 4px |
 
 **Base** in each set is the theme's own default: the corner radius that buttons and inputs start on, and the border width that inputs start on.
+{% endtab %}
 
-#### Effects
-
+{% tab title="Effects" %}
 | Set | Tokens |
 | --- | --- |
 | **Shadows** | **S**, **M** and **L**, from a faint shadow to a deep one |
@@ -91,6 +91,8 @@ The spacing values are stored in rem (for example **M** is 1.25rem), so the pixe
 | **Easing** | **Standard** (ease-in-out), **Enter** (ease-out), **Exit** (ease-in) |
 
 The **Durations** are the theme's three transition speeds, and **Standard** is the curve its transitions run on. Change them to make the site's transitions, such as hover effects and the menu panels opening, faster or slower.
+{% endtab %}
+{% endtabs %}
 
 ***
 

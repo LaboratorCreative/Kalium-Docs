@@ -161,7 +161,11 @@ A hidden element isn't printed on the site. In the builder its name is grayed ou
 
 You can also click an element's name and press **Delete** or **Backspace**.
 
-Removing asks no question and removes what the element holds too. To take an element out for a while, hide it instead. Some parts can't be removed and show no trash icon, such as a header's rows, an Overlay's **Content** and **Layer** or a Posts Loop's **Query**, **Pagination** and **No Posts**: remove or hide what they hold.
+{% hint style="warning" %}
+Removing asks no question and removes what the element holds too. To take an element out for a while, hide it instead.
+{% endhint %}
+
+Some parts can't be removed and show no trash icon, such as a header's rows, an Overlay's **Content** and **Layer** or a Posts Loop's **Query**, **Pagination** and **No Posts**: remove or hide what they hold.
 
 ***
 
@@ -209,7 +213,9 @@ Every layout can start from a ready-made template. Applying one replaces the who
 Screenshot needed: the dock's Templates tab for Blog -> Single Page, showing the template tiles.
 {% endhint %}
 
+{% hint style="warning" %}
 Every row, column, element and setting of the current layout is replaced. Until you click **Publish**, the site keeps the old layout.
+{% endhint %}
 
 A layout you haven't changed uses the page's default template. Each page lists its templates, for example **Standard**, **Title**, **Hero** and **Hero Image** on [Pages](../post-types/pages.md), and the header's on [Templates](../general/header/templates.md).
 

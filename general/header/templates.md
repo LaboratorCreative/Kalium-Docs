@@ -57,7 +57,9 @@ See [Mobile Menu](mobile-menu.md).
 
 ### What applying a template replaces
 
+{% hint style="warning" %}
 A template replaces the whole **Header Layout**: every row, column and element, and all their settings. That includes the sticky and transparent looks set on the rows and elements.
+{% endhint %}
 
 It doesn't change the header's other settings:
 

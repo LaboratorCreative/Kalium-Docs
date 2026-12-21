@@ -141,23 +141,58 @@ The title is hidden on that page and nowhere else. `.entry-title` is the class o
 
 ### Common questions
 
-**My CSS snippet does nothing.**\
+<details>
+
+<summary>My CSS snippet does nothing.</summary>
+
 Check **Placement**. Empty means it never loads. Set it to **Enqueue Scripts**.
 
-**My JavaScript says `kalium` is not defined.**\
+</details>
+
+<details>
+
+<summary>My JavaScript says `kalium` is not defined.</summary>
+
 The snippet is placed at **Enqueue Scripts**, before the theme's API is available. Change its **Placement** to **WP Footer**.
 
-**My styles load but are ignored.**\
+</details>
+
+<details>
+
+<summary>My styles load but are ignored.</summary>
+
 Something more specific is overriding them. This is normal CSS behavior rather than a snippet problem: a more specific selector wins.
 
-**My JavaScript throws an error about `$`.**\
+</details>
+
+<details>
+
+<summary>My JavaScript throws an error about `$`.</summary>
+
 Add `jquery` to **Dependencies**, or write `jQuery` in full instead of `$`.
 
-**The script runs before the page is ready.**\
+</details>
+
+<details>
+
+<summary>The script runs before the page is ready.</summary>
+
 Set **Loading** to **Defer**.
 
-**I can't choose JavaScript.**\
+</details>
+
+<details>
+
+<summary>I can't choose JavaScript.</summary>
+
 JavaScript and PHP require an administrator account. CSS is available to anyone who can edit Template Parts.
 
-**I don't see Enqueue as File.**\
+</details>
+
+<details>
+
+<summary>I don't see Enqueue as File.</summary>
+
 **Snippet Files** is switched off, or the snippets folder isn't writable. Check **Kalium** -> **Settings** -> **Template Parts**: the line under the setting says whether the folder is **Writable** or **Not writable**.
+
+</details>

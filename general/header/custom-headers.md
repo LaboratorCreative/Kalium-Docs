@@ -173,11 +173,19 @@ The same panel holds **Transparent Header**, **Sticky Header** and the page's ow
 
 ### Rename, switch off or delete a header
 
-**Rename.** Open the header and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% tabs %}
+{% tab title="Rename" %}
+Open the header and click **Rename** (the pencil) in its title bar. Enter the **Title** and click **Save**.
+{% endtab %}
 
-**Switch off.** Turn off the header's switch in the **Header** list, then click **Publish**. The header keeps its layout and conditions, and its pages show the next header that matches, or the Global Header.
+{% tab title="Switch off" %}
+Turn off the header's switch in the **Header** list, then click **Publish**. The header keeps its layout and conditions, and its pages show the next header that matches, or the Global Header.
+{% endtab %}
 
-**Delete.** Open the header and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the **Header** list.
+{% tab title="Delete" %}
+Open the header and click **Delete** (the bin) in its title bar, then confirm. Its layout and settings are removed with it, and the Customizer reloads into the **Header** list.
+{% endtab %}
+{% endtabs %}
 
 The **Global Header** can't be renamed or deleted. It can be switched off.
 

@@ -58,14 +58,27 @@ These steps carry your theme options over to the child theme, so you don't start
 **There is a one-step shortcut.** After activating the child theme, **Appearance** -> **Customize** -> **Manage Options** offers **Transfer Options**, which brings the parent theme's options across directly. The export and import route below does the same thing and is worth knowing if you are also moving to another site.
 {% endhint %}
 
-1. **Export Parent Theme Options**
-   * Before activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
-   * Export the options of the parent theme by clicking the **Export Theme Options** button.
-   * A **yoursite-export.json** file should automatically start downloading to your computer.
-2. **Activate the Child Theme**
-   * Go to **Appearance** -> **Themes** and activate the **Kalium - Child Theme**. If you have not installed it yet, follow the [guide above](child-theme.md#how-to-install-the-kalium-child-theme).
-3. **Import Your Theme Options to Child Theme**
-   * After activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
-   * In the Import Options section select the **yoursite-export.json** file you just downloaded and click the **Import Theme Options** button.
+{% stepper %}
+{% step %}
+### Export Parent Theme Options
+
+* Before activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
+* Export the options of the parent theme by clicking the **Export Theme Options** button.
+* A **yoursite-export.json** file should automatically start downloading to your computer.
+{% endstep %}
+
+{% step %}
+### Activate the Child Theme
+
+* Go to **Appearance** -> **Themes** and activate the **Kalium - Child Theme**. If you have not installed it yet, follow the [guide above](child-theme.md#how-to-install-the-kalium-child-theme).
+{% endstep %}
+
+{% step %}
+### Import Your Theme Options to Child Theme
+
+* After activating the child theme, go to **Appearance** -> **Customize** -> **Manage Options**.
+* In the Import Options section select the **yoursite-export.json** file you just downloaded and click the **Import Theme Options** button.
+{% endstep %}
+{% endstepper %}
 
 Your theme options are now inherited by the child theme, with all your customizations.

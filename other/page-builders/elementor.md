@@ -86,17 +86,37 @@ When no Theme Builder header or footer matches a page, Kalium shows its own head
 
 ### Common questions
 
-**A Kalium widget is missing from the panel.**\
+<details>
+
+<summary>A Kalium widget is missing from the panel</summary>
+
 **Portfolio Items** needs **Portfolio Extension** on, and **Content Section** needs **Template Parts Extension** on. Both are in **Kalium** -> **Settings**.
 
-**My theme fonts aren't in Elementor's picker.**\
+</details>
+
+<details>
+
+<summary>My theme fonts aren't in Elementor's picker</summary>
+
 Only fonts that are active in **Kalium** -> **Typography** are passed to Elementor, and only while **Typography Extension** is on in **Kalium** -> **Settings** -> **Typography**. Check both, then reload the editor.
 
-**The page looks different in the editor than on the site.**\
+</details>
+
+<details>
+
+<summary>The page looks different in the editor than on the site</summary>
+
 This is usually caching. Clear your caching plugin and reload.
 
-**I can't edit a portfolio archive with Elementor.**\
+</details>
+
+<details>
+
+<summary>I can't edit a portfolio archive with Elementor</summary>
+
 An archive isn't a normal page, so a builder can't open it. Use a template part of type **Page**.
+
+</details>
 
 {% content-ref url="../../template-parts/creating-template-parts/replace-a-page.md" %}
 [replace-a-page.md](../../template-parts/creating-template-parts/replace-a-page.md)

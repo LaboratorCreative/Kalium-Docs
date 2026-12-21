@@ -66,7 +66,9 @@ To apply a template:
 4. Confirm *Replace current builder content?*.
 5. Click **Publish**.
 
+{% hint style="warning" %}
 A template replaces the whole layout. It doesn't change the product cards. See [Templates](../../../builder/README.md#templates).
+{% endhint %}
 
 {% hint style="warning" %}
 Screenshot needed: the Templates tab of WooCommerce -> Product Catalog, showing Standard and Sidebar.

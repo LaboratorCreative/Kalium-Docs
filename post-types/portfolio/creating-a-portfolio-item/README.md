@@ -147,10 +147,4 @@ Screenshot needed: Parameters and Options -> Other Settings.
 
 Each item type is a layout for the project's page. Its own settings are on its page:
 
-* [**Side Portfolio**](side-portfolio.md)
-* [**Columned**](columned.md)
-* [**Carousel**](carousel.md)
-* [**Zig Zag**](zig-zag.md)
-* [**Fullscreen**](fullscreen.md)
-* [**Lightbox**](lightbox.md)
-* [**Design Your Own**](design-your-own.md)
+<table data-column-title-hidden data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Side Portfolio</strong></td><td><a href="side-portfolio.md">side-portfolio.md</a></td></tr><tr><td><strong>Columned</strong></td><td><a href="columned.md">columned.md</a></td></tr><tr><td><strong>Carousel</strong></td><td><a href="carousel.md">carousel.md</a></td></tr><tr><td><strong>Zig Zag</strong></td><td><a href="zig-zag.md">zig-zag.md</a></td></tr><tr><td><strong>Fullscreen</strong></td><td><a href="fullscreen.md">fullscreen.md</a></td></tr><tr><td><strong>Lightbox</strong></td><td><a href="lightbox.md">lightbox.md</a></td></tr><tr><td><strong>Design Your Own</strong></td><td><a href="design-your-own.md">design-your-own.md</a></td></tr></tbody></table>

@@ -103,8 +103,8 @@ Each group has a number, shown as **Social Icons Group** below its icons, with a
 | Text fields that run shortcodes | `[kalium_social_icons]` |
 | WPBakery pages | **Social Networks** (Global only), or the shortcode in a **Text Block** |
 
-#### The Social Icons element
-
+{% tabs %}
+{% tab title="The Social Icons element" %}
 Add a **Social Icons** element in the builder, then set it up:
 
 * **Content** tab: **Group** and **Display**, what each network shows: **Icon** (the default), **Label** or **Both**. The **Links** section has **Open in New Tab** (on by default) and **Nofollow**.
@@ -127,13 +127,13 @@ A group without icons shows nothing.
 An element saved in Kalium 4 is read in these settings. Two of its looks have none: **Icon** and **Label** both off now shows the icons, and a **Brand** label color follows the icons' color.
 
 The settings every element shares are covered in [Element Settings](../builder/element-settings.md), and the element in [Elements](../builder/elements.md#social-icons).
+{% endtab %}
 
-#### The Social Icons block
-
+{% tab title="The Social Icons block" %}
 In the block editor, add the **Social Icons** block from the **Kalium** category. It has the element's settings, except the **Sticky Header** and **Transparent Header** colors. See [The WordPress Block Editor](page-builders/block-editor.md#the-social-icons-block).
+{% endtab %}
 
-#### The shortcode
-
+{% tab title="The shortcode" %}
 `[kalium_social_icons]` shows the **Global Social Icons**. Add `group` with a group's number to show that group:
 
 ```
@@ -141,3 +141,5 @@ In the block editor, add the **Social Icons** block from the **Kalium** category
 ```
 
 The attributes set the look, like the element's settings. They're listed in [Shortcodes](shortcodes.md), with the Kalium 4 attributes that still work.
+{% endtab %}
+{% endtabs %}

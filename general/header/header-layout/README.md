@@ -114,24 +114,26 @@ Set it at any level. A level you leave empty takes the gap from the level above:
 
 Click the cog on a row's title bar to open its settings. A header row has the settings every row has, covered in [How the Builder Works](../../../builder/README.md#row-settings), and a few of its own.
 
-#### Content tab
-
+{% tabs %}
+{% tab title="Content" %}
 * **Horizontal Gap** and **Vertical Gap**: the space between the row's columns, per device. In the header, **Horizontal Gap** also spaces the items inside the row (see [Spacing between items](#spacing-between-items)).
 * **Container Width** and **Max Container Width**, in the **Container** section: how wide the row's content runs, from the site's width to the full window.
 * **Visible On**, in the **Responsive** section: the devices the row shows on.
+{% endtab %}
 
-#### Style tab
-
+{% tab title="Style" %}
 * **Colors**: **Text**, **Headings**, **Links**, and **Menu Links**, with **Normal**, **Hover** and **Active**. **Menu Links** colors the **Menu**, **Language Switcher**, **Cart** and **My Account** elements in the row, unless an element sets its own colors.
 * **Background**: a color, gradient or image, per device.
 * **Sticky Header**: the row's look while the header is stuck: **Background Color**, **Text**, **Links**, **Menu Links**, **Border Bottom**, **Box Shadow**, **Padding** and **Shrink**. Shown only while the header's **Sticky Header** is on. See [Sticky Header](../sticky-header.md).
 * **Transparent Header**: the row's look while the header is transparent: **Background**, **Text**, **Links**, **Menu Links** and **Border**. Shown only while the header's **Transparent Header** is on. See [Transparent Header](../transparent-header.md).
+{% endtab %}
 
-#### Advanced tab
-
+{% tab title="Advanced" %}
 The settings every element shares, from **Margin** and **Padding** to **Custom CSS**. See [Element Settings](../../../builder/element-settings.md).
 
 A row's height comes from **Min Height**, under **Size**. The **Main Row** of every template is 140px tall on desktops, 110px on tablets and 85px on phones, and the **Top Row** is 45px once it holds a column.
+{% endtab %}
+{% endtabs %}
 
 {% hint style="warning" %}
 Screenshot needed: a header row's settings open in the dock, Style tab, showing Colors with Text, Headings, Links and Menu Links.
@@ -173,17 +175,42 @@ The **Menu** element has a page of its own:
 
 ### When the header layout doesn't behave
 
-**I can't delete a row.**\
+<details>
+
+<summary>I can't delete a row.</summary>
+
 The three rows are fixed. Remove the columns inside it, or hide it with **Hide** in its settings.
 
-**An element is grayed out in the list.**\
+</details>
+
+<details>
+
+<summary>An element is grayed out in the list.</summary>
+
 **Cart**, **Cart Totals** and **My Account** need WooCommerce. **Language Switcher** needs WPML, Polylang or TranslatePress.
 
-**The Top Row is missing on phones.**\
+</details>
+
+<details>
+
+<summary>The Top Row is missing on phones.</summary>
+
 Check the row's **Visible On**. The **Top Bar** and **Shop** templates leave out **Mobile**.
 
-**The menu disappears on phones.**\
+</details>
+
+<details>
+
+<summary>The menu disappears on phones.</summary>
+
 Below the mobile breakpoint the header shows the mobile menu's toggle instead. To keep a Menu there, turn on **Mobile** in its **Visible On**.
 
-**My changes aren't on the site.**\
+</details>
+
+<details>
+
+<summary>My changes aren't on the site.</summary>
+
 Click **Publish**. The preview updates as you work, but nothing is saved until you publish.
+
+</details>

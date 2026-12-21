@@ -12,9 +12,11 @@ Sooner or later you'll be handed a piece of code (from a support reply, a plugin
 
 ### The one rule
 
+{% hint style="danger" %}
 **Never edit the theme's files directly.**
 
 Files in the Kalium theme folder are replaced every time the theme updates, taking your changes with them.
+{% endhint %}
 
 Everything below is a way of adding code that survives updates.
 
@@ -148,14 +150,29 @@ You don't need a child theme just to add a few lines of code. For small addition
 
 ### If custom code isn't doing anything
 
-**CSS is ignored.**\
+<details>
+
+<summary>CSS is ignored.</summary>
+
 Something more specific is overriding it, normal CSS behavior. A caching plugin can also serve an old stylesheet; clear your caches.
 
-**A PHP snippet does nothing.**\
+</details>
+
+<details>
+
+<summary>A PHP snippet does nothing.</summary>
+
 Check it's published and not showing an **Error** status, and check its **Execution Scope**.
 
-**A CSS or JavaScript snippet does nothing.**\
+</details>
+
+<details>
+
+<summary>A CSS or JavaScript snippet does nothing.</summary>
+
 It needs a **Placement**. Set CSS to **Enqueue Scripts** and JavaScript to **WP Footer**.
+
+</details>
 
 {% content-ref url="../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md" %}
 [troubleshooting-snippets.md](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md)

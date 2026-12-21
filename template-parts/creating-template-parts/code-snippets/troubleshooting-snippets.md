@@ -69,15 +69,25 @@ While that line is in `wp-config.php`, the Safe Mode switch in **Kalium** -> **S
 
 ### Working through a problem
 
-#### A snippet switched itself to Disabled
+<details>
+
+<summary>A snippet switched itself to Disabled</summary>
 
 It failed while running. Hover the **Error** status in the list for the message and the line number, fix the code, and publish again.
 
-#### Publishing is refused
+</details>
+
+<details>
+
+<summary>Publishing is refused</summary>
 
 Read the message. It tells you which of two things happened. Either your code has a syntax error on the line named, or the safe activation check found your site doesn't load with the code active. Both point at the code.
 
-#### A PHP snippet does nothing
+</details>
+
+<details>
+
+<summary>A PHP snippet does nothing</summary>
 
 Work down this list:
 
@@ -86,25 +96,47 @@ Work down this list:
 3. Check **Execution Scope**, a _Frontend_ snippet never runs in the admin, and an _Admin_ one never runs on your public site.
 4. If it has a **Placement**, try removing it. Locations that fire very early in the page never run snippets.
 
-#### A CSS or JavaScript snippet does nothing
+</details>
+
+<details>
+
+<summary>A CSS or JavaScript snippet does nothing</summary>
 
 Almost always **Placement**. Styles and scripts need one. Set CSS to **Enqueue Scripts** from the **Head** group, and JavaScript to **WP Footer** from the **Footer** group. An empty placement means the code is never attached to the page.
 
-#### The snippet runs twice
+</details>
+
+<details>
+
+<summary>The snippet runs twice</summary>
 
 Two placements are firing on the same page. Turn on **Run Once** under Snippet Settings.
 
-#### A path or address in my snippet is wrong after moving the site
+</details>
+
+<details>
+
+<summary>A path or address in my snippet is wrong after moving the site</summary>
 
 Check whether the address is written out in full in your code. Placeholders like `{{HOME_URL}}` are filled in each time the snippet's code is written out, so they follow the site on their own; a hard-coded address does not. Replace it with the matching placeholder.
 
-#### I don't see Enqueue as File
+</details>
+
+<details>
+
+<summary>I don't see Enqueue as File</summary>
 
 **Snippet Files** is off, or the folder `wp-content/uploads/kalium-snippets/` isn't writable. **Kalium** -> **Settings** -> **Template Parts** shows which: the line under the setting reports whether the folder is **Writable** or **Not writable**. Snippets still work either way; they just run from the database.
 
-#### I can't choose PHP or JavaScript
+</details>
+
+<details>
+
+<summary>I can't choose PHP or JavaScript</summary>
 
 Those require an administrator account. Users who can edit Template Parts but aren't administrators can write CSS snippets only.
+
+</details>
 
 ***
 

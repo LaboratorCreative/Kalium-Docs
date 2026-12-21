@@ -101,11 +101,26 @@ How the update converts what has no setting now, such as a page's own heading or
 
 ### When the box is missing
 
-**On a portfolio item.**\
+<details>
+
+<summary>On a portfolio item</summary>
+
 Check that **ACF Pro** is active, and that the portfolio is on. See [Portfolio](../post-types/portfolio/README.md).
 
-**On a page.**\
+</details>
+
+<details>
+
+<summary>On a page</summary>
+
 The box shows only on a page that uses the **Portfolio** template. For other pages, use the Kalium sidebar.
 
-**On a post or a product.**\
+</details>
+
+<details>
+
+<summary>On a post or a product</summary>
+
 That's expected: the box has no tabs for them. A post's own settings are in the Kalium sidebar.
+
+</details>

@@ -80,8 +80,10 @@ Screenshot needed: a sidebar style's Style tab with Type 2 selected, showing the
 
 ***
 
-### Add your first style
+### Add a style
 
+{% tabs %}
+{% tab title="Your first style" %}
 1. Go to **Appearance** -> **Customize** -> **Sidebars**.
 2. Click **Duplicate** (the copy icon) in the section's title bar.
 3. Enter a **Title**, for example "Shop Sidebar".
@@ -99,11 +101,9 @@ The Customizer reloads into the new style's section. **Sidebars** now lists:
 {% hint style="warning" %}
 Screenshot needed: Appearance -> Customize -> Sidebars listing Global Sidebar Style, one added style with its switch, and the Add Sidebar Style button.
 {% endhint %}
+{% endtab %}
 
-***
-
-### Add another style
-
+{% tab title="Another style" %}
 1. Go to **Appearance** -> **Customize** -> **Sidebars**.
 2. Click **Add Sidebar Style**.
 3. Enter a **Title**.
@@ -117,6 +117,8 @@ Screenshot needed: Appearance -> Customize -> Sidebars listing Global Sidebar St
 **Blank** starts every option at the theme's default. **Copy display conditions** shows only when you start from a style you added, since **Global Sidebar Style** has none.
 
 To copy a style, you can also open it and click **Duplicate** in its title bar.
+{% endtab %}
+{% endtabs %}
 
 {% hint style="warning" %}
 Adding and duplicating save at once, without **Publish**. The new style copies the **published** options of the style you start from, so publish any changes to that style first.

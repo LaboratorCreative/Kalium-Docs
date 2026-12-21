@@ -161,25 +161,34 @@ Pagination shows only when the posts take more than one page. To set it, open th
 
 In the **Pagination** section, **Type** is **Numbers** (the default) or **Load More**.
 
+Both types have **Alignment**: **Left**, **Center** (the default), **Right** or **Space Between**. With **Load More**, **Space Between** makes the button full width.
+
+{% tabs %}
+{% tab title="Numbers" %}
 **Numbers** shows links to the pages:
 
 * **Display Type**: **Numbers**, **Numbers + Previous/Next** (the default) or **Previous/Next**.
 
+On the **Style** tab:
+
+* **Numbers**, for the Numbers type: **Color** and **Background**, each with **Normal**, **Hover** and **Active** states, and **Gap** (per device).
+{% endtab %}
+
+{% tab title="Load More" %}
 **Load More** shows a button that adds the next posts below the ones already shown. Its options are in the **Load More** section:
 
 * **Infinite Scroll**: the next posts load as the page scrolls, without a click.
 * **Loading Effect**: **Spinner** or **Pulsate**, shown while the posts load.
 
-Both types have **Alignment**: **Left**, **Center** (the default), **Right** or **Space Between**. With **Load More**, **Space Between** makes the button full width.
-
 On the **Style** tab:
 
-* **Numbers**, for the Numbers type: **Color** and **Background**, each with **Normal**, **Hover** and **Active** states, and **Gap** (per device).
 * **Load More Button**, for the Load More type: **Color** and **Background**, each with **Normal** and **Hover** states.
 
 {% hint style="info" %}
 On a page with a Taxonomy Filter, **Load More** and **Infinite Scroll** keep to the terms picked in the filter. See [Taxonomy Filter](taxonomy-filter.md).
 {% endhint %}
+{% endtab %}
+{% endtabs %}
 
 ***
 

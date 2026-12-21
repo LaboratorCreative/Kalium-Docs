@@ -71,7 +71,9 @@ The **Section** element is in the **Core** group of every builder layout:
 
 It isn't offered in cards, such as the **Post Card** or the **Grid Product Card**.
 
+{% hint style="info" %}
 The element needs **Template Parts Extension** on in **Kalium** -> **Settings** -> **Template Parts**. While it's off, the element is disabled and says *Template Parts is not enabled.*
+{% endhint %}
 
 ***
 

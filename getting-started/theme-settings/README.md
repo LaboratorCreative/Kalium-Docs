@@ -88,29 +88,69 @@ To connect Claude, ChatGPT or Codex to your site with **MCP**, follow the steps 
 
 When part of the Kalium admin seems to be missing, the cause is usually a setting on this screen:
 
-**The Template Parts menu is gone.**\
+<details>
+
+<summary>The Template Parts menu is gone.</summary>
+
 **Template Parts Extension** is off, or **Hide Template Parts** is on under White Label.
 
-**The Portfolio options vanished from the Customizer.**\
+</details>
+
+<details>
+
+<summary>The Portfolio options vanished from the Customizer.</summary>
+
 **Portfolio Extension** is off, or the post type was removed from **Portfolio Post Types**.
 
-**A custom post type has no Customizer screens.**\
+</details>
+
+<details>
+
+<summary>A custom post type has no Customizer screens.</summary>
+
 **Custom Post Types Extension** is off, or that post type's **Manage** switch is off.
 
-**A dashboard page is missing**, Plugins, Starter Sites, Changelog or Account.\
+</details>
+
+<details>
+
+<summary>A dashboard page is missing: Plugins, Starter Sites, Changelog or Account.</summary>
+
 Check the Hide switches under White Label.
 
-**The Kalium Theme section is missing from Site Health.**\
+</details>
+
+<details>
+
+<summary>The Kalium Theme section is missing from Site Health.</summary>
+
 **Hide Site Health Section** is on under White Label.
 
-**The AI Assistant is missing from the Customizer.**\
+</details>
+
+<details>
+
+<summary>The AI Assistant is missing from the Customizer.</summary>
+
 **AI** or **AI Assistant** is off under AI & MCP, or the site runs a WordPress version older than 7.2.
 
-**None of my snippets run, but they're all published.**\
+</details>
+
+<details>
+
+<summary>None of my snippets run, but they're all published.</summary>
+
 **Snippets Safe Mode** is on.
 
-**I can't find the White Label section.**\
+</details>
+
+<details>
+
+<summary>I can't find the White Label section.</summary>
+
 Either your license doesn't include it, or **Hide White Label Settings** is on.
+
+</details>
 
 {% hint style="info" %}
 Turning a feature off never deletes anything. Your template parts, portfolio items and settings all stay where they are, and come back when you switch the feature on again.

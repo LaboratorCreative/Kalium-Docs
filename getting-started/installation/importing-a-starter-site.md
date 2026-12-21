@@ -47,7 +47,9 @@ Screenshot needed: the Install {Name} dialog, with the Required Plugins column a
 * **Required Plugins** follows your selection. Clearing a part can drop the plugin it needs from the list. When nothing in your selection needs a plugin, the column says **No plugins are required for this selection**.
 * **Back** returns to the page builder choice, for starter sites that come in more than one builder.
 
-#### The requirement check
+<details>
+
+<summary>The requirement check</summary>
 
 After you click **Install**, Kalium checks the server before anything is installed:
 
@@ -66,7 +68,11 @@ Each message names what your server has and what the install needs.
 
 Your server may also ask for FTP credentials before plugins can be installed. Closing that form stops the install.
 
-#### Existing content
+</details>
+
+<details>
+
+<summary>Existing content</summary>
 
 A starter site keeps the IDs its posts, pages, terms and menu items have on the demo, so its menus, links and settings find them. If your site already has its own content at some of those IDs, Kalium asks before installing, in a dialog titled **Existing content**:
 
@@ -75,13 +81,23 @@ A starter site keeps the IDs its posts, pages, terms and menu items have on the 
 
 Leftovers of a fresh WordPress site, such as **Hello World**, **Sample Page**, revisions and trashed posts, don't trigger this question. Kalium moves them aside and puts them back if you uninstall the starter site.
 
-#### Alternative plugins
+</details>
+
+<details>
+
+<summary>Alternative plugins</summary>
 
 Starter sites built with Elementor Pro install **PRO Elements** instead, a free plugin derived from Elementor Pro. Kalium asks first with **Confirm: Alternative Plugin Installation**. Click **Proceed to Install** to continue, or **Abort** to stop.
 
-#### Installing over another starter site
+</details>
+
+<details>
+
+<summary>Installing over another starter site</summary>
 
 Only one starter site is installed at a time. If one is already installed, the install dialog's **Content** list starts with **Remove current starter site**, checked and grayed out. Kalium removes the current starter site first, then installs the new one. If the removal fails, the install stops before anything new is installed, and you can retry.
+
+</details>
 
 ***
 

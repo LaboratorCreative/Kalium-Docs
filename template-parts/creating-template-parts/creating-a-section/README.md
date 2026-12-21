@@ -39,7 +39,9 @@ The banner now shows after the header on every page.
 Screenshot needed: the front end with the sale banner showing directly below the header.
 {% endhint %}
 
+{% hint style="info" %}
 A placed section needs both at least one display condition and at least one location. Without conditions it shows nowhere.
+{% endhint %}
 
 You can build the section with Elementor or WPBakery instead of the block editor:
 
@@ -119,16 +121,16 @@ Inserted this way, a section shows wherever you put it. Its display conditions a
 
 Only sections can be inserted. Headers, footers and pages replace part of the site instead.
 
-#### The Section element
-
+{% tabs %}
+{% tab title="The Section element" %}
 The builder's **Section** element places a section inside a layout, such as Page Layout, the blog's pages or a store page, and in the header, footer and menu panels.
 
 {% content-ref url="placing-a-section-with-the-builder.md" %}
 [placing-a-section-with-the-builder.md](placing-a-section-with-the-builder.md)
 {% endcontent-ref %}
+{% endtab %}
 
-#### The Content Section block
-
+{% tab title="The Content Section block" %}
 1. Edit a page or post in the block editor.
 2. Type `/` or click **+** to add a block.
 3. Search for **Content Section** and choose it.
@@ -143,9 +145,9 @@ Screenshot needed: the Content Section block selected in the block editor, with 
 {% endhint %}
 
 **Edit Section** opens the chosen section in a new tab.
+{% endtab %}
 
-#### The shortcode
-
+{% tab title="The shortcode" %}
 ```
 [kalium_section id="123"]
 ```
@@ -160,3 +162,5 @@ Add `check_conditions` to decide whether the section's display conditions apply:
 ```
 [kalium_section id="123" check_conditions="yes"]
 ```
+{% endtab %}
+{% endtabs %}

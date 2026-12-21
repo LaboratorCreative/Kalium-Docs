@@ -127,17 +127,42 @@ Template parts of type **Section**, **Header**, **Footer**, **Page** and **Popup
 
 ### Common questions
 
-**The portfolio elements are missing.**\
+<details>
+
+<summary>The portfolio elements are missing</summary>
+
 **Portfolio Extension** is off in **Kalium** -> **Settings** -> **Portfolio**.
 
-**Content Section is missing.**\
+</details>
+
+<details>
+
+<summary>Content Section is missing</summary>
+
 **Template Parts Extension** is off in **Kalium** -> **Settings** -> **Template Parts**.
 
-**WPBakery is asking for a purchase code.**\
+</details>
+
+<details>
+
+<summary>WPBakery is asking for a purchase code</summary>
+
 You can ignore it. The theme licenses WPBakery for you.
 
-**My page shows shortcodes as plain text, like `[vc_row]`.**\
+</details>
+
+<details>
+
+<summary>My page shows shortcodes as plain text, like <code>[vc_row]</code></summary>
+
 WPBakery is deactivated. Install or activate it from **Kalium** -> **Plugins** and the page renders again. Your content is safe.
 
-**The map is a gray box.**\
+</details>
+
+<details>
+
+<summary>The map is a gray box</summary>
+
 Add a Google Maps API key in **Kalium** -> **Settings** -> **Integrations**.
+
+</details>

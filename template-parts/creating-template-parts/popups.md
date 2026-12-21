@@ -42,8 +42,8 @@ Read more about [Display Conditions](../settings/display-conditions.md) here.
 
 Define what action causes your popup to appear. You can add multiple triggers, and the popup will show when **any one of them** is activated (first match wins).
 
-#### On Page Load
-
+{% tabs %}
+{% tab title="On Page Load" %}
 Shows the popup when the page finishes loading.
 
 | Option | Description                                 |
@@ -51,11 +51,9 @@ Shows the popup when the page finishes loading.
 | Delay  | Seconds to wait before showing (default: 0) |
 
 **Use case:** Welcome messages, cookie notices, or announcements that should appear immediately.
+{% endtab %}
 
-***
-
-#### On Scroll
-
+{% tab title="On Scroll" %}
 Shows the popup when the visitor scrolls to a certain position on the page.
 
 | Option          | Description                                        |
@@ -70,11 +68,9 @@ The scroll position supports different units:
 * **Viewport Height (vh)**: percentage of screen height
 
 **Use case:** Show a newsletter signup after visitors have engaged with your content.
+{% endtab %}
 
-***
-
-#### On Scroll to Element
-
+{% tab title="On Scroll to Element" %}
 Shows the popup when a specific element becomes visible on screen.
 
 | Option       | Description                                                                |
@@ -82,11 +78,9 @@ Shows the popup when a specific element becomes visible on screen.
 | CSS Selector | The element to watch for (e.g., `#contact-form`, `.cta-section`, `footer`) |
 
 **Use case:** Trigger a popup when visitors reach your pricing section or contact form.
+{% endtab %}
 
-***
-
-#### On Click
-
+{% tab title="On Click" %}
 Shows the popup when the visitor clicks on a specific element.
 
 | Option       | Description                                |
@@ -96,11 +90,9 @@ Shows the popup when the visitor clicks on a specific element.
 If no selector is provided, clicking anywhere on the page will trigger the popup.
 
 **Use case:** Create custom buttons or links that open your popup, like "Get a Quote" or "Learn More" buttons.
+{% endtab %}
 
-***
-
-#### After Inactivity
-
+{% tab title="After Inactivity" %}
 Shows the popup after the visitor has been idle for a period of time (no mouse movement, scrolling, or keyboard activity).
 
 | Option    | Description                                        |
@@ -108,21 +100,17 @@ Shows the popup after the visitor has been idle for a period of time (no mouse m
 | Idle Time | Seconds of inactivity before showing (default: 30) |
 
 **Use case:** Re-engage visitors who may have gotten distracted or are about to leave.
+{% endtab %}
 
-***
-
-#### On Page Exit Intent
-
+{% tab title="On Page Exit Intent" %}
 Shows the popup when the visitor moves their mouse toward the browser's close/back buttons (top of the viewport).
 
 This trigger has no additional options.
 
 **Use case:** Last-chance offers, discount codes, or "Wait! Before you go..." messages.
+{% endtab %}
 
-***
-
-#### Based on Visitor Activity
-
+{% tab title="Based on Visitor Activity" %}
 Shows the popup based on cumulative visitor behavior tracked across their browsing session or multiple visits.
 
 | Activity Type     | Description                                                             |
@@ -139,6 +127,8 @@ All activity types also support an optional **Delay** setting to wait before sho
 * Show a special offer to returning visitors (Sessions)
 * Reward engaged readers with exclusive content (Page Views)
 * Target highly engaged users (Scroll Amount)
+{% endtab %}
+{% endtabs %}
 
 ***
 
@@ -157,7 +147,9 @@ Control how often the popup reappears after a visitor closes it.
 
 **Once Per Session** is the default.
 
-**Tip:** For important announcements, "Once Per Session" works well. For promotional popups, "Once Per Day" or "Once Per Week" is less intrusive.
+{% hint style="info" %}
+For important announcements, "Once Per Session" works well. For promotional popups, "Once Per Day" or "Once Per Week" is less intrusive.
+{% endhint %}
 
 ***
 
@@ -284,7 +276,9 @@ Control which devices display your popup.
 
 All devices are enabled by default. Disable any device type to hide the popup on that screen size.
 
-**Tip:** If your popup content doesn't work well on small screens, consider disabling mobile display or creating a separate mobile-optimized popup.
+{% hint style="info" %}
+If your popup content doesn't work well on small screens, consider disabling mobile display or creating a separate mobile-optimized popup.
+{% endhint %}
 
 ***
 

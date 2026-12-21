@@ -37,7 +37,9 @@ Snippets are part of the Template Parts system, so they need **Template Parts Ex
 
 ### Creating a snippet
 
-#### 1. Go to Template Parts
+{% stepper %}
+{% step %}
+### Go to Template Parts
 
 1. In your WordPress dashboard, go to **Kalium** -> **Template Parts**.
 2. Switch to the **Snippets** tab.
@@ -47,16 +49,16 @@ Snippets are part of the Template Parts system, so they need **Template Parts Ex
 The editor opens differently from other Template Parts: instead of a blank canvas, you get a single code block with a header that names the language, such as **PHP Snippet**, and a language badge on the right. Nothing else can be added.
 
 <figure><img src="../../../.gitbook/assets/snippet-1.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-***
-
-#### 2. Name it
+{% step %}
+### Name it
 
 Give it a name that describes what the code does. **Hide prices for logged-out visitors** will still make sense in a year; **Snippet 3** will not.
+{% endstep %}
 
-***
-
-#### 3. Choose the language
+{% step %}
+### Choose the language
 
 Open the Template Part Settings panel with the **Kalium icon** in the top-right corner. Directly under **Type** you'll find **Snippet Type**, offering:
 
@@ -69,10 +71,10 @@ You can also click the badge on the code block itself to switch. Your code is ke
 As a rule of thumb, if it changes how something _looks_, it's CSS. If it changes what your site _does_, it's PHP.
 
 <figure><img src="../../../.gitbook/assets/snippet-2.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-***
-
-#### 4. Write or paste the code
+{% step %}
+### Write or paste the code
 
 Type or paste your code into the block. The editor highlights it for the language you chose, and the line numbers are the same ones any error message will refer to.
 
@@ -85,10 +87,10 @@ The bar under the editor shows the snippet's file name, built from its slug and 
 * **Format code** tidies your code to WordPress coding standards. It's optional, and it downloads on first use, so it needs an internet connection. If your code has a syntax error, the message appears next to this button with the line number.
 
 <figure><img src="../../../.gitbook/assets/snippet-3.jpg" alt=""><figcaption></figcaption></figure>
+{% endstep %}
 
-***
-
-#### 5. Set where it runs
+{% step %}
+### Set where it runs
 
 This step depends on the language, and it's the part that most often goes wrong. Each language has its own page:
 
@@ -99,14 +101,16 @@ This step depends on the language, and it's the part that most often goes wrong.
 {% content-ref url="css-and-javascript-snippets.md" %}
 [css-and-javascript-snippets.md](css-and-javascript-snippets.md)
 {% endcontent-ref %}
+{% endstep %}
 
-***
-
-#### 6. Publish
+{% step %}
+### Publish
 
 Click **Publish**.
 
 For PHP snippets, Kalium runs a safety check first: it loads a page of your site in the background with the new code active. If the site loads, the snippet is published. **If it doesn't, the snippet stays switched off and you're shown the error and the line number.** Your site is never left broken.
+{% endstep %}
+{% endstepper %}
 
 ***
 

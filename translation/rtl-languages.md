@@ -10,14 +10,27 @@ Kalium fully supports [RTL languages](#user-content-fn-1)[^1], such as Arabic an
 
 To enable RTL on your WordPress site:
 
-1. **Change Site Language**:
-   * In your WordPress admin dashboard, go to **Settings** -> **General**.
-   * Scroll down to the **Site Language** section.
-   * Select the RTL language you want from the dropdown menu _(e.g., Arabic or Hebrew)_.
-2. **Translate Your Site**:
-   * Once the RTL language is selected, you'll need to translate the theme strings and site content into the chosen language.
-3. **Verify Your RTL Setup**:
-   * Visit your site to see the RTL layout in action. Kalium will automatically adjust the layout and align content to match the RTL reading direction.
+{% stepper %}
+{% step %}
+### Change Site Language
+
+* In your WordPress admin dashboard, go to **Settings** -> **General**.
+* Scroll down to the **Site Language** section.
+* Select the RTL language you want from the dropdown menu _(e.g., Arabic or Hebrew)_.
+{% endstep %}
+
+{% step %}
+### Translate Your Site
+
+Once the RTL language is selected, you'll need to translate the theme strings and site content into the chosen language.
+{% endstep %}
+
+{% step %}
+### Verify Your RTL Setup
+
+Visit your site to see the RTL layout in action. Kalium will automatically adjust the layout and align content to match the RTL reading direction.
+{% endstep %}
+{% endstepper %}
 
 ### Troubleshooting RTL Issues
 

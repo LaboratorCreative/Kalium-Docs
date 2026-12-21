@@ -42,19 +42,27 @@ After the update, the admin shows a **Database Upgrade Required** notice with a 
 4. Wait until the button reads **Upgrade completed!**.
 5. Clear your caches and check the front end.
 
+{% hint style="success" %}
 **Until the upgrade runs, parts of the site don't look as they did.** Like counts read zero, for example, and the blog shows the default post card. That's not data loss: the upgrade converts them.
+{% endhint %}
 
 {% hint style="warning" %}
 Run the upgrade as an administrator. Other users can see the notice, but every step they run is refused and listed as failed.
 {% endhint %}
 
-#### The notice doesn't appear
+<details>
+
+<summary>The notice doesn't appear</summary>
 
 * **Your license isn't active.** The notice appears only while the theme is activated with your license. Activate it, then reload any admin page. See [License and Activation](license-and-activation.md).
 * **The upgrade already finished.** Check **Tools** -> **Site Health** -> **Info** -> **Kalium Theme** -> **Database upgrades**. A `[5.0] v5-upgrade` line reading **Applied on** and a date means it's done.
 * **The site never ran Kalium 4.** A new Kalium 5 install has nothing to convert, so it's never offered the upgrade.
 
-#### The notice says some steps did not finish
+</details>
+
+<details>
+
+<summary>The notice says some steps did not finish</summary>
 
 The notice reads "Some steps did not finish. Run the upgrade again to retry them." and lists each step with its message.
 
@@ -67,9 +75,15 @@ A new run skips the steps that succeeded and runs only the rest, so running it a
 
 How to check the result in Site Health is in [If a Step Fails](../getting-started/migrating-from-kalium-4-to-5/README.md#if-a-step-fails).
 
-#### The notice came back after I switched themes
+</details>
+
+<details>
+
+<summary>The notice came back after I switched themes</summary>
 
 The upgrade converts the settings of the theme that's active when it runs. Activate a child theme, or its parent, that still holds Kalium 4 settings, and the notice appears again for that theme. Run it again. A theme you first customized under Kalium 5 is never offered it.
+
+</details>
 
 #### The site looks different after the upgrade
 
