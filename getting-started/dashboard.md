@@ -87,7 +87,7 @@ Settings has nine sections:
 | Section | What it holds |
 | --- | --- |
 | **Template Parts** | The **Template Parts Extension** switch, **Snippet Files** and **Snippets Safe Mode** |
-| **Custom Post Types** | The **Custom Post Types Extension** switch, and a **Manage Post Type** switch for each custom post type on your site |
+| **Custom Post Types** | The **Custom Post Types Extension** switch, and a **Manage** switch for each custom post type on your site, named for it |
 | **Portfolio** | The **Portfolio Extension** switch and **Portfolio Post Types** |
 | **Typography** | The **Typography Extension** switch, how fonts load, and **Import Fonts** and **Export Fonts** |
 | **Performance** | Which theme and WordPress scripts load, and **JPEG Image Quality** |

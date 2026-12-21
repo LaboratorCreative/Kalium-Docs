@@ -201,7 +201,7 @@ That's a different problem. Many settings are hidden until a related setting is 
 
 Check the setting directly above the one you're looking for. If a whole section is missing:
 
-* **A feature is switched off** in **Kalium** -> **Settings**. The Template Parts, Custom Post Types, Portfolio and Typography extensions each have a switch there. A custom post type has a Customizer section only while its **Manage Post Type** is on.
+* **A feature is switched off** in **Kalium** -> **Settings**. The Template Parts, Custom Post Types, Portfolio and Typography extensions each have a switch there. A custom post type has a Customizer section only while its **Manage** switch is on.
 * **The section moved in Kalium 5.** See [Problems After Updating](after-an-update.md#i-cant-find-a-screen-or-setting).
 
 {% content-ref url="../getting-started/theme-settings/README.md" %}

@@ -18,7 +18,7 @@ A post can show a slider of photos and videos where its featured image would be.
 4. Open the **Kalium** sidebar and its **Featured Slider** panel.
 5. Add the slides and save the post.
 
-**Featured Slider** is listed for each post type while its **Manage Post Type** is on, and it starts off. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
+**Featured Slider** is listed for each post type while its **Manage** switch is on, and it starts off. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
 
 The post type's single layout and post card show the slider at once: their **Post Image** gains a **Featured Slider** part, shown by default, so you don't need to change a layout.
 

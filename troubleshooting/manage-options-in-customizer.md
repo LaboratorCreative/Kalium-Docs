@@ -41,7 +41,7 @@ A JSON file named after your site, such as `example.com-export.json`, downloads 
 * **Your fonts.** The Customizer's typography settings name fonts, but the fonts themselves live in **Kalium** -> **Typography**. Move them with **Export Fonts** and **Import Fonts**, in **Kalium** -> **Settings** -> **Typography**, under **Transfer Fonts**. Import the fonts first, so the settings that name them find them.
 * **WordPress's own Customizer sections**, such as **Menus**, **Widgets** and **Homepage Settings**. Only **Additional CSS** travels.
 * **Content:** template parts, posts, pages, products, menus and widgets, and the settings each post holds in the Kalium sidebar. Use WordPress's **Tools** -> **Export** and **Tools** -> **Import** for content.
-* **Settings of a part of the site that's off when you export.** The **WooCommerce** settings are in the file only while WooCommerce is active, the **Portfolio** settings only while the **Portfolio Extension** is on, and a custom post type's only while its **Manage Post Type** switch is on. Turn them on before you export, and on the other site before you import.
+* **Settings of a part of the site that's off when you export.** The **WooCommerce** settings are in the file only while WooCommerce is active, the **Portfolio** settings only while the **Portfolio Extension** is on, and a custom post type's only while its **Manage** switch is on. Turn them on before you export, and on the other site before you import.
 
 {% content-ref url="../getting-started/theme-settings/README.md" %}
 [README.md](../getting-started/theme-settings/README.md)

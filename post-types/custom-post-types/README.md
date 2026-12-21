@@ -21,7 +21,7 @@ Screenshot needed: Appearance -> Customize with the Content group listing Pages,
 1. Register the post type in your plugin or code.
 2. To give it an archive page, turn on its archive in the plugin, or attach a taxonomy to it.
 3. Go to **Kalium** -> **Settings** -> **Custom Post Types**.
-4. Check that **Custom Post Types Extension** and the post type's **Manage Post Type** are on. Both are on by default.
+4. Check that **Custom Post Types Extension** and the post type's **Manage** switch, for example **Manage Projects**, are on. Both are on by default.
 5. Go to **Appearance** -> **Customize**.
 6. In the **Content** group, click the post type's section. It carries the post type's name, for example **Books**.
 7. Click **Archive Page**.
@@ -109,7 +109,7 @@ Like the blog's pages, each page of a post type can have more than one view: **D
 
 ### When a post type is switched off
 
-Turn off **Manage Post Type** for a post type, or **Custom Post Types Extension** for all of them, and:
+Turn off a post type's **Manage** switch, or **Custom Post Types Extension** for all of them, and:
 
 * The post type's section leaves the Customizer.
 * Its archive and single pages use the blog's **Archive Page** and **Single Page**, including the blog's **Posts Per Page**.

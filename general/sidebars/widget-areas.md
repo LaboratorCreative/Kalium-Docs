@@ -34,7 +34,7 @@ A post type from a plugin or your own code can have a widget area for its archiv
 
 1. Go to **Kalium** -> **Settings** -> **Custom Post Types**.
 2. Find the post type's group, for example **Projects Post Type**.
-3. Make sure **Manage Post Type** is on.
+3. Make sure the post type's **Manage** switch is on, for example **Manage Projects**.
 4. Turn on **Archive Widget Area**, **Single Widget Area**, or both.
 
 The settings save as soon as you change them. The new areas appear in **Appearance** -> **Widgets**, named after the post type, for example **Projects Archive** and **Single Project**. A **Widget Area** element left on **Default** in that post type's layouts shows them.

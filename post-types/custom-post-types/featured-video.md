@@ -18,7 +18,7 @@ A post can show a video where its featured image would be: in a player on its ow
 4. Open the **Kalium** sidebar and its **Featured Video** panel.
 5. Add the video and save the post.
 
-**Featured Video** is listed for each post type while its **Manage Post Type** is on, and it starts off. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
+**Featured Video** is listed for each post type while its **Manage** switch is on, and it starts off. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
 
 The post type's single layout and post card show the video at once: their **Post Image** gains a **Featured Video** part, shown by default, so you don't need to change a layout.
 

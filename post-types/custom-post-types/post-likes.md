@@ -25,7 +25,7 @@ Screenshot needed: a custom post type's Single Layout in the builder with a Like
 
 To show the button on the archive too, open **Archive Page** -> **Post Card** and add a **Like Button** to the card.
 
-**Post Likes** is listed for each post type while its **Manage Post Type** is on. It starts on only if the post type's own code already supports Kalium's likes. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
+**Post Likes** is listed for each post type while its **Manage** switch is on. It starts on only if the post type's own code already supports Kalium's likes. The switch is covered in [Custom Post Types](../../getting-started/theme-settings/custom-post-types.md).
 
 {% hint style="info" %}
 **Portfolio items have their own switch.** The portfolio's post types take likes from **Like Feature** in the portfolio's settings, and show the button in the portfolio's own grid. See [Portfolio Page](../portfolio/portfolio-page.md).

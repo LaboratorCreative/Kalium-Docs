@@ -97,7 +97,7 @@ Most "where did that go?" questions about the Kalium admin are answered on this 
 **Portfolio Extension** is off, or the post type was removed from **Portfolio Post Types**.
 
 **A custom post type has no Customizer screens.**\
-**Custom Post Types Extension** is off, or **Manage Post Type** is off for that post type.
+**Custom Post Types Extension** is off, or that post type's **Manage** switch is off.
 
 **A dashboard page is missing**, Plugins, Starter Sites, Changelog or Account.\
 Check the Hide switches under White Label.

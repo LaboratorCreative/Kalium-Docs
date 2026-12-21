@@ -10,7 +10,7 @@ description: >-
 This page covers the Custom Post Types section of the Kalium settings: which post types it lists, the switches each one gets, and how it shares post types with Portfolio. Designing the layouts themselves is covered in [Custom Post Types](../../post-types/custom-post-types/README.md) under Post Types.
 
 {% hint style="warning" %}
-Screenshot needed: Kalium -> Settings -> Custom Post Types with Custom Post Types Extension on and one post type group open, showing Manage Post Type, Archive Widget Area, Single Widget Area and Post Likes.
+Screenshot needed: Kalium -> Settings -> Custom Post Types with Custom Post Types Extension on and one post type group open, showing Manage Projects and, in the box under it, Featured Video, Featured Slider, Post Likes, Archive Widget Area and Single Widget Area.
 {% endhint %}
 
 ***
@@ -50,13 +50,33 @@ If no post type qualifies, the section shows **Manage Post Types** with a note t
 
 Each post type gets a group headed with its name, for example **Projects Post Type**.
 
-#### Manage Post Type
+#### Manage
 
-**On by default.**
+**On by default.** Named for the post type, for example **Manage Projects**.
 
 Kalium renders the post type's archive and single pages with layouts you build in **Appearance** -> **Customize** -> **Content**, under the post type's name. For a post type with neither archive pages nor taxonomies, only the single page.
 
-Off, the post type stays registered and keeps its posts, and its pages use the blog's layouts. The rows below are hidden while it's off.
+Off, the post type stays registered and keeps its posts, and its pages use the blog's layouts. The switches below sit in a box under it and are hidden while it's off.
+
+#### Featured Video
+
+**Off by default.**
+
+Shows a video in place of the featured image, on single posts and post cards. It adds a **Featured Video** panel to the post's Kalium sidebar and a **Featured Video** part to the **Post Image** of the single layout and the post card. See [Featured Video](../../post-types/custom-post-types/featured-video.md).
+
+#### Featured Slider
+
+**Off by default.**
+
+Shows a slider of photos and videos in place of the featured image, on single posts and post cards. It adds a **Featured Slider** panel to the post's Kalium sidebar and a **Featured Slider** part to the **Post Image** of the single layout and the post card. See [Featured Slider](../../post-types/custom-post-types/featured-slider.md).
+
+Either one also gives the post type custom fields, which the Kalium sidebar needs.
+
+#### Post Likes
+
+Lets visitors like a post. It adds a **Like Button** element for the single layout and the post card, and a **Likes** column in the post type's list of posts.
+
+It starts on only if the post type's own code already supports Kalium's post likes. Otherwise it starts off.
 
 #### Archive Widget Area
 
@@ -69,26 +89,6 @@ Adds a widget area named after the post type, for example **Projects Archive**, 
 **Off by default.**
 
 Adds a widget area named for a single post, for example **Single Project**, to **Appearance** -> **Widgets**. Place it in the single layout with a **Widget Area** element.
-
-#### Post Likes
-
-Lets visitors like a post. It adds a **Like Button** element for the single layout and the post card, and a **Likes** column in the post type's list of posts.
-
-It starts on only if the post type's own code already supports Kalium's post likes. Otherwise it starts off.
-
-#### Featured Video
-
-**Off by default.**
-
-Leads each post with a video in place of its featured image. It adds a **Featured Video** panel to the post's Kalium sidebar and a **Featured Video** part to the **Post Image** of the single layout and the post card. See [Featured Video](../../post-types/custom-post-types/featured-video.md).
-
-#### Featured Slider
-
-**Off by default.**
-
-Leads each post with a slider of photos and videos in place of its featured image. It adds a **Featured Slider** panel to the post's Kalium sidebar and a **Featured Slider** part to the **Post Image** of the single layout and the post card. See [Featured Slider](../../post-types/custom-post-types/featured-slider.md).
-
-Either one also gives the post type custom fields, which the Kalium sidebar needs.
 
 ***
 
