@@ -3,12 +3,12 @@
 ## Getting Started
 
 * [Introduction](README.md)
+  * [A Tour of Kalium 5](getting-started/a-tour-of-kalium-5.md)
   * [Before Getting Started](getting-started/introduction/before-getting-started/README.md)
     * [Hosting and Domain](getting-started/introduction/before-getting-started/hosting-and-domain.md)
     * [WordPress Installation](getting-started/introduction/before-getting-started/wordpress-installation.md)
     * [Server Requirements](getting-started/introduction/before-getting-started/server-requirements.md)
   * [How To Purchase Kalium](getting-started/introduction/how-to-purchase-kalium.md)
-* [A Tour of Kalium 5](getting-started/a-tour-of-kalium-5.md)
 * [Installation](getting-started/installation/README.md)
   * [Installing theme via WordPress](getting-started/installation/installing-theme-via-wordpress.md)
   * [Installing theme via FTP](getting-started/installation/installing-theme-via-ftp.md)
