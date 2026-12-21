@@ -42,15 +42,31 @@ The Add button appears once a page has two views. The first view you add is a co
 
 ### Add your first view
 
-1. Go to **Appearance** -> **Customize** and open the page's section, for example **Blog** -> **Archive Page**.
-2. Click **Duplicate** (the copy icon) in the section's title bar.
-3. Enter a **Title**, for example "News Archive".
-4. Click **Duplicate**.
-5. Set the new view's Display Conditions (see [Set where a view shows](#set-where-a-view-shows)).
-6. Change its layout in the builder.
-7. Click **Publish**.
+{% stepper %}
+{% step %}
+#### Open the page's section
+
+Go to **Appearance** -> **Customize** and open the page's section, for example **Blog** -> **Archive Page**.
+{% endstep %}
+
+{% step %}
+#### Duplicate it
+
+1. Click **Duplicate** (the copy icon) in the section's title bar.
+2. Enter a **Title**, for example "News Archive".
+3. Click **Duplicate**.
 
 <figure><img src="../.gitbook/assets/views-duplicate-dialog.png" alt="The Duplicate dialog for Default Archive, with its description line, the Title field set to News Archive and the Duplicate button"><figcaption><p>Duplicate a view</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+#### Set it up and publish
+
+1. Set the new view's Display Conditions (see [Set where a view shows](#set-where-a-view-shows)).
+2. Change its layout in the builder.
+3. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 The Customizer reloads into the new view's section. The page's section now lists its views:
 
@@ -64,15 +80,31 @@ The Customizer reloads into the new view's section. The page's section now lists
 
 ### Add another view
 
+{% stepper %}
+{% step %}
+#### Open the Add dialog
+
 1. Open the page's section, for example **Blog** -> **Archive Page**.
 2. Click the Add button, for example **Add Archive View**.
-3. Enter a **Title**.
-4. In **Start from**, choose **Blank**, or the view to copy.
-5. Optional: turn on **Copy display conditions** to give the new view the same conditions as the one you copy.
-6. Click **Create**.
-7. Set the new view's Display Conditions.
-8. Change its layout in the builder.
-9. Click **Publish**.
+{% endstep %}
+
+{% step %}
+#### Create the view
+
+1. Enter a **Title**.
+2. In **Start from**, choose **Blank**, or the view to copy.
+3. Optional: turn on **Copy display conditions** to give the new view the same conditions as the one you copy.
+4. Click **Create**.
+{% endstep %}
+
+{% step %}
+#### Set it up and publish
+
+1. Set the new view's Display Conditions.
+2. Change its layout in the builder.
+3. Click **Publish**.
+{% endstep %}
+{% endstepper %}
 
 **Blank** starts the view from the page's default template, not from an empty layout. **Copy display conditions** shows only when you start from a view you added, since the default view has none.
 
