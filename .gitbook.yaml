@@ -16,3 +16,19 @@ redirects:
   post-types/woocommerce/cart-and-checkout: post-types/woocommerce/cart.md
   typography/font-sizes: styling/typography.md
   getting-started/theme-settings/theme-backups: getting-started/theme-settings/version-control.md
+  getting-started/installation/updating-kalium: getting-started/installation/updating-kalium.md
+  getting-started/dashboard: getting-started/dashboard.md
+  getting-started/customizer: getting-started/customizer.md
+  getting-started/theme-settings: getting-started/theme-settings/README.md
+  getting-started/theme-settings/template-parts: getting-started/theme-settings/template-parts.md
+  getting-started/theme-settings/custom-post-types: getting-started/theme-settings/custom-post-types.md
+  getting-started/theme-settings/portfolio: getting-started/theme-settings/portfolio.md
+  getting-started/theme-settings/version-control: getting-started/theme-settings/version-control.md
+  getting-started/theme-settings/white-label: getting-started/theme-settings/white-label.md
+  getting-started/ai-assistant: getting-started/ai-assistant.md
+  getting-started/connect-ai-apps: getting-started/connect-ai-apps.md
+  getting-started/migrating-from-kalium-4-to-5: getting-started/migrating-from-kalium-4-to-5/README.md
+  getting-started/migrating-from-kalium-4-to-5/what-changes: getting-started/migrating-from-kalium-4-to-5/what-changes.md
+  getting-started/migrating-from-kalium-3-to-4: getting-started/migrating-from-kalium-3-to-4/README.md
+  getting-started/migrating-from-kalium-3-to-4/migrating-automatically: getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md
+  getting-started/migrating-from-kalium-3-to-4/migrating-manually: getting-started/migrating-from-kalium-3-to-4/migrating-manually.md

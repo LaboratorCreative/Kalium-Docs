@@ -1,14 +1,14 @@
 ---
 description: >-
-  A walkthrough for Kalium 4 users: the ideas behind Kalium 5, a first tour of
-  an upgraded site, how a page comes together, and the habits to change.
+  The ideas behind Kalium 5, a first tour of the places you work in, how a page
+  comes together, and the habits to change if you come from Kalium 4.
 ---
 
-# Finding Your Way in Kalium 5
+# A Tour of Kalium 5
 
-Kalium 5 changes how you work with the theme more than it changes how your site looks. This page is for Kalium 4 users. It explains the ideas behind Kalium 5, takes you on a first tour of an upgraded site, shows how a page comes together, and lists the Kalium 4 habits to change.
+This page takes you through Kalium 5: the ideas behind it, the places you work in, and how a page comes together. If you come from Kalium 4, it ends with the habits to change, since Kalium 5 changes how you work with the theme more than how your site looks.
 
-To run the upgrade itself, see [Migrating from Kalium 4 to 5](README.md). For the full list of what moved, see [What Changes in Kalium 5](what-changes.md).
+To upgrade a Kalium 4 site, see [Migrating from Kalium 4 to 5](migrating-from-kalium-4-to-5/README.md). For the full list of what moved, see [What Changes in Kalium 5](migrating-from-kalium-4-to-5/what-changes.md).
 
 ***
 
@@ -20,34 +20,34 @@ In Kalium 4, the header, the blog, the shop and the search results each had a pa
 
 You don't lose your work. The upgrade builds each layout from your Kalium 4 settings, and the templates and cards it creates carry **(4.x)** in their names.
 
-<figure><img src="../../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the layout built in the dock under the preview"><figcaption><p>The blog's archive in Kalium 5: a layout in the Customizer, with the preview above it</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the layout built in the dock under the preview"><figcaption><p>The blog's archive in Kalium 5: a layout in the Customizer, with the preview above it</p></figcaption></figure>
 
 #### One builder everywhere
 
-The same builder lays out the header, the footer, pages, the blog, custom post types, the search page and the store. Once you know it in one place, you know it in all of them. Start with [Builder Anatomy](../../builder/anatomy.md) for the screen, then [How the Builder Works](../../builder/README.md) for the tasks.
+The same builder lays out the header, the footer, pages, the blog, custom post types, the search page and the store. Once you know it in one place, you know it in all of them. Start with [Builder Anatomy](../builder/anatomy.md) for the screen, then [How the Builder Works](../builder/README.md) for the tasks.
 
 #### Exceptions are views and conditions
 
 In Kalium 4, a page that had to look different carried its own settings. In Kalium 5, you describe the exception once and say where it applies:
 
-* **A view** is another layout for the same kind of page, for example an archive layout for one blog category. See [Views](../../builder/views.md).
-* **A custom header or footer** replaces the Global Header or Global Footer on some pages. See [Custom Headers](../../general/header/custom-headers.md).
-* **Display Conditions** decide where a view, a header, a footer or a builder element shows. They're the same rules template parts use. See [Display Conditions](../../template-parts/settings/display-conditions.md).
+* **A view** is another layout for the same kind of page, for example an archive layout for one blog category. See [Views](../builder/views.md).
+* **A custom header or footer** replaces the Global Header or Global Footer on some pages. See [Custom Headers](../general/header/custom-headers.md).
+* **Display Conditions** decide where a view, a header, a footer or a builder element shows. They're the same rules template parts use. See [Display Conditions](../template-parts/settings/display-conditions.md).
 
-For a setting that belongs to one page only, such as its logo or its container width, use the block editor's **Kalium** sidebar. See [Kalium Sidebar](../../other/kalium-sidebar.md).
+For a setting that belongs to one page only, such as its logo or its container width, use the block editor's **Kalium** sidebar. See [Kalium Sidebar](../other/kalium-sidebar.md).
 
 #### Design values live in one place
 
-Colors, fonts, spacing, corners, shadows and timing are **Style Tokens**, in **Appearance** -> **Customize** -> **Styling** -> **Style Tokens**. A setting can follow a token instead of holding its own value, so you change a token once and everything that follows it changes too. Your Kalium 4 Theme Colors are tokens now. See [Style Tokens](../../styling/style-tokens/README.md).
+Colors, fonts, spacing, corners, shadows and timing are **Style Tokens**, in **Appearance** -> **Customize** -> **Styling** -> **Style Tokens**. A setting can follow a token instead of holding its own value, so you change a token once and everything that follows it changes too. Your Kalium 4 Theme Colors are tokens now. See [Style Tokens](../styling/style-tokens/README.md).
 
-Text sizes and fonts for the whole site are in **Styling** -> **Typography**, where Kalium 4's **Font Sizes** went. See [Typography](../../styling/typography.md).
+Text sizes and fonts for the whole site are in **Styling** -> **Typography**, where Kalium 4's **Font Sizes** went. See [Typography](../styling/typography.md).
 
 #### The Customizer styles a feature, Theme Settings switches it
 
 * **Appearance** -> **Customize** decides how your site looks: layouts, colors, typography.
 * **Kalium** -> **Settings** decides which features exist: template parts, custom post types, the portfolio, performance and more. Its settings save at once.
 
-See [Theme Settings](../theme-settings/README.md).
+See [Theme Settings](theme-settings/README.md).
 
 #### Nothing goes live until you publish
 
@@ -55,9 +55,9 @@ Every layout is a Customizer setting. You see each change in the preview, and yo
 
 ***
 
-### A first tour after the upgrade
+### A first tour
 
-Do this on your staging copy, right after the database upgrade finishes.
+On a site upgraded from Kalium 4, take the tour on your staging copy, right after the database upgrade finishes.
 
 #### 1. Start from the page
 
@@ -69,7 +69,7 @@ The Customizer opens the section that styles that part of the page. It works for
 
 #### 2. Look at your header
 
-Your Kalium 4 header is now the **Global Header**, in **Header** -> **Global Header**. Its layout has three fixed rows, **Top**, **Main** and **Bottom**, with your logo, menus and buttons as elements. Each header has its own sticky and transparent behavior, mobile menu and menu panels, in its own settings. See [Header](../../general/header/README.md).
+Your header is the **Global Header**, in **Header** -> **Global Header**. On an upgraded site, it was built from your Kalium 4 header. Its layout has three fixed rows, **Top**, **Main** and **Bottom**, with your logo, menus and buttons as elements. Each header has its own sticky and transparent behavior, mobile menu and menu panels, in its own settings. See [Header](../general/header/README.md).
 
 #### 3. Look at your blog
 
@@ -77,15 +77,15 @@ Your Kalium 4 header is now the **Global Header**, in **Header** -> **Global Hea
 2. Under **Posts Loop**, click **Post Card**. This is the card each post shows in, as a template you edit in the builder.
 3. Go back and open **Single Page**, the layout of each post.
 
-The shop, the search page and pages work the same way, each in its own section. See [Blog](../../post-types/blog/README.md).
+The shop, the search page and pages work the same way, each in its own section. See [Blog](../post-types/blog/README.md).
 
 #### 4. Check your styling
 
-1. Open **Styling** -> **Style Tokens** -> **Colors**. **Color 1** to **Color 8** hold your Kalium 4 Theme Colors.
+1. Open **Styling** -> **Style Tokens** -> **Colors**. **Color 1** to **Color 8** are the site's palette. On an upgraded site, they hold your Kalium 4 Theme Colors.
 2. Open **Styling** -> **Typography** and check the body, heading and button sizes.
 3. Click **Preview Style Guide**, the book icon in the section's title bar. The preview shows your colors, type, links, buttons and forms on one page.
 
-See [Style Guide](../../styling/style-guide.md).
+See [Style Guide](../styling/style-guide.md).
 
 #### 5. Open one page's own settings
 
@@ -93,7 +93,7 @@ See [Style Guide](../../styling/style-guide.md).
 2. Click the **Kalium** icon in the editor's top bar.
 3. Open its panels: **Layout**, **Header**, **Footer** and **Custom CSS**.
 
-This is where Kalium 4's per-page header settings, custom container width and page CSS went. A page starts on **Inherit** in the **Header** and **Footer** panels, which means it follows the site.
+On an upgraded site, this is where Kalium 4's per-page header settings, custom container width and page CSS went. A page starts on **Inherit** in the **Header** and **Footer** panels, which means it follows the site.
 
 #### 6. Visit Theme Settings
 
@@ -111,11 +111,11 @@ When a visitor opens a page, Kalium builds it from these parts, in this order of
 4. **The footer.** Chosen the same way as the header.
 5. **The styling.** Style Tokens, **Styling** settings and each element's own settings decide how it all looks.
 
-So when something on a page isn't what you expect, ask which header, which view and which template parts matched it. [Which header shows](../../general/header/custom-headers.md#which-header-shows) and [Which view shows](../../builder/views.md#which-view-shows) explain the rules.
+So when something on a page isn't what you expect, ask which header, which view and which template parts matched it. [Which header shows](../general/header/custom-headers.md#which-header-shows) and [Which view shows](../builder/views.md#which-view-shows) explain the rules.
 
 ***
 
-### Habits to change
+### Coming from Kalium 4
 
 | In Kalium 4, you... | In Kalium 5, you... |
 | --- | --- |
@@ -130,8 +130,8 @@ So when something on a page isn't what you expect, ask which header, which view 
 | Read the **Status** tab | Open **Tools** -> **Site Health** -> **Info** -> **Kalium Theme**, or the **System Status** card on the Kalium dashboard |
 | Wrote CSS for the theme's own class names | Give the element a class in its **CSS Classes** setting. Converted elements keep their Kalium 4 class names |
 
-[What Changes in Kalium 5](what-changes.md) covers each of these in detail, area by area.
+[What Changes in Kalium 5](migrating-from-kalium-4-to-5/what-changes.md) covers each of these in detail, area by area.
 
-{% content-ref url="what-changes.md" %}
-[what-changes.md](what-changes.md)
+{% content-ref url="migrating-from-kalium-4-to-5/what-changes.md" %}
+[what-changes.md](migrating-from-kalium-4-to-5/what-changes.md)
 {% endcontent-ref %}

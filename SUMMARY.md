@@ -8,6 +8,7 @@
     * [WordPress Installation](getting-started/introduction/before-getting-started/wordpress-installation.md)
     * [Server Requirements](getting-started/introduction/before-getting-started/server-requirements.md)
   * [How To Purchase Kalium](getting-started/introduction/how-to-purchase-kalium.md)
+* [A Tour of Kalium 5](getting-started/a-tour-of-kalium-5.md)
 * [Installation](getting-started/installation/README.md)
   * [Installing theme via WordPress](getting-started/installation/installing-theme-via-wordpress.md)
   * [Installing theme via FTP](getting-started/installation/installing-theme-via-ftp.md)
@@ -15,24 +16,29 @@
   * [Installing a Starter Site](getting-started/installation/importing-a-starter-site.md)
   * [Installing Bundled Plugins](getting-started/installation/installing-required-plugins.md)
   * [Child Theme](getting-started/installation/child-theme.md)
-  * [Updating Kalium](getting-started/installation/updating-kalium.md)
 * [License](getting-started/license/README.md)
   * [Managing Licenses](getting-started/license/managing-licenses.md)
   * [Activation Scope](getting-started/license/activation-scope.md)
   * [Prorating Plan Updates](getting-started/license/prorating-plan-updates.md)
+
+## Theme Admin
+
 * [Dashboard](getting-started/dashboard.md)
 * [Customizer](getting-started/customizer.md)
-* [AI Assistant](getting-started/ai-assistant.md)
-* [Connect Claude or ChatGPT](getting-started/connect-ai-apps.md)
 * [Theme Settings](getting-started/theme-settings/README.md)
   * [Template Parts Settings](getting-started/theme-settings/template-parts.md)
   * [Custom Post Types Settings](getting-started/theme-settings/custom-post-types.md)
   * [Portfolio Settings](getting-started/theme-settings/portfolio.md)
   * [Version Control](getting-started/theme-settings/version-control.md)
   * [White Label](getting-started/theme-settings/white-label.md)
+* [AI Assistant](getting-started/ai-assistant.md)
+  * [Connect Claude or ChatGPT](getting-started/connect-ai-apps.md)
+
+## Upgrading
+
+* [Updating Kalium](getting-started/installation/updating-kalium.md)
 * [Migrating from Kalium 4 to 5](getting-started/migrating-from-kalium-4-to-5/README.md)
   * [What Changes in Kalium 5](getting-started/migrating-from-kalium-4-to-5/what-changes.md)
-  * [Finding Your Way in Kalium 5](getting-started/migrating-from-kalium-4-to-5/finding-your-way.md)
 * [Migrating from Kalium 3 to 4](getting-started/migrating-from-kalium-3-to-4/README.md)
   * [Migrating Automatically](getting-started/migrating-from-kalium-3-to-4/migrating-automatically.md)
   * [Migrating Manually](getting-started/migrating-from-kalium-3-to-4/migrating-manually.md)

@@ -237,4 +237,4 @@ The upgrade carries your Kalium 4 site into Kalium 5's builder layouts and setti
 [what-changes.md](what-changes.md)
 {% endcontent-ref %}
 
-New to how Kalium 5 works? [Finding Your Way in Kalium 5](finding-your-way.md) walks you through it.
+New to how Kalium 5 works? [A Tour of Kalium 5](../a-tour-of-kalium-5.md) walks you through it.
