@@ -215,19 +215,15 @@
 * [Problems After Updating](troubleshooting/after-an-update.md)
 * [Critical Errors and Blank Pages](troubleshooting/critical-errors.md)
 * [Bad Hosting Environment](troubleshooting/bad-hosting-environment.md)
-
-## Display Problems
-
-* [A Setting Isn't Working](troubleshooting/settings-not-applying.md)
-* [Header and Menu Problems](troubleshooting/header-and-menus.md)
-* [Mobile and Responsive Problems](troubleshooting/mobile-problems.md)
-* [Image Problems](troubleshooting/image-problems.md)
-* [Shop Problems](troubleshooting/shop-problems.md)
-
-## Setup and Plugins
-
-* [Starter Site Import Problems](troubleshooting/starter-site-imports.md)
-* [License and Activation Problems](troubleshooting/license-and-activation.md)
-* [Child Theme Problems](troubleshooting/child-theme-problems.md)
-* [Plugin Problems and Conflicts](troubleshooting/plugin-conflicts.md)
-* [Manage Options in Customizer](troubleshooting/manage-options-in-customizer.md)
+* [Display Problems](troubleshooting/display-problems.md)
+  * [A Setting Isn't Working](troubleshooting/settings-not-applying.md)
+  * [Header and Menu Problems](troubleshooting/header-and-menus.md)
+  * [Mobile and Responsive Problems](troubleshooting/mobile-problems.md)
+  * [Image Problems](troubleshooting/image-problems.md)
+  * [Shop Problems](troubleshooting/shop-problems.md)
+* [Setup and Plugins](troubleshooting/setup-and-plugins.md)
+  * [Starter Site Import Problems](troubleshooting/starter-site-imports.md)
+  * [License and Activation Problems](troubleshooting/license-and-activation.md)
+  * [Child Theme Problems](troubleshooting/child-theme-problems.md)
+  * [Plugin Problems and Conflicts](troubleshooting/plugin-conflicts.md)
+  * [Manage Options in Customizer](troubleshooting/manage-options-in-customizer.md)

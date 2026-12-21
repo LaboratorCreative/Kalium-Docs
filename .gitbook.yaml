@@ -61,3 +61,13 @@ redirects:
   troubleshooting/child-theme-problems: troubleshooting/child-theme-problems.md
   troubleshooting/plugin-conflicts: troubleshooting/plugin-conflicts.md
   troubleshooting/manage-options-in-customizer: troubleshooting/manage-options-in-customizer.md
+  display-problems/settings-not-applying: troubleshooting/settings-not-applying.md
+  display-problems/header-and-menus: troubleshooting/header-and-menus.md
+  display-problems/mobile-problems: troubleshooting/mobile-problems.md
+  display-problems/image-problems: troubleshooting/image-problems.md
+  display-problems/shop-problems: troubleshooting/shop-problems.md
+  setup-and-plugins/starter-site-imports: troubleshooting/starter-site-imports.md
+  setup-and-plugins/license-and-activation: troubleshooting/license-and-activation.md
+  setup-and-plugins/child-theme-problems: troubleshooting/child-theme-problems.md
+  setup-and-plugins/plugin-conflicts: troubleshooting/plugin-conflicts.md
+  setup-and-plugins/manage-options-in-customizer: troubleshooting/manage-options-in-customizer.md
