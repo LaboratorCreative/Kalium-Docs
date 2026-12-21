@@ -215,7 +215,7 @@ The **Image** template shows it on desktops alone. Change the column's **Visible
 
 <details>
 
-<summary>My child theme's `myaccount/my-account.php` no longer loads.</summary>
+<summary>My child theme's <code>myaccount/my-account.php</code> no longer loads.</summary>
 
 **Account Layout** prints in its place while **Layout Builder** is on. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**. A child theme's `myaccount/form-login.php` still loads: the **Login/Register Form** shows it.
 

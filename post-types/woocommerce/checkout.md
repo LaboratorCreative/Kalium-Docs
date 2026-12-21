@@ -203,7 +203,7 @@ They show only to visitors who aren't logged in, and only while **Enable log-in 
 
 <details>
 
-<summary>My child theme's `checkout/form-checkout.php` no longer loads.</summary>
+<summary>My child theme's <code>checkout/form-checkout.php</code> no longer loads.</summary>
 
 The layout prints in its place while **Layout Builder** is on. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**. Turn **Layout Builder** off to use your copy.
 

@@ -151,7 +151,7 @@ Check **Placement**. Empty means it never loads. Set it to **Enqueue Scripts**.
 
 <details>
 
-<summary>My JavaScript says `kalium` is not defined.</summary>
+<summary>My JavaScript says <code>kalium</code> is not defined.</summary>
 
 The snippet is placed at **Enqueue Scripts**, before the theme's API is available. Change its **Placement** to **WP Footer**.
 
@@ -167,7 +167,7 @@ Something more specific is overriding them. This is normal CSS behavior rather t
 
 <details>
 
-<summary>My JavaScript throws an error about `$`.</summary>
+<summary>My JavaScript throws an error about <code>$</code>.</summary>
 
 Add `jquery` to **Dependencies**, or write `jQuery` in full instead of `$`.
 

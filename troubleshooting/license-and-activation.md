@@ -104,7 +104,7 @@ The message reads "Activate the theme license to revert to another version." Act
 
 <details>
 
-<summary>The theme folder isn't named kalium</summary>
+<summary>The theme folder isn't named <code>kalium</code></summary>
 
 Every release unpacks to a folder called `kalium`. If yours is named otherwise, for example `kalium-1` after a second upload, rename it to `kalium` by FTP. A child theme's `Template:` line must name the new folder too. See [Child Theme Problems](child-theme-problems.md).
 
@@ -112,7 +112,7 @@ Every release unpacks to a folder called `kalium`. If yours is named otherwise, 
 
 <details>
 
-<summary>The theme folder contains a .git folder</summary>
+<summary>The theme folder contains a <code>.git</code> folder</summary>
 
 Installing a version would delete the folder along with its repository, so Version Control stays disabled. Switch versions with Git instead.
 

@@ -206,7 +206,7 @@ With **Layout Builder** off, the views are hidden, and WooCommerce shows the pag
 
 <details>
 
-<summary>My child theme's `cart/cart.php` no longer loads.</summary>
+<summary>My child theme's <code>cart/cart.php</code> no longer loads.</summary>
 
 The layout prints in its place while **Layout Builder** is on. **Tools** -> **Site Health** -> **Info** lists such files under **Kalium Theme**, as **Child theme templates not used**. Turn **Layout Builder** off to use your copy, or rebuild its changes in the layout.
 

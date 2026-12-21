@@ -93,7 +93,7 @@ If you're here because you want to extend Kalium rather than automate it, the co
 
 <details>
 
-<summary>wp: command not found</summary>
+<summary><code>wp: command not found</code></summary>
 
 WP-CLI isn't installed, or isn't on your path. Check with your host.
 
@@ -101,7 +101,7 @@ WP-CLI isn't installed, or isn't on your path. Check with your host.
 
 <details>
 
-<summary>'kalium' is not a registered wp command</summary>
+<summary><code>'kalium' is not a registered wp command</code></summary>
 
 The Kalium theme isn't active on that site, or you're running the command from outside the WordPress installation. Change to the site's root folder first.
 
