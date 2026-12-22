@@ -34,7 +34,7 @@ An attribute's **Type**, set in **Products** -> **Attributes**, decides how its 
 | Type | Its values show as |
 | --- | --- |
 | **Text** | Buttons with the value's name, or WooCommerce's dropdown while **Text Attributes** is **Dropdown** |
-| **Color / image** | The value's color, two colors split on the diagonal, or its image. A value with none of these shows as a button |
+| **Color / image** | The value's color, up to four colors split into slices, or its image. A value with none of these shows as a button |
 
 A custom attribute, added on the product itself rather than in **Products** -> **Attributes**, is a Text attribute.
 
@@ -65,10 +65,10 @@ Each time you click **Update** on a **Color / image** attribute, its values name
 2. Click a value to edit it, or fill in a new one on the left.
 3. In **Swatch type**, pick **Color** or **Image**.
 4. Set the **Color value**, or choose the **Image value**.
-5. For a value with two colors, also set **Second color**. Its swatch shows both, split on the diagonal.
+5. For a value with more than one color, click **Add color** under **More colors** for each one, up to three. Two colors split the swatch on the diagonal, three into three pie slices and four into quarters, with **Color value** at the top left. To take a color away, click the **×** beside it.
 6. Click **Update**, or the add button for a new value.
 
-<figure><img src="../../../.gitbook/assets/swatches-value-edit.png" alt="The edit form of a two-color value: Swatch type set to Color, marked 3, Color value, marked 4, Second color, marked 5, and the Update button, marked 6"><figcaption><p>Editing a value of the Color attribute</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-value-edit.png" alt="The edit form of a two-color value: Swatch type set to Color, marked 3, Color value, marked 4, the first of More colors, marked 5, with the Add color button below it, and the Update button, marked 6"><figcaption><p>Editing a value of the Color attribute</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
