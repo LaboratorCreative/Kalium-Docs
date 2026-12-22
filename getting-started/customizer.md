@@ -38,7 +38,7 @@ Kalium's options sit in three groups:
 
 **General Options**
 
-* **General**: Brand, Social Icons, Image Placeholder, Media, Lightbox Settings, Custom JavaScript, Scroll to Top and Maintenance Mode
+* **General**: Brand, Social Icons, Image Placeholder, Media, Lightbox Settings, Custom JavaScript, Scroll to Top, Page Transitions and Maintenance Mode
 * **Styling**: Style Tokens, Colors, Typography, Links, Buttons, Forms, Layout and Site Frame
 * **Header** and **Footer**: the Global Header and Global Footer, and any custom headers and footers you add
 * **Sidebars**

@@ -194,6 +194,7 @@
 * [Image Placeholder](other/image-placeholder.md)
 * [Lightbox](other/lightbox.md)
 * [Maintenance Mode](other/maintenance-mode.md)
+* [Page Transitions](other/page-transitions.md)
 * [Scroll to Top](other/scroll-to-top.md)
 * [Social Icons](other/social-icons.md)
 * [Video and Audio](other/video-and-audio.md)

@@ -40,4 +40,6 @@ These options set the look of the frame, and the preview shows each change as yo
 
 **Width** can follow a **Border Width** token, and **Radius** a **Radius** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
 
+With [Page Transitions](../other/page-transitions.md) on, the frame stays in place from page to page and its entrance animation doesn't play again on the next page.
+
 <figure><img src="../.gitbook/assets/site-frame-options.png" alt="The Site Frame section with Color, Width, Radius, Animation, Duration, Delay and Visible On, and the frame around the site in the preview"><figcaption><p>Styling -> Site Frame</p></figcaption></figure>

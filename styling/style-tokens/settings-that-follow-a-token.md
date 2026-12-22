@@ -12,7 +12,7 @@ Many settings can take a style token in place of a typed value, and then change 
 
 ### Which settings take a token
 
-* **Sizes, spacing, corners, borders, shadows and durations** in the Customizer, for example a padding, a gap, a **Border Radius**, a **Border Width**, a **Box Shadow** or a panel's Animation **Delay**. You find them in **Styling** (Buttons, Forms, Layout, Site Frame), in **Sidebars**, **Scroll to Top** and **Image Placeholder**, in the header and its menu panels, in WooCommerce's Mini Cart and Product Badges, and in Portfolio. These have a **Use a token** button beside their label.
+* **Sizes, spacing, corners, borders, shadows and durations** in the Customizer, for example a padding, a gap, a **Border Radius**, a **Border Width**, a **Box Shadow** or a panel's Animation **Delay**. You find them in **Styling** (Buttons, Forms, Layout, Site Frame), in **Sidebars**, **Scroll to Top**, **Page Transitions** and **Image Placeholder**, in the header and its menu panels, in WooCommerce's Mini Cart and Product Badges, and in Portfolio. These have a **Use a token** button beside their label.
 * **Typography settings**, in **Styling** -> **Typography**: each row of **Font Family**, **Weight**, **Font Size**, **Line Height** and **Letter Spacing** has its own **Use a token** button. **Base Font**'s **Font Size** is the exception.
 * **Builder elements**: **Margin**, **Padding**, **Border Radius**, **Box Shadow** and the Hover **Duration**, plus many elements' own gaps, paddings, radii, shadows and sizes. See [Element Settings](../../builder/element-settings.md).
 * **Colors**: every color picker shows the **Colors** tokens as its first row of swatches (see [Colors follow a token too](#colors-follow-a-token-too)).
@@ -87,6 +87,7 @@ Some settings start on the token the theme itself uses. Their field opens in tok
 | **Off-Canvas Top Menu** -> **Padding** | Spacing **XL**, above and below |
 | **Fullscreen Menu** -> Animation **Delay** | Durations **Fast** |
 | **Off-Canvas Side Menu** -> Animation **Delay** | Durations **Slow** |
+| **Page Transitions** -> **Duration** | Durations **Slow** |
 
 When you switch one of these to a value, the empty field shows the token's value as a hint, for example 20 for Spacing **M**. On **Border Radius** and a panel's **Padding**, a side you leave empty beside one you set keeps the token.
 
@@ -104,4 +105,4 @@ Related pages:
 
 * [Buttons](../buttons.md), [Forms](../forms.md) and [Sidebar Styles](../../general/sidebars/sidebar-styles.md)
 * [Menu Panels](../../general/header/menu-panels.md) and [Mobile Menu](../../general/header/mobile-menu.md)
-* [Scroll to Top](../../other/scroll-to-top.md) and [Image Placeholder](../../other/image-placeholder.md)
+* [Scroll to Top](../../other/scroll-to-top.md), [Page Transitions](../../other/page-transitions.md) and [Image Placeholder](../../other/image-placeholder.md)
