@@ -108,6 +108,7 @@ A card is a list of elements, from top to bottom. To put elements side by side, 
 | **Sale Badge** | The product's badge |
 | **Description** | The product's short description |
 | **Category** | The product's categories or tags |
+| **Brand** | The product's brands, as logos, names or both |
 | **Attribute** | One of the product's attributes |
 | **Wishlist** | An add to wishlist button or link. It's grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH WooCommerce Wishlist plugin is active |
 | **Swatches** | The product's colors or images, each a link to the product with that value picked |
@@ -165,6 +166,17 @@ It shows nothing in **Catalog Mode**.
 * **Taxonomy**: **Categories** or **Tags**.
 * **Separator**, **Text Before** and **Text After**.
 
+#### Brand
+
+The brands come from **Products** -> **Brands**, and the logo is the brand's **Thumbnail** there.
+
+* **Show**: **Logo** (the default), **Name** or **Logo and Name**. A brand without a logo shows its name.
+* **Logo Width** (per device): 100px when empty.
+* **Link to Brand**: links to the brand's archive. On by default.
+* On the **Style** tab, **Color**: **Normal** and **Hover**. It shows with **Name** or **Logo and Name**.
+
+A product with several brands shows them all, and a product without a brand shows nothing. No template includes the element, so add it yourself.
+
 #### Attribute
 
 * **Product Attribute**: one of the store's attributes, or **Custom Attribute** by name.
@@ -184,7 +196,7 @@ It's grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Sho
 
 #### Swap on Hover
 
-Holds two of **Title**, **Category**, **Price**, **Add to Cart** and **Attribute**. The first shows, and the second takes its place on hover.
+Holds two of **Title**, **Category**, **Brand**, **Price**, **Add to Cart** and **Attribute**. The first shows, and the second takes its place on hover.
 
 * **Swap On**: **Product Hover** (anywhere on the card) or **Element Hover** (on the element itself).
 * **Swap Animation**: **Swap** or **Fade**.

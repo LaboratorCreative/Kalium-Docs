@@ -86,7 +86,7 @@ Kalium builds the trail from the page being viewed:
 
 On the front page, the trail is the home page alone.
 
-The store uses the same trail. A product, product category or product tag always includes the shop page.
+The store uses the same trail. A product, product category or product tag always includes the shop page. A product's trail goes through its category, and shows its brand only when it has no category.
 
 #### Structured data
 

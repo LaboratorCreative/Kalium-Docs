@@ -79,6 +79,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Product Price** | The price |
 | **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
 | **Wishlist** | The button that saves the product to the wishlist. It shows while **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](general-settings/wishlist.md) |
+| **Brand** | The product's brands, as logos, names or both |
 | **Product Meta** | The SKU, categories, brands and tags |
 | **Product Share** | Links that share the product |
 | **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with Custom Tabs of your own and the tabs plugins add |
@@ -189,6 +190,12 @@ See [Post Navigation](../blog/single-page.md#post-navigation) for the rest.
 No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md#add-to-cart-behavior).
 
 A variable product's options show as buttons, colors and images while **Swatches** is on in **Kalium** -> **Settings** -> **Shop**. See [Swatches](general-settings/swatches.md).
+
+#### Brand
+
+The same options as the product card's **Brand**: **Show**, **Logo Width**, **Link to Brand** and **Color**. See [Product Card](product-catalog/product-card.md#brand). No template includes it, so add it yourself.
+
+**Product Meta** lists the brands too. Turn off its **Brands** so they don't show twice.
 
 #### Product Meta
 
