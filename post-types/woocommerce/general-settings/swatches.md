@@ -93,18 +93,28 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 {% endtab %}
 
 {% tab title="Style" %}
-<figure><img src="../../../.gitbook/assets/swatches-customizer-style.png" alt="The Swatches section's Style tab, with Shape set to Circle, Size at 30px, Image Size at 50px, Ring Spacing at 1px, Selected Color, and the Normal and Selected colors under Buttons"><figcaption><p>WooCommerce -> General Settings -> Swatches -> Style</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-customizer-style.png" alt="The Swatches section's Style tab, with Shape set to Circle, Size at 30px and Image Size at 50px under Colors & Images, Style set to Solid, Width at 2px, Spacing at 1px and Color under Ring, and the Normal and Selected colors under Buttons"><figcaption><p>WooCommerce -> General Settings -> Swatches -> Style</p></figcaption></figure>
+
+**Colors & Images**
 
 * **Shape**: the outline of colors and images, **Circle** (the default) or **Square**. **Square** takes the theme's border radius.
 * **Size**: the size of colors on the product page, 30px by default.
 * **Image Size**: the size of images on the product page, 50px by default. An attribute that shows any image uses this size for all its values.
-* **Ring Spacing**: the space between a color or image and the ring around it, 1px by default.
-* **Selected Color**: the ring around the chosen color or image. It follows the text color by default.
-* **Buttons**: the **Normal** and **Selected** colors of buttons, each with **Text**, **Background** and **Border**.
+
+**Ring**, the outline around the chosen color or image
+
+* **Style**: **Solid** (the default), **Dashed** or **Dotted**.
+* **Width**: 2px by default. Product cards use half of it, at least 1px.
+* **Spacing**: the space between the swatch and its ring, 1px by default.
+* **Color**: follows the text color by default.
+
+**Buttons**
+
+* **Normal** and **Selected**: the colors of buttons, each with **Text**, **Background** and **Border**.
 {% endtab %}
 {% endtabs %}
 
-**Shape**, **Ring Spacing** and **Selected Color** apply to product cards too. A card's swatches take their size from the element's **Size**.
+**Shape** and the **Ring** options apply to product cards too. A card's swatches take their size from the element's **Size**.
 
 ***
 
