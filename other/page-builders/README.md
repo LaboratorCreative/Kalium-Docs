@@ -58,7 +58,7 @@ All three builders get **Portfolio Items**, **Blog Posts** and **Content Section
 A grid of portfolio items, with the layout and filter choices of a portfolio page. It's offered only while **Portfolio Extension** is on, in **Kalium** -> **Settings** -> **Portfolio**.
 
 **Blog Posts**\
-A grid of posts. You choose which posts, how many, the **Card Template** each post uses, and the columns.
+A grid of posts. You choose which posts, how many, the **Card Template** each post uses, and the columns. The block shows them as a carousel too: see [The Blog Posts block](block-editor.md#the-blog-posts-block).
 
 **Content Section**\
 Places a template part of type **Section** in the page. It's offered only while **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts**.

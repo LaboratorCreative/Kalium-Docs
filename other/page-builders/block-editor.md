@@ -22,7 +22,7 @@ Kalium adds six blocks to the inserter, in a category named **Kalium**.
 <figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Blog Posts, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
 **Blog Posts**\
-A grid of posts. The **Layout** panel sets the **Card Template**, **Columns** and **Gap (px)** per device, and **Masonry Mode**. The **Query** panel picks which posts show. **Card Template** lists **Same as Blog Archive**, the built-in Post Card templates and your own. See [Post Card](../../post-types/blog/post-card.md).
+A grid or a carousel of posts, each in a Blog Post Card. See [The Blog Posts block](#the-blog-posts-block) below.
 
 **Portfolio Items**\
 A grid of portfolio items, with the layout, column, heading, filter and pagination choices of a portfolio page. It's offered only while **Portfolio Extension** is on, in **Kalium** -> **Settings** -> **Portfolio**.
@@ -42,6 +42,53 @@ Slides that visitors swipe or step through, each holding any blocks. See [The Ca
 {% hint style="info" %}
 The **Kalium** category takes the theme's name. On a white-labeled site, it carries the name set in **White Label**.
 {% endhint %}
+
+***
+
+### The Blog Posts block
+
+The block lists posts on any page, as a grid or a carousel. Each post shows in a Blog Post Card.
+
+#### Layout
+
+**Layout** panel:
+
+* **View**: **Grid** or **Carousel**.
+* **Card Template**: **Same as Blog Archive**, the built-in Post Card templates and your own. Cards are designed in **Appearance** -> **Customize** -> **Blog** -> **Archive Page** -> **Post Card**. See [Post Card](../../post-types/blog/post-card.md).
+* **Columns** (per device), named **Slides to Show** for a carousel: from 1 to 6. A tablet left unset shows up to 2 and a phone 1.
+* **Gap** (per device): the space between the cards in pixels, from 0 to 100. Hidden for a carousel that fades one slide into the next.
+* **Masonry Mode**, for a grid with more than one column: cards of different heights pack into columns, with no empty space below the shorter ones.
+* **Show Part of the Next Slide** and **Adapt Height to the Slide**, for a carousel.
+
+#### Carousel
+
+With **View** on **Carousel**, the cards are slides that visitors swipe, drag or step through. The block adds the **Navigation** and **Motion** panels, the **Arrows and Pagination** panel on the **Styles** tab and **Carousel Label** in the **Advanced** panel. They work as in [The Carousel block](#the-carousel-block), except that **Position** starts on **Below**, so the arrows don't cover the cards' images.
+
+#### Query
+
+**Query** panel:
+
+* **Categories**, **Tags** and **Authors**: show only their posts.
+* **Include Posts** and **Exclude Posts**: pick posts to show, or to leave out.
+* **Posts Per Page**: from 1 to 100, **12** by default. At 100, **Show All Posts** lists every post.
+* **Offset**: posts skipped from the start of the list.
+* **Ignore Sticky Posts**: sticky posts keep their own place in the order.
+* **Exclude Current Post**: leaves out the post the block shows on.
+* **Order By** and **Sort Order**.
+
+#### More Link
+
+**More Link** panel:
+
+* **Link**: puts a button below the posts, such as one to the blog page. Without a link there is no button.
+* **Button Text**: the button reads **Show more** until you set a text.
+* **Open in New Tab**.
+
+**Button Text** and **Open in New Tab** show once **Link** is set.
+
+The block also takes **Wide** and **Full** alignment, a background, a border, padding and a margin.
+
+In the editor the posts are a preview: their links don't open, and a carousel's arrows don't respond there.
 
 ***
 
