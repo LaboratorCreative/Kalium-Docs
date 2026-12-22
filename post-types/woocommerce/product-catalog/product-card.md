@@ -40,18 +40,18 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 {% tab title="Grid templates" %}
 | Template | What it shows |
 | --- | --- |
-| **London** | The image with the wishlist button (on hover) and the sale badge on it, then the title, category and price. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
-| **Paris** | The image with **Add to Cart** and the wishlist button on it on hover, then the title, price and sale badge. The description shows on hover. |
+| **London** | The image with the wishlist button (on hover) and the sale badge on it, then the title, category, price and swatches. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
+| **Paris** | The image with **Add to Cart** and the wishlist button on it on hover, then the title, price, sale badge and swatches. The description shows on hover. |
 | **Berlin** | The image with the sale badge, title, price and **Add to Cart** on it on hover. |
 | **Madrid** | The image with the title, category and sale badge on its top, and the price and an **Add to Cart** link on its bottom on hover. |
-| **Rome** | The image, then the title, price, sale badge and **Add to Cart**. |
-| **Istanbul** | The image, showing the second image on hover, with the sale badge. Below, the title and price beside an **Add to Cart** link. |
-| **Brussels** | The image with the sale badge, then the title and category, and the price that turns into an **Add to Cart** link on hover. |
-| **Vienna** | The image, showing the second image on hover, with **Add to Cart** and wishlist links on it on hover. Below, the title and price. |
+| **Rome** | The image, then the title, price, swatches, sale badge and **Add to Cart**. |
+| **Istanbul** | The image, showing the second image on hover, with the sale badge. Below, the title, price and swatches beside an **Add to Cart** link. |
+| **Brussels** | The image with the sale badge, then the title and category, the price that turns into an **Add to Cart** link on hover, and the swatches. |
+| **Vienna** | The image, showing the second image on hover, with **Add to Cart** and wishlist links on it on hover. Below, the title, price and swatches. |
 | **Stockholm** | The image with the title, category, price and an **Add to Cart** link on it on hover. |
-| **Prague** | The image with the wishlist button and **Add to Cart** on it on hover, and the sale badge. Below, the title, category and price. |
+| **Prague** | The image with the wishlist button and **Add to Cart** on it on hover, and the sale badge. Below, the title, category, price and swatches. |
 | **Copenhagen** | The image with the title on it, and the price that turns into an **Add to Cart** link on hover. |
-| **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist button on hover. Below, the title and category beside the price. |
+| **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist button on hover. Below, the title and category beside the price, then the swatches. |
 {% endtab %}
 
 {% tab title="List templates" %}
@@ -64,6 +64,8 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 | **Pristina** | The image, showing the second image on hover, beside the title, category, an attribute, the sale badge, and the price that turns into an **Add to Cart** link on hover. |
 {% endtab %}
 {% endtabs %}
+
+The swatches show on a variable product with two or more colors or images. See [Swatches](../general-settings/swatches.md#on-product-cards).
 
 What shows on hover on desktop shows all the time on tablets and phones.
 
@@ -108,6 +110,7 @@ A card is a list of elements, from top to bottom. To put elements side by side, 
 | **Category** | The product's categories or tags |
 | **Attribute** | One of the product's attributes |
 | **Wishlist** | An add to wishlist button or link. It needs the YITH WooCommerce Wishlist plugin, and is grayed out without it |
+| **Swatches** | The product's colors or images, each a link to the product with that value picked |
 | **Swap on Hover** | Two elements, the second taking the first's place on hover |
 | **Hover Block** | Elements with a layer that appears behind them on hover |
 
@@ -170,6 +173,14 @@ It shows nothing in **Catalog Mode**.
 #### Wishlist
 
 The same options as **Add to Cart**, for the wishlist button.
+
+#### Swatches
+
+* **Attribute**: **First Color / Image Attribute** (the default), or one of the store's attributes.
+* **Limit**: how many values show before a **+N** link, 5 by default.
+* On the **Style** tab, **Size**: the size of the swatches, 20px by default.
+
+It's grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. What it shows, and how it previews a value's image, is on [Swatches](../general-settings/swatches.md#on-product-cards).
 
 #### Swap on Hover
 

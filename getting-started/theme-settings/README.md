@@ -6,7 +6,7 @@ description: >-
 
 # Theme Settings
 
-This page explains what belongs in **Kalium** -> **Settings** rather than the Customizer, lists its nine sections, and covers the usual reasons a menu or screen goes missing.
+This page explains what belongs in **Kalium** -> **Settings** rather than the Customizer, lists its sections, and covers the usual reasons a menu or screen goes missing.
 
 **The Customizer**, **Appearance** -> **Customize**, decides how your site _looks_. Colors, fonts, header layout, the shop grid.
 
@@ -18,13 +18,14 @@ Settings on this screen save as soon as you change them. There is no Save button
 
 ***
 
-### The nine sections
+### The sections
 
 | Section               | What it controls                                                                           |
 | --------------------- | ------------------------------------------------------------------------------------------ |
 | **Template Parts**    | Whether the Template Parts system is available, and how Snippets are stored and guarded    |
 | **Custom Post Types** | Which post types from plugins or custom code get Kalium layouts, widget areas and features |
 | **Portfolio**         | The portfolio module, and which post types use it                                          |
+| **Shop**              | The wishlist and its page, and swatches. Shown while WooCommerce is active                 |
 | **Typography**        | Whether fonts load and how, the font editor defaults, and where fonts are stored           |
 | **Performance**       | Which theme and WordPress scripts and styles load, and JPEG image quality                  |
 | **Integrations**      | The Google Maps API key and the Slider Revolution 7 option                                 |
@@ -80,6 +81,12 @@ To connect Claude, ChatGPT or Codex to your site with **MCP**, follow the steps 
 [integrations.md](../../other/integrations.md)
 {% endcontent-ref %}
 
+**Shop** shows while WooCommerce is active. Its **Swatches** switch is covered with the store's swatches:
+
+{% content-ref url="../../post-types/woocommerce/general-settings/swatches.md" %}
+[swatches.md](../../post-types/woocommerce/general-settings/swatches.md)
+{% endcontent-ref %}
+
 ***
 
 ### Why a menu or a screen might be missing
@@ -107,6 +114,14 @@ When part of the Kalium admin seems to be missing, the cause is usually a settin
 <summary>A custom post type has no Customizer screens.</summary>
 
 **Custom Post Types Extension** is off, or that post type's **Manage** switch is off.
+
+</details>
+
+<details>
+
+<summary>Products show dropdowns, not swatches.</summary>
+
+**Swatches** is off under Shop. A site updated from Kalium 4 starts with it off.
 
 </details>
 

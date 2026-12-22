@@ -1,12 +1,12 @@
 ---
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
-  plugin output, columns, product galleries and sticky boxes.
+  plugin output, columns, product galleries, swatches and sticky boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -169,6 +169,22 @@ The sizes the gallery loads come from WooCommerce's **Product Images**, not the 
 
 {% content-ref url="../post-types/woocommerce/product-page.md" %}
 [product-page.md](../post-types/woocommerce/product-page.md)
+{% endcontent-ref %}
+
+***
+
+### Products show dropdowns, not swatches
+
+**Check first, in order:**
+
+1. **Is Swatches on?** **Kalium** -> **Settings** -> **Shop** -> **Swatches**. A site updated from Kalium 4 starts with it off.
+2. **Is Text Attributes set to Dropdown?** **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Swatches**. It applies to Text attributes only.
+3. **Is a swatches plugin active?** Kalium doesn't check for one, so turn **Swatches** off to use it.
+
+A color shows as a button with its name when the value has no color or image, or when its attribute's **Type** isn't **Color / image**, which needs WooCommerce 10.9 or later. On the shop, a card shows swatches only if its template holds a **Swatches** element, as eight of the Grid templates do.
+
+{% content-ref url="../post-types/woocommerce/general-settings/swatches.md" %}
+[swatches.md](../post-types/woocommerce/general-settings/swatches.md)
 {% endcontent-ref %}
 
 ***

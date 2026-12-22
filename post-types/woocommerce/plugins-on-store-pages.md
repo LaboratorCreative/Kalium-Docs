@@ -173,6 +173,12 @@ Kalium supports the YITH WooCommerce Wishlist plugin:
 
 ***
 
+### Swatch plugins
+
+Kalium shows a variable product's options as buttons, colors and images while **Swatches** is on in **Kalium** -> **Settings** -> **Shop**. It doesn't check for a swatches plugin, so turn **Swatches** off to use one. Products then show only the plugin's swatches. See [Swatches](general-settings/swatches.md).
+
+***
+
 ### Common questions
 
 <details>

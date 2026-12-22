@@ -97,7 +97,7 @@ For each product type, see WooCommerce's own documentation:
 
 WooCommerce's own settings, in **WooCommerce** -> **Settings**, run the store: payments, shipping, taxes and emails. How the store looks is set in **Appearance** -> **Customize** -> **WooCommerce**, which lists:
 
-* [**General Settings**](general-settings/README.md): store-wide options, the [Mini Cart](general-settings/mini-cart.md), [Product Badge](general-settings/product-badges.md), [Free Shipping Bar](general-settings/free-shipping-bar.md) and [Checkout Steps](general-settings/checkout-steps.md). It also opens WooCommerce's [Product Images](product-images.md), **Checkout** and [Store Notice](store-notice.md).
+* [**General Settings**](general-settings/README.md): store-wide options, the [Mini Cart](general-settings/mini-cart.md), [Product Badge](general-settings/product-badges.md), [Free Shipping Bar](general-settings/free-shipping-bar.md), [Swatches](general-settings/swatches.md) and [Checkout Steps](general-settings/checkout-steps.md). It also opens WooCommerce's [Product Images](product-images.md), **Checkout** and [Store Notice](store-notice.md).
 * [**Product Catalog**](product-catalog/README.md): the shop page, product search and product archives, laid out in **Catalog Layout**, with the [product cards](product-catalog/product-card.md) and the [Category Card](product-catalog/category-card.md).
 * [**Product Page**](product-page.md): each product's page, laid out in **Product Page Layout**.
 * [**Cart**](cart.md): the **Cart Page**, and the **Empty Cart Page** shown while the cart is empty.

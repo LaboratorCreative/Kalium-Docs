@@ -35,6 +35,7 @@ Most Kalium 4 settings stay stored after the upgrade, unread. Templates and card
 * **A Cart or Checkout page built with WooCommerce's blocks keeps them.** The upgrade turns **Layout Builder** off for that page, as it does for a page with no WooCommerce shortcode.
 * **The Product Catalog's Gap goes into each layout's product lists.** Lists outside the layouts, such as a `[products]` shortcode's, take it from Additional CSS, in a block marked `/* Kalium 4 Shop Gap */`.
 * **The Free Shipping Bar's Locations to Show is gone.** The upgrade places a **Free Shipping Bar** element in each layout where the bar showed.
+* **Swatches starts off.** Kalium 5 can show a variable product's options as buttons, colors and images. An updated site keeps WooCommerce's dropdowns until you turn on **Swatches** in **Kalium** -> **Settings** -> **Shop**. See [Swatches](../../post-types/woocommerce/general-settings/swatches.md).
 
 ### Search Page
 

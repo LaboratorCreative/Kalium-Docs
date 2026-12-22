@@ -295,7 +295,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product cards" %}
-**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Attribute, Wishlist, Swap on Hover and Hover Block. **Wishlist** needs the YITH Wishlist plugin. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Attribute, Wishlist, Swatches, Swap on Hover and Hover Block. **Wishlist** needs the YITH Wishlist plugin. **Swatches** is grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 {% endtab %}
 
 {% tab title="Category Card" %}
@@ -330,6 +330,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtabs %}
 
 * **Free Shipping Bar:** see [Free Shipping Bar](../post-types/woocommerce/general-settings/free-shipping-bar.md).
+* **Swatches:** see [Swatches](../post-types/woocommerce/general-settings/swatches.md).
 * **Checkout Steps:** see [Checkout Steps](../post-types/woocommerce/general-settings/checkout-steps.md).
 * **WooCommerce Hook:** see [Plugins on Store Pages](../post-types/woocommerce/plugins-on-store-pages.md).
 

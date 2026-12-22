@@ -186,6 +186,8 @@ See [Post Navigation](../blog/single-page.md#post-navigation) for the rest.
 
 No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [General Settings](general-settings/README.md).
 
+A variable product's options show as buttons, colors and images while **Swatches** is on in **Kalium** -> **Settings** -> **Shop**. See [Swatches](general-settings/swatches.md).
+
 #### Product Meta
 
 Four switches, all on by default: **SKU**, **Categories**, **Brands** and **Tags**. With nothing to show, it takes no room.
