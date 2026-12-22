@@ -81,7 +81,7 @@ A column stacks its elements from top to bottom. To lay them side by side, set t
 | --- | --- |
 | **Core** | **Row**, **Group**, **Heading**, **Text**, **Image**, **Button**, **Breadcrumb**, **Social Icons**, **Search**, **Section**, **Widget Area**, **Date** |
 | **Site** | **Logo**, **Menu**, **Language Switcher** |
-| **Shop** | **My Account**, **Cart Totals**, **Cart** |
+| **Shop** | **My Account**, **Cart Totals**, **Cart**, **Wishlist** |
 
 * **Menu Trigger** isn't offered in the footer. The menu panels open from the header.
 * **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active, and the **Shop** elements until WooCommerce is.

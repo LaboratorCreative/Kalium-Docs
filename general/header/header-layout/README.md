@@ -58,7 +58,7 @@ The **Top Row** is styled for a top bar:
 
 * Its text is smaller than the rest of the header.
 * A **Button** in it is small.
-* The icons of **Search**, **Cart** and **My Account** take the row's text size, unless you set their own **Icon Size**.
+* The icons of **Search**, **Cart**, **Wishlist** and **My Account** take the row's text size, unless you set their own **Icon Size**.
 
 #### Choose the devices it shows on
 
@@ -120,7 +120,7 @@ Click the cog on a row's title bar to open its settings. A header row has the se
 {% endtab %}
 
 {% tab title="Style" %}
-* **Colors**: **Text**, **Headings**, **Links**, and **Menu Links**, with **Normal**, **Hover** and **Active**. **Menu Links** colors the **Menu**, **Language Switcher**, **Cart** and **My Account** elements in the row, unless an element sets its own colors.
+* **Colors**: **Text**, **Headings**, **Links**, and **Menu Links**, with **Normal**, **Hover** and **Active**. **Menu Links** colors the **Menu**, **Language Switcher**, **Cart**, **Wishlist** and **My Account** elements in the row, unless an element sets its own colors.
 * **Background**: a color, gradient or image, per device.
 * **Sticky Header**: the row's look while the header is stuck: **Background Color**, **Text**, **Links**, **Menu Links**, **Border Bottom**, **Box Shadow**, **Padding** and **Shrink**. Shown only while the header's **Sticky Header** is on. See [Sticky Header](../sticky-header.md).
 * **Transparent Header**: the row's look while the header is transparent: **Background**, **Text**, **Links**, **Menu Links** and **Border**. Shown only while the header's **Transparent Header** is on. See [Transparent Header](../transparent-header.md).
@@ -155,7 +155,7 @@ At and below its mobile breakpoint, 768px by default, the header hands over to i
 
 ### Elements
 
-The header offers the builder's core elements, such as **Text**, **Heading**, **Button**, **Group** and **Section**, and its own: **Logo**, **Menu**, **Menu Trigger**, **Search**, **Social Icons**, **Date**, **Breadcrumb** and **Language Switcher**, and **My Account**, **Cart Totals** and **Cart** with WooCommerce. **Widget Area** isn't offered in the header. It's in the footer and the menu panels.
+The header offers the builder's core elements, such as **Text**, **Heading**, **Button**, **Group** and **Section**, and its own: **Logo**, **Menu**, **Menu Trigger**, **Search**, **Social Icons**, **Date**, **Breadcrumb** and **Language Switcher**, and **My Account**, **Cart Totals**, **Cart** and **Wishlist** with WooCommerce. **Widget Area** isn't offered in the header. It's in the footer and the menu panels.
 
 {% content-ref url="elements.md" %}
 [elements.md](elements.md)
@@ -183,7 +183,7 @@ The three rows are fixed. Remove the columns inside it, or hide it with **Hide**
 
 <summary>An element is grayed out in the list.</summary>
 
-**Cart**, **Cart Totals** and **My Account** need WooCommerce. **Language Switcher** needs WPML, Polylang or TranslatePress.
+**Cart**, **Cart Totals** and **My Account** need WooCommerce. **Wishlist** needs Kalium's [wishlist](../../../post-types/woocommerce/general-settings/wishlist.md) turned on, with its page picked. **Language Switcher** needs WPML, Polylang or TranslatePress.
 
 </details>
 

@@ -1,5 +1,5 @@
 ---
-description: Store-wide options, including the mini cart, product badges, the free shipping bar, swatches and the checkout steps.
+description: Store-wide options, including the mini cart, product badges, the free shipping bar, swatches, the wishlist and the checkout steps.
 ---
 
 # General Settings
@@ -15,6 +15,7 @@ The section lists the product's options first, then the cart's and the checkout'
 | [**Product Images**](../product-images.md) | WooCommerce's own section: the sizes it saves product images at. |
 | [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges on products. |
 | [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
+| [**Wishlist**](wishlist.md) | The wishlist button's icons and colors, and what a click on a saved product does. |
 | [**Mini Cart**](mini-cart.md) | The cart that opens from the header's **Cart** element, as a drawer or a popup, and whether it opens after a product is added. |
 | [**Free Shipping Bar**](free-shipping-bar.md) | A switch that shows the free shipping progress bar. The arrow beside it opens the bar's messages and colors. |
 | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |

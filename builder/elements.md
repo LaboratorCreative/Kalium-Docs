@@ -291,11 +291,11 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 
 {% tabs %}
 {% tab title="Header, footer and panels" %}
-**In the header, footer and menu panels:** My Account, Cart Totals and Cart. They're grayed out while WooCommerce isn't active. See [Header Elements](../general/header/header-layout/elements.md).
+**In the header, footer and menu panels:** My Account, Cart Totals, Cart and Wishlist. They're grayed out while WooCommerce isn't active, and **Wishlist** until Kalium's wishlist is on and has its page. See [Header Elements](../general/header/header-layout/elements.md).
 {% endtab %}
 
 {% tab title="Product cards" %}
-**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Attribute, Wishlist, Swatches, Swap on Hover and Hover Block. **Wishlist** needs the YITH Wishlist plugin. **Swatches** is grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Attribute, Wishlist, Swatches, Swap on Hover and Hover Block. **Wishlist** is grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH Wishlist plugin is active. **Swatches** is grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 {% endtab %}
 
 {% tab title="Category Card" %}
@@ -307,13 +307,13 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product Page" %}
-**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Wishlist, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products, Wishlist Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
 {% endtab %}
 
 {% tab title="Cart" %}
-**Cart Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Cart Table, Cart Totals, Cross-sells and WooCommerce Hook.
+**Cart Page:** Post Title, Cart Items Message, Checkout Steps, Notices, Free Shipping Bar, Cart Table, Cart Totals, Cross-sells, Wishlist Products and WooCommerce Hook.
 
-**Empty Cart Page:** Post Title, Notices, Free Shipping Bar, Empty Cart Message, Return to Shop and WooCommerce Hook. See [Cart](../post-types/woocommerce/cart.md).
+**Empty Cart Page:** Post Title, Notices, Free Shipping Bar, Empty Cart Message, Return to Shop, Wishlist Products and WooCommerce Hook. See [Cart](../post-types/woocommerce/cart.md).
 {% endtab %}
 
 {% tab title="Checkout" %}
@@ -323,7 +323,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% tab title="My Account" %}
 **Login/Register Page:** Post Title, Notices and Login/Register Form.
 
-**Account Page:** Post Title, Notices, Free Shipping Bar, Account Navigation and Account Content.
+**Account Page:** Post Title, Notices, Free Shipping Bar, Account Navigation, Account Content and Wishlist Products.
 
 **Thank You Page:** Post Title, Checkout Steps, Notices, Order Received, Order Overview, Order Details and WooCommerce Hook. See [My Account](../post-types/woocommerce/my-account.md).
 {% endtab %}

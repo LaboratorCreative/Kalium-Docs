@@ -12,7 +12,7 @@ The block editor is part of WordPress, and it's what opens when you create a pag
 
 ### Kalium's blocks
 
-Kalium adds six blocks to the inserter, in a category named **Kalium**.
+Kalium adds seven blocks to the inserter, in a category named **Kalium**.
 
 1. Open a page in the block editor.
 2. Click the block inserter (the **+** button).
@@ -38,6 +38,9 @@ Two images in one frame, split by a divider the visitor drags to compare them. S
 
 **Carousel**\
 Slides that visitors swipe or step through, each holding any blocks. See [The Carousel block](#the-carousel-block) below.
+
+**Wishlist**\
+The products a visitor saved to Kalium's wishlist, as a table, a list, a grid or a carousel. It's offered only while WooCommerce is active. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md#the-wishlist-block).
 
 {% hint style="info" %}
 The **Kalium** category takes the theme's name. On a white-labeled site, it carries the name set in **White Label**.
@@ -278,7 +281,7 @@ You can mix builders across a site, as long as each page uses one. If a page was
 
 <summary>I don't see a Kalium category in the inserter.</summary>
 
-**Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always offered. If those are missing too, reload the editor. If only **Portfolio Items** or **Content Section** is missing, turn on its extension in **Kalium** -> **Settings**.
+**Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always offered. If those are missing too, reload the editor. If only **Portfolio Items** or **Content Section** is missing, turn on its extension in **Kalium** -> **Settings**. **Wishlist** is offered only while WooCommerce is active.
 
 </details>
 

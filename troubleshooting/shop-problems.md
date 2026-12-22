@@ -1,12 +1,13 @@
 ---
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
-  plugin output, columns, product galleries, swatches and sticky boxes.
+  plugin output, columns, product galleries, swatches, the wishlist and sticky
+  boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -185,6 +186,22 @@ A color shows as a button with its name when the value has no color or image, or
 
 {% content-ref url="../post-types/woocommerce/general-settings/swatches.md" %}
 [swatches.md](../post-types/woocommerce/general-settings/swatches.md)
+{% endcontent-ref %}
+
+***
+
+### The wishlist button or the wishlist doesn't show
+
+**Check first, in order:**
+
+1. **Is Wishlist on?** **Kalium** -> **Settings** -> **Shop** -> **Wishlist**. It's off by default.
+2. **Is Available To set to Logged-in Users?** Guests then see no wishlist buttons, and are asked to log in where the list would be.
+3. **Does the layout hold a Wishlist element?** Eight product card templates and all four Product Page templates hold one. Add it to any other card or layout.
+4. **Is Catalog Mode on?** It hides the wishlist button.
+5. **Is a Wishlist Page picked?** The list shows on the page picked in **Kalium** -> **Settings** -> **Shop** -> **Wishlist Page**, and the header's **Wishlist** element is grayed out until one is.
+
+{% content-ref url="../post-types/woocommerce/general-settings/wishlist.md" %}
+[wishlist.md](../post-types/woocommerce/general-settings/wishlist.md)
 {% endcontent-ref %}
 
 ***

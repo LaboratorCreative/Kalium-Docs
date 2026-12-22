@@ -109,7 +109,7 @@ A card is a list of elements, from top to bottom. To put elements side by side, 
 | **Description** | The product's short description |
 | **Category** | The product's categories or tags |
 | **Attribute** | One of the product's attributes |
-| **Wishlist** | An add to wishlist button or link. It needs the YITH WooCommerce Wishlist plugin, and is grayed out without it |
+| **Wishlist** | An add to wishlist button or link. It's grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH WooCommerce Wishlist plugin is active |
 | **Swatches** | The product's colors or images, each a link to the product with that value picked |
 | **Swap on Hover** | Two elements, the second taking the first's place on hover |
 | **Hover Block** | Elements with a layer that appears behind them on hover |
@@ -172,7 +172,7 @@ It shows nothing in **Catalog Mode**.
 
 #### Wishlist
 
-The same options as **Add to Cart**, for the wishlist button.
+The same options as **Add to Cart**, for the wishlist button. With Kalium's wishlist on, it also picks its own **Icon** and **Added Icon**, and an **Added** tab colors a saved product's button. See [Wishlist](../general-settings/wishlist.md).
 
 #### Swatches
 

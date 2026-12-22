@@ -86,7 +86,7 @@ Each element has its own options:
 | Search | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
 | Social Icons | **Color**, **Label Color**, **Shape Color**, each **Normal** and **Hover** |
 | Button | **Background**, **Text** |
-| My Account, Cart | **Icon Color**, **Label Color** |
+| My Account, Cart, Wishlist | **Icon Color**, **Label Color** |
 | Breadcrumb | **Link Color**, **Current Page Color**, **Separator Color** |
 
 Sticky options take one value for every device.

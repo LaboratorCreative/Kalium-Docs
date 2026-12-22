@@ -84,9 +84,10 @@ Besides the Core elements, such as **Group**, **Heading**, **Text**, **Button**,
 | **Cart Table** | The products in the cart, with their quantities and prices |
 | **Cart Totals** | The totals in the order box, with the button to the checkout |
 | **Cross-sells** | The cross-sells of the products in the cart |
+| **Wishlist Products** | The products the visitor saved to the wishlist. See [Wishlist](general-settings/wishlist.md#the-wishlist-products-element) |
 | **WooCommerce Hook** | What plugins add to one of the cart's hooks |
 
-Each of these goes in a layout once, except **Cart Items Message** and **WooCommerce Hook**.
+Each of these goes in a layout once, except **Cart Items Message**, **Wishlist Products** and **WooCommerce Hook**.
 
 #### Cart Totals
 
@@ -154,7 +155,7 @@ The empty cart offers the Core elements, **Post Title**, **Notices**, **Free Shi
 * **Empty Cart Message**: a shopping bag icon, *Your cart is currently empty!* and the line *Browse our store, find products, and happy shopping!*
 * **Return to Shop**: a **Browse products** button that links to the shop. It shows only on a store with a shop page.
 
-**Checkout Steps** isn't offered on the empty cart.
+**Checkout Steps** isn't offered on the empty cart. **Wishlist Products** is, and shows the products the visitor saved under the empty cart message. See [Wishlist](general-settings/wishlist.md#the-wishlist-products-element).
 
 <figure><img src="../../.gitbook/assets/cart-empty-cart-page.png" alt="The Empty Cart Page section, with the Standard template's empty cart message and button in the preview"><figcaption><p>WooCommerce -> Cart -> Empty Cart Page</p></figcaption></figure>
 

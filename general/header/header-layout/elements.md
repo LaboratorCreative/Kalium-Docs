@@ -1,7 +1,8 @@
 ---
 description: >-
   The elements you can add to a header, and the options of the header's own:
-  Logo, Menu, Menu Trigger, Language Switcher, My Account, Cart Totals and Cart.
+  Logo, Menu, Menu Trigger, Language Switcher, My Account, Cart Totals, Cart
+  and Wishlist.
 ---
 
 # Elements
@@ -22,12 +23,13 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 | --- | --- |
 | **Core** | Row, Group, Heading, Text, Button, Image, Breadcrumb, Social Icons, Search, Section and Date |
 | **Site** | Logo, Menu, Menu Trigger and Language Switcher |
-| **Shop** | My Account, Cart Totals and Cart |
+| **Shop** | My Account, Cart Totals, Cart and Wishlist |
 
 * **The Core elements** are described on [Elements](../../../builder/elements.md#core-elements). The differences in a header are under [Core elements in a header](#core-elements-in-a-header).
 * **Widget Area** isn't offered in the header. You can place one in a footer or a menu panel.
 * **Menu Trigger** is offered only in the header, not in the footer or a menu panel.
-* **My Account, Cart Totals and Cart** are grayed out while WooCommerce isn't active. Hover the warning icon to read *WooCommerce is not active.*
+* **My Account, Cart Totals, Cart and Wishlist** are grayed out while WooCommerce isn't active. Hover the warning icon to read *WooCommerce is not active.*
+* **Wishlist** is also grayed out until Kalium's wishlist is on and has its page. Its warning reads *Turn on Wishlist and choose a Wishlist Page in Kalium → Settings → Shop.*
 * **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active. Its warning reads *No multilingual plugin is active.*
 
 ***
@@ -42,6 +44,7 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 | Put the hamburger icon on the left or the right | Place the Menu Trigger in the column you want, before or after the other elements. |
 | Add a search icon or field | The **Search** element. See [Core elements in a header](#core-elements-in-a-header). |
 | Add a cart icon | The **Cart** element. See [Cart](#cart). |
+| Add a wishlist icon with the number of saved products | The **Wishlist** element. See [Wishlist](#wishlist). |
 | Add a language switcher | The **Language Switcher** element. See [Language Switcher](#language-switcher). |
 | Change the logo for the sticky or the transparent header | The Logo element's **Sticky Header** and **Transparent Header** sections. See [Logo](#logo). |
 
@@ -246,6 +249,29 @@ Whether the mini cart is a drawer or a popup is set in **Appearance** -> **Custo
 
 ***
 
+### Wishlist
+
+A link to the **Wishlist Page**, with the number of saved products on its icon, as the **Cart** counts the cart's items. It needs Kalium's wishlist turned on and a **Wishlist Page** picked, both in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](../../../post-types/woocommerce/general-settings/wishlist.md).
+
+{% tabs %}
+{% tab title="Content" %}
+* **Label**: optional text beside the icon.
+* **Hide when Empty**: hides the element while the wishlist is empty.
+* **Badge**: the number of saved products on the icon. On by default.
+{% endtab %}
+
+{% tab title="Style" %}
+* **Icon** section: **Icon**, a heart outline by default with a filled heart and two stars suggested, then **Icon Size** and **Icon Color** (**Normal** and **Hover**).
+* **Label** section: **Label Color** (**Normal** and **Hover**).
+* **Badge** section: **Background** and **Text**.
+* **Sticky Header** and **Transparent Header** sections: the icon's and the label's colors for that state. The transparent ones start white.
+{% endtab %}
+{% endtabs %}
+
+With **Available To** set to **Logged-in Users**, guests don't see the link.
+
+***
+
 ### Core elements in a header
 
 The Core elements work as described on [Elements](../../../builder/elements.md#core-elements), with these differences in a header:
@@ -264,7 +290,7 @@ Most header elements, and the header's rows, have a **Sticky Header** and a **Tr
 * **They show only while that header's Sticky Header or Transparent Header is switched on.**
 * **They show only in the header.** The same element in the footer or a panel has none.
 * **An empty sticky color** keeps the element's normal one.
-* **The transparent colors** of the Logo's title and tagline, the Menu's links, the Menu Trigger, My Account and Cart start white, for a header laid over a dark image.
+* **The transparent colors** of the Logo's title and tagline, the Menu's links, the Menu Trigger, My Account, Cart and Wishlist start white, for a header laid over a dark image.
 
 {% content-ref url="../sticky-header.md" %}
 [sticky-header.md](../sticky-header.md)

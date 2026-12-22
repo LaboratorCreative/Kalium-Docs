@@ -165,9 +165,11 @@ See [Cart](cart.md), [Checkout](checkout.md) and [My Account](my-account.md).
 
 ### YITH WooCommerce Wishlist
 
-Kalium supports the YITH WooCommerce Wishlist plugin:
+Kalium has a wishlist of its own, turned on in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](general-settings/wishlist.md). While it's on, it takes the YITH plugin's place: YITH's buttons leave product cards and the product page, and its wishlist shortcode or block on the **Wishlist Page** shows Kalium's list.
 
-* **Product cards.** The Grid and List product cards offer a **Wishlist** element, which shows the add to wishlist button on each card. It needs the YITH plugin. Without it, the builder says *YITH Wishlist plugin is required to display this element.* The button is Kalium's own, and takes its labels from YITH's settings. See [Product Card](product-catalog/product-card.md).
+While Kalium's wishlist is off, Kalium supports the YITH WooCommerce Wishlist plugin:
+
+* **Product cards.** The Grid and List product cards offer a **Wishlist** element, which shows the add to wishlist button on each card. With neither wishlist on, the builder says *Turn on Wishlist in Kalium → Settings → Shop.* The button is Kalium's own, and takes its labels from YITH's settings. See [Product Card](product-catalog/product-card.md).
 * **Product page.** YITH's own button prints through WooCommerce's hooks, so it keeps its place in **Product Page Layout**, beside the element it sits next to.
 * **Icons.** Where YITH's button uses its heart icons, Kalium shows its own heart icons instead.
 

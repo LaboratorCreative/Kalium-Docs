@@ -31,7 +31,7 @@ The layout prints in place of WooCommerce's `single-product.php`, a child theme'
 
 | Template | What it holds |
 | --- | --- |
-| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a group each. |
+| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Wishlist**, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a group each. |
 | **Sidebar** | Standard's content in a column three quarters of the row wide, with **Upsells** and **Related Products** three products a row, and a **Widget Area** in the last quarter. On mobile, the widgets go below. |
 | **Wide Gallery** | Standard with a wider gallery, seven of the row's twelve columns, showing the images as **Grid 2**. |
 | **Accordion** | Standard with **Product Details** inside the summary as **Accordions**, its **Reviews** hidden, and a **Product Reviews** group where Standard has its tabs. |
@@ -78,17 +78,19 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Short Description** | The product's short description |
 | **Product Price** | The price |
 | **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
+| **Wishlist** | The button that saves the product to the wishlist. It shows while **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](general-settings/wishlist.md) |
 | **Product Meta** | The SKU, categories, brands and tags |
 | **Product Share** | Links that share the product |
 | **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with Custom Tabs of your own and the tabs plugins add |
 | **Product Reviews** | The reviews and the review form, on their own |
 | **Upsells** | The product's upsells |
 | **Related Products** | Products related to this one |
+| **Wishlist Products** | The products the visitor saved to the wishlist. See [Wishlist](general-settings/wishlist.md#the-wishlist-products-element) |
 | **Notices** | WooCommerce's messages, such as a product added to the cart |
 | **Free Shipping Bar** | The progress bar toward free shipping |
 | **WooCommerce Hook** | What plugins add to one of the product's WooCommerce hooks |
 
-Each goes in a layout once, except **Product Navigation**, **Product Share** and **WooCommerce Hook**.
+Each goes in a layout once, except **Product Navigation**, **Product Share**, **Wishlist Products** and **WooCommerce Hook**.
 
 The Core elements are described on [Elements](../../builder/elements.md). The settings every element shares, such as **Margin**, **Visible On** and **Custom CSS**, are on [Element Settings](../../builder/element-settings.md).
 

@@ -107,6 +107,7 @@
     * [Free Shipping Bar](post-types/woocommerce/general-settings/free-shipping-bar.md)
     * [Product Badges](post-types/woocommerce/general-settings/product-badges.md)
     * [Swatches](post-types/woocommerce/general-settings/swatches.md)
+    * [Wishlist](post-types/woocommerce/general-settings/wishlist.md)
     * [Checkout Steps](post-types/woocommerce/general-settings/checkout-steps.md)
   * [Product Catalog](post-types/woocommerce/product-catalog/README.md)
     * [Product Card](post-types/woocommerce/product-catalog/product-card.md)

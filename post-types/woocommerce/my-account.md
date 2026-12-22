@@ -112,6 +112,8 @@ Besides the Core elements, the layout offers **Post Title**, **Notices**, **Free
   * **User Profile**: shows the profile above the links. On by default.
 * **Account Content**: the account page that's open, such as the dashboard, the orders, an address or the account details. It has no settings.
 
+The layout also offers **Wishlist Products**, the products the customer saved. See [Wishlist](general-settings/wishlist.md#the-wishlist-products-element).
+
 **Post Title** shows the page's title on the dashboard, and the name of the account page that's open elsewhere, such as *Orders* or *Addresses*.
 
 What plugins add to the account's navigation or pages shows inside **Account Navigation** and **Account Content**, so this layout offers no **WooCommerce Hook**. Either element shows nothing where a plugin switches off the WooCommerce piece it stands for.
