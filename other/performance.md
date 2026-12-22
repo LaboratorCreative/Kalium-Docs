@@ -59,7 +59,7 @@ WordPress loads this script to support emoji in older browsers. Browsers with bu
 
 **On by default, which means the script loads.** Turn it off to drop it.
 
-This script turns links into embedded frames, such as a post from another WordPress site. If you don't embed content that way, you don't need it.
+This script shows embedded posts from other WordPress sites. With it off, they become plain links. YouTube, X and other embeds don't use it.
 
 ***
 

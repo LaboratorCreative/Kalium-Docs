@@ -74,7 +74,7 @@ A layout is made of rows. A row holds columns, and a column holds elements. A pa
 Every builder, in the dock or in the sidebar, shows each element by its icon and name. What you can do with an element is in its settings.
 
 * **An element** is a line with its icon and name. Click the name to open its settings (*Click to edit*).
-* **A row, a column, a group** and the other elements that hold elements, such as a **Posts Loop**, have a title bar over what they hold: the name, a **+** that adds an element inside, and a cog (**Settings**) that opens the settings. One with fixed parts, such as a **Posts Loop**, has no **+**. Click anywhere else on the title bar to collapse or expand it. Collapsed, it shows a chevron at the end of its line.
+* **A row, a column, a group** and the other elements that hold elements, such as a **Posts Loop**, have a title bar over what they hold: the name, a **+** that adds an element inside, and a cog (**Settings**) that opens the settings. One with fixed parts, such as a **Posts Loop**, has no **+**. Click the name to collapse or expand it.
 * **A header's rows** read **Top**, **Main** and **Bottom** on their title bars.
 * **A column's width.** In the dock, the columns of the layout's rows show their **Width** beside their name: **Auto**, **Fit**, a span such as **4/12**, or a percent such as **30%**. Click **Auto** or **Fit** to swap the two for the device you're previewing. Set other widths in the column's settings. An empty column reads *Click to add an element*.
 

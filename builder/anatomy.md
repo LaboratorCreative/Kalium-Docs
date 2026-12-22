@@ -45,7 +45,7 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 3. **An element.** A line with the element's icon and name. Click the name to open its settings.
 4. **An element that holds elements.** A **Posts Loop**, like a row, a column or a **Group**, has a title bar over what it holds. Its parts, **Query**, **Pagination** and **No Posts**, are fixed, so its title bar has no **+**.
 
-Click a title bar anywhere but its buttons to collapse or expand what it holds. Collapsed, it shows a chevron at the end of its line.
+Click the name in a title bar to collapse or expand what it holds.
 
 Drag an element by its name, or a row, column or group by its title bar, to move it. [Elements](elements.md) covers what each element does.
 
