@@ -242,7 +242,7 @@ Whether the mini cart is a drawer or a popup is set in **Appearance** -> **Custo
 {% tab title="Style" %}
 * **Icon** section: **Icon**, a shopping bag by default with other bags, a cart and a basket suggested, then **Icon Size** and **Icon Color** (**Normal** and **Hover**).
 * **Label** section: **Label Color**.
-* **Badge** section: **Background** and **Text**.
+* **Badge** section: **Background** and **Text**. While **Text** is empty, the number is white, or black on a light background.
 * **Sticky Header** and **Transparent Header** sections: the icon's and the label's colors for that state. The transparent ones start white.
 {% endtab %}
 {% endtabs %}
@@ -263,7 +263,7 @@ A link to the **Wishlist Page**, with the number of saved products on its icon, 
 {% tab title="Style" %}
 * **Icon** section: **Icon**, a heart outline by default with a filled heart and two stars suggested, then **Icon Size** and **Icon Color** (**Normal** and **Hover**).
 * **Label** section: **Label Color** (**Normal** and **Hover**).
-* **Badge** section: **Background** and **Text**.
+* **Badge** section: **Background** and **Text**. While **Text** is empty, the number is white, or black on a light background.
 * **Sticky Header** and **Transparent Header** sections: the icon's and the label's colors for that state. The transparent ones start white.
 {% endtab %}
 {% endtabs %}
