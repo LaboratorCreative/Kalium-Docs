@@ -46,7 +46,7 @@ The header's cart icon is the **Cart** element of the header layout. Its **Click
 Whether the mini cart is a drawer or a popup is set once for the store, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart** -> **Type** (**Drawer** or **Popup**). For a popup, the **Cart** element's **Shows On** decides whether it opens on **Click** or on **Hover**.
 
 **The mini cart doesn't open after a product is added.**\
-That's **Add to Cart Behavior** in **WooCommerce** -> **General Settings**. Set it to **Show Mini Cart**.
+That's **Add to Cart Behavior** in **WooCommerce** -> **General Settings** -> **Mini Cart**. Set it to **Show Mini Cart**.
 
 {% content-ref url="../post-types/woocommerce/general-settings/mini-cart.md" %}
 [mini-cart.md](../post-types/woocommerce/general-settings/mini-cart.md)

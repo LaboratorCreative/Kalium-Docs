@@ -6,6 +6,15 @@ description: The cart drawer, and how it opens.
 
 The mini cart lets customers see their cart without leaving the page they're on. Its settings, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Mini Cart**, control how it looks and opens.
 
+### Add to Cart Behavior
+
+Sets what happens after a customer adds a product to the cart.
+
+* **None**: Kalium adds nothing. WooCommerce's own settings decide what follows.
+* **Show Mini Cart**: opens the mini cart. The drawer slides in, or, when **Type** is **Popup**, the popup of the header's **Cart** element opens, where that element shows on the page.
+
+### Type
+
 There are two types of mini cart:
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-mini-cart-type.jpg" alt="" width="335"><figcaption></figcaption></figure>

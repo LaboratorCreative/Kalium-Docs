@@ -184,7 +184,7 @@ See [Post Navigation](../blog/single-page.md#post-navigation) for the rest.
 
 #### Add to Cart
 
-No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [General Settings](general-settings/README.md).
+No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md#add-to-cart-behavior).
 
 A variable product's options show as buttons, colors and images while **Swatches** is on in **Kalium** -> **Settings** -> **Shop**. See [Swatches](general-settings/swatches.md).
 
