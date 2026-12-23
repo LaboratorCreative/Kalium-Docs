@@ -107,5 +107,4 @@ A child theme's copy of these files no longer loads. Make the change in the buil
 * **Icons the theme prints are inline SVG** in `.inline-svg-icon`, and the icon font is `kalium-icons` at new code points. The `kalium-icon-*` classes still draw their glyphs.
 * **Admin notices** carry `.kalium-notice` instead of `.laborator-notice`.
 * **Many Kalium 4 template functions and hooks** of the header, blog, search and store are gone, so a child theme that unhooks or overrides them changes nothing.
-* **The legacy Heading Title module** comes back with `add_filter( 'kalium_use_legacy_page_heading', '__return_true' );`.
 * **Likes** are stored in `_kalium_post_likes`; read them with `kalium_get_post_likes()`.

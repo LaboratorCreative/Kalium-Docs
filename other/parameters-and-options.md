@@ -91,10 +91,6 @@ The tabs that set up posts and pages are gone from the box. Values saved in them
 
 How the update converts what has no setting now, such as a page's own heading or header look, is on [What Changes](../getting-started/migrating-from-kalium-4-to-5/what-changes.md).
 
-{% hint style="info" %}
-**For developers:** `add_filter( 'kalium_use_legacy_page_heading', '__return_true' );` brings back the old page heading, with a **Page Heading** tab in the box on posts, pages, portfolio items and products.
-{% endhint %}
-
 ***
 
 ### When the box is missing

@@ -160,4 +160,4 @@ A post has no layout settings of its own. To lay out some posts differently, for
 
 #### Parameters and Options
 
-Kalium adds no fields of its own to **Parameters and Options** on a blog post, unless a developer has turned on the legacy page heading, which adds its own fields there. Every post setting is in the Kalium sidebar. See [Parameters and Options](../../other/parameters-and-options.md).
+Kalium adds no fields of its own to **Parameters and Options** on a blog post. Every post setting is in the Kalium sidebar. See [Parameters and Options](../../other/parameters-and-options.md).

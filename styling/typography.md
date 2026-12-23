@@ -244,7 +244,7 @@ When you upgrade from Kalium 4, the v5 updater moves your saved Font Sizes for y
 | **Header** | The header's elements: **Menu** on the main and bottom rows, **Sub Menu** on each Menu's submenu, **Logo** on the Logo's **Title Typography**, **Top Bar** on the top row, **Mini Cart** as Custom CSS on the Cart |
 | **Header: Fullscreen**, **Header: Off-Canvas Top**, **Header: Off-Canvas Side**, **Header: Mobile Menu** | The menu panels' elements. Widget sizes become Custom CSS on their **Widget Area**. **Fullscreen Footer** has no equivalent |
 | **Footer** | Custom CSS on the footer's **Widget Area** elements |
-| **Page Title** | No setting. Additional CSS, unless the legacy page heading is turned on, which prints them itself. **Page Title** and **Page Description** also size the blog archive's heading |
+| **Page Title** | No setting. Additional CSS. **Page Title** and **Page Description** also size the blog archive's heading |
 | **Blog Page** | The **Post Card**'s elements |
 | **Post Page**, **Title** and **Meta** | The single post layout's title and meta elements |
 | **Post Page**, the other six | No setting. Additional CSS |
