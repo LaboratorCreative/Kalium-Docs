@@ -257,10 +257,27 @@ The tabs are listed inside **Product Details** in the dock, in the order they pr
 * **Reorder** a tab by dragging it up or down in the list.
 * **Hide** a tab with its eye. A hidden tab keeps its place for when you show it again.
 * **Remove** a tab, and add it back with **Add Tab**. **Description**, **Additional Information** and **Reviews** go in once each, and only inside **Product Details**.
-* **Title** replaces the tab's label and its heading, WooCommerce's when empty. A title you type can be [translated](../../translation/translating-with-wpml.md#translating-header-footer-and-layout-text). **Reviews** also has the **Rating** options.
+* **Title** replaces the tab's label and its heading, WooCommerce's when empty. A title you type can be [translated](../../translation/translating-with-wpml.md#translating-header-footer-and-layout-text). **Reviews** also has a **Layout**, the same as [Product Reviews](#product-reviews), and the **Rating** options. **Additional Information** has a **Layout** of its own, below.
 * **Display Conditions**, on the tab's **Advanced** tab, show the tab only where they match, for example on the products of one category. A tab whose conditions don't match isn't printed. See [Show When](../../builder/element-settings.md#show-when).
 
 Tabs that plugins add keep their place among these by the priority the plugin gives them. With the three in WooCommerce's order, they print where WooCommerce would print them.
+
+**Additional Information layouts**
+
+**Layout**, in the settings of the **Additional Information** tab, sets how the product's attributes show:
+
+* **Table** (the default): striped rows.
+* **Lines**: the label at the start and the value at the end, with a line under them.
+* **Columns**: a small label above each value.
+* **Inline**: the label and its value as one line of text.
+
+**Lines** and **Columns** also have **Columns** (per device), 1 to 6. When empty, they follow the space there is: in an accordion beside the gallery **Lines** takes one column, and across the page two.
+
+The tab's **Style** tab has three sections:
+
+* **Rows**: **Row Gap** (per device), **Column Gap** (per device) for **Lines** and **Columns**, the **Stripes** color for **Table**, and the **Dividers** for **Lines**.
+* **Labels**: **Typography** and **Color**.
+* **Values**: **Typography** and **Color**, and for **Lines** an **Alignment**, **Start** or **End** (the default).
 
 **Size Guide tab**
 
@@ -285,7 +302,11 @@ To show the reviews somewhere else, hide the **Reviews** tab and add a **Product
 
 #### Product Reviews
 
-The reviews and their form, on a product that takes reviews. Its **Style** tab has **Titles**, the **Typography** of the reviews' title and the form's, and **Rating**.
+The reviews and their form, on a product that takes reviews.
+
+**Layout** is **Standard** (the default), the reviews beside the form, or **List**, which suits a narrow column such as an accordion beside the gallery: one column without avatars, and the form behind an **Add a review** button.
+
+Its **Style** tab has **Titles**, the **Typography** of the reviews' title and the form's, and **Rating**.
 
 #### Upsells and Related Products
 
