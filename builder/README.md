@@ -86,12 +86,20 @@ These marks show beside a name:
 
 The header of an element's settings names it and holds what you can do with it. Point at a button to see its name:
 
+* **Show on Page**, the target icon, scrolls the preview to the element. It shows only while the page in the preview has the element.
 * **Add Element** or **Add Column**, on a row, column or group whose **+** isn't showing, for example while it's collapsed.
 * **Duplicate**, **Hide** or **Show**, and **Remove**. Each shows only where the element allows it.
 
 An element with nothing to set says *This element has no settings.*
 
 A **Heading** is named by its text, a **Button** by its label, and a **Widget Area**, **Section** or **Social Icons** by the area, section or group it shows.
+
+#### Find an element on the page
+
+1. Point at the element in the builder. The preview outlines it, and outlines every copy when it repeats, as in a grid of cards.
+2. If it's out of view, open the element's settings and click **Show on Page**, the target icon in their header.
+
+Nothing is outlined, and the icon is missing, when the page in the preview doesn't show the element. Open a page that does, for example a product on sale for a **Sale Badge**.
 
 #### Add an element
 

@@ -102,7 +102,7 @@ A header always has these three rows. You can't add, remove or reorder them, and
 <figure><img src="../.gitbook/assets/builder-anatomy-settings.png" alt="The settings of a Text element with its name, the Duplicate, Hide and Remove buttons, the tabs and a section marked"><figcaption><p>The settings of a Text element</p></figcaption></figure>
 
 1. **The name.** The element whose settings are open.
-2. **Duplicate, Hide and Remove.** Point at a button to see its name. On a hidden element **Hide** reads **Show**. On a row, column or group the header also has **Add Column** or **Add Element**. Each button shows only where the element allows it.
+2. **Duplicate, Hide and Remove.** Point at a button to see its name. On a hidden element **Hide** reads **Show**. The target icon, **Show on Page**, scrolls the preview to the element while the page has it. On a row, column or group the header also has **Add Column** or **Add Element**. Each button shows only where the element allows it.
 3. **The tabs.** **Content**, **Style** and **Advanced**, in that order, each shown only when the element has settings on it. A dot on a tab marks changed values.
 4. **A section.** Each tab is split into sections, and one is open at a time. Click a section's name to open it.
 
