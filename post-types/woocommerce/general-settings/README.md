@@ -1,5 +1,5 @@
 ---
-description: Store-wide options, including the mini cart, product badges, the free shipping bar, swatches, the wishlist, compare, size guides and the checkout steps.
+description: Store-wide options, including Catalog Mode, the mini cart, product badges, the free shipping bar, swatches, the wishlist, compare, size guides and the checkout steps.
 ---
 
 # General Settings
@@ -8,10 +8,11 @@ General Settings holds the options that apply to the whole store, wherever a pro
 
 <figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Product Images, Product Badge, Swatches, Wishlist, Compare, Size Guide, Mini Cart, Free Shipping Bar, Checkout and Store Notice"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
 
-The section lists the product's options first, then the cart's and the checkout's, then the store notice:
+The section lists the catalog's options and the product's first, then the cart's and the checkout's, then the store notice:
 
 | Option | What it sets |
 | --- | --- |
+| [**Catalog Options**](#catalog-options) | **Catalog Mode**, then WooCommerce's own display and sorting options for the shop. |
 | [**Product Images**](../product-images.md) | WooCommerce's own section: the sizes it saves product images at. |
 | [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges on products. |
 | [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
@@ -24,6 +25,19 @@ The section lists the product's options first, then the cart's and the checkout'
 | [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
 
 The [Buy Now](buy-now.md) button has no section here. It's turned on in **Kalium** -> **Settings** -> **Shop**, and its options are in the product page's **Add to Cart** element.
+
+***
+
+### Catalog Options
+
+These apply to every page of the [Product Catalog](../product-catalog/README.md), whichever [catalog view](../product-catalog/README.md#catalog-views) it shows:
+
+* **Catalog Mode**: lets customers browse but not buy. See [Catalog Mode](../product-catalog/README.md#catalog-mode).
+* **Hide Prices**: hides the prices too. It shows while **Catalog Mode** is on.
+* **Shop page display** and **Category display**: whether the shop page and the category pages show products, categories or both. The [Product Categories](../product-catalog/README.md#product-categories) element follows them while its **Show** is **Auto**.
+* **Default product sorting**: the order products are listed in. The Products Loop follows it while its **Order By** is **Default**. See [Choose which products are listed](../product-catalog/README.md#choose-which-products-are-listed).
+
+The last three are WooCommerce's own.
 
 ***
 

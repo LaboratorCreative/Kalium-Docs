@@ -14,7 +14,7 @@ A view is another layout for the same kind of page, shown where its Display Cond
 
 Each page the builder lays out starts with one view, its default. Add a view and you can, for example, give one blog category its own archive layout, or lay out a single product differently from the rest.
 
-A view holds its own layout. On an archive page, such as the blog's **Archive Page** or the **Product Catalog**, it also holds its own card. A view other than the default has two more things:
+A view holds its own layout. On an archive page, such as the blog's **Archive Page** or the **Product Catalog**, it also holds its own cards. A view other than the default has two more things:
 
 * **An on/off switch**, in the page's list of views.
 * **Display Conditions**, the rules that decide where it shows.

@@ -9,7 +9,7 @@ description: >-
 
 The Product Catalog is the layout of the pages that list your products. This page covers its templates, its elements, how the Products Loop picks and arranges products, the sidebar and its Filters Toggle, catalog views, and **Catalog Mode**.
 
-<figure><img src="../../../.gitbook/assets/product-catalog-overview.png" alt="The Product Catalog section: 1 marks the Catalog Layout card, 2 the Cards heading with Grid Product Card, List Product Card and Category Card, 3 the Options heading with Catalog Mode, 4 the builder docked under the shop preview"><figcaption><p>WooCommerce -> Product Catalog</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/product-catalog-overview.png" alt="The Product Catalog section: 1 marks the Catalog Layout card, 2 the Cards heading with Grid Product Card, List Product Card and Category Card, 3 the Catalog Mode setting, which is now in General Settings, 4 the builder docked under the shop preview"><figcaption><p>WooCommerce -> Product Catalog</p></figcaption></figure>
 
 ***
 
@@ -22,9 +22,10 @@ The section holds, from top to bottom:
 
 * **Catalog Layout**, the builder for the page. It opens in the dock under the preview.
 * **Cards**, a heading with three links: **Grid Product Card**, **List Product Card** and **Category Card**. See [Product Card](product-card.md) and [Category Card](category-card.md).
-* **Catalog Options**, a link to the settings of the whole catalog: **Catalog Mode**, **Hide Prices** while Catalog Mode is on, and WooCommerce's own **Shop page display**, **Category display** and **Default product sorting**. See [Catalog Mode](#catalog-mode).
 
-Once you add a [catalog view](#catalog-views), the section lists the views instead of the layout.
+Once you add a [catalog view](#catalog-views), the section lists the views instead. Click a view to open its layout and its cards.
+
+The settings of the whole catalog, such as **Catalog Mode** and WooCommerce's **Default product sorting**, are in **WooCommerce** -> **General Settings** -> **Catalog Options**. See [Catalog Options](../general-settings/README.md#catalog-options).
 
 Click **Show Page in Preview**, the eye icon in the section's title bar, to see the shop page. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../../builder/README.md).
 
@@ -164,7 +165,7 @@ Open the **Products Loop** in the dock and click **Query**.
 
 * **Products Per Page**, under **Products**: 12 by default. **-1** shows all.
 * **Offset**: the number of products skipped from the start.
-* **Order By**, under **Order**: **Default**, **Menu Order**, **Popularity**, **Average Rating**, **Latest**, **Price: Low to High** or **Price: High to Low**. **Default** follows WooCommerce's **Default product sorting**, in **Product Catalog** -> **Catalog Options**.
+* **Order By**, under **Order**: **Default**, **Menu Order**, **Popularity**, **Average Rating**, **Latest**, **Price: Low to High** or **Price: High to Low**. **Default** follows WooCommerce's **Default product sorting**, in **General Settings** -> **Catalog Options**.
 
 **Order By** is the order the shop starts in, and the **Sorting Dropdown** shows it selected. A customer's own pick in the dropdown still wins.
 
@@ -172,7 +173,7 @@ Open the **Products Loop** in the dock and click **Query**.
 
 **Product Categories** shows product categories, each in the [Category Card](category-card.md). It's a part of the Products Loop, and you can also add it anywhere else in the layout.
 
-* **Show**: **Auto** (the default) follows WooCommerce's **Shop page display** and **Category display**, in **Product Catalog** -> **Catalog Options**. **Always** shows them on the first page of the shop and of each category, never on a search or on filtered products.
+* **Show**: **Auto** (the default) follows WooCommerce's **Shop page display** and **Category display**, in **General Settings** -> **Catalog Options**. **Always** shows them on the first page of the shop and of each category, never on a search or on filtered products.
 * **Columns** (per device) and **Gap** (per device): only where the element stands outside a Products Loop. Inside one, the categories take the loop's columns and gap.
 
 #### Pagination
@@ -210,7 +211,7 @@ Or apply the **Sidebar** template, which replaces the whole layout.
 
 **Catalog Mode** turns the store into a catalog: customers can view products and their images, but can't add them to the cart or check out.
 
-1. Open **WooCommerce** -> **Product Catalog** -> **Catalog Options**.
+1. Open **WooCommerce** -> **General Settings** -> **Catalog Options**.
 2. Turn on **Catalog Mode**.
 3. Optional: turn on **Hide Prices**.
 4. Click **Publish**.
@@ -227,24 +228,24 @@ While it's on:
 
 ### Catalog views
 
-A catalog view is another layout for some of the catalog's pages, for example one product category. Each view has its own **Catalog Layout** and its own **Grid Product Card**, and shows where its **Display Conditions** match. The **List Product Card**, the **Category Card** and the **Catalog Options** are the store's, the same in every view.
+A catalog view is another layout for some of the catalog's pages, for example one product category. Each view has its own **Catalog Layout**, **Grid Product Card**, **List Product Card** and **Category Card**, and shows where its **Display Conditions** match.
 
 1. Open **WooCommerce** -> **Product Catalog**.
 2. Click **Duplicate** (the copy icon) in the section's title bar.
 3. Enter a **Title** and click **Duplicate**.
 4. Set the view's **Display Conditions**. For one product category, pick **Taxonomy** -> **Custom Taxonomy Archive**, then the product categories and the category. **WooCommerce** -> **Product Category Archive** matches every product category.
-5. Change its layout and its **Grid Product Card**.
+5. Change its layout and its cards.
 6. Click **Publish**.
 
-The section then lists **Default Catalog**, each view with its switch, and **Add Catalog View**. The List Product Card, the Category Card and the Catalog Options stay below that list, under **Shared by All Views**.
+The section then lists **Default Catalog**, each view with its switch, and **Add Catalog View**.
 
-Two of the Catalog Options can be overridden for one view, in its layout:
+The [Catalog Options](../general-settings/README.md#catalog-options) apply to every view. Two of them can be overridden for one view, in its layout:
 
 * **Default product sorting**, with **Order By** in the **Products Loop**'s **Query**. See [Choose which products are listed](#choose-which-products-are-listed).
 * **Shop page display** and **Category display**, with **Show** set to **Always** in **Product Categories**. See [Product Categories](#product-categories).
 
 {% hint style="info" %}
-A copy of **Default Catalog** takes the layout but not the Grid Product Card. Its card starts from the default template. Copy a view you added to carry its card along.
+A copy takes the layout and the cards you published in the view it's made from. In a view made with **Add Catalog View**, the List Product Card and the Category Card are the ones of **Default Catalog** until you change them there.
 {% endhint %}
 
 How views are added, ordered and matched is covered on Views:

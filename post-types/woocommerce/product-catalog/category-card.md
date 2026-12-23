@@ -14,15 +14,15 @@ The Category Card is how each product category looks wherever the store lists ca
 
 ### Where the card shows
 
-The store has one Category Card. Every list of product categories shows it:
+Every list of product categories shows a Category Card:
 
 * The catalog's **Product Categories** element, inside the **Products Loop** or on its own. See [Product Categories](README.md#product-categories).
 * WooCommerce's `[product_categories]` shortcode.
 * WooCommerce's own list of categories on the shop page and of subcategories on a category's page.
 
-Every catalog view uses the same Category Card. How many cards sit in a row is the **Columns** of the Products Loop or of the Product Categories element.
+Each [catalog view](README.md#catalog-views) has its own Category Card, opened from that view's section. Lists outside the catalog use the card of **Default Catalog**. How many cards sit in a row is the **Columns** of the Products Loop or of the Product Categories element.
 
-Where categories show is up to WooCommerce's **Shop page display** and **Category display**, in **WooCommerce** -> **Product Catalog** -> **Catalog Options**, unless the Product Categories element's **Show** is **Always**. While the shop shows products only, the preview shows no categories.
+Where categories show is up to WooCommerce's **Shop page display** and **Category display**, in **WooCommerce** -> **General Settings** -> **Catalog Options**, unless the Product Categories element's **Show** is **Always**. While the shop shows products only, the preview shows no categories.
 
 A category's image and description are set in **Products** -> **Categories**.
 

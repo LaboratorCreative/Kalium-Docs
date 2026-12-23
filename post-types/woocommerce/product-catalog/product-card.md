@@ -21,7 +21,7 @@ The store has two product cards:
 
 Both open from **WooCommerce** -> **Product Catalog**, under the **Cards** heading. The List Product Card's **Show Page in Preview** button, the eye icon in its title bar, shows the shop as a list.
 
-Each catalog view has its own **Grid Product Card**, opened from that view's section. Lists outside the catalog use the card of **Default Catalog**. The **List Product Card** is the store's, the same in every view. See [Catalog views](README.md#catalog-views).
+Each catalog view has its own **Grid Product Card** and **List Product Card**, opened from that view's section. Lists outside the catalog use the Grid Product Card of **Default Catalog**. See [Catalog views](README.md#catalog-views).
 
 How many cards sit in a row is the Products Loop's **Columns**, set in the Catalog Layout. See [Products Loop](README.md#products-loop).
 
