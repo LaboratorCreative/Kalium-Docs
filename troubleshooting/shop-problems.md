@@ -21,7 +21,7 @@ Every store page except **General Settings** is a builder layout in **Appearance
 
 **Check first, in order:**
 
-1. **Is Catalog Mode on?** **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog** -> **Catalog Mode** turns the store into a catalog with no buying. It removes every add to cart button and form, and sends the cart and checkout pages to the shop page. If it's on, this is the setting working as intended.
+1. **Is Catalog Mode on?** **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog** -> **Catalog Options** -> **Catalog Mode** turns the store into a catalog with no buying. It removes every add to cart button and form, and sends the cart and checkout pages to the shop page. If it's on, this is the setting working as intended.
 2. **Does the layout hold the element?** On a product page, the **Add to Cart** element prints WooCommerce's form. On the shop, each product card needs its own **Add to Cart** element. If you removed or hid one, show it again. See [Product Page](../post-types/woocommerce/product-page.md) and [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 3. **Is there a JavaScript error?** Check your browser console. It's usually script combining or delaying in an optimization plugin.
 
