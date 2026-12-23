@@ -245,6 +245,8 @@ Many settings hold a separate value for desktop, tablet and mobile. They show a 
 
 Picking a device in one place switches it in the other, and in the preview. Tablet values apply at 992px and narrower, mobile values at 768px and narrower. A device you leave empty takes the value of the larger one.
 
+Column widths and **Visible On** start **Desktop** at 992px in a page's layout, and at 1200px in headers, footers and cards. See [Responsive Settings](../other/responsive-settings.md#when-the-mobile-menu-takes-over).
+
 The dock follows the device you preview. Column widths, a row's or column's **Direction** and its **Horizontal Alignment** show as they will on that device.
 
 To show an element on some devices only, use **Visible On**. See [Element Settings](element-settings.md).

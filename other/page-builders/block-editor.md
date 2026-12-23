@@ -12,7 +12,7 @@ The block editor is part of WordPress, and it's what opens when you create a pag
 
 ### Kalium's blocks
 
-Kalium adds seven blocks to the inserter, in a category named **Kalium**.
+Kalium adds eight blocks to the inserter, in a category named **Kalium**.
 
 1. Open a page in the block editor.
 2. Click the block inserter (the **+** button).
@@ -41,6 +41,9 @@ Slides that visitors swipe or step through, each holding any blocks. See [The Ca
 
 **Wishlist**\
 The products a visitor saved to Kalium's wishlist, as a table, a list, a grid or a carousel. It's offered only while WooCommerce is active. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md#the-wishlist-block).
+
+**Product Card**\
+Your store's product card, inside WooCommerce's **Product Collection** block. It's offered only there. See [The Product Card block](#the-product-card-block) below.
 
 {% hint style="info" %}
 The **Kalium** category takes the theme's name. On a white-labeled site, it carries the name set in **White Label**.
@@ -233,6 +236,22 @@ Choose **Carousel** in the **Transform** menu of a **Gallery**, for a slide per 
 
 ***
 
+### The Product Card block
+
+WooCommerce's **Product Collection** block shows products with WooCommerce's own title, price and button. Put a **Product Card** in it to show them in the card you designed in **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog** -> **Grid Product Card**.
+
+1. Add a **Product Collection** block, or select the one on the page.
+2. Open **List View** and select **Product Template** inside it.
+3. Remove the blocks it holds: the image, title, price and button.
+4. Click the **+** button inside **Product Template** and add **Product Card**.
+5. Save the page.
+
+Every product in the collection now shows in your card, in the editor too. The block has no settings of its own: change the card in the Customizer and each collection follows. See [Product Card](../../post-types/woocommerce/product-catalog/product-card.md).
+
+The collection keeps its own settings, such as which products it lists, its columns and its pagination. With **Product Card** inside, the next page of products loads with the whole page.
+
+***
+
 ### These blocks render live
 
 Kalium's blocks store their settings, not their output. The page asks your site for the content each time it loads.
@@ -281,7 +300,7 @@ You can mix builders across a site, as long as each page uses one. If a page was
 
 <summary>I don't see a Kalium category in the inserter.</summary>
 
-**Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always offered. If those are missing too, reload the editor. If only **Portfolio Items** or **Content Section** is missing, turn on its extension in **Kalium** -> **Settings**. **Wishlist** is offered only while WooCommerce is active.
+**Blog Posts**, **Social Icons**, **Before/After** and **Carousel** are always offered. If those are missing too, reload the editor. If only **Portfolio Items** or **Content Section** is missing, turn on its extension in **Kalium** -> **Settings**. **Wishlist** is offered only while WooCommerce is active, and **Product Card** only inside a Product Collection's **Product Template**.
 
 </details>
 

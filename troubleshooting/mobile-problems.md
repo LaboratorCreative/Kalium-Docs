@@ -26,17 +26,18 @@ If turning optimization off fixes it, re-enable the settings one at a time until
 
 ### Which widths count as tablet and mobile
 
-Three different widths decide what a phone or tablet gets. Most "it changes at the wrong width" problems come from mixing them up.
+Different widths decide what a phone or tablet gets. Most "it changes at the wrong width" problems come from mixing them up.
 
 | What | Tablet | Mobile |
 | --- | --- | --- |
 | **Per-device values**, such as a font size, a padding or a column count | 992px wide and narrower | 768px wide and narrower |
-| **Visible On**, on builder elements | 768px to 1199px wide | Narrower than 768px |
+| **Visible On** and column widths in a page's layout | 768px to 991px wide | Narrower than 768px |
+| **Visible On** and column widths in headers, footers, menu panels and cards | 768px to 1199px wide | Narrower than 768px |
 | **The mobile menu** | No tablet step | At and below the header's **Breakpoint**, 768px by default |
 
 So:
 
-* **An element hidden on Tablet** with **Visible On** is also hidden on a small laptop up to 1199px wide, where per-device values still use the **Desktop** value. Only screens 1200px and wider count as **Desktop** for **Visible On**.
+* **A header or footer element hidden on Tablet** with **Visible On** is also hidden on a small laptop up to 1199px wide, where per-device values still use the **Desktop** value. In a page's layout, a small laptop counts as **Desktop** from 992px.
 * **A tablet value also reaches phones**, unless you set a mobile one.
 * **Changing the mobile menu's Breakpoint** doesn't move **Visible On** or the per-device values. If you raise it to 1024px, an element hidden on **Mobile** still shows between 768px and 1024px.
 
@@ -191,5 +192,5 @@ The Customizer's device preview buttons are useful while you work, but they're a
 
 * **Open the site on a real phone.** Real devices have different fonts, a browser bar that takes up space, and touch instead of a mouse.
 * **Try both orientations.** Landscape catches layout problems portrait hides.
-* **Check a tablet and a small laptop.** The widths between 768px and 1199px are where the device rules above differ most.
+* **Check a tablet and a small laptop.** The widths between 992px and 1199px are where the device rules above differ.
 * **Test on both iPhone and Android** if you can. They render some things differently.

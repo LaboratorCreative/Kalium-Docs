@@ -108,7 +108,14 @@ Where no such control exists, a CSS snippet with a media query will do it.
 
 Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
 
-**Visible On** uses its own fixed widths: **Desktop** is 1200px and wider, **Tablet** 768px to 1199px, and **Mobile** narrower than 768px. These widths don't follow **Breakpoint**, so changing it doesn't move where an element hidden on **Mobile** disappears.
+**Visible On** and column widths in the builder use fixed widths. **Mobile** is narrower than 768px, and **Desktop** starts at a width that depends on what you build:
+
+| Where | Desktop starts at |
+| --- | --- |
+| A page's layout: blog, shop, pages, search and custom post types | 992px |
+| Headers, footers, menu panels and cards | 1200px |
+
+**Tablet** is everything between the two. These widths don't follow **Breakpoint**, so changing it doesn't move where an element hidden on **Mobile** disappears.
 
 {% content-ref url="../general/header/mobile-menu.md" %}
 [mobile-menu.md](../general/header/mobile-menu.md)
