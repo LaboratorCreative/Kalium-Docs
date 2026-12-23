@@ -233,7 +233,7 @@ A catalog view is another layout for some of the catalog's pages, for example on
 1. Open **WooCommerce** -> **Product Catalog**.
 2. Click **Duplicate** (the copy icon) in the section's title bar.
 3. Enter a **Title** and click **Duplicate**.
-4. Set the view's **Display Conditions**. For one product category, pick **Taxonomy** -> **Custom Taxonomy Archive**, then the product categories and the category. **WooCommerce** -> **Product Category Archive** matches every product category.
+4. Set the view's **Display Conditions**. For one product category, pick **WooCommerce** -> **Is** -> **Product Category Archive**, then the category. With none chosen, it matches every product category.
 5. Change its layout and its cards.
 6. Click **Publish**.
 

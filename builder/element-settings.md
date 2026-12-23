@@ -167,7 +167,7 @@ The elements of a product card also have a **Visibility** section on the Advance
 3. Open the **Display Conditions** section.
 4. Under **Show When**, click **Add Condition**.
 5. In the first field, pick a group, for example **General Page**.
-6. In the second, pick **Is** or **Is Not**. Some rules offer other choices, such as **Has**.
+6. In the second, pick **Is** or **Is Not**. Some rules offer other choices, such as **Has** or **At Least**, once the third field is set.
 7. In the third, pick what to match, for example **Front Page**. Some choices add a field for a value, such as a page or a user role.
 8. To add another rule, click **Add Condition** again, then set **AND** or **OR** on the new rule.
 9. Click **Publish**.
@@ -177,7 +177,7 @@ How the rules combine:
 * **No rules:** the element always shows.
 * **AND** ties a rule to the one before it. **OR** starts another set. The element shows when every rule of any one set matches.
 
-The rule groups are **General Page**, **Archive**, **Taxonomy**, **Singular Content**, **Current Post**, **User**, **WooCommerce**, **Date & Time** and **Custom Condition**. Each choice is described on the template parts page:
+The rule groups are **General Page**, **Archive**, **Taxonomy**, **Singular Content**, **Current Post**, **Current Product**, **User**, **WooCommerce**, **Date & Time** and **Custom Condition**. Each choice is described on the template parts page:
 
 {% content-ref url="../template-parts/settings/display-conditions.md" %}
 [display-conditions.md](../template-parts/settings/display-conditions.md)
@@ -186,6 +186,7 @@ The rule groups are **General Page**, **Archive**, **Taxonomy**, **Singular Cont
 Things to know:
 
 * **Current Post** reads the post the element shows: each post of a card, or the page's own post on a single page. In a header or footer on an archive page, it reads one of the listed posts, so use **Archive** or **Taxonomy** rules there.
+* **Current Product** reads the product the element shows: each product of a card, or the page's own on a product page. On any other page, and in the header and footer of the shop's lists, its rules don't match.
 * **An element with rules** shows a funnel beside its name in the builder, with the tooltip "Has display conditions". The preview leaves the element out wherever its rules don't match.
 * **Rules leave out the element's markup, not its styles**, so a card keeps its look on the posts that show the element.
 * **The Section element** also has **Respect Its Conditions**, which applies the section's own Display Conditions. See [Elements](elements.md#section).

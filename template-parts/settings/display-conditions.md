@@ -8,7 +8,7 @@ description: >-
 
 This page covers Display Conditions: how to add them, every group and choice they offer, and how **AND** and **OR** combine them. The same rules decide where builder elements, views and custom headers and footers show.
 
-You can create rules to include or exclude areas of your site based on the kind of page, the current post, the visitor, WooCommerce pages, the date and more, without writing any code.
+You can create rules to include or exclude areas of your site based on the kind of page, the current post or product, the visitor, WooCommerce pages, the date and more, without writing any code.
 
 Display Conditions work with every Template Part type: **Sections**, **Headers**, **Footers**, **Pages** and **Popups**. On a **Snippet** the same panel is called **Execute Conditions**, and it decides when the code runs.
 
@@ -42,11 +42,13 @@ Most conditions offer two operators:
 * **Is**: the condition matches on the selected target.
 * **Is Not**: the condition matches everywhere except the selected target.
 
-Some conditions offer more:
+Some conditions offer more. The second field lists them once you've picked what to match in the third:
 
 * **Meta**, **URL Query String** and **Referrer URL** add **Starts With**, **Ends With**, **Matches Regex** and **Not Matches Regex**.
+* **Meta** also adds **Has a Value** and **Has No Value**, which need only the meta key.
+* Choices that compare a number, such as **Price**, **Comments** or **Results Found**, add **At Least**, **At Most**, **More Than** and **Less Than**, and so does **Meta**.
 * **Specific Date** and **Specific Time** add **Before**, **After**, **On or Before** and **On or After**.
-* The **Current Post** choices **Featured Image**, **Type**, **Format**, **Status**, **Author** and **Term** read **Has** and **Has Not** instead of **Is** and **Is Not**.
+* Choices about what a post or product has, such as **Featured Image**, **Term** or **Category**, read **Has** and **Has Not** instead of **Is** and **Is Not**.
 
 When you choose several items in one condition, for example three categories, the condition asks whether the page is any of them. So **Is Not** with three categories excludes all three.
 
@@ -61,7 +63,7 @@ Example:
 
 ### Condition groups
 
-There are nine groups, listed here in the order the first field shows them.
+There are ten groups, listed here in the order the first field shows them. **Current Product** is listed while WooCommerce is active.
 
 {% tabs %}
 {% tab title="General Page" %}
@@ -83,6 +85,11 @@ There are nine groups, listed here in the order the first field shows them.
 | Date Archive | Archives by day, month or year |
 | Author Archive | Pages listing posts by an author |
 | Custom Post Type Archive | The archive of a post type you choose, for example Portfolio or Products |
+| First Page | The first page of the blog, an archive or search results. **Is Not** matches page 2 and on |
+| Results Found | How many entries the whole list has, on all its pages. For example, **At Most** 3 |
+| Filtered Shop | The shop, or a product category, tag or brand, while an attribute, price or rating filter is on. Listed while WooCommerce is active |
+
+**First Page** and **Results Found** match only on the blog, archives and search results, and **Filtered Shop** only on the shop and its archives. On any other page they don't match, with either operator.
 {% endtab %}
 
 {% tab title="Taxonomy" %}
@@ -100,14 +107,20 @@ There are nine groups, listed here in the order the first field shows them.
 | Single Page | Single pages. Choose pages, or leave the field empty for any page |
 | Custom Post Type Single | Choose a post type (for example Portfolio or Products), then specific entries, or leave them empty for any entry of that type |
 | Attachment | Media attachment pages |
+| Child of Page | Pages under the ones you choose, at any depth. Leave the field empty for any page that has a parent |
 
 Singular Content only matches on a single entry. On an archive, a Singular Content rule doesn't match with either operator, so **Single Page** **Is Not** "Contact" doesn't match the blog's archive. Use **General Page** -> **Any Single Entry** when you need "every single entry" or "every page that isn't one".
 {% endtab %}
 
 {% tab title="Current Post" %}
-| **Current Post** | **Where it applies** |
+| **Media** | **Where it applies** |
 | --- | --- |
 | Featured Image | Whether the current post has a featured image |
+| Featured Video | Whether it has a featured video |
+| Featured Slider | Whether it has a featured slider |
+
+| **Post** | **Where it applies** |
+| --- | --- |
 | Type | The post type of the current post |
 | Meta | A custom field (meta key and value) on the current post |
 | ID | A specific post ID |
@@ -116,8 +129,55 @@ Singular Content only matches on a single entry. On an archive, a Singular Conte
 | Author | The post's author |
 | Term | A taxonomy term on the current post. A term also matches its child terms |
 | Sticky | Whether the post is sticky |
+| Excerpt | Whether the post has an excerpt written for it |
+| Position in List | The post's place on the page of the list it shows in, counted from 1 |
+
+| **Activity** | **Where it applies** |
+| --- | --- |
+| Published in the Last | Whether the post was published within the number of days you set |
+| Updated in the Last | Whether the post was changed within the number of days you set |
+| Comments | How many comments the post has |
 
 **Current Post reads the post being shown at that moment, not the page.** On a single post or page, that's the page's own entry. Inside a list of posts it's each card's post: a part placed at **Loop Card Before**, or an element inside a card, tests each card's post with Current Post, while Singular Content still tests the page. For example, a part at **Loop Card Before** with **Current Post** -> **Sticky** **Is** shows only above sticky posts' cards.
+
+**Position in List** starts at 1 again on every page of a list. To reach only the top of the blog, for example its first post, join **Current Post** -> **Is** -> **Position in List** -> 1 with **AND** **Archive** -> **Is** -> **First Page**.
+{% endtab %}
+
+{% tab title="Current Product" %}
+| **Stock** | **Where it applies** |
+| --- | --- |
+| In Stock | Products in stock. Those on backorder don't count |
+| Out of Stock | Products out of stock |
+| On Backorder | Products on backorder |
+| Low in Stock | Products whose quantity is down to their **Low stock threshold**. A product without its own takes the one in **WooCommerce** -> **Settings** -> **Products** -> **Inventory** |
+| Stock Quantity | How many are in stock |
+
+| **Price** | **Where it applies** |
+| --- | --- |
+| On Sale | Products on sale |
+| Discount | How much the price is reduced, in percent |
+| Price | The price as your shop shows it. For a variable product, its lowest |
+
+| **Product** | **Where it applies** |
+| --- | --- |
+| Featured | Products marked as featured |
+| Published in the Last | Products published within the number of days you set |
+| Type | Simple, grouped, external, variable, virtual or downloadable products |
+| Category, Tag, Brand, Shipping Class | Products with the ones you choose, or leave the field empty for any. A category also matches the products of its subcategories |
+| Attribute | Products with an attribute, for example Size. Choose its values, or leave the field empty for any value |
+
+| **Popularity** | **Where it applies** |
+| --- | --- |
+| Rating | The average rating of a product that has been rated |
+| Reviews | How many reviews the product has |
+| Total Sales | How many were sold |
+
+**Current Product reads the product being shown at that moment**: each product of a list, or the page's own on a product page. Where there's no product, such as on a post or in the header of the shop page, its conditions don't match, with either operator.
+
+* **Stock Quantity** and **Low in Stock** need WooCommerce to track the quantity, with **Stock management** in the product's **Inventory** tab. For a variable product, they add up its variations.
+* The conditions read the whole product, not the variation a shopper picks.
+
+For example, a **Text** in the [product card](../../post-types/woocommerce/product-catalog/product-card.md#show-an-element-on-some-products-only) can say *Only a few left* on products low in stock.
 {% endtab %}
 
 {% tab title="User" %}
@@ -133,13 +193,14 @@ Singular Content only matches on a single entry. On an archive, a Singular Conte
 | --- | --- |
 | Product Page | Single product pages |
 | Shop Archive | The main shop page |
-| Product Category Archive | Product category archives |
-| Product Tag Archive | Product tag archives |
+| Product Category Archive | Product category archives. Choose categories, or leave the field empty for any category |
+| Product Tag Archive | Product tag archives. Choose tags, or leave the field empty for any tag |
 | Cart Page | The cart page |
-| Checkout Page | The checkout page |
+| Checkout Page | The checkout page, and the order received page after it |
+| Order Received Page | The page a customer sees once the order is placed |
 | My Account Page | The customer account area |
 
-**Product Category Archive** and **Product Tag Archive** match the pages that list products, not the products. For the products of a category or a tag, use **Current Post** -> **Has** -> **Term**.
+**Product Category Archive** and **Product Tag Archive** match the pages that list products, not the products. For the products of a category or a tag, use **Current Product** -> **Has** -> **Category** or **Tag**.
 
 {% hint style="info" %}
 The WooCommerce group is always listed, but its conditions only match while WooCommerce is active. With WooCommerce deactivated, a WooCommerce condition doesn't match with either operator, so a rule such as **Cart Page** **Is Not** hides the part everywhere.
@@ -164,6 +225,10 @@ Dates and times use your site's timezone from **Settings** -> **General**.
 | Referrer URL | The address of the page or site the visitor came from |
 {% endtab %}
 {% endtabs %}
+
+{% hint style="info" %}
+A condition that says **This condition is not available** needs a plugin that's off, or names something that's gone, such as a post type. It stays saved as you set it. Turn the plugin on again, or remove the condition.
+{% endhint %}
 
 ***
 

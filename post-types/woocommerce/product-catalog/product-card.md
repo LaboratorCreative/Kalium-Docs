@@ -257,6 +257,32 @@ An element inside the **Image** has **Placement** in its **Content** section: **
 
 ***
 
+### Show an element on some products only
+
+An element can show by its product's stock, price, category, rating and more. For example, to write *Only a few left* on products low in stock:
+
+1. Open the card's template under **Template Layout**.
+2. Add a **Text** and type *Only a few left*.
+3. Open its **Advanced** tab, then **Display Conditions**.
+4. Under **Show When**, click **Add Condition**.
+5. Pick **Current Product**, **Is** and **Low in Stock**.
+6. Save the template and click **Publish**.
+
+More to try:
+
+| To show | Condition |
+| --- | --- |
+| *Sold out* | **Current Product** -> **Is** -> **Out of Stock** |
+| *New* | **Current Product** -> **Is** -> **Published in the Last** -> 14 days |
+| *Bestseller* | **Current Product** -> **At Least** -> **Total Sales** -> 100 |
+| *Top rated* | **Current Product** -> **At Least** -> **Rating** -> 4.5 |
+
+Pick **Total Sales** or **Rating** first. **At Least** is listed after that.
+
+Every condition is described on [Display Conditions](../../../template-parts/settings/display-conditions.md#condition-groups).
+
+***
+
 ### The Overlay
 
 **Overlay** lays a **Layer** over its **Content**: usually the **Image** in **Content**, and the title, price or **Add to Cart** in **Layer**. The Layer can show on hover, always, or until hover, and the image under it can zoom, blur or turn gray. Its **Link** is **Click Through** or **Post**, which links the whole Layer to the product.
