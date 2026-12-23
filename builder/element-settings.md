@@ -43,7 +43,7 @@ A few elements carry less:
 * The Overlay's **Content** slot carries only **Display Conditions** and **Custom CSS**.
 * The Overlay's **Layer** has no **Layout** or **Size**, and its **Effects** have no Hover tab.
 
-An element shown as a button applies its **Size**, **Border**, **Box Shadow** and **Effects** to the button itself. That's **Add to Cart**, **Wishlist**, **Compare**, **Read More** and **Category Button** with **Display Type** set to **Button**, and **Size Guide** with **Display** set to **Button**. A **Width** of 100% makes the button fill its row, and a button wider or taller than its label keeps the label centered. Shown as a link, the same settings apply to the element around the link.
+An element shown as a button applies its **Size**, **Border**, **Box Shadow** and **Effects** to the button itself. That's **Add to Cart**, **Wishlist**, **Compare**, **Read More** and **Category Button** with **Display Type** set to **Button**, and **Size Guide** with **Display** set to **Button**. A **Width** of 100% makes the button fill its row, and a button wider or taller than its label keeps the label centered, or on the side its **Text Align** sets. Shown as a link, the same settings apply to the element around the link.
 
 #### Layout
 
@@ -74,7 +74,7 @@ An element shown as a button applies its **Size**, **Border**, **Box Shadow** an
 
 * **Typography** (per device): the font settings of **Appearance** -> **Customize** -> **Styling** -> **Typography**, for the element's text. The font list groups **Theme Fonts**, **WP Fonts** and **System Fonts**. A font you pick here loads on the page with the element.
 * **Text Shadow**: **X**, **Y**, **Blur** and a color.
-* **Text Align** (per device): **Default**, **Left**, **Center** or **Right**.
+* **Text Align** (per device): **Default**, **Left**, **Center** or **Right**. In a button wider than its label, it moves the label to that side.
 * **Text Wrap** (per device): **Default**, **Wrap**, **No Wrap**, **Balance** or **Pretty**. **Balance** evens out line lengths, for headings. **Pretty** avoids a single word on the last line, for paragraphs.
 
 #### Effects
