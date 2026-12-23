@@ -76,7 +76,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Product Gallery** | The product's images, with its **Sale Badge** |
 | **Product Title** | The product's name |
 | **Product Navigation** | Links to the previous and next products |
-| **Product Rating** | The average rating, once the product has a review |
+| **Product Rating** | The average rating and a link to the reviews, once the product has a rating |
 | **Short Description** | The product's short description |
 | **Product Price** | The price |
 | **Size Guide** | The link that opens the product's size guide. It shows while **Size Guide** is on in **Kalium** -> **Settings** -> **Shop**, on products that have a guide. See [Size Guide](general-settings/size-guide.md) |
@@ -175,12 +175,20 @@ On a variable product, WooCommerce shows the chosen option's price above **Add t
 
 #### Product Rating
 
-The **Style** tab ends with **Rating**:
+The average rating, with a link to the reviews. In the **Content** section:
 
-* **Style**: **Stars** (the default) or **Circles**.
-* **Color**.
+* **Icons**: **Five** (the default), filled up to the average, or **One**.
+* **Average**: **None** (the default), **4.5** or **4.5/5**. It's rounded to one decimal.
+* **Reviews**: the link's text. **Full** (the default) reads *(2 customer reviews)*, **Short** reads *2 reviews*, **Count** reads *(2)*, and **None** hides the link.
+* **Show Without Reviews**: off by default. When on, a product nobody has rated shows empty icons and *No reviews yet*.
 
-**Product Details**' **Reviews** and **Product Reviews** have the same two for the ratings they show. Set all three alike for one look across the page.
+On the **Style** tab:
+
+* **Rating**: **Style**, **Stars** (the default) or **Circles**, **Color**, **Empty Color**, **Icon Size** (per device) and **Gap** (per device).
+* **Average**: **Typography** and **Color**.
+* **Reviews**: **Typography** and **Color**, **Normal** and **Hover**.
+
+**Product Details**' **Reviews** and **Product Reviews** have the same **Style** and **Color** for the ratings they show. Set all three alike for one look across the page.
 
 <div><figure><img src="../../.gitbook/assets/woocommerce-product-rating-stars.jpg" alt=""><figcaption><p>Stars</p></figcaption></figure> <figure><img src="../../.gitbook/assets/woocommerce-product-rating-circle.jpg" alt=""><figcaption><p>Circles</p></figcaption></figure></div>
 
