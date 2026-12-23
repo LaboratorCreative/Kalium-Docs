@@ -204,6 +204,7 @@ The same options as **Add to Cart**, for the compare button, with its own **Icon
 
 * **Attribute**: **First Color / Image Attribute** (the default), or one of the store's attributes.
 * **Limit**: how many values show before a **+N** link, 5 by default.
+* **Changes Image On**: **Hover** (the default) or **Click**, what shows a value's variation image on the card. Hover becomes a tap on mobile.
 * On the **Style** tab, **Size**: the size of the swatches, 20px by default.
 
 It's grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. What it shows, and how it previews a value's image, is on [Swatches](../general-settings/swatches.md#on-product-cards).

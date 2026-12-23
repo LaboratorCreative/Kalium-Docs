@@ -142,8 +142,8 @@ The **Swatches** element shows a product's colors or images on its card. Each on
 * It shows the values the product's variations use of its first Color / image attribute, in the attribute's own order.
 * A product with fewer than two such values shows nothing, so the element can stay in a card whatever the product.
 * Past **Limit**, a **+N** link leads to the product.
-* Pointing at a swatch, or reaching it with the keyboard, shows that value's variation image over the card's image.
-* On a phone or tablet, the first tap shows the value's image and the second opens the product. After that first tap, the card's other links, such as its image and title, also open the product with that value picked.
+* Pointing at a swatch, or reaching it with the keyboard, shows that value's variation image over the card's image, and a click opens the product. With **Changes Image On** set to **Click**, pointing changes nothing: the first click shows the value's image and keeps it, and the second opens the product.
+* On a phone or tablet, the first tap shows the value's image and the second opens the product, with either setting. After that first tap or click, the card's other links, such as its image and title, also open the product with that value picked.
 * While **Hide out of stock items from the catalog** is on, in **WooCommerce** -> **Settings** -> **Products** -> **Inventory**, a value whose variations are all out of stock is left out.
 
 <figure><img src="../../../.gitbook/assets/swatches-product-card.png" alt="A product card with five color swatches and +1 under the price, the pointer on Terracotta with its name shown above it, and the card's image showing the terracotta bag"><figcaption><p>Pointing at a swatch on a card</p></figcaption></figure>
@@ -156,6 +156,7 @@ The element's options:
 
 * **Attribute**: **First Color / Image Attribute** (the default), or one of the store's attributes. A Text attribute shows its values as names.
 * **Limit**: how many values show before **+N**, 5 by default.
+* **Changes Image On**: **Hover** (the default) or **Click**, what shows a value's variation image on the card. Hover becomes a tap on mobile.
 * **Size**, on the **Style** tab: the size of the swatches, 20px by default.
 
 See [Product Card](../product-catalog/product-card.md#swatches) for how to edit a card.
