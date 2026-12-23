@@ -126,10 +126,19 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 {% endtab %}
 
 {% tab title="Style" %}
-<figure><img src="../../../.gitbook/assets/size-guide-customizer-style.png" alt="The Size Guide section's Style tab, with Background, Titles and Text on the site's own colors and an empty Border Radius"><figcaption><p>WooCommerce -> General Settings -> Size Guide -> Style</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/size-guide-customizer-style.png" alt="The Size Guide section's Style tab with Off-Canvas picked: Separators, Background, Titles and Text on the site's own colors, then Padding, Border, Border Radius, Box Shadow and Offset, all empty"><figcaption><p>WooCommerce -> General Settings -> Size Guide -> Style</p></figcaption></figure>
 
+The same options as the [Mini Cart](mini-cart.md#style)'s, in the same order. All but **Offset** style the popup and the panel alike.
+
+* **Separators**: the color of the line under the title. It starts on the site's **Borders** color.
 * **Background**, **Titles** and **Text**: the guide's colors. They start on the site's own.
+* **Padding** (per device): the space around the title and around the guide. The **M** Spacing token, 20px, when empty.
+* **Border** (per device): a line around the guide, with its style, width and color. None when empty.
 * **Border Radius** (per device): rounds the guide's corners. They're square when empty.
+* **Box Shadow**: a shadow around the guide. None when empty.
+* **Offset** (per device), for **Off-Canvas**: the gap between the panel and the edges of the screen, **Vertical** and **Horizontal**. The popup keeps its own 30px.
+
+On phones the guide fills the screen, so **Offset** and **Border Radius** don't apply there.
 {% endtab %}
 {% endtabs %}
 
