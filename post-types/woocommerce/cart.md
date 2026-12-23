@@ -56,7 +56,7 @@ To show that content again, turn **Layout Builder** off, or move the content int
 3. Change **Cart Layout** in the builder docked under the preview.
 4. Click **Publish**.
 
-The preview shows the Cart page. With nothing in your own cart, it shows the layout around an empty table, so you can build the page without adding a product.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the Cart page. With nothing in your own cart, it shows the layout around an empty table, so you can build the page without adding a product.
 
 **Templates** has one layout, **Standard**, a row between two groups:
 
@@ -146,7 +146,7 @@ The steps *Shopping cart*, *Checkout* and *Order complete*, with the steps reach
 3. Change **Empty Cart Layout** in the builder.
 4. Click **Publish**.
 
-The preview shows the Cart page as an empty cart, whatever your own cart holds. On the site, when a customer removes the last product, the empty cart layout takes the page's place without a reload.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the Cart page as an empty cart, whatever your own cart holds. On the site, when a customer removes the last product, the empty cart layout takes the page's place without a reload.
 
 **Templates** has one layout, **Standard**: **Notices**, **Empty Cart Message** and **Return to Shop**, one below the other.
 

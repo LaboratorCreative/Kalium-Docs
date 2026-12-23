@@ -19,7 +19,7 @@ description: >-
 3. Change the layout in the dock that opens at the bottom of the screen.
 4. Click **Publish**.
 
-The section holds **Product Page Layout**, and its list of views once you add one. The preview loads one of your latest products that has gallery images, so a change of the gallery's **Type** shows. How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
+The section holds **Product Page Layout**, and its list of views once you add one. Click **Show Page in Preview**, the eye icon in the section's title bar, to see one of your latest products that has gallery images, so a change of the gallery's **Type** shows. How the dock, rows, columns and devices work is covered once, on [How the Builder Works](../../builder/README.md).
 
 The layout prints in place of WooCommerce's `single-product.php`, a child theme's copy included. A template that a plugin supplies from its own folder still loads.
 

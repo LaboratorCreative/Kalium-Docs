@@ -57,7 +57,7 @@ A note below **Layout Builder** tells you when the page holds WooCommerce's Chec
 3. Change **Checkout Layout** in the builder docked under the preview.
 4. Click **Publish**.
 
-The preview shows the Checkout page around an empty order review, so you can build the page without adding a product. It also shows you the login pieces, which customers who are logged in never see, so you can place and style them.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the Checkout page around an empty order review, so you can build the page without adding a product. It also shows you the login pieces, which customers who are logged in never see, so you can place and style them.
 
 **Templates** has one layout, **Standard**, a row and two groups:
 

@@ -16,7 +16,7 @@ When a visitor searches your site, Kalium shows the results in the Search Page l
 
 Go to **Appearance** -> **Customize** -> **Search Page**. It's the last section in the **Content** group.
 
-The section opens straight into **Search Layout**, with the builder docked under the preview. The preview loads a search, and goes back to the page it showed before when you leave the section. Below the layout sit the link to the **Search Result Card** and **Exclude Post Types**.
+The section opens straight into **Search Layout**, with the builder docked under the preview. Click **Show Page in Preview**, the eye icon in the section's title bar, to see a search in the preview, and again to go back to the page you were on. Below the layout sit the link to the **Search Result Card** and **Exclude Post Types**.
 
 ***
 

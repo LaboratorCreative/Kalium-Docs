@@ -17,7 +17,7 @@ description: >-
 3. Change the layout in the dock that opens at the bottom of the screen.
 4. Click **Publish**.
 
-The preview loads your latest post. The layout is called **Single Layout**, and the view every post uses until you add another is **Default Single Page**.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see your latest post. The layout is called **Single Layout**, and the view every post uses until you add another is **Default Single Page**.
 
 <figure><img src="../../.gitbook/assets/single-page-overview.png" alt="Blog -> Single Page open in the Customizer, with the Single Layout card in the sidebar, the dock at the bottom and the latest post in the preview"><figcaption><p>Appearance -> Customize -> Blog -> Single Page</p></figcaption></figure>
 

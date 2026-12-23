@@ -67,6 +67,8 @@ The buttons cover the header and footer, the menu panels (**Mobile Menu**, **Ful
 
 The buttons hide while the Customizer controls are collapsed. They show only in the preview, never on your live site.
 
+Opening a section never changes the page in the preview. Sections that have a page of their own, such as **Product Catalog**, **Cart Page** or **Maintenance Mode**, have a **Show Page in Preview** button in their title bar, the eye icon. Click it to see the section's page, and click it again to go back to the page you were on.
+
 Most **Styling** sections (all but **Site Frame**) and **General** -> **Brand** also have a **Preview Style Guide** button in their title bar. It loads the Style Guide into the preview, so you can see your colors, type, buttons and forms on one page while you change them.
 
 {% content-ref url="../styling/style-guide.md" %}

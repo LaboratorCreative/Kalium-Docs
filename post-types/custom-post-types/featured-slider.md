@@ -98,7 +98,7 @@ So a post with no slides, or whose only slide is its featured image, looks as it
 * **Visible on Hover** shows the arrows while the pointer is over the slider, the keyboard focus is in it, or the card's **Overlay** is hovered. On a touch screen they always show.
 * **A masonry grid** rearranges its cards when a slider with **Adapt Height** changes height.
 
-In the Customizer, the post type's **Single Page** previews a post that has slides, when one of its ten latest posts has.
+In the Customizer, the **Show Page in Preview** button of the post type's **Single Page** opens a post that has slides, when one of its ten latest posts has.
 
 ***
 

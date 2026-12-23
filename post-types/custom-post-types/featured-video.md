@@ -86,7 +86,7 @@ Hide the **Featured Video** part with its eye to show the featured image in that
 * **Visitors who ask for less motion or for data saving** see the poster of a **Silent Loop** or **On Hover** video, which then never plays.
 * **A loop never stops a video with sound.** A **Player** playing pauses other videos with sound, and leaves the silent loops playing.
 
-In the Customizer, the post type's **Single Page** previews a post that has a featured video, when one of its ten latest posts has.
+In the Customizer, the **Show Page in Preview** button of the post type's **Single Page** opens a post that has a featured video, when one of its ten latest posts has.
 
 ***
 

@@ -17,7 +17,7 @@ description: >-
 2. Change **Page Layout** in the dock that opens at the bottom of the screen.
 3. Click **Publish**.
 
-The preview loads your latest page. The view every page uses until you add another is **Default Page**.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see your latest page. The view every page uses until you add another is **Default Page**.
 
 <figure><img src="../.gitbook/assets/pages-overview.png" alt="Customize -> Pages open, with the Page Layout card in the sidebar, the dock at the bottom and a page in the preview"><figcaption><p>Appearance -> Customize -> Pages</p></figcaption></figure>
 

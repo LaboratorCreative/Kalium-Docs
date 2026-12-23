@@ -19,7 +19,7 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 <figure><img src="../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the sidebar card, the preview, the builder docked under it and the device buttons marked"><figcaption><p>Blog -> Archive Page with its builder open</p></figcaption></figure>
 
 1. **The sidebar card.** It sits where the layout's setting is, here **Archive Layout**. **Builder** and **Templates** switch what the dock shows, and the wand beside them is [Design with AI](#design-with-ai). **Hide Builder** folds the dock down to its bar, and then reads **Show Builder**.
-2. **The preview.** It shows a page the layout applies to and reloads after each change. Nothing reaches your site until you click **Publish**.
+2. **The preview.** It reloads after each change and stays on the page you're on. The eye icon in the section's title bar, **Show Page in Preview**, shows a page of the kind the layout builds. Nothing reaches your site until you click **Publish**.
 3. **The dock.** The builder itself, docked along the bottom of the preview. It grows with its rows, up to 40% of the window's height, and scrolls past that.
 4. **The device buttons.** Pick desktop, tablet or mobile. The preview and the dock follow, so column widths show as they will on that device.
 

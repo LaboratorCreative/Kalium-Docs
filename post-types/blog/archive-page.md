@@ -23,7 +23,7 @@ The section holds:
 * **Posts Loop**, a heading with the **Post Card** link. The card is how each post looks in the list. See [Post Card](post-card.md).
 * Once you add a view, the list of views. See [Archive views](#archive-views).
 
-The preview loads the blog's archive. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../builder/README.md).
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the blog's archive. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../builder/README.md).
 
 #### Which pages it lays out
 

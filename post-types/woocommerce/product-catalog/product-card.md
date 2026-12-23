@@ -19,7 +19,7 @@ The store has two product cards:
 * **Grid Product Card** shows each product in the grid: the **Products Loop** when its **View** is **Grid**, and every products list outside the catalog, such as **Related Products**, **Upsells**, **Cross-sells** and WooCommerce's product shortcodes.
 * **List Product Card** shows each product one per row: the **Products Loop** when its **View** is **List**, or when a customer picks **List** in the **Columns Switcher**.
 
-Both open from **WooCommerce** -> **Product Catalog**, under the **Cards** heading. The List Product Card's preview shows the shop as a list.
+Both open from **WooCommerce** -> **Product Catalog**, under the **Cards** heading. The List Product Card's **Show Page in Preview** button, the eye icon in its title bar, shows the shop as a list.
 
 Each catalog view has its own **Grid Product Card**, opened from that view's section. Lists outside the catalog use the card of **Default Catalog**. The **List Product Card** is the store's, the same in every view. See [Catalog views](README.md#catalog-views).
 

@@ -59,7 +59,7 @@ Which post types Kalium lists, and the switches each one gets, are covered in [C
 
 The builder itself is covered in [How the Builder Works](../../builder/README.md), and the card in [Post Card](../blog/post-card.md).
 
-A post type gets its layouts as soon as it qualifies, so its pages already use the default templates before you open its section. Opening **Archive Page** loads the post type's archive into the preview, or the archive of its first term that has posts. Opening **Single Page** loads its latest post.
+A post type gets its layouts as soon as it qualifies, so its pages already use the default templates before you open its section. **Show Page in Preview**, the eye icon in a section's title bar, shows the page it lays out: for **Archive Page**, the post type's archive, or the archive of its first term that has posts, and for **Single Page**, its latest post.
 
 ***
 

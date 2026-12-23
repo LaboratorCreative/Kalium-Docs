@@ -60,7 +60,7 @@ What a visitor who isn't logged in sees on the My Account page.
 3. Click **Templates** and pick a template, or change **Login/Register Layout** in the builder.
 4. Click **Publish**.
 
-The preview shows the forms as a visitor sees them, though you're logged in.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the forms as a visitor does, though you're logged in.
 
 | Template | Layout |
 | --- | --- |
@@ -98,7 +98,7 @@ What a logged-in customer sees on the My Account page.
 3. Change **Account Layout** in the builder.
 4. Click **Publish**.
 
-The preview shows your own account.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see your own account.
 
 **Templates** has one layout, **Standard**: the **Account Navigation**, a fifth of the row wide, beside **Notices** and the **Account Content**. On tablets and phones they stack.
 
@@ -131,7 +131,7 @@ The page that confirms an order once it's placed. It sits on the Checkout page, 
 3. Change **Thank You Layout** in the builder.
 4. Click **Publish**.
 
-The preview shows the confirmation of your own latest order, or the message alone if you haven't placed one.
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the confirmation of your own latest order, or the message alone if you haven't placed one.
 
 **Templates** has one layout, **Standard**: **Order Received**, **Order Overview** and **Order Details**, one below the other, in a centered column two thirds of the row wide on desktops.
 

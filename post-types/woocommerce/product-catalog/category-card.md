@@ -22,7 +22,7 @@ The store has one Category Card. Every list of product categories shows it:
 
 Every catalog view uses the same Category Card. How many cards sit in a row is the **Columns** of the Products Loop or of the Product Categories element.
 
-Where categories show is up to WooCommerce's **Shop page display** and **Category display**, at the end of **WooCommerce** -> **Product Catalog**, unless the Product Categories element's **Show** is **Always**. While the shop shows products only, the card's preview shows no categories.
+Where categories show is up to WooCommerce's **Shop page display** and **Category display**, at the end of **WooCommerce** -> **Product Catalog**, unless the Product Categories element's **Show** is **Always**. While the shop shows products only, the preview shows no categories.
 
 A category's image and description are set in **Products** -> **Categories**.
 

@@ -219,7 +219,7 @@ A layout you haven't changed uses the page's default template. Each page lists i
 
 Builder changes are Customizer changes. The preview reloads to show each one, but nothing reaches your site until you click **Publish**.
 
-Opening the section of a page layout loads a page it lays out into the preview: the blog's archive for **Archive Page**, the latest post for **Single Page**, the shop for **Product Catalog**, and so on.
+Opening a section doesn't change the page in the preview. To see a page the layout builds, click **Show Page in Preview**, the eye icon in the section's title bar: it shows the blog's archive for **Archive Page**, the latest post for **Single Page**, the shop for **Product Catalog**, and so on. Click it again to go back to the page you were on.
 
 {% hint style="info" %}
 Adding, duplicating, renaming, deleting and reordering views, headers and footers save at once, without **Publish**. See [Views](views.md).

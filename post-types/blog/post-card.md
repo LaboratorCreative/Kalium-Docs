@@ -21,7 +21,7 @@ The Search Result Card and each custom post type's Post Card are built the same 
 3. On the **Templates** tab, click a template.
 4. Click **Publish**.
 
-The preview shows the blog's archive with the new card. How many cards sit in a row is the Posts Loop's **Columns**, set in the Archive Page's layout. See [Archive Page](archive-page.md#posts-loop).
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the blog's archive with the new card. How many cards sit in a row is the Posts Loop's **Columns**, set in the Archive Page's layout. See [Archive Page](archive-page.md#posts-loop).
 
 ***
 

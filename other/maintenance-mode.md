@@ -10,6 +10,8 @@ To do that go to **Appearance** -> **Customize** -> **General** -> **Maintenance
 
 <figure><img src="../.gitbook/assets/maintenance-mode-switch.png" alt="The General panel with the Maintenance Mode switch turned on, pointed out by a note"><figcaption><p>Appearance -> Customize -> General</p></figcaption></figure>
 
+To see the page, open **Maintenance Mode** and click **Show Page in Preview**, the eye icon in the section's title bar. Click it again to go back to the page you were on.
+
 There are several options you can set for this mode:
 
 * **Title**: The title display both on browser title bar and as main heading in the page.

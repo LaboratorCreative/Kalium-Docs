@@ -199,7 +199,7 @@ Rename and Delete, like Add, Duplicate and reordering, save at once. The switch 
 
 ### Preview a view
 
-The preview shows the view that wins for the page it's showing. When you open a page's section, the preview loads a page of that kind, such as the blog's archive or the latest post, and that page may belong to another view.
+The preview shows the view that wins for the page it's showing. **Show Page in Preview**, the eye icon in the section's title bar, shows a page of that kind, such as the blog's archive or the latest post, and that page may belong to another view.
 
 To see the view you're editing, browse the preview to a page its conditions match, for example a post in the **News** category. You can click links in the preview to get there.
 

@@ -25,7 +25,7 @@ The section holds, from top to bottom:
 * **Options**, a heading with **Catalog Mode**, and **Hide Prices** while Catalog Mode is on. See [Catalog Mode](#catalog-mode).
 * WooCommerce's own **Shop page display**, **Category display** and **Default product sorting**, below a line.
 
-The preview loads the shop page. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../../builder/README.md).
+Click **Show Page in Preview**, the eye icon in the section's title bar, to see the shop page. Changes reach your site when you click **Publish**. For the dock, rows and columns, see [How the Builder Works](../../../builder/README.md).
 
 #### Which pages it lays out
 
