@@ -93,7 +93,7 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 {% endtab %}
 
 {% tab title="Style" %}
-<figure><img src="../../../.gitbook/assets/swatches-customizer-style.png" alt="The Swatches section's Style tab, with Shape set to Circle, Size at 30px and Image Size at 50px under Colors & Images, Style set to Solid, Width at 2px, Spacing at 1px and Color under Ring, and the Normal and Selected colors under Buttons"><figcaption><p>WooCommerce -> General Settings -> Swatches -> Style</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-customizer-style.png" alt="The Swatches section's Style tab, with Shape set to Circle, Size at 30px and Image Size at 50px under Colors & Images, Style set to Solid, Width at 2px, Spacing at 1px and Color under Ring, and the Normal and Selected colors and an empty Border Radius under Buttons"><figcaption><p>WooCommerce -> General Settings -> Swatches -> Style</p></figcaption></figure>
 
 **Colors & Images**
 
@@ -111,10 +111,11 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 **Buttons**
 
 * **Normal** and **Selected**: the colors of buttons, each with **Text**, **Background** and **Border**.
+* **Border Radius**: how round the corners of buttons are. Left empty, it follows your site's buttons, set in **Styling -> Buttons**.
 {% endtab %}
 {% endtabs %}
 
-**Shape** and the **Ring** options apply to product cards too. A card's swatches take their size from the element's **Size**.
+**Shape**, the **Ring** options and the buttons' **Border Radius** apply to product cards too. A card's swatches take their size from the element's **Size**.
 
 ***
 
