@@ -163,9 +163,15 @@ In the **Content** section:
 
 The image sizes come from WooCommerce. See [Product Images](product-images.md).
 
-#### Product Title, Short Description and Product Price
+#### Product Title and Short Description
 
-WooCommerce's own, with no options. The **Typography** of **Product Title** and **Product Price**, on the **Advanced** tab, sizes the title and the price. **Product Price** shows nothing while **Hide Prices** is on.
+WooCommerce's own, with no options. The **Typography** of **Product Title**, on the **Advanced** tab, sizes the title.
+
+#### Product Price
+
+The same options as the product card's **Price**: its layout, where the regular price goes, what a sale saves, and their colors and typography. See [Price](product-catalog/product-card.md#price). The **Typography** on the **Advanced** tab sizes the price. It shows nothing while **Hide Prices** is on.
+
+On a variable product, WooCommerce shows the chosen option's price above **Add to Cart**, in its own layout.
 
 #### Product Rating
 

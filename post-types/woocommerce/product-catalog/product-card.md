@@ -145,7 +145,20 @@ The image is WooCommerce's **Thumbnail** size. See [Product Images](../product-i
 
 #### Price
 
-No options of its own. It shows nothing while **Hide Prices** is on. See [Catalog Mode](README.md#catalog-mode).
+* **Layout**: **Inline** (the default) or **Stacked**, which puts the regular price and the savings on their own line.
+* **Price Range**: for products whose options differ in price. **Full Range** (the default) shows the lowest and highest price, and **From Lowest** shows *From €38*.
+* **On Sale** section:
+  * **Regular Price**: **After** (the default) or **Before** the sale price, or **Hidden**.
+  * **Savings**: **None** (the default), **Percentage**, such as *-30%*, or **Amount**, such as *Save €56*. When a variable product's options are reduced differently, the amount reads *Save up to €56*.
+  * **Savings Style**: **Badge** (the default) or **Text**.
+* On the **Style** tab:
+  * **Price**: **Color**, **Sale Price**, the color of a price on sale, and **Gap** (per device), the space between the parts, 8px when empty.
+  * **Regular Price**: **Typography** and **Color**.
+  * **Savings**: **Typography** and **Color**, and for a badge **Background** and **Border Radius**.
+
+A variable product that shows a price range has no regular price on sale, but it can show its **Savings**.
+
+It shows nothing while **Hide Prices** is on. See [Catalog Mode](README.md#catalog-mode).
 
 #### Add to Cart
 
