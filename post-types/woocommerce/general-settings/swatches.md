@@ -21,7 +21,7 @@ Swatches is on by default. A site updated from Kalium 4 starts with it off, so i
 
 The **Shop** section shows while WooCommerce is active, and saves as soon as you change it.
 
-<figure><img src="../../../.gitbook/assets/swatches-settings.png" alt="The Shop settings with the Wishlist switch off and the Swatches switch on"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-settings.png" alt="The Shop settings with the Wishlist and Compare switches off and the Swatches switch on"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
 
 With **Swatches** off, products show WooCommerce's dropdowns, the Customizer's **Swatches** section asks you to turn it on, and the **Swatches** element is grayed out in the builder.
 
@@ -149,7 +149,7 @@ The **Swatches** element shows a product's colors or images on its card. Each on
 
 Eight Grid Product Card templates hold the element: **Athens**, **Brussels**, **Istanbul**, **London**, **Paris**, **Prague**, **Rome** and **Vienna**. **Berlin**, **Copenhagen**, **Madrid** and **Stockholm** lay their content over the image, and the List Product Card's templates beside it, so none of them holds it. You can add it to any card, as any other element.
 
-A template saved under **User Templates** keeps the elements it was saved with, and the **(4.x)** cards of a site updated from Kalium 4 hold no **Swatches** element. Add one to show swatches there.
+A template saved under **User Templates** keeps the elements it was saved with, so a card you saved in Kalium 4 holds no **Swatches** element. Add one to show swatches there.
 
 The element's options:
 

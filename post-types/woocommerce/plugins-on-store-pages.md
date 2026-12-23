@@ -181,6 +181,12 @@ Kalium shows a variable product's options as buttons, colors and images while **
 
 ***
 
+### Compare plugins
+
+Kalium has a product comparison of its own, off until you turn on **Compare** in **Kalium** -> **Settings** -> **Shop**. It doesn't check for a compare plugin, so leave **Compare** off to use one. See [Compare](general-settings/compare.md).
+
+***
+
 ### Common questions
 
 <details>

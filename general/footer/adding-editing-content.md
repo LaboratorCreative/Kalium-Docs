@@ -81,10 +81,10 @@ A column stacks its elements from top to bottom. To lay them side by side, set t
 | --- | --- |
 | **Core** | **Row**, **Group**, **Heading**, **Text**, **Image**, **Button**, **Breadcrumb**, **Social Icons**, **Search**, **Section**, **Widget Area**, **Date** |
 | **Site** | **Logo**, **Menu**, **Language Switcher** |
-| **Shop** | **My Account**, **Cart Totals**, **Cart**, **Wishlist** |
+| **Shop** | **My Account**, **Cart Totals**, **Cart**, **Wishlist**, **Compare** |
 
 * **Menu Trigger** isn't offered in the footer. The menu panels open from the header.
-* **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active, and the **Shop** elements until WooCommerce is.
+* **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active, and the **Shop** elements until WooCommerce is. **Wishlist** also needs Kalium's wishlist on with its page picked, and **Compare** needs **Compare** on, both in **Kalium** -> **Settings** -> **Shop**.
 * **Section** places a Section template part, and is grayed out while Template Parts is off.
 
 The Core elements are described on [Elements](../../builder/elements.md), the Site and Shop elements on [Header Elements](../header/header-layout/elements.md), and **Menu** in depth on [Menu](../header/header-layout/menu.md). The settings every element shares, such as **Margin**, **Padding**, **Visible On** and **Custom CSS**, are on [Element Settings](../../builder/element-settings.md).

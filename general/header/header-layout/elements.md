@@ -1,8 +1,8 @@
 ---
 description: >-
   The elements you can add to a header, and the options of the header's own:
-  Logo, Menu, Menu Trigger, Language Switcher, My Account, Cart Totals, Cart
-  and Wishlist.
+  Logo, Menu, Menu Trigger, Language Switcher, My Account, Cart Totals, Cart,
+  Wishlist and Compare.
 ---
 
 # Elements
@@ -23,13 +23,14 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 | --- | --- |
 | **Core** | Row, Group, Heading, Text, Button, Image, Breadcrumb, Social Icons, Search, Section and Date |
 | **Site** | Logo, Menu, Menu Trigger and Language Switcher |
-| **Shop** | My Account, Cart Totals, Cart and Wishlist |
+| **Shop** | My Account, Cart Totals, Cart, Wishlist and Compare |
 
 * **The Core elements** are described on [Elements](../../../builder/elements.md#core-elements). The differences in a header are under [Core elements in a header](#core-elements-in-a-header).
 * **Widget Area** isn't offered in the header. You can place one in a footer or a menu panel.
 * **Menu Trigger** is offered only in the header, not in the footer or a menu panel.
-* **My Account, Cart Totals, Cart and Wishlist** are grayed out while WooCommerce isn't active. Hover the warning icon to read *WooCommerce is not active.*
+* **My Account, Cart Totals, Cart, Wishlist and Compare** are grayed out while WooCommerce isn't active. Hover the warning icon to read *WooCommerce is not active.*
 * **Wishlist** is also grayed out until Kalium's wishlist is on and has its page. Its warning reads *Turn on Wishlist and choose a Wishlist Page in Kalium → Settings → Shop.*
+* **Compare** is also grayed out until **Compare** is on. Its warning reads *Turn on Compare in Kalium → Settings → Shop.*
 * **Language Switcher** is grayed out until WPML, Polylang or TranslatePress is active. Its warning reads *No multilingual plugin is active.*
 
 ***
@@ -45,6 +46,7 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 | Add a search icon or field | The **Search** element. See [Core elements in a header](#core-elements-in-a-header). |
 | Add a cart icon | The **Cart** element. See [Cart](#cart). |
 | Add a wishlist icon with the number of saved products | The **Wishlist** element. See [Wishlist](#wishlist). |
+| Add a compare icon with the number of marked products | The **Compare** element. See [Compare](#compare). |
 | Add a language switcher | The **Language Switcher** element. See [Language Switcher](#language-switcher). |
 | Change the logo for the sticky or the transparent header | The Logo element's **Sticky Header** and **Transparent Header** sections. See [Logo](#logo). |
 
@@ -272,6 +274,34 @@ With **Available To** set to **Logged-in Users**, guests don't see the link.
 
 ***
 
+### Compare
+
+A link to the product comparison, with the number of marked products on its icon. It needs **Compare** turned on in **Kalium** -> **Settings** -> **Shop**. See [Compare](../../../post-types/woocommerce/general-settings/compare.md).
+
+{% tabs %}
+{% tab title="Content" %}
+* **Label**: optional text beside the icon.
+* **Hide when Empty**: hides the element while no product is marked.
+* **Badge**: the number of marked products on the icon. On by default.
+* **Opens**: what a click does. **Comparison** (the default) opens the comparison, in its dialog or on the **Compare Page**. **Bar** shows the bar at the bottom of the window, and a second click hides it.
+{% endtab %}
+
+{% tab title="Style" %}
+* **Icon** section: **Icon**, two arrows by default with a refresh icon suggested, then **Icon Size** and **Icon Color** (**Normal** and **Hover**).
+* **Label** section: **Label Color** (**Normal** and **Hover**).
+* **Badge** section: **Background** and **Text**. While **Text** is empty, the number is white, or black on a light background.
+* **Sticky Header** and **Transparent Header** sections: the icon's and the label's colors for that state. The transparent ones start white.
+{% endtab %}
+{% endtabs %}
+
+With **Opens** set to **Bar**:
+
+* **The link shows the bar on any page**, the cart and the checkout included.
+* **A hidden bar stays hidden for the visit**, until the visitor clicks the link again or marks another product.
+* **With no product marked**, there is no bar. A click opens the comparison, which says there are no products to compare.
+
+***
+
 ### Core elements in a header
 
 The Core elements work as described on [Elements](../../../builder/elements.md#core-elements), with these differences in a header:
@@ -290,7 +320,7 @@ Most header elements, and the header's rows, have a **Sticky Header** and a **Tr
 * **They show only while that header's Sticky Header or Transparent Header is switched on.**
 * **They show only in the header.** The same element in the footer or a panel has none.
 * **An empty sticky color** keeps the element's normal one.
-* **The transparent colors** of the Logo's title and tagline, the Menu's links, the Menu Trigger, My Account, Cart and Wishlist start white, for a header laid over a dark image.
+* **The transparent colors** of the Logo's title and tagline, the Menu's links, the Menu Trigger, My Account, Cart, Wishlist and Compare start white, for a header laid over a dark image.
 
 {% content-ref url="../sticky-header.md" %}
 [sticky-header.md](../sticky-header.md)

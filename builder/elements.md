@@ -291,11 +291,11 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 
 {% tabs %}
 {% tab title="Header, footer and panels" %}
-**In the header, footer and menu panels:** My Account, Cart Totals, Cart and Wishlist. They're grayed out while WooCommerce isn't active, and **Wishlist** until Kalium's wishlist is on and has its page. See [Header Elements](../general/header/header-layout/elements.md).
+**In the header, footer and menu panels:** My Account, Cart Totals, Cart, Wishlist and Compare. They're grayed out while WooCommerce isn't active, **Wishlist** until Kalium's wishlist is on and has its page, and **Compare** until **Compare** is on in **Kalium** -> **Settings** -> **Shop**. See [Header Elements](../general/header/header-layout/elements.md).
 {% endtab %}
 
 {% tab title="Product cards" %}
-**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Brand, Attribute, Wishlist, Swatches, Swap on Hover and Hover Block. **Wishlist** is grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH Wishlist plugin is active. **Swatches** is grayed out while **Swatches** is off in **Kalium** -> **Settings** -> **Shop**. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Brand, Attribute, Wishlist, Compare, Swatches, Swap on Hover and Hover Block. **Wishlist** is grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH Wishlist plugin is active. **Compare** and **Swatches** are grayed out while their own switches there are off. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 {% endtab %}
 
 {% tab title="Category Card" %}
@@ -307,7 +307,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product Page" %}
-**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Wishlist, Brand, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products, Wishlist Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Wishlist, Compare, Brand, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products, Wishlist Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
 {% endtab %}
 
 {% tab title="Cart" %}

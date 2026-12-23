@@ -45,6 +45,7 @@ A field that runs shortcodes says *HTML and shortcodes are supported.* below it,
 | `[kalium_ajax_like_button]` | A like button with its count | Always |
 | `[kalium_portfolio_share_buttons]` | A portfolio item's share buttons | Always |
 | `[kalium_wishlist]` | The visitor's wishlist. See [Wishlist](../post-types/woocommerce/general-settings/wishlist.md#the-shortcode) | While WooCommerce is active |
+| `[kalium_compare]` | The visitor's product comparison. See [Compare](../post-types/woocommerce/general-settings/compare.md#the-shortcode) | While WooCommerce is active |
 | `[date]` | Today's date | Unless a plugin already registered `[date]` |
 
 Kalium also adds attributes to WordPress's `[video]` and `[audio]` (see [Video and audio](#video-and-audio)). The WPBakery elements Kalium adds are shortcodes too, such as `[lab_blog_posts]`, but you add those through WPBakery. See [WPBakery](page-builders/wpbakery.md).

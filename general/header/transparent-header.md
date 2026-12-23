@@ -90,7 +90,7 @@ Turning on **Transparent Header** adds a **Transparent Header** section to each 
 | Search | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
 | Social Icons | **Color**, **Label Color**, **Shape Color**, each **Normal** and **Hover** |
 | Button | **Background**, **Text** |
-| My Account, Cart, Wishlist | **Icon Color**, **Label Color** |
+| My Account, Cart, Wishlist, Compare | **Icon Color**, **Label Color** |
 | Breadcrumb | **Link Color**, **Current Page Color**, **Separator Color** |
 
 Rows start with a clear background and white text, links and menu links. An element's link and icon colors start white too, and while you leave them so, they follow the row. Change the row's colors once and every element follows, then change an element only where it should differ.

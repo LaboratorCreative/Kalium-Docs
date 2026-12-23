@@ -40,34 +40,36 @@ The Grid Product Card starts from **London**, the List Product Card from **Lisbo
 {% tab title="Grid templates" %}
 | Template | What it shows |
 | --- | --- |
-| **London** | The image with the wishlist button (on hover) and the sale badge on it, then the title, category, price and swatches. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
-| **Paris** | The image with **Add to Cart** and the wishlist button on it on hover, then the title, price, sale badge and swatches. The description shows on hover. |
+| **London** | The image with the wishlist and compare buttons (on hover) and the sale badge on it, then the title, category, price and swatches. On hover, a layer with a shadow appears behind the card, with the description and **Add to Cart**. |
+| **Paris** | The image with **Add to Cart** and the wishlist and compare buttons on it on hover, then the title, price, sale badge and swatches. The description shows on hover. |
 | **Berlin** | The image with the sale badge, title, price and **Add to Cart** on it on hover. |
 | **Madrid** | The image with the title, category and sale badge on its top, and the price and an **Add to Cart** link on its bottom on hover. |
 | **Rome** | The image, then the title, price, swatches, sale badge and **Add to Cart**. |
 | **Istanbul** | The image, showing the second image on hover, with the sale badge. Below, the title, price and swatches beside an **Add to Cart** link. |
 | **Brussels** | The image with the sale badge, then the title and category, the price that turns into an **Add to Cart** link on hover, and the swatches. |
-| **Vienna** | The image, showing the second image on hover, with **Add to Cart** and wishlist links on it on hover. Below, the title, price and swatches. |
+| **Vienna** | The image, showing the second image on hover, with **Add to Cart**, wishlist and compare links on it on hover. Below, the title, price and swatches. |
 | **Stockholm** | The image with the title, category, price and an **Add to Cart** link on it on hover. |
-| **Prague** | The image with the wishlist button and **Add to Cart** on it on hover, and the sale badge. Below, the title, category, price and swatches. |
+| **Prague** | The image with the wishlist and compare buttons and **Add to Cart** on it on hover, and the sale badge. Below, the title, category, price and swatches. |
 | **Copenhagen** | The image with the title on it, and the price that turns into an **Add to Cart** link on hover. |
-| **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist button on hover. Below, the title and category beside the price, then the swatches. |
+| **Athens** | The image, showing the second image on hover, with the sale badge, and **Add to Cart** and the wishlist and compare buttons on hover. Below, the title and category beside the price, then the swatches. |
 {% endtab %}
 
 {% tab title="List templates" %}
 | Template | What it shows |
 | --- | --- |
-| **Lisbon** | The image with the sale badge and the wishlist button (on hover), beside the title, category, description, price, an attribute and **Add to Cart**. |
-| **Oslo** | The image beside the title, category, description, price, **Add to Cart** with a wishlist link, and the sale badge. |
+| **Lisbon** | The image with the sale badge and the wishlist and compare buttons (on hover), beside the title, category, description, price, an attribute and **Add to Cart**. |
+| **Oslo** | The image beside the title, category, description, price, **Add to Cart** with wishlist and compare links, and the sale badge. |
 | **Helsinki** | The image beside the sale badge, title, category, description and **Add to Cart**. |
-| **Tallinn** | The sale badge, title, category, description, price and **Add to Cart**, with the image on the right. |
+| **Tallinn** | The sale badge, title, category, description, price and **Add to Cart**, with the image on the right and the wishlist and compare buttons on it (on hover). |
 | **Pristina** | The image, showing the second image on hover, beside the title, category, an attribute, the sale badge, and the price that turns into an **Add to Cart** link on hover. |
 {% endtab %}
 {% endtabs %}
 
+The compare button shows while **Compare** is on in **Kalium** -> **Settings** -> **Shop**, and the wishlist button while **Wishlist** is on there or the YITH WooCommerce Wishlist plugin is active. Both settings are off by default. See [Compare](../general-settings/compare.md) and [Wishlist](../general-settings/wishlist.md).
+
 The swatches show on a variable product with two or more colors or images. See [Swatches](../general-settings/swatches.md#on-product-cards).
 
-What shows on hover on desktop shows all the time on tablets and phones.
+What shows on hover on desktop shows all the time on tablets and phones. The one exception is the description of **Paris**, which shows once the card is touched.
 
 <figure><img src="../../../.gitbook/assets/product-card-hover.png" alt="The shop's first three products in the default Grid Product Card, London, with the first card hovered: a layer with a shadow behind it shows the description and the Select options button"><figcaption><p>Grid Product Card, London, on hover</p></figcaption></figure>
 
@@ -111,6 +113,7 @@ A card is a list of elements, from top to bottom. To put elements side by side, 
 | **Brand** | The product's brands, as logos, names or both |
 | **Attribute** | One of the product's attributes |
 | **Wishlist** | An add to wishlist button or link. It's grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH WooCommerce Wishlist plugin is active |
+| **Compare** | A button or link that marks the product for comparison. It's grayed out until **Compare** is on in **Kalium** -> **Settings** -> **Shop** |
 | **Swatches** | The product's colors or images, each a link to the product with that value picked |
 | **Swap on Hover** | Two elements, the second taking the first's place on hover |
 | **Hover Block** | Elements with a layer that appears behind them on hover |
@@ -186,6 +189,10 @@ A product with several brands shows them all, and a product without a brand show
 
 The same options as **Add to Cart**, for the wishlist button. With Kalium's wishlist on, it also picks its own **Icon** and **Added Icon**, and an **Added** tab colors a saved product's button. See [Wishlist](../general-settings/wishlist.md).
 
+#### Compare
+
+The same options as **Add to Cart**, for the compare button, with its own **Icon** and **Added Icon**, and an **Added** tab that colors a marked product's button. It also shows in **Catalog Mode**. See [Compare](../general-settings/compare.md).
+
 #### Swatches
 
 * **Attribute**: **First Color / Image Attribute** (the default), or one of the store's attributes.
@@ -222,7 +229,7 @@ On the **Advanced** tab, the **Visibility** section:
 * **Animation Duration**, for **Hover**: **Slow**, **Normal** (the default) or **Fast**.
 * **Animation Delay**, for **Hover**: in milliseconds.
 
-Set **Hover** on desktop and **Always** on tablet, as the templates do, so phones and tablets, which have no pointer, show the element.
+Set **Hover** on desktop and **Always** on tablet, as most templates do, so phones and tablets, which have no pointer, show the element.
 
 To show **Add to Cart** only on hover:
 

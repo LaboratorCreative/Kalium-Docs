@@ -1,13 +1,13 @@
 ---
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
-  plugin output, columns, product galleries, swatches, the wishlist and sticky
-  boxes.
+  plugin output, columns, product galleries, swatches, the wishlist, compare
+  and sticky boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -202,6 +202,22 @@ A color shows as a button with its name when the value has no color or image, or
 
 {% content-ref url="../post-types/woocommerce/general-settings/wishlist.md" %}
 [wishlist.md](../post-types/woocommerce/general-settings/wishlist.md)
+{% endcontent-ref %}
+
+***
+
+### The Compare button or the comparison doesn't show
+
+**Check first, in order:**
+
+1. **Is Compare on?** **Kalium** -> **Settings** -> **Shop** -> **Compare**. It's off by default.
+2. **Does the layout hold a Compare element?** Eight product card templates and all four Product Page templates hold one. A card you saved in Kalium 4 doesn't. Add it to any other card or layout.
+3. **Does the comparison open in the dialog instead of your page?** Set **Open In** to **Page** in **Kalium** -> **Settings** -> **Shop**, and pick a published page in **Compare Page**.
+4. **Is an attribute missing?** An attribute shows only when every compared product has it, with **Visible on the product page** checked.
+5. **Is the bar missing?** It stays away from the cart, the checkout, the account and a page that shows the comparison.
+
+{% content-ref url="../post-types/woocommerce/general-settings/compare.md" %}
+[compare.md](../post-types/woocommerce/general-settings/compare.md)
 {% endcontent-ref %}
 
 ***
