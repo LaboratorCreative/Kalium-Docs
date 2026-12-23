@@ -86,7 +86,7 @@ To apply a template:
 
 1. Go to **Appearance** -> **Customize** -> **Footer**.
 2. Open the footer, for example **Global Footer**.
-3. Click **Templates**, in the sidebar or in the dock's bar.
+3. In the **Footer Layout** card, click **All Templates**. The first four are in the card itself.
 4. Click a template.
 5. Confirm *Replace current builder content?*.
 6. Click **Publish**.

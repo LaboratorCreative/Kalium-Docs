@@ -14,7 +14,7 @@ A header can start from one of Kalium's ready-made layouts, called templates. Th
 
 1. Go to **Appearance** -> **Customize** -> **Header**.
 2. Click **Global Header**, or the custom header you want to change.
-3. Click **Templates**, in the **Header Layout** card or in the dock's bar.
+3. In the **Header Layout** card, click **All Templates**. The first four are in the card itself.
 4. Click a template.
 5. Confirm *Replace current builder content?*.
 6. Change anything you like in the **Builder** tab, which opens by itself.

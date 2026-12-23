@@ -18,7 +18,7 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 
 <figure><img src="../.gitbook/assets/builder-anatomy-overview.png" alt="The Customizer at Blog, Archive Page, with the sidebar card, the preview, the builder docked under it and the device buttons marked"><figcaption><p>Blog -> Archive Page with its builder open</p></figcaption></figure>
 
-1. **The sidebar card.** It sits where the layout's setting is, here **Archive Layout**. **Builder** and **Templates** switch what the dock shows, and the wand beside them is [Design with AI](#design-with-ai). **Hide Builder** folds the dock down to its bar, and then reads **Show Builder**.
+1. **The sidebar card.** It sits where the layout's setting is, here **Archive Layout**. **Hide Builder** folds the dock down to its bar, and then reads **Show Builder**. The wand beside it is [Design with AI](#design-with-ai). Under **Start from a Template** are the first four templates, and **All Templates** opens the rest in the dock.
 2. **The preview.** It reloads after each change and stays on the page you're on. The eye icon in the section's title bar, **Show Page in Preview**, shows a page of the kind the layout builds. Nothing reaches your site until you click **Publish**.
 3. **The dock.** The builder itself, docked along the bottom of the preview. It grows with its rows, up to 40% of the window's height, and scrolls past that.
 4. **The device buttons.** Pick desktop, tablet or mobile. The preview and the dock follow, so column widths show as they will on that device.
@@ -30,7 +30,7 @@ The screenshots show **Blog** -> **Archive Page**, the **Global Header** and its
 <figure><img src="../.gitbook/assets/builder-anatomy-dock-bar.png" alt="The dock's bar with its title, the Builder and Templates tabs, Design with AI and the arrow marked"><figcaption><p>The bar at the top of the dock</p></figcaption></figure>
 
 1. **The title.** The section the layout belongs to.
-2. **Builder and Templates.** The same tabs as in the sidebar card. **Builder** shows the layout, **Templates** the ready layouts you can start from.
+2. **Builder and Templates.** **Builder** shows the layout, **Templates** the ready layouts you can start from.
 3. **Design with AI.** Opens a chat where you describe the layout and AI builds it. See [Design with AI](#design-with-ai).
 4. **The arrow.** Hides the dock down to its bar, like **Hide Builder**. Click it again to bring the dock back.
 
@@ -115,7 +115,7 @@ A header always has these three rows. You can't add, remove or reorder them, and
 <figure><img src="../.gitbook/assets/builder-anatomy-templates.png" alt="The dock's Templates tab with the tab and the Standard template marked"><figcaption><p>The Templates tab of Archive Page</p></figcaption></figure>
 
 1. **Templates.** Shows the ready layouts for this section.
-2. **A template.** Click it and confirm *Replace current builder content?*. It replaces the whole layout, and the **Builder** tab opens. The site keeps the old layout until you click **Publish**.
+2. **A template.** Click it and confirm *Replace current builder content?*. It replaces the whole layout, and the **Builder** tab opens. The site keeps the old layout until you click **Publish**. The template your layout matches has a blue ring, until you change something.
 
 ***
 
@@ -138,7 +138,7 @@ While AI works, the builder is locked and reads *The builder unlocks when AI fin
 
 The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the sidebar and open no dock. So do the post cards, the product cards, the **Category Card** and the **Search Result Card**.
 
-1. **Builder and Templates.** The same switch as in the sidebar card, with the layout right under it.
+1. **Builder and Templates.** The same switch as in the dock's bar, with the layout right under it.
 2. **Design with AI.** The wand, as in the sidebar card. A builder without tabs, such as your social networks, has it at the end of the row with the **Add Element** button.
 3. **A Group.** These layouts hold groups of elements instead of rows and columns. The title bar works as in the dock.
 4. **Add Element.** Opens the element list, at the end of the layout.

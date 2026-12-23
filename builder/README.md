@@ -49,10 +49,10 @@ Most layouts are always in use. These have a switch:
 
 Header and footer layouts, page layouts and the Fullscreen and Off-Canvas Top menus open in a dock along the bottom of the preview. The preview shrinks above it, so the page stays scrollable.
 
-* **The sidebar card.** The section shows **Builder**, **Templates** and **Hide Builder** where the layout's setting sits. **Builder** and **Templates** switch what the dock shows.
-* **The dock's bar.** It names the section, repeats the **Builder** and **Templates** tabs, and has an arrow on the right that hides the dock.
-* **The wand.** **Design with AI**, beside the tabs in the sidebar card and at the right of the dock's bar, opens a chat where you describe the layout and AI builds it. It shows once an AI provider is connected. See [AI Assistant](../getting-started/ai-assistant.md#design-a-layout-from-its-builder).
-* **Sizing.** The dock grows with its rows, up to 40% of the window's height, and scrolls past that. You can't drag it taller. To see more of the preview, click **Hide Builder** or the arrow. The dock folds down to its bar, and the link reads **Show Builder**.
+* **The sidebar card.** Where the layout's setting sits, the section shows **Hide Builder** and, under **Start from a Template**, the first four templates. **All Templates** opens the rest in the dock.
+* **The dock's bar.** It names the section, switches between **Builder** and **Templates**, and has an arrow on the right that hides the dock.
+* **The wand.** **Design with AI**, beside **Hide Builder** in the sidebar card and at the right of the dock's bar, opens a chat where you describe the layout and AI builds it. It shows once an AI provider is connected. See [AI Assistant](../getting-started/ai-assistant.md#design-a-layout-from-its-builder).
+* **Sizing.** The dock grows with its rows, up to 40% of the window's height, and scrolls past that. You can't drag it taller. To see more of the preview, click **Hide Builder** or the arrow. The dock folds down to its bar, and the button reads **Show Builder**.
 * **When it shows.** The dock opens every time you open the section. Opening a subsection, such as **Post Card** or **Mobile Menu**, hides it until you go back.
 
 The **Mobile Menu** layout and the **Off-Canvas Side Menu** panel stay in the sidebar, where you add groups of elements instead of rows. The post cards, the product cards, the **Category Card** and the **Search Result Card** are also built in the sidebar, from a template you pick. Their pages cover them, for example [Post Card](../post-types/blog/post-card.md).
@@ -207,11 +207,13 @@ A **Group** between a page layout's rows has the same **Container Width** choice
 Every layout can start from a ready-made template. Applying one replaces the whole layout.
 
 1. Open the section that holds the layout.
-2. Click **Templates**, in the sidebar card or in the dock's bar.
+2. Click **All Templates** in the sidebar card, or **Templates** in the dock's bar. The first four are in the card itself.
 3. Click a template.
 4. Confirm *Replace current builder content?*.
 5. Change anything you like in the **Builder** tab, which opens by itself.
 6. Click **Publish**.
+
+The template your layout matches has a blue ring. Change anything in the layout and the ring goes away.
 
 <figure><img src="../.gitbook/assets/builder-templates-tab.png" alt="The dock's Templates tab for Blog -> Single Page, with the Templates tab marked 1 and the Standard tile marked 2"><figcaption><p>Blog -> Single Page -> Templates</p></figcaption></figure>
 

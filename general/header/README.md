@@ -37,7 +37,7 @@ A header's settings have two tabs, **General** and **Style**.
 #### General
 
 * **Header Layout**: the header's rows, columns and elements, edited in the builder along the bottom of the preview. See [Header Layout](header-layout/README.md).
-* **Templates**: ready-made layouts to start from, in the **Templates** tab beside **Builder**. See [Templates](templates.md).
+* **Templates**: ready-made layouts to start from, under **Header Layout** and in the dock's **Templates** tab. See [Templates](templates.md).
 * **Sticky Header**: keeps the header on screen as the page scrolls. See [Sticky Header](sticky-header.md).
 * **Transparent Header**: lays the header over the top of the page's content. See [Transparent Header](transparent-header.md).
 * **Mobile Menu**: what the header shows at and below its mobile breakpoint. See [Mobile Menu](mobile-menu.md).

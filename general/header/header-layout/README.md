@@ -18,7 +18,7 @@ The builder works the same way in every layout Kalium offers. Adding, moving, hi
 2. Click **Global Header**, or the custom header you want to edit.
 3. The builder opens in the dock along the bottom of the preview.
 
-**Header Layout** is first in the header's **General** tab, as a card with **Builder**, **Templates** and **Hide Builder**. **Templates** lists ready-made layouts. See [Templates](../templates.md).
+**Header Layout** is first in the header's **General** tab, as a card with **Hide Builder** and the first four templates. **All Templates** opens the rest in the dock. See [Templates](../templates.md).
 
 <figure><img src="../../../.gitbook/assets/header-layout-overview.png" alt="The Customizer at Header -> Global Header, with the Header Layout card in the sidebar and the dock below the preview showing the Top, Main and Bottom rows; the Main row holds a column with the Logo and a column with the Menu, Menu Trigger, Search and Cart"><figcaption><p>Appearance -> Customize -> Header -> Global Header</p></figcaption></figure>
 
