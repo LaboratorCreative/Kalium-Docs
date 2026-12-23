@@ -120,7 +120,7 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 
 ### On the product page
 
-The **Add to Cart** element shows each attribute of a variable product as a row of swatches under its label. Picking a swatch picks that option, as the dropdown did, and WooCommerce's **Clear** link still resets them.
+The **Add to Cart** element shows each attribute of a variable product as a row of swatches under its label. Picking a swatch picks that option, as the dropdown did, and WooCommerce's **Clear** link, on its own line under the options, still resets them.
 
 * **Values that don't go with the current choices are crossed out**, and can still be picked. Picking one clears the other choices, so the customer chooses again from what fits.
 * **Out of stock values are crossed out the same way.** WooCommerce shows its out of stock message once the choice is complete.
