@@ -20,6 +20,7 @@ Everything Kalium adds to your admin lives under the **Kalium** menu. The top ba
 {% tab title="Home" %}
 The first screen of the dashboard. It holds:
 
+* **The welcome panel**: an introduction to Kalium 5 with a link to each of three features, the **AI Assistant**, **Dynamic Layouts** (the layouts you build in the Customizer) and **Template Parts**. On a site updated from Kalium 4 it reads **Welcome to Kalium 5!** and links to what's new. **Dismiss** hides it for your user only, and no setting brings it back.
 * **Quick Links**: direct links to the Customizer sections you'll use most, such as **Site Brand**, **Header**, **Footer**, **Style Tokens**, **Colors**, **Blog Options** and **Custom CSS**, plus the **Style Guide** (see [Style Guide](#style-guide) below). On WordPress 7.2 or later, **Design with AI** comes first and opens the [AI Assistant](ai-assistant.md), while **AI** and **AI Assistant** are on under **Settings** -> **AI & MCP**.
 * **The update status**: **Kalium is up to date!**, or **New update available** with a link to the Updates page.
 * **System Status**: a short health check of your server (see [System Status and Site Health](#system-status-and-site-health) below).
@@ -178,7 +179,7 @@ Two things hide Kalium's screens, and neither is a fault:
 
 **Your license isn't active.** The **Kalium** menu shows no sub-items until the theme is registered. Click **Kalium** and enter your key.
 
-**White Label is hiding it.** **Kalium** -> **Settings** -> **White Label** can hide the Plugins, Starter Sites, Template Parts, Changelog and Account screens, and the **Kalium Theme** section of Site Health. Its **Hide Extras** switch also removes the plan and version from the top bar, and the update status, the System Status card, the license details and the help links from **Home**. Whoever built the site usually sets this up.
+**White Label is hiding it.** **Kalium** -> **Settings** -> **White Label** can hide the Plugins, Starter Sites, Template Parts, Changelog and Account screens, and the **Kalium Theme** section of Site Health. Its **Hide Extras** switch also removes the plan and version from the top bar, and the welcome panel, the update status, the System Status card, the license details and the help links from **Home**. Whoever built the site usually sets this up.
 
 {% content-ref url="theme-settings/white-label.md" %}
 [white-label.md](theme-settings/white-label.md)

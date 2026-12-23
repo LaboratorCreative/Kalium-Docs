@@ -59,6 +59,7 @@ The image on the card. Use one of the client's own site. The recommended size is
 Conceals the theme's version and the other details that identify it. On the Kalium dashboard this hides:
 
 * The plan name and version number in the dashboard's top bar
+* The welcome panel on Home
 * The update status, **System Status** and **Theme License** cards on Home
 * The hosting card on Home
 * The **Feature Request**, **Community**, **Documentation** and **Customer Support** cards on Home

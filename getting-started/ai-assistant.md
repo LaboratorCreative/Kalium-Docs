@@ -36,7 +36,7 @@ When the provider or the license is missing, the section says so in place of the
 ### Where to open it
 
 * **In the Customizer:** go to **Appearance** -> **Customize** and click **AI Assistant**, under **Design with AI** below the search box.
-* **From the dashboard:** go to **Kalium** -> **Home** and click **Design with AI**, the first of the **Quick Links**.
+* **From the dashboard:** go to **Kalium** -> **Home** and click **Design with AI**, the first of the **Quick Links**, or **Open the AI Assistant** in the welcome panel above them.
 * **From a builder:** click the wand, **Design with AI**, beside the builder's tabs. See [Design a layout from its builder](#design-a-layout-from-its-builder).
 
 ***
