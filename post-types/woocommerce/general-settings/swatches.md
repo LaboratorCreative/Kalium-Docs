@@ -21,7 +21,7 @@ Swatches is on by default. A site updated from Kalium 4 starts with it off, so i
 
 The **Shop** section shows while WooCommerce is active, and saves as soon as you change it.
 
-<figure><img src="../../../.gitbook/assets/swatches-settings.png" alt="The Shop settings with the Wishlist and Compare switches off and the Swatches switch on"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/swatches-settings.png" alt="The Shop settings with the Wishlist, Compare and Size Guide switches off and the Swatches switch on"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
 
 With **Swatches** off, products show WooCommerce's dropdowns, the Customizer's **Swatches** section asks you to turn it on, and the **Swatches** element is grayed out in the builder.
 

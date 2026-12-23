@@ -1,12 +1,12 @@
 ---
-description: Store-wide options, including the mini cart, product badges, the free shipping bar, swatches, the wishlist, compare and the checkout steps.
+description: Store-wide options, including the mini cart, product badges, the free shipping bar, swatches, the wishlist, compare, size guides and the checkout steps.
 ---
 
 # General Settings
 
 General Settings holds the options that apply to the whole store, wherever a product, the cart or the checkout shows. Open it in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
 
-<figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Product Images, Product Badge, Swatches, Wishlist, Compare, Mini Cart, Free Shipping Bar, Checkout and Store Notice"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Product Images, Product Badge, Swatches, Wishlist, Compare, Size Guide, Mini Cart, Free Shipping Bar, Checkout and Store Notice"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
 
 The section lists the product's options first, then the cart's and the checkout's, then the store notice:
 
@@ -17,6 +17,7 @@ The section lists the product's options first, then the cart's and the checkout'
 | [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
 | [**Wishlist**](wishlist.md) | The wishlist button's icons and colors, and what a click on a saved product does. |
 | [**Compare**](compare.md) | The compare button's icons and colors, the comparison's rows, and the compare bar's colors. |
+| [**Size Guide**](size-guide.md) | Where a product's size guide opens, its width and colors, and where its link shows. |
 | [**Mini Cart**](mini-cart.md) | The cart that opens from the header's **Cart** element, as a drawer or a popup, and whether it opens after a product is added. |
 | [**Free Shipping Bar**](free-shipping-bar.md) | A switch that shows the free shipping progress bar. The arrow beside it opens the bar's messages and colors. |
 | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |

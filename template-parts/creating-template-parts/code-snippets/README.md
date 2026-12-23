@@ -116,7 +116,7 @@ For PHP snippets, Kalium runs a safety check first: it loads a page of your site
 
 Every Template Part has Display Conditions. On a Snippet they're called **Execute Conditions**, and they work the same way with one difference:
 
-**An empty condition list means "no restriction", not "never".** A Section with no conditions never shows. A Snippet with no conditions runs everywhere it's allowed to.
+**An empty condition list means "no restriction", not "never".** A Popup with no conditions never shows. A Snippet with no conditions runs everywhere it's allowed to.
 
 Add conditions when a snippet should only run in some places: a script that belongs on the checkout page, styles that only apply to blog posts. As the panel says, conditions apply on the front end only.
 

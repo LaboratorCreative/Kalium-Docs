@@ -14,6 +14,7 @@ Some things you can do with them:
 * Use a simpler footer on the checkout and thank-you pages.
 * Show a different header to logged-in visitors.
 * Add a call to action below a product's details.
+* Give your products a [size guide](../post-types/woocommerce/general-settings/size-guide.md).
 * Replace the default 404 page with something more useful.
 * Open a newsletter popup when a visitor is about to leave.
 * Add your own PHP, CSS or JavaScript without editing a theme file.

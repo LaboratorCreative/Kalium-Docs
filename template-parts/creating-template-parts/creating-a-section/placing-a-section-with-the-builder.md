@@ -100,4 +100,4 @@ The element needs **Template Parts Extension** on in **Kalium** -> **Settings** 
 
 Use **Placement** for a location outside the layouts, such as **Header After**, and the Section element for a spot inside one.
 
-On the store's pages, the Section element is the only way in. Their layouts don't print a section placed at a WooCommerce location they lay out, so the Placement list doesn't offer those locations to sections.
+On the store's pages, the Section element is the only way in. Their layouts don't print a section placed at a WooCommerce location they lay out, so the Placement list doesn't offer those locations to sections. A product's [size guide](../../../post-types/woocommerce/general-settings/size-guide.md) is an exception: it's a section placed at **Size Guide**, and opens from a link on the product's page.

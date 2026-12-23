@@ -35,7 +35,7 @@ This toggles the settings panel on the right side of the editor. The panel is na
 
 Two settings are shared by everything, though they behave slightly differently:
 
-**Display Conditions** decide **which pages** the part applies to. Every type has them, and **without at least one condition a part is never shown**, with one exception: on a Snippet they're called **Execute Conditions**, and an empty list there means *no restriction* rather than *never*.
+**Display Conditions** decide **which pages** the part applies to. Every type has them, and **without at least one condition a part is never shown**, with two exceptions. On a Snippet they're called **Execute Conditions**, and an empty list there means *no restriction* rather than *never*. On a Section placed at **Size Guide**, it means the products no other [size guide](../../post-types/woocommerce/general-settings/size-guide.md) matches.
 
 **Placement** decides **where on the page** something goes. Only **Sections** and **Snippets** have it. The other types already know where they belong.
 

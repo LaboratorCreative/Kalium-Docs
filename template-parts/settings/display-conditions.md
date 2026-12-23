@@ -30,7 +30,7 @@ While editing a Template Part:
 8. Publish or update the Template Part.
 
 {% hint style="warning" %}
-**A part with no conditions is never shown.** Add at least one. On a Snippet, an empty **Execute Conditions** list means the code runs everywhere it's allowed to.
+**A part with no conditions is never shown.** Add at least one. On a Snippet, an empty **Execute Conditions** list means the code runs everywhere it's allowed to. On a Section placed at **Size Guide**, it means the products no other [size guide](../../post-types/woocommerce/general-settings/size-guide.md) matches.
 {% endhint %}
 
 ***
@@ -138,6 +138,8 @@ Singular Content only matches on a single entry. On an archive, a Singular Conte
 | Cart Page | The cart page |
 | Checkout Page | The checkout page |
 | My Account Page | The customer account area |
+
+**Product Category Archive** and **Product Tag Archive** match the pages that list products, not the products. For the products of a category or a tag, use **Current Post** -> **Has** -> **Term**.
 
 {% hint style="info" %}
 The WooCommerce group is always listed, but its conditions only match while WooCommerce is active. With WooCommerce deactivated, a WooCommerce condition doesn't match with either operator, so a rule such as **Cart Page** **Is Not** hides the part everywhere.

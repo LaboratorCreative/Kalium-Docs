@@ -307,7 +307,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product Page" %}
-**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Add to Cart, Wishlist, Compare, Brand, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews and Custom Tab tabs), Product Reviews, Upsells, Related Products, Wishlist Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
+**Product Page:** Notices, Free Shipping Bar, Product Gallery (with Sale Badge), Product Title, Product Navigation, Product Rating, Short Description, Product Price, Size Guide, Add to Cart, Wishlist, Compare, Brand, Product Meta, Product Share, Product Details (with the Description, Additional Information, Reviews, Size Guide and Custom Tab tabs), Product Reviews, Upsells, Related Products, Wishlist Products and WooCommerce Hook. See [Product Page](../post-types/woocommerce/product-page.md).
 {% endtab %}
 
 {% tab title="Cart" %}
@@ -331,6 +331,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 
 * **Free Shipping Bar:** see [Free Shipping Bar](../post-types/woocommerce/general-settings/free-shipping-bar.md).
 * **Swatches:** see [Swatches](../post-types/woocommerce/general-settings/swatches.md).
+* **Size Guide:** see [Size Guide](../post-types/woocommerce/general-settings/size-guide.md).
 * **Checkout Steps:** see [Checkout Steps](../post-types/woocommerce/general-settings/checkout-steps.md).
 * **WooCommerce Hook:** see [Plugins on Store Pages](../post-types/woocommerce/plugins-on-store-pages.md).
 

@@ -23,6 +23,7 @@ Turning it **off**:
 * Removes the **Kalium** -> **Template Parts** menu
 * Stops every template part from being applied
 * Stops every snippet from running
+* Takes the [size guide](../../post-types/woocommerce/general-settings/size-guide.md) off your products
 * Removes the **Content Section** element from Elementor, WPBakery and the block editor, and the **Snippet** block
 * Disables the builder's **Section** element
 

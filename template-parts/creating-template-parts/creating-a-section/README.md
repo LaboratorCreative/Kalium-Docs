@@ -102,6 +102,8 @@ Add `?view-theme-hooks=1` to a page's address while you're logged in as an admin
 
 The store's pages, such as a product page, the cart and checkout, are laid out with the builder. Their layouts don't print a section placed at a WooCommerce location they lay out, so those locations aren't offered to sections. To put a section on a store page, add the builder's **Section** element to its layout instead.
 
+**Size Guide**, in the **WooCommerce - Single** group, is an exception: a section placed there is a product's [size guide](../../../post-types/woocommerce/general-settings/size-guide.md), and opens from a link on the product's page. Without display conditions, it's the guide of every product no other guide matches.
+
 {% content-ref url="placing-a-section-with-the-builder.md" %}
 [placing-a-section-with-the-builder.md](placing-a-section-with-the-builder.md)
 {% endcontent-ref %}

@@ -187,6 +187,12 @@ Kalium has a product comparison of its own, off until you turn on **Compare** in
 
 ***
 
+### Size guide plugins
+
+Kalium has size guides of its own, off until you turn on **Size Guide** in **Kalium** -> **Settings** -> **Shop**. It doesn't check for a size guide plugin, so leave **Size Guide** off to use one. To move to Kalium's, turn **Size Guide** on, make the plugin's charts as guides, then deactivate the plugin. See [Size Guide](general-settings/size-guide.md).
+
+***
+
 ### Common questions
 
 <details>

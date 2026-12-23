@@ -70,7 +70,7 @@ Besides content from pages and posts, your website usually includes additional t
 
 #### Translating header, footer and layout text
 
-The text you type into Kalium's builder, in the header, the footer, the menu panels and the page, blog and store layouts, is translated in **String Translation**. It covers, for example, a Text element's **Content**, a Heading's **Text**, a Button's **Label** and **Link**, the Logo's text, a Search's **Placeholder**, a Menu Trigger's **Text** and a Language Switcher's **Custom Label**.
+The text you type into Kalium's builder, in the header, the footer, the menu panels and the page, blog and store layouts, is translated in **String Translation**. It covers, for example, a Text element's **Content**, a Heading's **Text**, a Button's **Label** and **Link**, the Logo's text, a Search's **Placeholder**, a Menu Trigger's **Text**, a Language Switcher's **Custom Label** and the **Title** of a product's tab in **Product Details**.
 
 WPML lists these strings only after the Customizer is saved:
 

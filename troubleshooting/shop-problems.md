@@ -1,13 +1,13 @@
 ---
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
-  plugin output, columns, product galleries, swatches, the wishlist, compare
-  and sticky boxes.
+  plugin output, columns, product galleries, swatches, the wishlist, compare,
+  size guides and sticky boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, size guides, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -218,6 +218,27 @@ A color shows as a button with its name when the value has no color or image, or
 
 {% content-ref url="../post-types/woocommerce/general-settings/compare.md" %}
 [compare.md](../post-types/woocommerce/general-settings/compare.md)
+{% endcontent-ref %}
+
+***
+
+### The size guide's link doesn't show
+
+**Check first, in order:**
+
+1. **Is Size Guide on?** **Kalium** -> **Settings** -> **Shop** -> **Size Guide**. It's off by default. While it's off, **Template Parts** lists the guide's location as **Size Guide (Disabled)**.
+2. **Is the guide published, and placed at Size Guide?** A guide is a section in **Kalium** -> **Template Parts**. Its **Location**, under **Placement**, has to be **Size Guide**.
+3. **Does a condition match the product?** A guide without conditions shows on every product no other guide matches. For a category's products, the condition is **Current Post** -> **Has** -> **Term** -> **Product categories**. **WooCommerce** -> **Product Category Archive** matches the page that lists the category, not its products.
+4. **Does the layout hold the Size Guide element?** All four Product Page templates do, between **Product Price** and **Add to Cart**. A **Size Guide** tab in **Product Details** opens the guide too.
+5. **Is an Attribute picked?** With one set in **WooCommerce** -> **General Settings** -> **Size Guide**, look for the link beside that attribute's options.
+6. **Is it the product's own page?** Product cards don't show the link, and neither does a product shown inside another page.
+7. **Is Template Parts Extension on?** **Kalium** -> **Settings** -> **Template Parts**. It's on by default.
+
+**A product shows the wrong guide.**\
+Several guides match it, and the one with the lowest **Priority**, under **Placement**, shows. Remove the conditions of the guide for the rest, or give the guide you want a lower number than the others.
+
+{% content-ref url="../post-types/woocommerce/general-settings/size-guide.md" %}
+[size-guide.md](../post-types/woocommerce/general-settings/size-guide.md)
 {% endcontent-ref %}
 
 ***

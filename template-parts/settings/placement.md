@@ -33,7 +33,7 @@ While the **Location** field is active, a target icon appears at its right, **Op
 2. Browse to the kind of page you want, by clicking links in the view as you would on your site.
 3. Find the marked location and click its **Select** button.
 
-The selector closes and the location is filled in. A marker that already has something attached shows a **Hooks** button with the count, which lists what is there. The selector only marks the locations offered to the part's type, so a Section's selector leaves out the store locations that only Snippets can use (see [Store pages](#store-pages)).
+The selector closes and the location is filled in. A marker that already has something attached shows a **Hooks** button with the count, which lists what is there. The selector only marks the locations offered to the part's type, so a Section's selector leaves out the store locations that only Snippets can use (see [Store pages](#store-pages)). **Size Guide** has no marker, since a section there opens from a link and has no spot of its own.
 
 <figure><img src="../../.gitbook/assets/placement-hook-selector.png" alt="The Hook Location Selector over a blog archive, showing the Main Content Before, Loop Before, Loop Card Before, Image Before and Title Before markers, each with a Select button, and a Hooks button on Main Content Before"><figcaption><p>Hook Location Selector</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ You can see the same markers on any page of your site, outside the editor: add `
 
 ### Location groups
 
-Kalium offers **98 locations in 19 groups**. A Section sees 78 of them in 18 groups, since 20 store locations are offered to Snippets only.
+Kalium offers **99 locations in 19 groups**. A Section sees 79 of them in 18 groups, since 20 store locations are offered to Snippets only. One, **Size Guide**, is offered to Sections only.
 
 | Group | Locations | Where they are |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Kalium offers **98 locations in 19 groups**. A Section sees 78 of them in 18 gro
 | **Comments** | Comments Before, Comments After, Comments List Before, Comments Text Before, Comments Text After, Comment Fields Before, Comment Fields After, Comment Form Before, Comment Form After | Around the comments, the comment list and the comment form |
 | **WooCommerce - General** | Main Content Before, Main Content After | Snippets only. See [Store pages](#store-pages) |
 | **WooCommerce - Archive** | Shop Heading Before, Shop Heading After, Loop Before, Loop After, Loop Card Before, Loop Card After | The Product Catalog |
-| **WooCommerce - Single** | Product Before, Product After, Product Gallery Before, Product Gallery After, Product Summary, Product Summary After, Product Meta, Product Share, Product Tabs Before, Product Tabs After | A single product |
+| **WooCommerce - Single** | Product Before, Product After, Product Gallery Before, Product Gallery After, Product Summary, Product Summary After, Product Meta, Product Share, Product Tabs Before, Product Tabs After, Size Guide | A single product. **Size Guide** is for its [size guide](../../post-types/woocommerce/general-settings/size-guide.md) |
 | **WooCommerce - Cart** | Cart Before, Cart After, Cart Table Before, Cart Table After, Cart Collaterals Before, Cart Collaterals After, Cart Totals Before, Proceed to Checkout, Cart Empty | The cart page |
 | **WooCommerce - Checkout** | Checkout Form Before, Checkout Form After, Billing Details, Shipping Details, Order Notes Before, Order Notes After, Order Review Before, Order Review Total Before, Order Review Total After, Order Review Submit Before, Order Review Submit After | The checkout page |
 | **WooCommerce - My Account** | Account Content Before, Account Content After, Navigation Before, Navigation After, Login Form Start, Login Form End, Login Form, Register Form Start, Register Form End, Register Form | The account pages and the login and register forms |
@@ -109,7 +109,9 @@ That is why 20 store locations are offered to **Snippets only**. A snippet there
 | **WooCommerce - Checkout** | Checkout Form Before, Checkout Form After | The other nine |
 | **WooCommerce - My Account** | None | All ten |
 
-The locations offered to sections sit inside an element of the layout, so a section there prints only when the layout holds that element:
+**Size Guide**, in **WooCommerce - Single**, isn't in the table, since it's offered to sections only. A section there is a product's size guide, and opens from a link on the product's page while **Size Guide** is on in **Kalium** -> **Settings** -> **Shop**. While it's off, the location reads **Size Guide (Disabled)**, and you can still pick it. See [Size Guide](../../post-types/woocommerce/general-settings/size-guide.md).
+
+The other locations offered to sections sit inside an element of the layout, so a section there prints only when the layout holds that element:
 
 * **Loop Card Before** and **Loop Card After**: around each product card in the catalog.
 * **Product Meta**: in the **Product Meta** element. **Product Tabs Before** and **Product Tabs After**: in the **Product Details** element.
@@ -130,6 +132,8 @@ A section you placed earlier at one of the 20 snippet-only locations keeps its p
 Each placement has a **Priority** next to it. It only matters when more than one thing is attached to the same location.
 
 **Lower numbers run first.** The default is 10. If your section needs to appear above another section already at that spot, set it to 5. To push it below, set it to 20.
+
+At **Size Guide**, the number decides which guide a product shows: the lowest among those whose conditions match it. A guide without conditions shows only where no other guide matches, whatever its number.
 
 Most of the time you can leave this alone.
 
@@ -158,7 +162,7 @@ For a Snippet, Placement answers _when the code runs_ rather than where content 
 * **CSS and JavaScript snippets need a placement.** Without one they do not run at all. When you switch a snippet to CSS or JavaScript and it has no placement, Kalium gives it one, which is almost always the right answer: **Enqueue Scripts** for CSS, **WP Footer** for JavaScript.
 * **PHP snippets usually should not have one.** Left with no placement, a PHP snippet runs as the theme loads, early enough to add hooks, filters and shortcodes. Give it a placement only when the code needs to output something at a specific spot on the page.
 
-Snippets can use all 98 locations, the 20 snippet-only store locations included.
+Snippets can use every location but **Size Guide**, the 20 snippet-only store locations included.
 
 {% content-ref url="../creating-template-parts/code-snippets/" %}
 [code-snippets](../creating-template-parts/code-snippets/)
@@ -172,7 +176,7 @@ Snippets can use all 98 locations, the 20 snippet-only store locations included.
 
 <summary>Nothing appears at all</summary>
 
-Placement decides _where_, conditions decide _whether_. A Section with a placement but no display conditions is never shown on any page.
+Placement decides _where_, conditions decide _whether_. A Section with a placement but no display conditions is never shown on any page. The exception is **Size Guide**, where it shows on the products no other guide matches.
 
 </details>
 

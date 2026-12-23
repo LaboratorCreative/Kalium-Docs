@@ -31,12 +31,14 @@ The layout prints in place of WooCommerce's `single-product.php`, a child theme'
 
 | Template | What it holds |
 | --- | --- |
-| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Add to Cart**, **Wishlist** and **Compare** side by side, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a group each. |
+| **Standard** | **Notices**, then the **Product Gallery** in half the row and the summary beside it: **Breadcrumb**, **Product Title** with **Product Navigation** beside it, **Product Rating**, **Short Description**, **Product Price**, **Size Guide**, **Add to Cart**, **Wishlist** and **Compare** side by side, **Product Meta**, **Product Share** and a **WooCommerce Hook**. Below, **Product Details**, **Upsells** and **Related Products**, a group each. |
 | **Sidebar** | Standard's content in a column three quarters of the row wide, with **Upsells** and **Related Products** three products a row, and a **Widget Area** in the last quarter. On mobile, the widgets go below. |
 | **Wide Gallery** | Standard with a wider gallery, seven of the row's twelve columns, showing the images as **Grid 2**. |
 | **Accordion** | Standard with **Product Details** inside the summary as **Accordions**, its **Reviews** hidden, and a **Product Reviews** group where Standard has its tabs. |
 
 On mobile, the gallery and the summary stack, the gallery first.
+
+All four also hold the **Size Guide** element, between **Product Price** and **Add to Cart**. It shows nothing on a product without a [size guide](general-settings/size-guide.md).
 
 To apply a template:
 
@@ -77,13 +79,14 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Product Rating** | The average rating, once the product has a review |
 | **Short Description** | The product's short description |
 | **Product Price** | The price |
+| **Size Guide** | The link that opens the product's size guide. It shows while **Size Guide** is on in **Kalium** -> **Settings** -> **Shop**, on products that have a guide. See [Size Guide](general-settings/size-guide.md) |
 | **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
 | **Wishlist** | The button that saves the product to the wishlist. It shows while **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](general-settings/wishlist.md) |
 | **Compare** | The button that marks the product for comparison. It shows while **Compare** is on in **Kalium** -> **Settings** -> **Shop**. See [Compare](general-settings/compare.md) |
 | **Brand** | The product's brands, as logos, names or both |
 | **Product Meta** | The SKU, categories, brands and tags |
 | **Product Share** | Links that share the product |
-| **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with Custom Tabs of your own and the tabs plugins add |
+| **Product Details** | The description, additional information and reviews, as tabs, accordions or stacked, with a tab for the size guide, Custom Tabs of your own and the tabs plugins add |
 | **Product Reviews** | The reviews and the review form, on their own |
 | **Upsells** | The product's upsells |
 | **Related Products** | Products related to this one |
@@ -186,6 +189,16 @@ The options of the blog's **Post Navigation**, with these differences:
 
 See [Post Navigation](../blog/single-page.md#post-navigation) for the rest.
 
+#### Size Guide
+
+The link that opens the product's size guide, in a popup or an off-canvas panel. It shows while **Size Guide** is on in **Kalium** -> **Settings** -> **Shop**, on products that have a guide, in **Catalog Mode** too. [Size Guide](general-settings/size-guide.md) covers making one.
+
+* **Label**: the link's text. When empty, the **Title** in **General Settings** -> **Size Guide**.
+* **Icon**: a ruler before the text. On by default.
+* **Display**: **Link** (the default) or **Button**. **Size**, **Border**, **Box Shadow** and **Effects** in the **Advanced** tab change the button itself, so a **Width** of 100% makes it fill its row.
+
+With an **Attribute** picked in **General Settings** -> **Size Guide**, the link moves beside that attribute's options, and the element shows nothing on the products that have them.
+
 #### Add to Cart
 
 No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md#add-to-cart-behavior).
@@ -235,10 +248,16 @@ The tabs are listed inside **Product Details** in the dock, in the order they pr
 * **Reorder** a tab by dragging it up or down in the list.
 * **Hide** a tab with its eye. A hidden tab keeps its place for when you show it again.
 * **Remove** a tab, and add it back with **Add Tab**. **Description**, **Additional Information** and **Reviews** go in once each, and only inside **Product Details**.
-* **Title** replaces the tab's label and its heading, WooCommerce's when empty. **Reviews** also has the **Rating** options.
+* **Title** replaces the tab's label and its heading, WooCommerce's when empty. A title you type can be [translated](../../translation/translating-with-wpml.md#translating-header-footer-and-layout-text). **Reviews** also has the **Rating** options.
 * **Display Conditions**, on the tab's **Advanced** tab, show the tab only where they match, for example on the products of one category. A tab whose conditions don't match isn't printed. See [Show When](../../builder/element-settings.md#show-when).
 
 Tabs that plugins add keep their place among these by the priority the plugin gives them. With the three in WooCommerce's order, they print where WooCommerce would print them.
+
+**Size Guide tab**
+
+**Add Tab** also offers **Size Guide**, a tab that opens the product's [size guide](general-settings/size-guide.md) in its popup or panel. The tab that was open stays open. **Accordions** work the same way, and **Stacked**, which has no labels to click, shows the guide's link.
+
+It goes in once, and no template holds it. Its **Title** is the tab's label, the **Title** in **General Settings** -> **Size Guide** when empty. A product without a guide has no such tab.
 
 **Custom Tab**
 
@@ -251,7 +270,7 @@ A **Custom Tab** is a tab of your own, built from elements. Add as many as you n
 5. Drag it to its place among the tabs.
 6. Click **Publish**.
 
-A Custom Tab holds what a **Group** holds and has a Group's settings, such as **Direction** and **Gap**. One with nothing to show prints no tab. Unlike the other tabs, a Custom Tab can be duplicated. With all three of WooCommerce's tabs in, **Add Tab** adds a Custom Tab at once.
+A Custom Tab holds what a **Group** holds and has a Group's settings, such as **Direction** and **Gap**. One with nothing to show prints no tab. Unlike the other tabs, a Custom Tab can be duplicated. With the other four tabs in, **Add Tab** adds a Custom Tab at once.
 
 To show the reviews somewhere else, hide the **Reviews** tab and add a **Product Reviews** element.
 
