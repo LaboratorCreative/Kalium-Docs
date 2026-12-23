@@ -37,15 +37,23 @@ A custom post type that Kalium doesn't manage also uses the Archive Page. See [C
 
 ### Templates
 
-The Archive Page starts from one of three templates. Each has a group with the **Archive Title** and **Archive Description**, then the **Posts Loop**, in a group or, in **Sidebar**, in a row beside a **Widget Area**.
+The Archive Page starts from one of nine templates. Each holds the **Archive Title** and the **Posts Loop**, and all but **Full Width** hold the **Archive Description**.
 
 | Template | Layout |
 | --- | --- |
 | **Standard** | The default. The posts in one column. |
 | **Sidebar** | The posts in one column, three quarters of the row wide, and a **Widget Area** beside them on the right. On mobile, the widgets go below the posts. |
 | **Grid** | The posts in three columns on desktop, two on tablet and one on mobile. |
+| **Filter** | A **Taxonomy Filter** shown as pill buttons above the posts, in the same three columns. **Pagination** is **Load More**. |
+| **Masonry** | The title and description centered. The posts in the same three columns, with **Masonry Layout** on. **Pagination** is **Load More**. |
+| **Hero** | The **Breadcrumb**, title and description centered on a filled band across the page. The posts in the same three columns. |
+| **Split Header** | The title on the left and the description on the right, above a line. The posts in two columns, one on mobile. |
+| **Side Title** | The title, the description and a vertical **Taxonomy Filter** with post counts in a column on the left, a third of the row wide. On desktop it stays in view while the page scrolls. The posts in one column beside it, below it on tablet and mobile. |
+| **Full Width** | The page at full width: the title with a **Taxonomy Filter** on its right, then the posts in four columns on desktop, two on tablet and one on mobile. **Pagination** is **Load More**. |
 
 The **Widget Area** in **Sidebar** is left on **Default**, so it shows the **Blog Archive** widget area. The sidebar's side is its column's place in the row: to show it on the left, drag its column before the posts' column. See [Move an element](../../builder/README.md#move-an-element).
+
+The **Taxonomy Filter** in **Filter**, **Side Title** and **Full Width** lists your categories. To list tags instead, change its **Taxonomy**. See [Taxonomy Filter](taxonomy-filter.md).
 
 To apply a template:
 
@@ -57,7 +65,7 @@ To apply a template:
 
 A template replaces the whole layout. It doesn't change the Post Card. See [Templates](../../builder/README.md#templates).
 
-<figure><img src="../../.gitbook/assets/archive-page-templates.png" alt="The Templates tab of Blog -> Archive Page, with the Templates tab marked 1 and the Standard tile marked 2, next to Sidebar and Grid"><figcaption><p>Blog -> Archive Page -> Templates</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/archive-page-templates.png" alt="The Templates tab of Blog -> Archive Page, with the Templates tab marked 1 and the Standard tile marked 2 among the nine tiles"><figcaption><p>Blog -> Archive Page -> Templates</p></figcaption></figure>
 
 ***
 
@@ -109,7 +117,7 @@ The posts of the page, each in the [Post Card](post-card.md). A layout holds one
 
 In the **Layout** section:
 
-* **Columns** (per device): 1 to 6. A new Posts Loop has 3 on desktop, 2 on tablet and 1 on mobile. **Standard** and **Sidebar** set 1 on every device.
+* **Columns** (per device): 1 to 6. A new Posts Loop has 3 on desktop, 2 on tablet and 1 on mobile. **Standard**, **Sidebar** and **Side Title** set 1 on every device.
 * **Gap** (per device): the space between the cards. Empty, the theme's grid gap applies.
 * **Masonry Layout**: cards of different heights fit together without gaps between rows. It works only where **Columns** is more than 1.
 * **Layout Mode**, while **Masonry Layout** is on: **Masonry** (the default) or **Fit Rows**, which keeps the cards in rows.

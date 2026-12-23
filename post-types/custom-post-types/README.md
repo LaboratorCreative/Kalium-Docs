@@ -37,7 +37,7 @@ Which post types Kalium lists, and the switches each one gets, are covered in [C
 1. Go to **Appearance** -> **Customize**.
 2. In the **Content** group, click the post type's section. It carries the post type's name, for example **Books**.
 3. Click **Archive Page**.
-4. Click **Templates** and pick **Grid**, **Standard** or **Sidebar**.
+4. Click **Templates** and pick a template, such as **Grid**, **Standard** or **Sidebar**.
 5. Change the layout in the builder.
 {% endstep %}
 
@@ -69,13 +69,13 @@ The post type's section sits in the **Content** group, after **Pages** and **Blo
 
 | Page | What it lays out | Templates | Starts from |
 | --- | --- | --- | --- |
-| **Archive Page** | The post type's archive and the archives of its taxonomies, in **Archive Layout** | **Standard**, **Sidebar**, **Grid** | **Grid** |
-| **Post Card** | Each post on the archive, inside **Archive Page** | **Oslo**, **Lisbon**, **Porto**, **Athens**, **Dublin**, **Amsterdam**, **Warsaw**, **Budapest** | **Lisbon** |
-| **Single Page** | Each post, in **Single Layout** | **Standard**, **Boxed**, **Wide**, **Full Width** and **No Image**, each also with a sidebar: **Sidebar**, **Boxed + Sidebar** and so on | **Standard** |
+| **Archive Page** | The post type's archive and the archives of its taxonomies, in **Archive Layout** | **Standard**, **Sidebar**, **Grid**, **Filter**, **Masonry**, **Hero**, **Split Header**, **Side Title**, **Full Width** | **Grid** |
+| **Post Card** | Each post on the archive, inside **Archive Page** | **Oslo**, **Lisbon**, **Porto**, **Athens**, **Dublin**, **Amsterdam**, **Warsaw**, **Budapest**, **Milan**, **Barcelona**, **Florence**, **Venice**, **Monaco**, **Munich**, **Zagreb**, **Riga** | **Lisbon** |
+| **Single Page** | Each post, in **Single Layout** | **Standard**, **Boxed**, **Wide**, **Full Width** and **No Image**, each also with a sidebar: **Sidebar**, **Boxed + Sidebar** and so on. Then **Split Header**, **Hero**, **Details Sidebar**, **Showcase** and **Documentation** | **Standard** |
 
 **Archive Page** shows only for a post type that has an archive or a public taxonomy. A post type with neither has a single page alone, and its section opens straight into **Single Layout**.
 
-The single templates are the blog's, so [Single Page](../blog/single-page.md) describes them. **Related Posts** on a single page show each post in the card of **Default Archive**.
+The templates are the blog's, so [Archive Page](../blog/archive-page.md#templates), [Post Card](../blog/post-card.md#the-templates) and [Single Page](../blog/single-page.md#templates) describe them. **Filter**, **Side Title** and **Full Width** show their **Taxonomy Filter** only for a post type with a taxonomy to filter by. **Related Posts** on a single page show each post in the card of **Default Archive**.
 
 #### The elements
 
@@ -107,7 +107,7 @@ The **Query** inside the **Posts Loop** sets **Posts Per Page**, **Offset**, **O
 
 ### Give a post type a widget area
 
-The **Sidebar** templates hold a **Widget Area** element set to **Default**, which shows the post type's own widget area. That area exists only once you switch it on.
+The **Sidebar** templates and **Documentation** hold a **Widget Area** element set to **Default**, which shows the post type's own widget area. That area exists only once you switch it on.
 
 1. Go to **Kalium** -> **Settings** -> **Custom Post Types**.
 2. Under the post type's group, turn on **Archive Widget Area**, **Single Widget Area** or both.

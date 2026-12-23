@@ -33,7 +33,7 @@ A **Widget Area** element can go in any page layout. Left on **Default**, it sho
 | Layout | Default widget area | Templates with a sidebar |
 | --- | --- | --- |
 | **Blog** -> **Archive Page** | **Blog Archive** | **Sidebar** |
-| **Blog** -> **Single Page** | **Single Post** | **Sidebar**, **Boxed + Sidebar**, **Wide + Sidebar**, **Full Width + Sidebar** and **No Image + Sidebar** |
+| **Blog** -> **Single Page** | **Single Post** | **Sidebar**, **Boxed + Sidebar**, **Wide + Sidebar**, **Full Width + Sidebar**, **No Image + Sidebar** and **Documentation** |
 | **Search Page** | **Blog Archive** | **Sidebar** |
 | A custom post type's **Archive Page** and **Single Page** | Its own, once you switch it on (see [Widget Areas](widget-areas.md#custom-post-type-widget-areas)) | The same as the blog's |
 | **WooCommerce** -> **Product Catalog** | **Shop Archive** | **Sidebar** |

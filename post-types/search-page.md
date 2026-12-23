@@ -24,7 +24,7 @@ The section opens straight into **Search Layout**, with the builder docked under
 
 1. Go to **Appearance** -> **Customize** -> **Search Page**.
 2. Click **Templates**.
-3. Click **Standard**, **Sidebar** or **Grid**, and confirm.
+3. Click a template, and confirm.
 4. Change the layout in the builder.
 5. Click **Publish**.
 
@@ -33,6 +33,7 @@ The section opens straight into **Search Layout**, with the builder docked under
 | **Standard** (default) | **Search Title** and **Search Summary** above, then the results in one column |
 | **Sidebar** | The same, with the results beside a **Widget Area** |
 | **Grid** | The same as **Standard**, with the results in 3 columns on desktops, 2 on tablets and 1 on phones |
+| **Filter**, **Masonry**, **Hero**, **Split Header**, **Side Title** and **Full Width** | The blog's other archive templates, described on [Archive Page](blog/archive-page.md#templates) |
 
 The **Sidebar** template's **Widget Area** is set to **Default**, which on the search page shows the **Blog Archive** widget area. Fill it in **Appearance** -> **Widgets**, or pick another area in the element's **Widget Area** setting.
 
@@ -60,7 +61,7 @@ The results, each in the **Search Result Card**. Its settings include **Columns*
 * **Pagination:** **Numbers** or **Load More**. Hide the element to show the first page of results alone.
 * **No Posts:** the message for a search that finds nothing. Leave **Message** empty to show *There is nothing found that matches your search criteria.*
 
-The search page offers no **Taxonomy Filter**, since a search has no taxonomy of its own. The archive elements are described in full on [Archive Page](blog/archive-page.md), and every element in [Elements](../builder/elements.md).
+The search page offers no **Taxonomy Filter**, since a search has no taxonomy of its own. The **Filter**, **Side Title** and **Full Width** templates show without theirs here. The archive elements are described in full on [Archive Page](blog/archive-page.md), and every element in [Elements](../builder/elements.md).
 
 ***
 
@@ -74,7 +75,7 @@ Each result shows in the **Search Result Card**, built in the sidebar from a tem
 4. Change its elements.
 5. Click **Publish**.
 
-**Templates:** **Dublin** (the default), **Amsterdam**, **Warsaw** and **Budapest**, and the blog card's **Oslo**, **Lisbon**, **Porto** and **Athens**. **User Templates** holds cards of your own.
+**Templates:** **Dublin** (the default), **Amsterdam**, **Warsaw** and **Budapest**, and the Post Card's other twelve, from **Oslo** to **Riga**, described on [Post Card](blog/post-card.md#the-templates). **User Templates** holds cards of your own.
 
 **Elements:** **Row**, **Column**, **Group**, **Text** and **Overlay**, and the post elements **Post Image**, **Post Title**, **Post Excerpt**, **Post Type**, **Post Taxonomy**, **Post Date**, **Post Author**, **Comment Count**, **Post Custom Field** and **Read More**. Rows, columns and groups take a **Gap** and a **Background**.
 

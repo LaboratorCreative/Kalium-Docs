@@ -6,7 +6,7 @@ description: >-
 
 # Single Page
 
-**Single Page** lays out each blog post in the builder. This page covers its ten templates, the elements a post layout offers, the options that matter most on each, and how to give some posts a layout of their own with views.
+**Single Page** lays out each blog post in the builder. This page covers its fifteen templates, the elements a post layout offers, the options that matter most on each, and how to give some posts a layout of their own with views.
 
 ***
 
@@ -31,7 +31,7 @@ For how the dock, rows, columns and devices work, see [How the Builder Works](..
 
 ### Templates
 
-**Single Page** offers ten templates. **Standard** is the default.
+**Single Page** offers fifteen templates. **Standard** is the default.
 
 | Template | What it holds |
 | --- | --- |
@@ -42,6 +42,11 @@ For how the dock, rows, columns and devices work, see [How the Builder Works](..
 | **No Image** | Everything 750px wide, starting with the categories, title, date, author and comment count. The featured image shows only for a gallery, video or audio post. No Author Info and no Related Posts. |
 | **Sidebar** | **Standard** with the content beside a **Widget Area**. |
 | **Boxed + Sidebar**, **Wide + Sidebar**, **Full Width + Sidebar**, **No Image + Sidebar** | Each base template with its text beside a **Widget Area**. A wide or edge-to-edge image stays above the sidebar. |
+| **Split Header** | The category, title, a 30-word excerpt, and the author and date on the left, with the featured image at 4:3 on the right, below them on phones. The content and the comments are 750px wide. |
+| **Hero** | The category, title, author and date centered on a filled band across the page, with the featured image at 16:9 rising into it. A post without a featured image shows the band alone. The content and the comments are 750px wide. |
+| **Details Sidebar** | The title, then the featured image, content, **Author Info** and **Post Navigation** beside a bordered box with the author, date, categories, tags and **Share Buttons**. The box stays in view while the page scrolls, and goes above the image on phones. |
+| **Showcase** | The category, title and a 30-word excerpt, then a line with the author and date on one side and **Share Buttons** on the other. The featured image runs edge to edge, at 21:9 on desktops, 16:9 on tablets and 4:3 on phones. **Post Navigation** shows each post's image, and **Related Posts** shows the **Venice** card on a filled group. No Author Info. |
+| **Documentation** | A **Widget Area** on the left, a quarter of the row wide, beside the **Breadcrumb**, title, last modified date, content and **Post Navigation**. On phones the widgets go below. No featured image, Related Posts or comments. |
 
 To apply a template:
 
@@ -51,13 +56,13 @@ To apply a template:
 4. Confirm *Replace current builder content?*.
 5. Click **Publish**.
 
-<figure><img src="../../.gitbook/assets/single-page-templates.png" alt="The dock's Templates tab for Blog -> Single Page, with the Templates tab marked 1 and the Standard tile marked 2 among the ten tiles"><figcaption><p>Blog -> Single Page -> Templates</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/single-page-templates.png" alt="The dock's Templates tab for Blog -> Single Page, with the Templates tab marked 1 and the Standard tile marked 2 among the fifteen tiles"><figcaption><p>Blog -> Single Page -> Templates</p></figcaption></figure>
 
 Applying a template replaces the whole layout. See [Templates](../../builder/README.md#templates).
 
 #### The sidebar templates
 
-In the sidebar templates, the **Widget Area** element is left on **Default**. On a blog post, **Default** shows the **Single Post** widget area. Add widgets to it in **Appearance** -> **Widgets**. The sidebar takes the style you set in [Sidebars](../../general/sidebars/README.md). Its width and the space beside it are the row's columns and **Horizontal Gap**.
+In the sidebar templates and in **Documentation**, the **Widget Area** element is left on **Default**. On a blog post, **Default** shows the **Single Post** widget area. Add widgets to it in **Appearance** -> **Widgets**. The sidebar takes the style you set in [Sidebars](../../general/sidebars/README.md). Its width and the space beside it are the row's columns and **Horizontal Gap**.
 
 ***
 
@@ -193,7 +198,7 @@ The **Style** tab sets **Title & Arrows** and **Subtitle** colors, each **Normal
 * **Title**: *Related posts* by default.
 * **Relate By**: **Category**, **Tag** or **Any**. **Category** is the default. **Any** relates any post.
 * **Posts to Show**: 1 to 12, 3 by default.
-* **Card Template**: **Same as Archive**, one of the eight built-in card templates, or a card template you saved. **Porto** is the default. **Same as Archive** shows each post in the card of the blog's **Default Archive**.
+* **Card Template**: **Same as Archive**, one of the sixteen built-in card templates, or a card template you saved. **Porto** is the default. **Same as Archive** shows each post in the card of the blog's **Default Archive**.
 * **Columns**, per device: 3, 2 and 1 by default.
 * **Gap**: the space between the cards.
 

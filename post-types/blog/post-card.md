@@ -1,16 +1,16 @@
 ---
 description: >-
-  Design the card each post shows in on the blog's archives: pick one of eight
+  Design the card each post shows in on the blog's archives: pick one of sixteen
   templates, edit it, or build your own from the card's elements.
 ---
 
 # Post Card
 
-The Post Card is how each post looks in the blog's Posts Loop. This page covers its eight templates, making your own, the elements a card can hold and their options, and the Overlay.
+The Post Card is how each post looks in the blog's Posts Loop. This page covers its sixteen templates, making your own, the elements a card can hold and their options, and the Overlay.
 
 The Search Result Card and each custom post type's Post Card are built the same way, with the same elements and templates.
 
-<figure><img src="../../.gitbook/assets/post-card-templates.png" alt="Blog -> Archive Page -> Post Card in the Customizer, showing the Templates and User Templates tabs and the eight template tiles with Oslo selected"><figcaption><p>Blog -> Archive Page -> Post Card</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/post-card-templates.png" alt="Blog -> Archive Page -> Post Card in the Customizer, showing the Templates and User Templates tabs and the sixteen template tiles with Oslo selected" width="375"><figcaption><p>Blog -> Archive Page -> Post Card</p></figcaption></figure>
 
 ***
 
@@ -39,10 +39,20 @@ The blog's card starts from **Oslo**.
 | **Amsterdam** | The image (3:2), then the post type, title, a 20-word excerpt and **Read More**. |
 | **Warsaw** | No image: the post type, title, a 40-word excerpt and the date. |
 | **Budapest** | The post type, title, excerpt and date, with a square image on the right (160 px wide, 90 px on mobile). |
+| **Milan** | A framed card: the image (3:2), then the category, title and an 18-word excerpt, with the author and date along the bottom. |
+| **Barcelona** | A rounded image (4:3) with the category as a pill on its top left corner, then the title, date and comment count. |
+| **Florence** | A tall image (3:4), then the title with the category on its right. |
+| **Venice** | A square image with the category, title, author and date over its bottom left corner, always shown. The image zooms in on hover. |
+| **Monaco** | A round image above a centered title, category and 16-word excerpt. It suits people, such as a team. |
+| **Munich** | A filled card for quotes: a quotation mark and a 40-word excerpt, then a small round image beside the title and category. |
+| **Zagreb** | A framed card: a small image (60 px wide), the title, a 22-word excerpt and **Read More** at the bottom. |
+| **Riga** | No image: the date, the title over its categories, and **Read More**, on one line. On mobile the date goes above. |
 
-Oslo, Dublin and Budapest set the image beside the text, so they suit a Posts Loop of one column. Lisbon, Porto, Athens, Amsterdam and Warsaw suit a grid.
+Oslo, Dublin and Budapest set the image beside the text, and Riga is a single line, so they suit a Posts Loop of one column. The others suit a grid.
 
-In Oslo, Lisbon and Porto, the **Post Image** shows its **Placeholder**, **Hover Layer** and **Post Format Icon**. Athens shows the **Placeholder** only. The other four show none of them.
+In a grid, Milan, Munich and Zagreb are as tall as the tallest card in their row, so their frames line up. With **Masonry Layout** on, each keeps its own height.
+
+In Oslo, Lisbon and Porto, the **Post Image** shows its **Placeholder**, **Hover Layer** and **Post Format Icon**. Barcelona and Florence show the **Placeholder** and **Hover Layer**. Athens, Milan, Venice and Monaco show the **Placeholder** only. Dublin, Amsterdam, Budapest, Munich and Zagreb show none of them, so a post without a featured image shows no image there. Warsaw and Riga hold no Post Image.
 
 ***
 
@@ -207,7 +217,7 @@ The name of the post's type, such as Post or Page. Its one option is **Color** (
 
 ### The Overlay
 
-**Overlay** lays a **Layer** over its **Content**: usually the Post Image in **Content**, and the title, date or terms in **Layer**. The Layer can show on hover, always, or until hover, with an animation, and the image under it can zoom, blur or turn gray. **Athens** is built this way.
+**Overlay** lays a **Layer** over its **Content**: usually the Post Image in **Content**, and the title, date or terms in **Layer**. The Layer can show on hover, always, or until hover, with an animation, and the image under it can zoom, blur or turn gray. **Athens** and **Venice** are built this way.
 
 To build one:
 

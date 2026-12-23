@@ -66,7 +66,7 @@ The widget's **Content** tab has two sections.
 
 **Layout**
 
-* **Card Template**: **Same as Blog Archive**, the default, shows the card of the blog's Archive Page. You can also pick one of the eight built-in card templates, or one you saved, listed under **User Templates**.
+* **Card Template**: **Same as Blog Archive**, the default, shows the card of the blog's Archive Page. You can also pick one of the sixteen built-in card templates, or one you saved, listed under **User Templates**.
 * **Columns**: per device, 1 by default.
 * **Gap**: the space between the cards, per device.
 * **Masonry Mode**: on by default.
@@ -127,7 +127,7 @@ The **Query** tab sets which posts show, how many, and in what order. The **Gene
 
 * **Columns**: 1 to 6 columns, 3 by default.
 * **Gap**: the space between the cards, in pixels.
-* **Card Template**: **Same as Blog Archive**, one of the eight built-in card templates, or one you saved. **Lisbon** is the default.
+* **Card Template**: **Same as Blog Archive**, one of the sixteen built-in card templates, or one you saved. **Lisbon** is the default.
 * **Masonry**: lays the cards out in a masonry grid.
 * **More Link**: adds a button after the posts, for example to your blog page.
 
