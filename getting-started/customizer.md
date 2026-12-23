@@ -61,9 +61,9 @@ Kalium's options sit in three groups:
 
 ### Open a section from the preview
 
-You don't have to find a section in the panel first. Hover a part of the page in the preview, and an edit button appears over it, such as **Edit Global Header** or **Edit Product Page**. Click it to open the section that styles that part.
+You don't have to find a section in the panel first. Rest the pointer on a part of the page in the preview, and an edit button appears over it, such as **Edit Global Header** or **Edit Product Page**. Click it to open the section that styles that part.
 
-The buttons cover the header and footer, the menu panels (**Mobile Menu**, **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu**), sidebars, and the layouts of pages, the blog, custom post types, the shop, the portfolio and the **Search Page**.
+The buttons cover the header and footer, the menu panels (**Mobile Menu**, **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu**), sidebars, and the layouts of pages, the blog, custom post types, the shop, the portfolio and the **Search Page**. Cards have one each too: hover a post, a product, a product category or a search result to open the card that builds it, such as **Edit Post Card** or **Edit Grid Product Card**. A portfolio item opens its **Card Options**.
 
 The buttons hide while the Customizer controls are collapsed. They show only in the preview, never on your live site.
 
