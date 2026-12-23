@@ -148,7 +148,7 @@ No options of its own. It shows nothing while **Hide Prices** is on. See [Catalo
 
 #### Add to Cart
 
-* **Display Type**: **Button** or **Link**.
+* **Display Type**: **Button** or **Link**. For a button, **Size**, **Border**, **Box Shadow** and **Effects** in the **Advanced** tab change the button itself, so a **Width** of 100% makes it fill its row.
 * **Structure**: **Icon and Text**, **Icon Only** or **Text Only**.
 * **Tooltip** section, for **Icon Only**: **Tooltip on Hover**, **Tooltip on Add to Cart** and **Tooltip Placement**.
 * **Full Width Button**, and the button's colors and **Border Radius**.
