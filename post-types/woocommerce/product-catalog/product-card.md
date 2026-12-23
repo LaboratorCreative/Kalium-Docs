@@ -107,6 +107,7 @@ A card is a list of elements, from top to bottom. To put elements side by side, 
 | **Title** | The product's name |
 | **Price** | The product's price |
 | **Add to Cart** | The add to cart button or link |
+| **Buy Now** | A button or link that takes the shopper straight to the checkout with the product. It's grayed out until **Buy Now** is on in **Kalium** -> **Settings** -> **Shop** |
 | **Sale Badge** | The product's badge |
 | **Description** | The product's short description |
 | **Category** | The product's categories or tags |
@@ -154,6 +155,12 @@ No options of its own. It shows nothing while **Hide Prices** is on. See [Catalo
 * **Full Width Button**, and the button's colors and **Border Radius**.
 
 It shows nothing in **Catalog Mode**.
+
+#### Buy Now
+
+The same options as **Add to Cart**, for the Buy Now button, with its own **Label**, *Buy now* when empty, and its own **Icon**, a bolt. No template includes the element, so add it yourself.
+
+It shows on the products a card can sell in one click, so not on a variable product or one that's out of stock, and not in **Catalog Mode**. See [Buy Now](../general-settings/buy-now.md).
 
 #### Sale Badge
 

@@ -295,7 +295,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product cards" %}
-**Grid and List product cards:** Title, Image, Price, Add to Cart, Sale Badge, Description, Category, Brand, Attribute, Wishlist, Compare, Swatches, Swap on Hover and Hover Block. **Wishlist** is grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH Wishlist plugin is active. **Compare** and **Swatches** are grayed out while their own switches there are off. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
+**Grid and List product cards:** Title, Image, Price, Add to Cart, Buy Now, Sale Badge, Description, Category, Brand, Attribute, Wishlist, Compare, Swatches, Swap on Hover and Hover Block. **Wishlist** is grayed out until **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**, or the YITH Wishlist plugin is active. **Buy Now**, **Compare** and **Swatches** are grayed out while their own switches there are off. See [Product Card](../post-types/woocommerce/product-catalog/product-card.md).
 {% endtab %}
 
 {% tab title="Category Card" %}

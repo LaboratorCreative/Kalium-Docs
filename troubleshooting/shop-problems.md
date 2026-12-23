@@ -2,12 +2,12 @@
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
   plugin output, columns, product galleries, swatches, the wishlist, compare,
-  size guides and sticky boxes.
+  size guides, Buy Now and sticky boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, size guides, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, size guides, the Buy Now button, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -239,6 +239,25 @@ Several guides match it, and the one with the lowest **Priority**, under **Place
 
 {% content-ref url="../post-types/woocommerce/general-settings/size-guide.md" %}
 [size-guide.md](../post-types/woocommerce/general-settings/size-guide.md)
+{% endcontent-ref %}
+
+***
+
+### The Buy Now button doesn't show
+
+**Check first, in order:**
+
+1. **Is Buy Now on?** **Kalium** -> **Settings** -> **Shop** -> **Buy Now**. It's off by default.
+2. **Is it on in the layout?** On the product page, the button is part of the **Add to Cart** element. Its **Buy Now Button** has to be on, and its **Show When** has to match the product.
+3. **Can the product be bought?** An external product and a product without a price have no button.
+4. **Is Catalog Mode on?** It hides the button, along with **Add to Cart**.
+5. **Is it missing on product cards?** No template holds the **Buy Now** element, so add it to your card. It leaves out products with options to pick and products out of stock.
+
+**The shopper's cart looks empty, or lost its items, at the checkout.**\
+With **Checks Out** set to **Only That Product**, Buy Now sets the cart aside while the shopper pays for the one product. It comes back after the order, or when they leave the checkout. To check out everything together, set **Checks Out** to **The Whole Cart**.
+
+{% content-ref url="../post-types/woocommerce/general-settings/buy-now.md" %}
+[buy-now.md](../post-types/woocommerce/general-settings/buy-now.md)
 {% endcontent-ref %}
 
 ***

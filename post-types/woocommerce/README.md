@@ -110,6 +110,8 @@ Every page in this list except General Settings is a layout you build in the bui
 
 The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch, on by default. Turn it off and WooCommerce prints that page its own way.
 
+The [Buy Now](general-settings/buy-now.md) button is turned on in **Kalium** -> **Settings** -> **Shop**, and styled in the **Product Page** layout.
+
 What other plugins add to the store's pages is covered in [Plugins on Store Pages](plugins-on-store-pages.md).
 
 ### Helpful Resources

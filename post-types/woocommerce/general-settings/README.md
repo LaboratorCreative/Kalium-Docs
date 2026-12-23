@@ -23,6 +23,8 @@ The section lists the product's options first, then the cart's and the checkout'
 | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |
 | [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
 
+The [Buy Now](buy-now.md) button has no section here. It's turned on in **Kalium** -> **Settings** -> **Shop**, and its options are in the product page's **Add to Cart** element.
+
 ***
 
 ### Checkout

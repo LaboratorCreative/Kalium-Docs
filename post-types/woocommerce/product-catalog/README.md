@@ -216,7 +216,7 @@ Or apply the **Sidebar** template, which replaces the whole layout.
 
 While it's on:
 
-* The add to cart buttons and forms are gone, from the product cards and the product page alike.
+* The add to cart buttons and forms are gone, from the product cards and the product page alike, and the [Buy Now](../general-settings/buy-now.md) button with them.
 * The cart and checkout pages send visitors to the shop page.
 * With **Hide Prices** on, no product shows a price anywhere on the site.
 

@@ -80,7 +80,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Short Description** | The product's short description |
 | **Product Price** | The price |
 | **Size Guide** | The link that opens the product's size guide. It shows while **Size Guide** is on in **Kalium** -> **Settings** -> **Shop**, on products that have a guide. See [Size Guide](general-settings/size-guide.md) |
-| **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link |
+| **Add to Cart** | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link. It also holds the **Buy Now** button, while **Buy Now** is on in **Kalium** -> **Settings** -> **Shop** |
 | **Wishlist** | The button that saves the product to the wishlist. It shows while **Wishlist** is on in **Kalium** -> **Settings** -> **Shop**. See [Wishlist](general-settings/wishlist.md) |
 | **Compare** | The button that marks the product for comparison. It shows while **Compare** is on in **Kalium** -> **Settings** -> **Shop**. See [Compare](general-settings/compare.md) |
 | **Brand** | The product's brands, as logos, names or both |
@@ -201,7 +201,16 @@ With an **Attribute** picked in **General Settings** -> **Size Guide**, the link
 
 #### Add to Cart
 
-No options of its own. It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md#add-to-cart-behavior).
+It shows nothing in **Catalog Mode**. What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md#add-to-cart-behavior).
+
+Its options are for the **Buy Now** button, which takes the shopper straight to the checkout. It shows while **Buy Now** is on in **Kalium** -> **Settings** -> **Shop**. [Buy Now](general-settings/buy-now.md) covers what it checks out.
+
+* **Buy Now Button**: on by default.
+* **Show When**: which products have the button. Every product that can be bought, without a condition.
+* **Label**: the button's text. *Buy now* when empty.
+* **Layout**: **Inline** (the default), beside **Add to Cart**, or **Stacked**, on a row of its own.
+* **Primary Button**: the filled one, **Add to Cart** (the default) or **Buy Now**. The other is outlined.
+* On the **Style** tab, the button's **Background**, **Text** and **Border**, for **Normal** and **Hover**.
 
 A variable product's options show as buttons, colors and images while **Swatches** is on in **Kalium** -> **Settings** -> **Shop**. See [Swatches](general-settings/swatches.md).
 
