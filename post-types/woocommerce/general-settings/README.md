@@ -8,22 +8,22 @@ General Settings holds the options that apply to the whole store, wherever a pro
 
 <figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Product Images, Product Badge, Swatches, Wishlist, Compare, Size Guide, Mini Cart, Free Shipping Bar, Checkout and Store Notice"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
 
-The section lists the catalog's options and the product's first, then the cart's and the checkout's, then the store notice:
+The section lists its options in four groups:
 
-| Option | What it sets |
-| --- | --- |
-| [**Catalog Options**](#catalog-options) | **Catalog Mode**, then WooCommerce's own display and sorting options for the shop. |
-| [**Product Images**](../product-images.md) | WooCommerce's own section: the sizes it saves product images at. |
-| [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges on products. |
-| [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
-| [**Quantity**](#quantity) | The look of the quantity field on product pages, the cart and the mini cart. |
-| [**Wishlist**](wishlist.md) | The wishlist button's icons and colors, and what a click on a saved product does. |
-| [**Compare**](compare.md) | The compare button's icons and colors, the comparison's rows, and the compare bar's colors. |
-| [**Size Guide**](size-guide.md) | Where a product's size guide opens, its width and colors, and where its link shows. |
-| [**Mini Cart**](mini-cart.md) | The cart that opens from the header's **Cart** element, as a drawer or a popup, and whether it opens after a product is added. |
-| [**Free Shipping Bar**](free-shipping-bar.md) | A switch that shows the free shipping progress bar. The arrow beside it opens the bar's messages and colors. |
-| [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |
-| [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
+| Group | Option | What it sets |
+| --- | --- | --- |
+| **Store** | [**Catalog Options**](#catalog-options) | **Catalog Mode**, then WooCommerce's own display and sorting options for the shop. |
+| | [**Product Images**](../product-images.md) | WooCommerce's own section: the sizes it saves product images at. |
+| | [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
+| **Product** | [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges on products. |
+| | [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
+| | [**Quantity**](#quantity) | The look of the quantity field on product pages, the cart and the mini cart. |
+| | [**Size Guide**](size-guide.md) | Where a product's size guide opens, its width and colors, and where its link shows. |
+| **Shopping Tools** | [**Wishlist**](wishlist.md) | The wishlist button's icons and colors, and what a click on a saved product does. |
+| | [**Compare**](compare.md) | The compare button's icons and colors, the comparison's rows, and the compare bar's colors. |
+| **Cart & Checkout** | [**Mini Cart**](mini-cart.md) | The cart that opens from the header's **Cart** element, as a drawer or a popup, and whether it opens after a product is added. |
+| | [**Free Shipping Bar**](free-shipping-bar.md) | A switch that shows the free shipping progress bar. The arrow beside it opens the bar's messages and colors. |
+| | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |
 
 The [Buy Now](buy-now.md) button and [Product Videos](product-videos.md) have no section here. Both are turned on in **Kalium** -> **Settings** -> **Shop**. Buy Now's options are in the product page's **Add to Cart** element, and the videos' are in its **Product Gallery** element.
 
