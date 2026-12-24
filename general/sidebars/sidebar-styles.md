@@ -178,6 +178,8 @@ A **Widget Area** element in a page layout has **Sidebar Style** in its **Conten
 
 A **Widget Area** in the footer or a menu panel has no **Sidebar Style** switch and never takes a sidebar style. Style it with the row's colors and the element's own settings.
 
+The shop's **Filters** element has the same **Sidebar Style** switch, on by default, and each of its filters counts as one widget. See [Product Filters](../../post-types/woocommerce/product-catalog/product-filters.md).
+
 {% content-ref url="widget-areas.md" %}
 [widget-areas.md](widget-areas.md)
 {% endcontent-ref %}

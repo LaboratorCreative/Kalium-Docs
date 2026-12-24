@@ -116,6 +116,7 @@
   * [Product Catalog](post-types/woocommerce/product-catalog/README.md)
     * [Product Card](post-types/woocommerce/product-catalog/product-card.md)
     * [Category Card](post-types/woocommerce/product-catalog/category-card.md)
+    * [Product Filters](post-types/woocommerce/product-catalog/product-filters.md)
   * [Product Page](post-types/woocommerce/product-page.md)
   * [Product Images](post-types/woocommerce/product-images.md)
   * [Cart](post-types/woocommerce/cart.md)

@@ -85,7 +85,9 @@ A catalog layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 | **Results Count** | WooCommerce's line that counts the products shown |
 | **Sorting Dropdown** | WooCommerce's sorting menu |
 | **Columns Switcher** | Buttons that switch the products between a list and a number of columns |
-| **Filters Toggle** | A button that shows and hides the layout's **Widget Area** |
+| **Filters** | Lets customers narrow the products, with **Choices**, **Price**, **Rating**, **Availability** and **Active Filters** inside. See [Product Filters](product-filters.md) |
+| **Active Filters** | What the products are filtered by, each with a cross that removes it. It can also go inside **Filters** |
+| **Filters Toggle** | A button that shows and hides the layout's **Filters**, or its **Widget Area** |
 | **Notices** | WooCommerce's messages, such as a product added to the cart |
 | **Free Shipping Bar** | The progress bar toward free shipping |
 | **Product Categories** | The product categories, each in the **Category Card** |
@@ -94,7 +96,7 @@ A catalog layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 
 The Core elements are described on [Elements](../../../builder/elements.md). The settings every element shares, such as **Margin**, **Visible On** and **Custom CSS**, are on [Element Settings](../../../builder/element-settings.md).
 
-The catalog has no **Taxonomy Filter**. To filter products, put WooCommerce's filter widgets in the sidebar's widget area (see [The sidebar and the Filters Toggle](#the-sidebar-and-the-filters-toggle)).
+The catalog has no **Taxonomy Filter**. To let customers filter the products, add **Filters** (see [Product Filters](product-filters.md)). WooCommerce's own filter widgets work too, in the sidebar's widget area.
 
 {% hint style="info" %}
 An element shows nothing where a plugin removes the WooCommerce output it stands for. For example, a plugin that removes the result count also hides **Results Count**. What plugins add to the page, and the **WooCommerce Hook** element, are covered on [Plugins on Store Pages](../plugins-on-store-pages.md).
@@ -119,7 +121,9 @@ Both are WooCommerce's own and have no options. The order the dropdown starts on
 
 #### Filters Toggle
 
-* **Toggle Action**: **Sidebar** (the default) hides and shows the widget area's column in place. **Off-Canvas** opens the widgets in a drawer. On tablets and phones it's always a drawer.
+It shows and hides the layout's **Filters**, or its **Widget Area** where it has no Filters.
+
+* **Toggle Action**: **Sidebar** (the default) hides and shows them in place. **Off-Canvas** opens them in a drawer. On tablets and phones it's always a drawer.
 * **Active Filters Indicator**: on by default. A dot marks the button while the products are filtered.
 * **Show Text** and **Hide Text**: the button's labels, *Show Filters* and *Hide Filters* when empty.
 * **Sidebar** section, for **Sidebar**:
@@ -127,7 +131,7 @@ Both are WooCommerce's own and have no options. The order the dropdown starts on
   * **Animate Sidebar**: on by default. A masonry products grid doesn't animate.
 * **Off-Canvas** section: **Title**, the drawer's heading.
 
-The button shows only where the layout holds a **Widget Area** with widgets in it.
+The button shows only where the layout holds **Filters**, or a **Widget Area** with widgets in it.
 
 #### Notices and Free Shipping Bar
 
@@ -184,7 +188,7 @@ Pagination shows only when the products take more than one page. Its options are
 
 ### The sidebar and the Filters Toggle
 
-The shop's sidebar is a **Widget Area** element in a column of the layout. The **Sidebar** template has one.
+The shop's sidebar is a column of the layout that holds a **Widget Area**, [**Filters**](product-filters.md) or both. The **Sidebar** template has one with a **Widget Area**.
 
 * Left on **Default**, the Widget Area shows the **Shop Archive** widget area. Fill it under **Appearance** -> **Widgets**.
 * Its column's width and place in the row decide where it sits. To show it on the left, drag its column before the products' column. See [Move an element](../../../builder/README.md#move-an-element).
@@ -195,7 +199,7 @@ To add a sidebar to the **Standard** template, whose products sit in a group:
 1. Open **WooCommerce** -> **Product Catalog**.
 2. Click **Add Row or Group**, then **Row**, and add two columns to the new row.
 3. Drag the **WooCommerce Hook**, **Notices** and **Products Loop** from the products' group into the first column, then remove the empty group.
-4. Add a **Widget Area** to the second column.
+4. Add a **Widget Area**, or **Filters**, to the second column.
 5. Optional: add a **Filters Toggle** to the toolbar row.
 6. Click **Publish**.
 
@@ -264,6 +268,10 @@ How views are added, ordered and matched is covered on Views:
 
 {% content-ref url="category-card.md" %}
 [category-card.md](category-card.md)
+{% endcontent-ref %}
+
+{% content-ref url="product-filters.md" %}
+[product-filters.md](product-filters.md)
 {% endcontent-ref %}
 
 {% content-ref url="../product-page.md" %}

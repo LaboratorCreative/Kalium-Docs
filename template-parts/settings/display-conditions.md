@@ -87,7 +87,7 @@ There are ten groups, listed here in the order the first field shows them. **Cur
 | Custom Post Type Archive | The archive of a post type you choose, for example Portfolio or Products |
 | First Page | The first page of the blog, an archive or search results. **Is Not** matches page 2 and on |
 | Results Found | How many entries the whole list has, on all its pages. For example, **At Most** 3 |
-| Filtered Shop | The shop, or a product category, tag or brand, while an attribute, price or rating filter is on. Listed while WooCommerce is active |
+| Filtered Shop | The shop, or a product category, tag or brand, while an attribute, price or rating filter is on. Where the catalog has Kalium's [Product Filters](../../post-types/woocommerce/product-catalog/product-filters.md), a category, brand, tag or availability filter counts too. Listed while WooCommerce is active |
 
 **First Page** and **Results Found** match only on the blog, archives and search results, and **Filtered Shop** only on the shop and its archives. On any other page they don't match, with either operator.
 {% endtab %}

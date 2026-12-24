@@ -163,6 +163,12 @@ See [Product Card](../product-catalog/product-card.md#swatches) for how to edit 
 
 ***
 
+### In the shop's filters
+
+The shop's filters can show a Color / image attribute as swatches too. In the **Filters** element, set the **Show As** of its **Choices** to **Swatches**. See [Product Filters](../product-catalog/product-filters.md#choices).
+
+***
+
 ### Swatch plugins
 
 Kalium doesn't check for another swatches plugin. To use one, turn **Swatches** off in **Kalium** -> **Settings** -> **Shop**, so products show only the plugin's swatches.

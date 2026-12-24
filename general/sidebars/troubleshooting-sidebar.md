@@ -80,7 +80,7 @@ Applying a template replaces the whole layout. To keep your layout, add a **Widg
 
 <summary>The shop's sidebar is hidden behind Show Filters</summary>
 
-**Cause:** on the **Product Catalog**, a **Filters Toggle** element shows and hides the layout's Widget Area:
+**Cause:** on the **Product Catalog**, a **Filters Toggle** element shows and hides the layout's Widget Area, or its **Filters** where it has them:
 
 * With **Default State** set to **Hide Sidebar**, the widget area starts hidden.
 * On tablets and phones the widget area always opens off-canvas, from the **Show Filters** button, whatever **Toggle Action** says.

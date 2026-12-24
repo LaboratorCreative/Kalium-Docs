@@ -1,13 +1,13 @@
 ---
 description: >-
   Add to cart, the mini cart, store layouts and their Layout Builder switches,
-  plugin output, columns, product galleries, swatches, the wishlist, compare,
+  plugin output, columns, filters, product galleries, swatches, the wishlist, compare,
   size guides, Buy Now and sticky boxes.
 ---
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery and its videos, swatches, the wishlist, compare, size guides, the Buy Now button, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the shop's filters, the product gallery and its videos, swatches, the wishlist, compare, size guides, the Buy Now button, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -146,11 +146,26 @@ A pick in the **Columns Switcher** overrides **View** and the desktop **Columns*
 
 ### The shop's sidebar is hidden
 
-The **Filters Toggle** shows and hides the layout's **Widget Area**.
+The **Filters Toggle** shows and hides the layout's **Filters**, or its **Widget Area** where it has no Filters.
 
 * **Default State** sets whether the sidebar starts shown or hidden. A visitor's own toggle is remembered.
 * On tablets and phones the sidebar always opens as a drawer from the toggle.
 * A **Widget Area** without widgets takes no room, and the toggle hides with it. Add widgets to **Shop Archive** under **Appearance** -> **Widgets**.
+
+***
+
+### The shop's filters don't show, or show no numbers
+
+Kalium's filters are the **Filters** element of the **Product Catalog** layout.
+
+1. **Is a single filter missing?** A filter shows only where it has something to offer. None of the page's products may have that attribute, brand or rating, or they all cost the same.
+2. **Are the numbers missing?** On a link to a filtered page they come once you move over the filters. **Product Count** also has to be on in that filter.
+3. **Does each pick load the page?** One of WooCommerce's filter widgets or blocks is in the layout too. Use one or the other.
+4. **Is the shop slow because of bots?** They can request thousands of filter combinations. See [Bots](../post-types/woocommerce/product-catalog/product-filters.md#bots) for the `robots.txt` lines and the firewall rule.
+
+{% content-ref url="../post-types/woocommerce/product-catalog/product-filters.md" %}
+[product-filters.md](../post-types/woocommerce/product-catalog/product-filters.md)
+{% endcontent-ref %}
 
 ***
 
@@ -305,7 +320,7 @@ The product page's summary column is sticky the same way in all four Product Pag
 
 ### Pagination loses my filters, or shows pages that don't exist
 
-Filtered pagination depends on your **filter plugin** generating proper page addresses. Check that plugin's own settings, and update both the plugin and Kalium.
+With Kalium's [Product Filters](../post-types/woocommerce/product-catalog/product-filters.md) and WooCommerce's filter widgets, the next pages keep the filters. With a **filter plugin**, it depends on the plugin generating proper page addresses. Check that plugin's own settings, and update both the plugin and Kalium.
 
 The pagination itself is a part of the **Products Loop**, with the blog's options. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md#pagination).
 

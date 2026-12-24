@@ -303,7 +303,7 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 {% endtab %}
 
 {% tab title="Product Catalog" %}
-**Product Catalog:** Page Title, Archive Description, Notices, Free Shipping Bar, Results Count, Sorting Dropdown, Columns Switcher, Filters Toggle, Product Categories, Products Loop (with Query, Product Categories, Pagination and No Products as its parts) and WooCommerce Hook. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md).
+**Product Catalog:** Page Title, Archive Description, Notices, Free Shipping Bar, Results Count, Sorting Dropdown, Columns Switcher, Filters (with Choices, Price, Rating, Availability and Active Filters inside), Active Filters, Filters Toggle, Product Categories, Products Loop (with Query, Product Categories, Pagination and No Products as its parts) and WooCommerce Hook. See [Product Catalog](../post-types/woocommerce/product-catalog/README.md) and [Product Filters](../post-types/woocommerce/product-catalog/product-filters.md).
 {% endtab %}
 
 {% tab title="Product Page" %}
