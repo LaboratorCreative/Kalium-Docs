@@ -122,6 +122,7 @@ These are different:
 
 * **JavaScript snippets** wait until you click **Show in preview**, so you can read what they do first.
 * **PHP snippets** never show. They would act on your site before you accept them.
+* **Menus** don't show. The list of changes says what the change does: the menu, its items and the menu locations it's assigned to.
 * **Premium fonts** that aren't on your site yet don't show. Google Fonts do.
 * **Font Preload**, **Pull Google Fonts** and **Font Face Rendering**, in **Kalium** -> **Settings** -> **Typography**, don't show, because saving them changes your font files.
 * **A chat you open again** waits for **Show in preview**.
@@ -136,8 +137,9 @@ It depends on what the change is:
 | --- | --- |
 | Theme Options, Style Tokens and builder layouts | Waits in the Customizer until you click **Publish** |
 | A new template part | Saved as a draft. Publish it from **Kalium** -> **Template Parts** |
-| A change to a published template part, code snippets, fonts, the **Kalium** -> **Settings** screen and a page's settings | **Live right away**, without **Publish** |
+| A change to a published template part, a menu your site shows, code snippets, fonts, the **Kalium** -> **Settings** screen and a page's settings | **Live right away**, without **Publish** |
 | A change to a template part that is still a draft, or a snippet saved disabled | Saved, and stays off the site until you publish it |
+| A new menu that isn't assigned to a menu location | Saved, and shows nowhere until you assign it to a menu location or pick it in a Menu element |
 | A new header, footer or similar entry | Created right away. The Customizer reloads and opens it, with the chat still there |
 | Deleting a header, footer or similar entry | **Deleted right away**, with all its options. It can't be undone |
 
@@ -148,7 +150,7 @@ After you decide, a line under the answer says where the change stands:
 | Line | What it means |
 | --- | --- |
 | **Accepted. Goes live when you publish.** | Kept with your unpublished Customizer changes |
-| **Accepted. Saved as a draft.** | Saved, and not on the site until you publish the draft |
+| **Accepted. Saved as a draft.** | Saved, and not on the site until you publish the draft. For a new menu: until you assign it to a menu location |
 | **Accepted.** | Kept in Customizer changes other than the ones you have open now |
 | **Live on your site.** | In effect on your site now |
 | **Failed:** and a reason | It couldn't be saved |
@@ -165,7 +167,8 @@ Clicking **Publish** also accepts every change still marked **Preview only**, in
 **Undo** shows beside a change you accepted, where it can be taken back:
 
 * Changes that wait for **Publish** can be undone until you publish, or until you close or reload the Customizer. When the Customizer reloads by itself after a new font or entry, you can still undo them.
-* Changes that went live when you accepted them can be undone after that too. Undoing a new code snippet moves it to the trash, and undoing a new font deletes it.
+* Changes that went live when you accepted them can be undone after that too. Undoing a new code snippet moves it to the trash, and undoing a new font or a new menu deletes it.
+* Undoing the deletion of a menu brings it back as a new menu, with its items and the menu locations it had. If a Menu element showed the deleted menu, pick the new one there. Items a plugin had added to it don't come back.
 * Creating a template part, or a header, footer or similar entry, can't be undone from the chat. Delete it yourself if you don't want it.
 * **Deleting a font, or a header, footer or similar entry, can't be undone at all.** An entry's options are deleted with it.
 
@@ -187,6 +190,7 @@ Click the gear icon, **Chat Settings**, to change how the open chat works. Click
 | **Typography** | The fonts in **Kalium** -> **Typography**. Administrators only |
 | **Laborator Builder Content** | The layouts you build from rows and elements. See [How the Builder Works](../builder/README.md) |
 | **Template Parts** | Sections, headers, footers, pages and popups |
+| **Menus** | Your navigation menus and the menu locations that show them, **Main Menu** and **Mobile Menu**, as in **Appearance** -> **Menus** |
 | **Code Snippets** | PHP, CSS and JavaScript snippets. Administrators only |
 | **Settings** | The options in **Kalium** -> **Settings** |
 | **Page Settings** | A single page's or post's settings in the [Kalium sidebar](../other/kalium-sidebar.md) |
@@ -232,6 +236,21 @@ When you accept a font, the Customizer reloads with the chat still open, so the 
 
 ***
 
+### Menus
+
+The assistant builds and changes the menus you manage in **Appearance** -> **Menus**. Ask for "a main menu with Home, Shop, Blog and Contact", for example, and it can propose both the menu and the menu location that shows it. Kalium has two menu locations, **Main Menu** and **Mobile Menu**.
+
+* A menu can link to pages, posts, categories and other terms, post type archives and custom links, with dropdowns.
+* In a menu you already have, it can add, rename, move or remove items. Items a plugin added stay as they are.
+* A change to a menu your site shows goes live when you accept it. A new menu that isn't assigned anywhere is saved and waits.
+* How a menu looks is set in the builder's Menu element and the Theme Options, which the same request can change.
+
+{% hint style="info" %}
+A menu change doesn't show in the preview. Read what it does in the list of changes before you accept it.
+{% endhint %}
+
+***
+
 ### Code snippets
 
 The assistant writes the same snippets you can add yourself in **Kalium** -> **Template Parts**, and can change the ones you have.
@@ -271,7 +290,7 @@ MCP, the Model Context Protocol, is how an AI app outside WordPress, such as Cla
 [connect-ai-apps.md](connect-ai-apps.md)
 {% endcontent-ref %}
 
-It needs the **MCP Adapter** plugin. The app signs in as one of your site's users and can do only what that user can.
+It needs the **MCP Adapter** plugin. Kalium runs its own MCP server on your site, so the app gets each of Kalium's tools by name, with a short guide on how to use them. The app signs in as one of your site's users and can do only what that user can.
 
 What the app changes lands in the same places as in [What Accept does](#what-accept-does), but there is no **Accept** step in Kalium:
 
@@ -331,6 +350,6 @@ Open **Chat Settings** and check that the area is checked under **Scope**.
 
 <summary>An accepted change isn't on the site</summary>
 
-Read the line under the answer. **Goes live when you publish** waits for **Publish**, and **Saved as a draft** waits in **Kalium** -> **Template Parts**. If it reads **Live on your site.**, clear your caches. See [A Setting Isn't Working](../troubleshooting/settings-not-applying.md).
+Read the line under the answer. **Goes live when you publish** waits for **Publish**, and **Saved as a draft** waits in **Kalium** -> **Template Parts**, or for a new menu, in **Appearance** -> **Menus** until you assign it to a menu location. If it reads **Live on your site.**, clear your caches. See [A Setting Isn't Working](../troubleshooting/settings-not-applying.md).
 
 </details>

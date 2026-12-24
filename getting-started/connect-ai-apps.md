@@ -6,7 +6,7 @@ description: >-
 
 # Connect Claude or ChatGPT
 
-You can work on your Kalium site from an AI app such as Claude or the ChatGPT desktop app: ask about your settings, change colors and layouts, or create a template part, all from a chat in that app. The connection uses MCP, the Model Context Protocol.
+You can work on your Kalium site from an AI app such as Claude or the ChatGPT desktop app: ask about your settings, change colors and layouts, build a menu, or create a template part, all from a chat in that app. The connection uses MCP, the Model Context Protocol.
 
 Kalium has the steps on one screen, with buttons that add your site to some apps, and your site's values ready to copy for the rest: **Kalium** -> **Settings** -> **AI & MCP** -> **Connect over MCP**. This page walks you through it.
 
@@ -143,11 +143,33 @@ Start a new chat in the app and send:
 
 > List the WordPress abilities you can use on my site.
 
-The answer should include Kalium's, such as reading the theme options. Then try a question that changes nothing:
+The answer should list Kalium's tools, such as reading the theme options, the menus and the template parts. Then try a question that changes nothing:
 
 > Which fonts and colors does my Kalium site use?
 
 After that, ask for a change. Theme options, colors and layouts are saved as an unpublished draft. Ask the app for the link to it, review it in the Customizer and click **Publish** there. Other changes, such as page settings and code snippets, go live right away. See [Connect an AI app over MCP](ai-assistant.md#connect-an-ai-app-over-mcp).
+
+***
+
+### What the app gets
+
+Kalium runs its own MCP server on your site. Its address is the one **Connect over MCP** fills in, and it ends in `mcp/kalium`. An app connected to it gets:
+
+| What | For |
+| --- | --- |
+| **Kalium's tools**, each by name | Reading and changing the Theme Options, Style Tokens, fonts, builder layouts, template parts, menus, code snippets, the **Kalium** -> **Settings** screen and page settings, and reading your site's content |
+| **The AI Assistant**, as an agent | Handing a whole request to Kalium's own AI. This uses the AI provider under **Settings** -> **Connectors** and its credits |
+| **A short guide** | How the tools work together. The app reads it when it connects |
+| **Kalium guide** and **Site overview** | Two things to attach to a chat: the whole guide, and what your site is and runs |
+| **Review the site's setup** and **Restyle the site** | Two ready-made prompts. The first reads how your site is set up and changes nothing. The second takes the look to go for, then changes your colors, fonts and the options that follow them |
+
+How an app shows the prompts and the things to attach is up to the app, and not every app supports them.
+
+The prompts and the two things to attach are for users who can change the Theme Options. An app signed in as an Editor can read your site's content with Kalium's tools, and nothing of the theme's settings.
+
+{% hint style="info" %}
+**Restyle the site** publishes nothing. Its colors and options wait in an unpublished draft for you to review, and a font it adds is saved right away.
+{% endhint %}
 
 ***
 
@@ -195,7 +217,7 @@ Check that MCP Adapter is active. Then go to **Settings** -> **Permalinks**, cli
 
 <summary>It connects, but lists nothing from Kalium</summary>
 
-Check that **AI** is on, then start a new chat.
+Check that **AI** is on, then start a new chat. Check too that the address the app has ends in `mcp/kalium`: copy it again from **Connect over MCP** if it doesn't.
 
 </details>
 
