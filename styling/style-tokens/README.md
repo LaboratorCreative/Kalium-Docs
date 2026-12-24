@@ -109,7 +109,7 @@ The preview updates as you change the value, and so does every setting that foll
 The editor has three tabs:
 
 * **Value**: a picker for the token's kind, such as a color picker, a gradient picker, a font list, a slider with units, a weight list, a shadow editor or a curve list.
-* **Custom Value**: any CSS value, such as `clamp()`, `calc()` or `var()`, for a value the picker can't make.
+* **Custom Value**: any CSS value, such as `clamp()`, `calc()` or `var()`, or `cubic-bezier()` for an **Easing** curve, for a value the picker can't make.
 * **Settings**: the token's **Name** and its **Variable**. Click the token's name in the row to open this tab directly.
 
 **Reset a token.** A token Kalium ships shows a **Reset** button beside its name once you change it. Click it to go back to the shipped value, then click **Publish**.
