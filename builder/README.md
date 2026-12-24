@@ -97,7 +97,7 @@ A **Heading** is named by its text, a **Button** by its label, and a **Widget Ar
 #### Find an element on the page
 
 1. Point at the element in the builder. The preview outlines it, and outlines every copy when it repeats, as in a grid of cards.
-2. If it's out of view, open the element's settings and click **Show on Page**, the target icon in their header.
+2. If it's out of view, click the element. Its settings open and the preview scrolls to it. To come back to it later, click **Show on Page**, the target icon in their header.
 
 Nothing is outlined, and the icon is missing, when the page in the preview doesn't show the element. Open a page that does, for example a product on sale for a **Sale Badge**.
 
