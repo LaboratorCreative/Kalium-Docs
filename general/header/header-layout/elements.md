@@ -23,9 +23,10 @@ You add elements to a column of the header's **Top Row**, **Main Row** or **Bott
 | --- | --- |
 | **Core** | Row, Group, Heading, Text, Button, Image, Breadcrumb, Social Icons, Search, Section and Date |
 | **Site** | Logo, Menu, Menu Trigger and Language Switcher |
-| **Shop** | My Account, Cart Totals, Cart, Wishlist and Compare |
+| **Shop** | Payment Icons, My Account, Cart Totals, Cart, Wishlist and Compare |
 
 * **The Core elements** are described on [Elements](../../../builder/elements.md#core-elements). The differences in a header are under [Core elements in a header](#core-elements-in-a-header).
+* **Payment Icons** is described on [Elements](../../../builder/elements.md#payment-icons).
 * **Widget Area** isn't offered in the header. You can place one in a footer or a menu panel.
 * **Menu Trigger** is offered only in the header, not in the footer or a menu panel.
 * **My Account, Cart Totals, Cart, Wishlist and Compare** are grayed out while WooCommerce isn't active. Hover the warning icon to read *WooCommerce is not active.*

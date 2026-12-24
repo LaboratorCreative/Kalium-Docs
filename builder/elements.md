@@ -335,6 +335,34 @@ The WooCommerce elements are listed by the layout that offers them. Their option
 * **Checkout Steps:** see [Checkout Steps](../post-types/woocommerce/general-settings/checkout-steps.md).
 * **WooCommerce Hook:** see [Plugins on Store Pages](../post-types/woocommerce/plugins-on-store-pages.md).
 
+#### Payment Icons
+
+The cards and payment methods your store accepts. It's offered in every page layout, the header, the footer and the menu panels, with or without WooCommerce.
+
+It starts with Visa, Mastercard, American Express, PayPal, Apple Pay and Google Pay. Each one is a **Payment Icon** inside it, which you can drag, hide, duplicate or remove. Click **+** on its title bar to add another.
+
+* **Layout**: **Row**, **Grid**, **Overlap** or **Framed**, a border with the title set into its line. **Row** by default.
+* **Columns**: for **Grid**. 6 by default, 4 on phones.
+* **Alignment**: **Start**, **Center** or **End**.
+* **Title**: a line such as *Guaranteed safe checkout*. **Position** puts it **Above** or **Beside** the icons in **Row** and **Overlap**.
+* **Icons** section (**Style** tab):
+  * **Style**: **Card**, or **Plain** for the logos alone. **Overlap** always uses cards.
+  * **Colors**: **Original**, **Grayscale** or **Color on Hover**.
+  * **Size**, **Gap**, **Overlap (%)**, **Radius**, **Background** and **Border Color**, each shown for the layouts and styles it applies to.
+* **Title** section (**Style** tab): **Typography** and **Color**.
+
+Each **Payment Icon** has its own settings:
+
+* **Icon**: one of 26 logos, or **Custom Image** for your own.
+* **Image** and **Fill Card**: for **Custom Image**. Turn on **Fill Card** when the image already looks like a card.
+* **Label**: shown on hover and read by screen readers. Leave it empty to use the name of the icon.
+
+{% hint style="info" %}
+The icons are for display only. The payment methods customers can use are set in **WooCommerce** -> **Settings** -> **Payments**.
+{% endhint %}
+
+On a dark background, use **Card**. Dark logos such as Visa are hard to read in **Plain**.
+
 ***
 
 ### Social elements
