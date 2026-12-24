@@ -36,10 +36,22 @@ The **General** tab starts with **Type**. **Plain Color** is the default.
 The **Style** tab's **Background** dropdown sets what fills the placeholder:
 
 * **Custom**: the **Custom Background** below. This is the default.
-* **Dominant Color**: each image's own main color. Kalium works it out from the image's smallest size the first time the image shows, and saves it with the image.
+* **Dominant Color**: each image's own main color, softened. See [Dominant Color](#dominant-color).
 * **Blurred Preview**: a blurred copy of the image, over the **Custom Background**, until the image fades in.
 
 **Custom Background** shows for **Custom** and **Blurred Preview**. It takes a color, a gradient or an image. It starts on the **Borders** color of **Styling** -> **Colors**.
+
+#### Dominant Color
+
+Kalium looks for the color of what the image shows, so a red lamp on a white backdrop gives a soft red, not white.
+
+* **A plain backdrop**, such as white or gray, is left out. The product's color is blended into it, so the change is gentle when the image fades in.
+* **A colorful backdrop** is used as it is.
+* **A cut-out PNG** gets a see-through tint of its color, so your page's background shows behind it.
+
+A new upload gets its color when WordPress makes its sizes. An image uploaded earlier, or edited since, gets it the first time it shows. SVG images, and images that aren't in your Media Library, get none and show the default color.
+
+Products of a similar color get similar placeholders. Black products on a white backdrop, for example, all show a similar gray.
 
 #### Blurred Preview
 

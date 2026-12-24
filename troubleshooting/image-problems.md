@@ -103,7 +103,7 @@ Kalium keeps each image hidden until its script marks the image as loaded, then 
 2. **Can your server write WebP?** Each preview is a tiny WebP image, made by WordPress's image library (GD or Imagick). If the library can't write WebP on your server, no previews are made. **Tools** -> **Site Health** -> **Info** -> **Media Handling** shows which library your server uses. Ask your host to enable WebP support for it.
 3. **Has the image been viewed yet?** A preview is made when an image is uploaded, or on its first view for images uploaded earlier. That first view can be slower.
 
-**Dominant Color** works the same way: it reads each Media Library image once, saves its main color, and shows it from then on.
+**Dominant Color** works the same way: it reads each Media Library image once, saves its main color, and shows it from then on. An edited image gets a new color.
 
 {% content-ref url="../other/image-placeholder.md" %}
 [image-placeholder.md](../other/image-placeholder.md)

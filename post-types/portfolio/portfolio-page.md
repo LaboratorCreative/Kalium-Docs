@@ -94,7 +94,7 @@ Opens the image settings of the card. This screen has its own **General** and **
 
 * **Border Radius:** How rounded the image corners are, per device. It can take a style token.
 * **Hover Overlay**
-  * **Background:** **Color**, or **Dominant Color**, the main color of each image.
+  * **Background:** **Color**, or **Dominant Color**, the main color of what each image shows, without a plain backdrop.
   * **Background Color:** The overlay color, when Background is **Color**.
   * **Color Opacity:** The opacity of the dominant color, when Background is **Dominant Color**.
   * **Text Color:** **Auto**, or **Custom Color** with a **Custom Text Color** field.
