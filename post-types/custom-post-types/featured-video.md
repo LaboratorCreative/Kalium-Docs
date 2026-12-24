@@ -82,7 +82,7 @@ Hide the **Featured Video** part with its eye to show the featured image in that
 
 * **Videos from the media library and file links** play in the theme's player, set in **Appearance** -> **Customize** -> **General** -> **Media**. **YouTube** plays there too while **Default YouTube Player** is off. **Vimeo**, and YouTube with that setting on, play in their own players.
 * **Autoplay Videos** and **Auto Repeat** don't apply. Each **Playback** decides when the video starts and whether it repeats. See [Video and Audio](../../other/video-and-audio.md).
-* **YouTube and Vimeo load only when needed**: a **Player** loads them when the pointer, a touch or the keyboard focus reaches it, and a loop when it first plays.
+* **YouTube and Vimeo load only when needed**: a **Player** loads them once a visitor clicks it, and a loop when it first plays. A post with neither a poster nor a featured image shows the video's own picture, which comes from YouTube or Vimeo with the page.
 * **Visitors who ask for less motion or for data saving** see the poster of a **Silent Loop** or **On Hover** video, which then never plays.
 * **A loop never stops a video with sound.** A **Player** playing pauses other videos with sound, and leaves the silent loops playing.
 

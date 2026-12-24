@@ -7,7 +7,7 @@ description: >-
 
 # Shop Problems
 
-This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery, swatches, the wishlist, compare, size guides, the Buy Now button, and boxes that should stay in view.
+This page covers problems on the store's pages: add to cart, the mini cart, the layouts that print the shop, product, cart, checkout and account pages, plugin output that went missing, columns, the product gallery and its videos, swatches, the wishlist, compare, size guides, the Buy Now button, and boxes that should stay in view.
 
 Every store page except **General Settings** is a builder layout in **Appearance** -> **Customize** -> **WooCommerce**. Most problems below come down to what a layout holds, or to an element's setting. How layouts work is covered in [How the Builder Works](../builder/README.md).
 
@@ -170,6 +170,22 @@ The sizes the gallery loads come from WooCommerce's **Product Images**, not the 
 
 {% content-ref url="../post-types/woocommerce/product-page.md" %}
 [product-page.md](../post-types/woocommerce/product-page.md)
+{% endcontent-ref %}
+
+***
+
+### A product's video doesn't show
+
+**Check first, in order:**
+
+1. **Is Product Videos on?** **Kalium** -> **Settings** -> **Shop** -> **Product Videos**. It's off by default.
+2. **Was the product updated?** A video is saved with the product, once you click **Update**.
+3. **Does Max Items leave it out?** It's an option of the **Product Gallery** element, and counts images and videos together.
+4. **Is it still there to play?** A file has to be in the Media Library. A YouTube or Vimeo video has to be public and allow embedding.
+5. **Is the product page built with Elementor?** It then shows WooCommerce's gallery, without these videos.
+
+{% content-ref url="../post-types/woocommerce/general-settings/product-videos.md" %}
+[product-videos.md](../post-types/woocommerce/general-settings/product-videos.md)
 {% endcontent-ref %}
 
 ***

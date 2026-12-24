@@ -83,7 +83,7 @@ WooCommerce now shows your products on that page. The Cart, Checkout and My Acco
    * **Product data**: below the content area. Set the product type (simple, grouped, external/affiliate or variable), the price, the inventory, the shipping details and more.
    * **Product short description**: a brief description shown beside the product images on the product page.
    * **Product categories** and **Product tags**: help customers find the product.
-   * **Product image** and **Product gallery**: the main image and any extra images.
+   * **Product image** and **Product gallery**: the main image and any extra images. The gallery can have [videos](general-settings/product-videos.md) too.
 3. Click **Publish**.
 
 For each product type, see WooCommerce's own documentation:
@@ -110,7 +110,7 @@ Every page in this list except General Settings is a layout you build in the bui
 
 The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch, on by default. Turn it off and WooCommerce prints that page its own way.
 
-The [Buy Now](general-settings/buy-now.md) button is turned on in **Kalium** -> **Settings** -> **Shop**, and styled in the **Product Page** layout.
+The [Buy Now](general-settings/buy-now.md) button is turned on in **Kalium** -> **Settings** -> **Shop**, and styled in the **Product Page** layout. [Product Videos](general-settings/product-videos.md) are turned on there too, and added to each product in its editor.
 
 What other plugins add to the store's pages is covered in [Plugins on Store Pages](plugins-on-store-pages.md).
 

@@ -107,7 +107,7 @@ That's **Autoplay Videos** here, not the individual videos.
 
 <summary>A featured video ignores Autoplay Videos and Auto Repeat</summary>
 
-Expected. The **Playback** of a custom post type's **Featured Video** decides when it starts and whether it repeats. See [Featured Video](../post-types/custom-post-types/featured-video.md).
+Expected. The **Playback** of a custom post type's **Featured Video** decides when it starts and whether it repeats. See [Featured Video](../post-types/custom-post-types/featured-video.md). For the videos in a product's gallery, **Video Playback** decides. See [Product Videos](../post-types/woocommerce/general-settings/product-videos.md).
 
 </details>
 

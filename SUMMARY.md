@@ -110,6 +110,7 @@
     * [Wishlist](post-types/woocommerce/general-settings/wishlist.md)
     * [Compare](post-types/woocommerce/general-settings/compare.md)
     * [Size Guide](post-types/woocommerce/general-settings/size-guide.md)
+    * [Product Videos](post-types/woocommerce/general-settings/product-videos.md)
     * [Buy Now](post-types/woocommerce/general-settings/buy-now.md)
     * [Checkout Steps](post-types/woocommerce/general-settings/checkout-steps.md)
   * [Product Catalog](post-types/woocommerce/product-catalog/README.md)

@@ -73,7 +73,7 @@ A product layout offers the Core elements, such as **Breadcrumb**, **Heading**, 
 
 | Element | What it shows |
 | --- | --- |
-| **Product Gallery** | The product's images, with its **Sale Badge** |
+| **Product Gallery** | The product's images and [videos](general-settings/product-videos.md), with its **Sale Badge** |
 | **Product Title** | The product's name |
 | **Product Navigation** | Links to the previous and next products |
 | **Product Rating** | The average rating and a link to the reviews, once the product has a rating |
@@ -153,6 +153,7 @@ In the **Content** section:
 
 * **Enlarge Icon**: on by default. Opens the image in a lightbox.
 * **Mouse/Touch Behavior**: what the pointer or a tap does on the image. **Zoom** (the default), **Lightbox** or **None**.
+* **Video Playback**, for the videos in the gallery: **Player** (the default) waits for a click and plays with sound. **Silent Loop** plays without sound while the video is in view, and a click pauses it. See [Product Videos](general-settings/product-videos.md).
 
 **Sale Badge**, listed inside the gallery, is the product's sale, featured, out of stock or backorder badge. To hide it, click **Hide** in its settings. Its options:
 
