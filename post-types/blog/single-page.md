@@ -201,6 +201,7 @@ The **Style** tab sets **Title & Arrows** and **Subtitle** colors, each **Normal
 * **Card Template**: **Same as Archive**, one of the sixteen built-in card templates, or a card template you saved. **Porto** is the default. **Same as Archive** shows each post in the card of the blog's **Default Archive**.
 * **Columns**, per device: 3, 2 and 1 by default.
 * **Gap**: the space between the cards.
+* **View**: **Grid** (the default) or **Carousel**, one row of cards that visitors swipe or step through, with **Columns** of them in view. Its options are the ones of the shop's **Related Products**. See [Show products in a carousel](../woocommerce/product-page.md#show-products-in-a-carousel).
 
 The element shows nothing when a post has no related posts. See [Post Card](post-card.md) for the card templates.
 

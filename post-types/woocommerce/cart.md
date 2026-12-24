@@ -114,6 +114,7 @@ Cart Totals has no **Sticky** switch of its own. On a site updated from Kalium 4
 
 The cross-sells of the products in the cart, the products set on each product's **Linked Products** tab. It shows nothing while the cart has no cross-sells.
 
+* **View**: **Grid** (the default) or **Carousel**, with the same options as **Related Products**. See [Show products in a carousel](product-page.md#show-products-in-a-carousel).
 * **Products to Show**: 1 to 12. Default 4.
 * **Columns** (per device): 1 to 6. Default 4 on desktops, 2 on tablets and 1 on phones.
 * **Gap** (per device): the space between products. Empty, it's 24px.

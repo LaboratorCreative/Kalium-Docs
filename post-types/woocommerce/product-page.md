@@ -326,11 +326,33 @@ Its **Style** tab has **Titles**, the **Typography** of the reviews' title and t
 
 Each lists products in the **Grid Product Card** of **Default Catalog**. See [Product Card](product-catalog/product-card.md).
 
+* **View**: **Grid** (the default) or **Carousel**. See [Show products in a carousel](#show-products-in-a-carousel) below.
 * **Products to Show**: 1 to 12. **Upsells** shows all when empty, **Related Products** 4 by default.
 * **Columns** (per device): 4, 2 and 1 by default.
 * **Gap** (per device): 24px when empty.
 
 Both take a **Background**. Their **Typography** sizes the list's heading. Upsells come from the product's **Linked Products** in WooCommerce. Related products are picked by WooCommerce, in random order.
+
+#### Show products in a carousel
+
+With **View** on **Carousel**, the products are slides in one row that visitors swipe, drag or step through. **Columns** sets how many are in view and **Gap** the space between them, on each device.
+
+{% hint style="info" %}
+Arrows and pagination show only when there are more products than **Columns**. With 4 columns, set **Products to Show** to 5 or more.
+{% endhint %}
+
+The **Content** tab gets a **Carousel** section:
+
+* **Arrows**: on by default.
+* **Pagination**: **None** (the default), **Dots**, **Numbers** or **Progress Bar**.
+* **Position**: **Over the Slides**, **Beside** or **Below** (the default). Shown while there are arrows or a pagination. **Beside** shows as **Below** on a phone.
+* **Show on Hover**, for **Over the Slides**: the arrows and pagination show only while the pointer is over the carousel.
+* **Show Part of the Next Slide**: off by default.
+* **Move By**: **One Slide** (the default) or **All in View**.
+* **Loop**: off by default. The carousel goes on from the first product after the last. With too few products, it rewinds instead.
+* **Auto Play**: the seconds each slide shows. Empty or 0, the carousel doesn't move by itself.
+
+The **Style** tab gets a **Carousel** section too: **Arrows and Pagination** and **Arrow Background**, each with a **Normal** and a **Hover** color, and **Arrow Size**, 24px when empty.
 
 ***
 
