@@ -20,7 +20,7 @@ The rows and groups of a page layout or a footer can have one, except those insi
 4. Pick **Top** or **Bottom**, then a **Shape**.
 5. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/row-separators-settings.png" alt="A row's settings on the Style tab with Row Separators open: the Top and Bottom tabs, None and the twelve shapes with Wave picked, then Height, Flip, Invert, Color and In Front of Content" width="320"><figcaption><p>Row settings, Style tab -> Row Separators</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/row-separators-settings.png" alt="A row's settings on the Style tab with Row Separators open: the Top and Bottom tabs, None, the twelve shapes and Custom, with Wave picked, then Height, Flip, Invert, Color and In Front of Content" width="320"><figcaption><p>Row settings, Style tab -> Row Separators</p></figcaption></figure>
 
 One separator between two rows is enough: a **Bottom** on the first or a **Top** on the second.
 
@@ -40,15 +40,30 @@ One separator between two rows is enough: a **Bottom** on the first or a **Top**
 | **Torn Edge** | **Width**, **Flip** |
 | **Halftone** | **Width** |
 | **Fade** | None |
+| **Custom** | **Image**, **Width**, **Flip**, **Invert** |
 
 * **Height** (per device): empty, the shape follows the screen size.
-* **Width** (per device): the size of the arrow, or of one repeat of the pattern.
+* **Width** (per device): the size of the arrow, or of one repeat of the pattern. For **Custom**, empty stretches the image across the row.
 * **Flip** mirrors the shape from left to right.
 * **Invert** turns the shape into its opposite, such as a notch in place of the arrow.
 * **Color**: empty, the shape takes the row's background color.
 * **In Front of Content**: the shape covers the text it reaches. Off by default, so the text and links of the row beside it stay on top.
 
 **None** takes the separator off.
+
+### Use your own shape
+
+**Custom** draws the edge with an image from your media library.
+
+1. Pick **Custom** under **Shape**.
+2. Under **Image**, select a PNG with a transparent background, or an SVG.
+3. If the image is one piece of a pattern, set its **Width** and it repeats across the row.
+
+* Only the outline of the image counts. What is solid takes the row's color, and what is transparent shows the row beside it.
+* Draw it solid at the bottom, as for a top edge. A **Bottom** separator turns it over. When the image is solid at the top, turn on **Invert**.
+* An image without transparency, such as a JPG, gives a plain bar.
+* WordPress doesn't accept SVG uploads by itself. Use a plugin that allows them, or a PNG.
+* When a CDN serves your images from another domain, the shape shows only if the CDN allows your site to load them (CORS).
 
 ### Color and space
 
