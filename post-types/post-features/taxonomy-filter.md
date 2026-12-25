@@ -10,7 +10,7 @@ The **Taxonomy Filter** lists the terms of a taxonomy, such as your categories, 
 
 <figure><img src="../../.gitbook/assets/taxonomy-filter-archive.png" alt="A blog category archive with a Taxonomy Filter of categories above the posts, Magazine active and post counts shown"><figcaption><p>Taxonomy Filter on a blog archive</p></figcaption></figure>
 
-It's an element of the archive layouts: the blog's [Archive Page](../blog/archive-page.md), and a custom post type's when the post type has a taxonomy with archive pages. The blog filters by **Categories** or **Tags**, a custom post type by its own taxonomies. The **Filter**, **Side Title** and **Full Width** archive templates come with one.
+It's an element of the archive layouts: the blog's [Archive Page](../blog/archive-page.md), and a custom post type's when the post type has a taxonomy with archive pages. The blog filters by **Categories** or **Tags**, a custom post type by its own taxonomies. The **Filter**, **Side Title** and **Full Width** archive templates come with one. To filter a list of posts on a page, use the [Taxonomy Filter Block](../../other/page-builders/taxonomy-filter-block.md).
 
 ### Add a Taxonomy Filter
 

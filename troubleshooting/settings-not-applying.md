@@ -92,7 +92,7 @@ A site updated from Kalium 4 may have it off on purpose. See [WooCommerce](../po
 
 ### 9. The content comes from a page builder element
 
-**Blog Posts**, **Portfolio Items** and product lists placed as a block, an Elementor widget or a WPBakery element carry settings of their own. They look like the archive and don't read its layout.
+**Posts List**, **Blog Posts**, **Portfolio Items** and product lists placed as a block, an Elementor widget or a WPBakery element carry settings of their own. They look like the archive and don't read its layout.
 
 Edit the element itself. The Customizer's Blog, Portfolio and WooCommerce sections govern only the theme's own pages. See [Page Builders](../other/page-builders/README.md).
 

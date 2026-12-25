@@ -59,7 +59,7 @@ You never change a built-in template. Click the settings icon beside its name (*
 
 <figure><img src="../../.gitbook/assets/post-card-edit-template.png" alt="The Post Card's Edit template screen, with Template Layout listing the card's elements and the Save Template name field"><figcaption><p>Post Card -> Edit template</p></figcaption></figure>
 
-Delete the template in use and the card goes back to Oslo. The **Blog Posts** block, Elementor widget and WPBakery element list your templates in their **Card Template**, next to the built-in ones. See [Creating a Blog Page](creating-a-blog-page.md).
+Delete the template in use and the card goes back to Oslo. The **Posts List** block offers your templates when you pick its card, and the **Blog Posts** Elementor widget and WPBakery element in their **Card Template**, next to the built-in ones. See [Creating a Blog Page](creating-a-blog-page.md).
 
 ### How a card is built
 

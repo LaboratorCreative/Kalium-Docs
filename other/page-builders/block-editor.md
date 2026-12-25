@@ -1,20 +1,21 @@
 ---
 description: >-
-  The eight blocks Kalium adds to the WordPress block editor, with the settings
-  of Blog Posts, Social Icons, Before/After, Carousel and Product Card.
+  The nine blocks Kalium adds to the WordPress block editor, with the settings
+  of Social Icons, Before/After, Carousel and Product Card.
 ---
 
 # The WordPress Block Editor
 
-The block editor is part of WordPress and opens when you create a page or a post. Kalium adds eight blocks to its inserter, in a category named **Kalium**.
+The block editor is part of WordPress and opens when you create a page or a post. Kalium adds nine blocks to its inserter, in a category named **Kalium**.
 
-<figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Blog Posts, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Posts List, Taxonomy Filter, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
 To add one, click the block inserter (the **+** button) and scroll to the **Kalium** category, or search for the block's name.
 
 | Block | What it shows | Offered |
 | --- | --- | --- |
-| **Blog Posts** | A grid or a carousel of posts, each in a post card | Always |
+| **Posts List** | Blog posts, products or posts of any other type, as a grid or a carousel. See [Posts List](posts-list.md) | Always |
+| **Taxonomy Filter** | Links that narrow a Posts List to a category, a tag or another term. See [Taxonomy Filter Block](taxonomy-filter-block.md) | Always |
 | **Portfolio Items** | A grid of portfolio items. See [Creating a Portfolio Page](../../post-types/portfolio/creating-a-portfolio-page.md) | While **Portfolio Extension** is on, in **Kalium** -> **Settings** -> **Portfolio** |
 | **Content Section** | A Section template part. See [Inserting a Section](../../template-parts/creating-template-parts/creating-a-section/inserting-a-section.md) | While **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts** |
 | **Social Icons** | One of your social icons groups | Always |
@@ -23,42 +24,13 @@ To add one, click the block inserter (the **+** button) and scroll to the **Kali
 | **Wishlist** | The products a visitor saved. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md) | While WooCommerce is active |
 | **Product Card** | Your store's product card | Inside the **Product Template** of WooCommerce's **Product Collection** block |
 
-Kalium's blocks store their settings and print their content when the page loads. Publish a post and every **Blog Posts** block shows it. Edit a section or a social icons group and every block that shows it follows.
+Kalium's blocks store their settings and print their content when the page loads. Publish a post and every **Posts List** that it matches shows it. Edit a section or a social icons group and every block that shows it follows.
 
 The category takes the theme's name, so a white-labeled site shows the name set in **White Label**.
 
 ### The Blog Posts block
 
-Posts on any page, as a grid or a carousel.
-
-{% hint style="warning" %}
-Screenshot needed: add a Blog Posts block to a page and select it, with View on Grid and three columns. Show: the block's cards in the editor and its Layout, Query and More Link panels in the settings sidebar. Caption: "The Blog Posts block".
-{% endhint %}
-
-**Layout** panel:
-
-* **View**: **Grid** or **Carousel**.
-* **Card Template**: **Same as Blog Archive**, the built-in post card templates and your own. See [Post Card](../../post-types/blog/post-card.md).
-* **Columns** (per device), named **Slides to Show** for a carousel: 1 to 6, 3 by default. A tablet left unset shows up to 2 and a phone 1.
-* **Gap** (per device): the space between cards in pixels, 0 to 100, 30 by default. Hidden for a carousel that fades.
-* **Masonry Mode**, for a grid with more than one column: cards of different heights pack into columns.
-* **Show Part of the Next Slide** and **Adapt Height to the Slide**, for a carousel.
-
-**Query** panel:
-
-* **Categories**, **Tags** and **Authors**: show only their posts.
-* **Include Posts** and **Exclude Posts**.
-* **Posts Per Page**: 1 to 100, 12 by default. At 100, **Show All Posts** lists every post.
-* **Offset**: posts skipped from the start of the list.
-* **Ignore Sticky Posts**: sticky posts keep their own place in the order.
-* **Exclude Current Post**: leaves out the post the block shows on.
-* **Order By** and **Sort Order**.
-
-**More Link** panel: **Link** puts a button below the posts. Once it's set, **Button Text** (*Show more* until you change it) and **Open in New Tab** show.
-
-With **View** on **Carousel**, the block adds the **Navigation** and **Motion** panels of [the Carousel block](#the-carousel-block), with **Position** starting on **Below** so the arrows don't cover the cards' images.
-
-In the editor the posts are a preview: their links don't open, and a carousel's arrows don't respond.
+[Posts List](posts-list.md) took its place in the inserter: it shows blog posts too, and has pagination and filters. The **Blog Posts** blocks already on your pages keep working, with their settings in the sidebar. To turn one into a Posts List, click its icon on the toolbar and choose **Posts List** under **Transform to**.
 
 ### The Social Icons block
 

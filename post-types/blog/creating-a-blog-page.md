@@ -1,7 +1,7 @@
 ---
 description: >-
   Tell WordPress which page lists your posts, or list posts on any other page
-  with the Blog Posts block, Elementor widget or WPBakery element.
+  with the Posts List block, or the Blog Posts element of Elementor and WPBakery.
 ---
 
 # Creating a Blog Page
@@ -31,11 +31,11 @@ What the page looks like isn't set in the page itself. Kalium lays it out with t
 
 ### List posts on any other page
 
-To show posts on your home page or a landing page, add **Blog Posts** to it. Use it on a regular page, since the posts page shows the Archive Page layout in place of its own content.
+To show posts on your home page or a landing page, add **Posts List** or **Blog Posts** to it, whichever your page builder has. Use it on a regular page, since the posts page shows the Archive Page layout in place of its own content.
 
-All three versions pick which posts show, how many columns they take, and a **Card Template**: **Same as Blog Archive**, one of the sixteen built-in Post Card templates, or one you saved. The cards look the way their template is built, so to restyle them, edit the [Post Card](post-card.md).
+Each picks which posts show, how many columns they take, and a card: the blog's own, one of the sixteen built-in Post Card templates, or one you saved. The cards look the way their template is built, so to restyle them, edit the [Post Card](post-card.md).
 
-* In the block editor, add the **Blog Posts** block from the inserter's **Kalium** category. It shows the posts as a grid or a carousel. See [The WordPress Block Editor](../../other/page-builders/block-editor.md).
+* In the block editor, add the **Posts List** block from the inserter's **Kalium** category. Its **Archive card** is the blog's own, and it can page and be filtered. See [Posts List](../../other/page-builders/posts-list.md).
 * In Elementor, drag the **Blog Posts** widget from the **Kalium** group onto the page. Its **Layout** section has **Card Template**, **Columns** (1 by default), **Gap** and **Masonry Mode**, and its **Query** section picks the posts. See [Elementor](../../other/page-builders/elementor.md).
 * In WPBakery, click **Add element**, open the **Laborator** tab and click **Blog Posts**. The **General** tab has **Columns** (3 by default), **Gap**, **Card Template** (**Lisbon** by default), **Masonry** and **More Link**, a button after the posts. The **Query** tab picks the posts. See [WPBakery](../../other/page-builders/wpbakery.md).
 

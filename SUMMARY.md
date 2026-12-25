@@ -159,6 +159,8 @@
   * [Parameters and Options](other/parameters-and-options.md)
 * [Page Builders](other/page-builders/README.md)
   * [The WordPress Block Editor](other/page-builders/block-editor.md)
+    * [Posts List](other/page-builders/posts-list.md)
+    * [Taxonomy Filter Block](other/page-builders/taxonomy-filter-block.md)
   * [Elementor](other/page-builders/elementor.md)
   * [WPBakery](other/page-builders/wpbakery.md)
 * [Shortcodes](other/shortcodes.md)
