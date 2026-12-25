@@ -91,7 +91,7 @@ The options of **Visibility**, and **Placement**, which sets the corner of the i
 
 An element can show by its product's stock, price, category, rating and more. For example, to write *Only a few left* on products low in stock:
 
-1. Open a **Grid Product Card** template under **Template Layout**. The List Product Card has no **Text**.
+1. Open the card's template under **Template Layout**.
 2. Add a **Text** and type *Only a few left*.
 3. Open its **Advanced** tab, then **Display Conditions**.
 4. Under **Show When**, click **Add Condition**.

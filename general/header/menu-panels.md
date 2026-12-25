@@ -44,7 +44,7 @@ Inside them you can add any of the header's elements except **Menu Trigger**, pl
 
 * In the **Fullscreen Menu**, a row's **Text**, **Headings**, **Links** and **Menu Links** colors start at the **Site Background** color, to read on the panel's **Color 1** background.
 * In the **Off-Canvas Side Menu**, a **Menu** starts vertical, with its submenus as an accordion and an arrow caret after the text.
-* In the **Off-Canvas Side Menu**, a root group fills the panel's height. To pin an element to the bottom, keep it in the same group as the **Menu** and set the group's **Horizontal Alignment** to **Space Between**. Two root groups share the height, so the second starts partway down.
+* In the **Off-Canvas Side Menu**, a root group fills the panel's height. To pin an element to the bottom, keep it in the same group as the **Menu** and set the group's **Vertical Alignment** to **Space Between**. Two root groups share the height, so the second starts partway down.
 
 {% hint style="warning" %}
 Screenshot needed: add a Menu Trigger set to Off-Canvas Side Menu, then open Header -> Global Header -> Off-Canvas Side Menu. Show: the sidebar with Panel Content's builder holding a group with a Menu, and the open panel in the preview. Caption: "Off-Canvas Side Menu, Panel Content".

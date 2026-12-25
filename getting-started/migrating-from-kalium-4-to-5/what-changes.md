@@ -30,6 +30,7 @@ The database upgrade converts your Kalium 4 settings into Kalium 5's builder lay
 * A page's own header settings move to the **Header** panel of the Kalium sidebar. [Parameters and Options](#parameters-and-options) below lists each one.
 * A page with its own header styling gets a custom header with that look, shown on those pages through Display Conditions and named after the page or **Page Header (4.x)**. See [Custom Headers](../../general/header/custom-headers.md).
 * Your footer becomes the **Global Footer**, in **Appearance** -> **Customize** -> **Footer**, with its rows, columns and widget areas. Enable Footer is the **Global Footer**'s own switch, and a fixed footer arrives fixed on all three devices, set in **Enable On**. Its colors, which were under Colors in Styling, are on the footer's **Style** tab. See [Footer](../../general/footer/README.md).
+* In a column with **Direction** set to **Stack**, **Horizontal Alignment** now places the elements from side to side and **Vertical Alignment** from top to bottom. In Kalium 4 it was the other way around. The upgrade swaps the two in your footer columns and in the product cards you made, so they look the same.
 * Widgets stay where they are. The widget areas of the Kalium 4 top and side menus are now named **Off-Canvas Top (Legacy)** and **Off-Canvas Side (Legacy)**, and a panel that showed widgets has a **Widget Area** element for its area. See [Widget Areas](../../general/sidebars/widget-areas.md).
 
 ### Blog

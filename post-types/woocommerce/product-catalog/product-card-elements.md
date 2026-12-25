@@ -10,11 +10,12 @@ The elements of the **Grid Product Card** and the **List Product Card**, and the
 | --- | --- |
 | **Row** and **Column** | Columns side by side |
 | **Group** | Elements together, in a stack or a row |
-| **Text** | Free text. **Grid Product Card** only |
+| **Text** | Free text |
 | **Overlay** | One part of the card laid over another. See [Post Card](../../blog/post-card.md) |
 | [**Image**](#image) | The product's image, a second image on hover, or a gallery of its images. Other elements can sit on it |
 | [**Title**](#title) | The product's name |
 | [**Price**](#price) | The product's price |
+| [**Rating**](#rating) | The product's average rating, once it has one |
 | [**Add to Cart**](#add-to-cart) | The add to cart button or link |
 | **Buy Now** | A button or link that takes the shopper straight to the checkout. See [Buy Now](../general-settings/buy-now.md) |
 | **Sale Badge** | The product's badge: sale, featured, out of stock or backorder. See [Product Badges](../general-settings/product-badges.md) |
@@ -28,7 +29,7 @@ The elements of the **Grid Product Card** and the **List Product Card**, and the
 | [**Swap on Hover**](#swap-on-hover) | Two elements, the second taking the first's place on hover |
 | [**Hover Block**](#hover-block) | Elements with a layer that appears behind them on hover |
 
-**Buy Now**, **Wishlist**, **Compare** and **Swatches** are grayed out until their feature is on in **Kalium** -> **Settings** -> **Shop**. No template holds **Buy Now** or **Brand**, so add them yourself.
+**Buy Now**, **Wishlist**, **Compare** and **Swatches** are grayed out until their feature is on in **Kalium** -> **Settings** -> **Shop**. No template holds **Buy Now**, **Brand** or **Rating**, so add them yourself.
 
 ### Image
 
@@ -59,6 +60,17 @@ The image is WooCommerce's **Thumbnail** size. See [Product Images](../general-s
   * **Savings**: **Typography** and **Color**, and for a badge **Background** and **Border Radius**.
 
 A variable product that shows a price range has no regular price on sale, but it can show its **Savings**. The element shows nothing while **Hide Prices** is on in [Catalog Options](../general-settings/catalog-options.md).
+
+A card can hold two, such as one beside the title on desktops and one below it on phones. Set the **Visibility** of each to **Hidden** on the devices where the other shows.
+
+### Rating
+
+The options of the product page's **Product Rating**: the icons, the average, the reviews link and their look. See [Product Page Elements](../product-page-elements.md#product-rating). Two things differ on a card:
+
+* **Reviews** starts on **None**. With another choice, the link opens the reviews on the product's page.
+* A card can hold two, as with **Price**.
+
+A product nobody has rated shows nothing, unless **Show Without Reviews** is on.
 
 ### Add to Cart
 

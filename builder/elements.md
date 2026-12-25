@@ -27,7 +27,7 @@ An element is one piece of a layout: a heading, an image, a menu, a list of post
 | Element | Page layouts | Header, footer and menu panels | Post cards | Product cards | Category Card |
 | --- | --- | --- | --- | --- | --- |
 | Row, Column, Group | Yes | Yes | Yes | Yes | Group only |
-| Text | Yes | Yes | Yes | Grid only | Yes |
+| Text | Yes | Yes | Yes | Yes | Yes |
 | Overlay | No | No | Yes | Yes | Yes |
 | Heading, Button, Image, Date | Yes | Yes | No | No | No |
 | Menu, Search, Breadcrumb, Social Icons | Yes | Yes | No | No | No |
@@ -45,8 +45,9 @@ Page layouts are those of Pages, the blog, custom post types, the search page an
 **Group** holds elements directly, where a row needs a column for each. It takes any element but a column. Its **Content** section, which rows and columns share:
 
 * **Direction** (per device): **Default**, **Stack** or **Row**. In **Row**, elements wrap onto the next line when they run out of room.
-* **Horizontal Alignment** (per device): **Default**, **Left**, **Center**, **Right**, **Space Between** or **Space Around**.
-* **Vertical Alignment** (per device): **Default**, **Top**, **Center**, **Bottom** or **Stretch**.
+* **Horizontal Alignment** (per device) places the elements from side to side: **Default**, **Left**, **Center**, **Right**, **Space Between**, **Space Around** or **Stretch**.
+* **Vertical Alignment** (per device) places them from top to bottom: **Default**, **Top**, **Center**, **Bottom**, **Space Between**, **Space Around** or **Stretch**. In a stack it shows only where there's height to spare.
+* **Space Between** and **Space Around** spread the elements along the **Direction**, so pick them in **Horizontal Alignment** for a row and in **Vertical Alignment** for a stack. **Stretch** works the other way: in **Vertical Alignment** for a row and in **Horizontal Alignment** for a stack.
 * **Gap** (per device): the space between the elements inside.
 * **Order** (per device): the group's place among the elements beside it, from -1 (first) to 10 (last).
 

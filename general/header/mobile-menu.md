@@ -58,7 +58,7 @@ Screenshot needed: open Header -> Global Header -> Mobile Menu and click Templat
 
 #### Put items at the bottom of the panel
 
-To pin social icons or a language switcher to the bottom, put them in the same group as the **Menu** and set the group's **Horizontal Alignment** to **Space Between**. In a group stacked from top to bottom that setting works vertically, and it sends the last element to the bottom. Wrap several bottom items in a nested group with **Direction** set to **Stack**.
+To pin social icons or a language switcher to the bottom, put them in the same group as the **Menu** and set the group's **Vertical Alignment** to **Space Between**. It sends the last element to the bottom. Wrap several bottom items in a nested group with **Direction** set to **Stack**.
 
 A second group at the root doesn't do this. Root groups share the panel's height, so the second one starts partway down.
 

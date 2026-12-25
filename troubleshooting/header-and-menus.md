@@ -123,7 +123,7 @@ Assign a menu to the **Mobile Menu** location in **Appearance** -> **Menus**, or
 
 ### The bottom items sit in the middle of the mobile menu or a side panel
 
-They are in a second group at the root of the panel's layout, and root groups share the panel's height. Move the items into the same group as the **Menu** and set that group's **Horizontal Alignment** to **Space Between**. See [Mobile Menu](../general/header/mobile-menu.md).
+They are in a second group at the root of the panel's layout, and root groups share the panel's height. Move the items into the same group as the **Menu** and set that group's **Vertical Alignment** to **Space Between**. See [Mobile Menu](../general/header/mobile-menu.md).
 
 ### The sticky header doesn't stick
 

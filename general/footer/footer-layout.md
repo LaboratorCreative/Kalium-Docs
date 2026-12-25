@@ -33,7 +33,7 @@ A template replaces the footer's whole layout and leaves its **Fixed Footer** an
 ### Rows, groups and columns
 
 * **Add Row or Group**, at the end of the layout, adds a row or a group. A row holds up to 6 columns. A group holds elements without columns, and takes a row's **Container Width** and colors.
-* A column stacks its elements from top to bottom. To set them side by side, set the column's **Direction** to **Row**, or put them in a **Group**.
+* A column stacks its elements from top to bottom. To set them side by side, set the column's **Direction** to **Row**, or put them in a **Group** whose **Direction** is **Row**. **Horizontal Alignment** moves them to the left, the center or the right of the column either way.
 * Columns share the row's width until you give one a **Width**. To stack a row's columns on phones, set each column's **Width** to **12/12** on **Mobile**.
 * In a footer, **Tablet** values apply up to 1199px wide, so they reach small laptops too. See [Responsive Settings](../../other/responsive-settings.md).
 * A row with nothing in it prints nothing, and an empty footer takes no space on the page.

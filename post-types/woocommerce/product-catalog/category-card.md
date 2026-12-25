@@ -18,6 +18,8 @@ Whether the shop and its category pages list categories is set in [Catalog Optio
 
 How many cards sit in a row is the **Columns** of the Products Loop or of the Product Categories element. A catalog view has a Category Card of its own, and lists outside the catalog use the card of **Default Catalog**.
 
+The shortcode's `columns`, 4 if you leave it out, sets the cards in a row on desktops. With more than two, tablets and phones take the **Columns** of **Default Catalog**.
+
 ### Pick a template
 
 1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog**.

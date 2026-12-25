@@ -41,7 +41,7 @@ Screenshot needed: on the shop page, set Badge Style to Circle, then to Triangle
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-percentage.jpg" alt="" width="338"><figcaption></figcaption></figure>
 
-**Show as Percentage** prints how much the sale takes off in place of *Sale!*. A variable product shows the biggest discount among its variations.
+**Show as Percentage** prints how much the sale takes off in place of *Sale!*. A variable product shows the biggest discount among its variations. The badge stays *Sale!* where the discount rounds to 0%, as it can for a grouped product with only one part on sale.
 
 <div><figure><img src="../../../.gitbook/assets/sale-badge-percentage.jpg" alt="" width="72"><figcaption><p>Sale Badge With<br>Percentage  </p></figcaption></figure> <figure><img src="../../../.gitbook/assets/sale-badge (1).jpg" alt="" width="74"><figcaption><p>Default WooCommerce <br>Sale Badge</p></figcaption></figure></div>
 
