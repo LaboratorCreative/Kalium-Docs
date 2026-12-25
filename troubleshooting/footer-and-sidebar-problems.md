@@ -31,7 +31,7 @@ A footer that isn't in the **Footer** list is a Footer template part. Find it un
 
 ### A widget area in the footer is blank
 
-1. Open the footer and click the **Widget Area** element. If **Widget Area** reads **Default**, pick an area, for example **Footer Widget Area 1**. A footer has no default area.
+1. Open the footer and click the **Widget Area** element. If **Widget Area** reads **Default**, pick an area, for example **Footer Widget Area 1 (Legacy)**. A footer has no default area.
 2. Go to **Appearance** -> **Widgets** and check that the area holds widgets.
 
 See [Footer Layout](../general/footer/footer-layout.md#widgets-in-the-footer).

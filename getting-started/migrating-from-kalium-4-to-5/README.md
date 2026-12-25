@@ -124,7 +124,7 @@ The upgrade runs in 14 steps, each a request of its own. The notice and Site Hea
 | `woocommerce` | The Product Catalog, Product Page, Cart, Checkout and My Account layouts, and the Category Card |
 | `template-parts` | Template parts at locations Kalium 5 removed, and headings on pages that show no layout |
 | `blog-posts` | The cards of the Blog Posts block, Elementor widget and WPBakery element |
-| `finish` | Marks the theme as converted |
+| `finish` | The Kalium 4 widget areas the site keeps, and marks the theme as converted |
 
 Nothing converts before `backup` succeeds, and `finish` runs only after every other step has.
 

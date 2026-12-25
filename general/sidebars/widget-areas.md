@@ -19,8 +19,10 @@ A widget area holds widgets, and a **Widget Area** element shows them wherever y
 | **Shop Archive** | **WooCommerce** -> **Product Catalog** |
 | **Single Product** | **WooCommerce** -> **Product Page** |
 | A custom post type's areas | That post type's **Archive Page** and **Single Page** |
-| **Footer Widget Area 1** to **Footer Widget Area 6** | No layout. Pick one in the element |
-| **Off-Canvas Top (Legacy)** and **Off-Canvas Side (Legacy)** | No layout. On a site updated from Kalium 4 they hold the widgets of its top and side menus. On a new site they're empty |
+| **Footer Widget Area 1 (Legacy)** to **Footer Widget Area 6 (Legacy)** | No layout. They hold the footer widgets of a site updated from Kalium 4. Pick one in the element |
+| **Off-Canvas Top (Legacy)** and **Off-Canvas Side (Legacy)** | No layout. They hold the widgets of a Kalium 4 site's top and side menus. Pick one in the element |
+
+A new site doesn't have the **(Legacy)** areas. A site updated from Kalium 4 keeps the ones that hold widgets or that a footer or menu panel shows, and the six footer areas stay together.
 
 **Pages** and the store's Cart, Checkout and My Account layouts have no area of their own, so pick one in the element there.
 

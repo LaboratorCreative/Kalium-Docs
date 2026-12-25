@@ -23,10 +23,10 @@ A new site's footer uses **Standard**. To pick another, click **All Templates** 
 | **Centered** | The logo, a menu and Social Icons in one column. The copyright line in a second row |
 | **Minimal** | One row: the logo, a menu and Social Icons in three columns |
 | **Call to Action** | A heading and a **Get in Touch** button. The copyright line and Social Icons in a second row |
-| **Widgets** | **Footer Widget Area 1**, its widgets 4 per row on desktops, 2 on tablets and 1 on phones. The copyright line and Social Icons in a second row |
+| **Widgets** | **Footer Widget Area 1 (Legacy)**, its widgets 4 per row on desktops, 2 on tablets and 1 on phones. The copyright line and Social Icons in a second row. Offered only on a site updated from Kalium 4 that keeps its footer widget areas |
 | **Brand** | The logo, a short text and Social Icons, then three titled columns, each with a menu. The copyright line in a second row |
 
-<figure><img src="../../.gitbook/assets/footer-templates.png" alt="The dock's Templates tab for the Global Footer, showing the seven footer templates"><figcaption><p>Footer templates</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/footer-templates.png" alt="The dock's Templates tab for the Global Footer, showing the seven footer templates"><figcaption><p>Footer templates, on a site updated from Kalium 4</p></figcaption></figure>
 
 A template replaces the footer's whole layout and leaves its **Fixed Footer** and **Style** settings as they are. **Widgets** is the only template with a widget area. The text of the others is edited in the builder.
 
@@ -80,18 +80,20 @@ Screenshot needed: Appearance -> Customize -> Footer -> Global Footer on the Sta
 
 ### Widgets in the footer
 
-A **Widget Area** element prints the widgets of one widget area, so part of the footer can be filled from **Appearance** -> **Widgets**.
+Build the footer from the elements above: a **Heading** titles a column, and **Text**, **Menu** and **Social Icons** fill it. A new site has no footer widget areas.
+
+A site updated from Kalium 4 keeps **Footer Widget Area 1 (Legacy)** to **Footer Widget Area 6 (Legacy)** if any of them holds widgets or its footer shows one. A **Widget Area** element prints the widgets of one area:
 
 1. Click the **+** on a column's title bar, then **Widget Area**.
-2. In **Widget Area**, pick an area, for example **Footer Widget Area 1**. **Default** prints nothing in a footer.
+2. In **Widget Area**, pick an area, for example **Footer Widget Area 1 (Legacy)**. **Default** prints nothing in a footer.
 3. Optional: set **Widgets Per Row**, from 1 to 6 for each device, to set the widgets side by side.
 4. Click **Publish**.
 5. Go to **Appearance** -> **Widgets**, open the same area, add blocks to it and click **Update**.
 
-<figure><img src="../../.gitbook/assets/adding-editing-content-widget-area.png" alt="A Widget Area element's settings in the footer builder, with Widget Area set to Footer Widget Area 1, its help text, and Widgets Per Row"><figcaption><p>Widget Area settings</p></figcaption></figure>
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Footer -> Global Footer on a site updated from Kalium 4, then click a Widget Area element's name in the dock. Show: the element's settings with Widget Area on Footer Widget Area 1 (Legacy), its help text and Widgets Per Row; crop out the Customizer's sidebar. Caption: "Widget Area settings".
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/adding-editing-content-footer-widgets.png" alt="Appearance -> Widgets with Footer Widget Area 1 open, holding a Group block with the store address"><figcaption><p>Appearance -> Widgets</p></figcaption></figure>
-
-Kalium registers **Footer Widget Area 1** to **Footer Widget Area 6** for this, and the element can show any other widget area as well. [Widget Areas](../sidebars/widget-areas.md) lists them all.
+The element can show any other widget area as well. [Widget Areas](../sidebars/widget-areas.md) lists them all.
 
 With the layout in place, give the footer its colors and spacing in [Styling](styling.md).
