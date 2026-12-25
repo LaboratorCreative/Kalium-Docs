@@ -67,7 +67,7 @@ Click the cog on a row's title bar. The **Content** tab holds **Horizontal Gap**
 
 <figure><img src="../.gitbook/assets/builder-row-settings.png" alt="A row's settings in the dock on the Content tab, with the Container section open showing the seven Container Width choices"><figcaption><p>Row settings, Content tab</p></figcaption></figure>
 
-The **Style** tab sets the row's **Text**, **Headings** and **Links** colors and its **Background**. A group between the rows of a page layout has the same **Container Width** and colors. A row inside a column is as wide as its column and has no **Container Width**.
+The **Style** tab sets the row's **Text**, **Headings** and **Links** colors and its **Background**, and **Row Separators** put a shape, such as a wave, on its top or bottom edge. See [Row Separators](row-separators.md). A group between the rows of a page layout has the same **Container Width**, colors and separators. A row inside a column is as wide as its column and has no **Container Width** or **Row Separators**.
 
 ### Find, move, copy, hide and remove
 

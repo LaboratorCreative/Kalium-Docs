@@ -41,6 +41,7 @@
 * [Building a Layout](builder/building-a-layout.md)
 * [Elements](builder/elements.md)
 * [Element Settings](builder/element-settings.md)
+* [Row Separators](builder/row-separators.md)
 * [Views](builder/views.md)
 * [Display Conditions](builder/display-conditions.md)
 

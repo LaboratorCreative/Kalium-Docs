@@ -175,6 +175,7 @@ The block has no settings of its own: change the card in the Customizer and each
 ### Around the blocks
 
 * Colors: the editor's palette lists your **Colors** style tokens, named **Theme Color 1** and on, and the heading colors you changed in [Colors](../../styling/colors.md).
+* WordPress's own **Group** and **Cover** blocks have a **Row Separators** panel, for a shape on their top or bottom edge. See [Row Separators](../../builder/row-separators.md).
 * Template parts open in the block editor, so a section, header, footer, popup or page needs no extra plugin. See [What are Template Parts?](../../template-parts/what-are-template-parts.md).
 * A page built with Elementor or WPBakery stays there. Moving it to the block editor means building it again.
 
