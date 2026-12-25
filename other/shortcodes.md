@@ -14,7 +14,7 @@ Try one now: Kalium's footer templates, except **Minimal**, print their copyrigh
 
 ### All shortcodes
 
-| Shortcode | Shows | Registered |
+| Shortcode | Shows | Available |
 | --- | --- | --- |
 | `[kalium_site_info]` | The copyright line | Always |
 | `[kalium_social_icons]` | A social icons group | Always |
@@ -22,7 +22,7 @@ Try one now: Kalium's footer templates, except **Minimal**, print their copyrigh
 | `[kalium_section]` | A Section template part | While **Template Parts Extension** is on |
 | `[kalium_snippet]` | A Snippet template part | While **Template Parts Extension** is on |
 | `[kalium_ajax_like_button]` | A like button with its count | Always |
-| `[kalium_portfolio_share_buttons]` | A portfolio item's share buttons | Always |
+| `[kalium_portfolio_share_buttons]` | A portfolio item's share buttons | While **Portfolio Extension** is on |
 | `[kalium_wishlist]` | The visitor's wishlist. See [Wishlist](../post-types/woocommerce/general-settings/wishlist.md) | While WooCommerce is active |
 | `[kalium_compare]` | The visitor's product comparison. See [Compare](../post-types/woocommerce/general-settings/compare.md) | While WooCommerce is active |
 | `[date]` | Today's date | Unless a plugin already registered `[date]` |
@@ -106,7 +106,7 @@ The original social shortcode, kept so older pages keep working. It shows the **
 
 ### `[kalium_section]`
 
-Places a template part of type **Section** where you put the tag. This tag and `[kalium_snippet]` work only while **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts**. The Template Parts list shows each one's tag in its **Shortcode** column.
+Places a template part of type **Section** where you put the tag. This tag and `[kalium_snippet]` work only while **Template Parts Extension** is on, in **Kalium** -> **Settings** -> **Template Parts**, and print nothing while it is off. The Template Parts list shows each one's tag in its **Shortcode** column.
 
 | Attribute | Values | Default |
 | --- | --- | --- |
@@ -153,6 +153,8 @@ It shows only for a post whose post type has likes, and nothing for any other:
 | `id` | The current post |
 
 The networks come from **Share Networks**, and the look (**Labels** or **Icons**) from **Layout**, both in **Appearance** -> **Customize** -> **Portfolio** -> **Project Page** -> **Social Sharing**. For a post that isn't a portfolio item, the first portfolio post type's settings apply.
+
+The tag prints nothing while the portfolio is off. Turn on **Portfolio Extension** in **Kalium** -> **Settings** -> **Portfolio**.
 
 ### `[date]`
 

@@ -74,6 +74,7 @@ Go to **Tools** -> **Site Health** -> **Info** and open **Kalium Theme** for the
 | **Previous versions** | The Kalium versions this site ran before |
 | **Subscription term**, **Subscription status**, **Subscription expiration** | Your license, or **License**: **Not activated** |
 | **Database upgrades** | Each theme database upgrade with the date it ran and how many of its steps succeeded, or **Not run yet** |
+| **Features turned off** | **Portfolio**, **Template Parts** or both. Listed only when one is switched off in **Kalium** -> **Settings** |
 | **Child theme templates not used** | Listed only when your child theme has such templates |
 | **API server** | **Reachable**, or **Not reachable** with the reason |
 | **Server IP address** | The address your server's outgoing requests come from, the one a firewall would block |

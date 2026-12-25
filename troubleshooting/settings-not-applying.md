@@ -125,7 +125,7 @@ When a whole section is missing:
 
 ### Projects or posts return a 404
 
-WordPress hasn't rebuilt its permalinks since a slug changed, the portfolio was turned on, or a post type was added to or removed from **Portfolio Post Types**.
+WordPress hasn't rebuilt its permalinks since a slug changed or a post type was added to or removed from **Portfolio Post Types**.
 
 1. Go to **Settings** -> **Permalinks**.
 2. Click **Save Changes** without changing anything.
