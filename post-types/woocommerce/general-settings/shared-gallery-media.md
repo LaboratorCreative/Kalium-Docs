@@ -14,7 +14,7 @@ Screenshot needed: add an image entry named Shipping in General Settings -> Shar
 
 ### Add an image or a video
 
-1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Shared Gallery Media**. The preview opens a product.
+1. Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Shared Gallery Media**. Click **Show Page in Preview**, the eye icon in the section's title bar, to see a product.
 2. Click **Add Media**, then pick **Image** or **Video**.
 3. Choose the file, or paste the video's link.
 4. Click **Publish**.
@@ -55,8 +55,8 @@ To take an entry out of the galleries and keep it in the list, click the eye bes
 
 Without conditions, an entry shows on every product. To show it on some:
 
-1. Click the entry in the list, then open its **Advanced** tab.
-2. Under **Display Conditions**, click **Add Condition**.
+1. Click the entry in the list, then open its **Display Conditions** section.
+2. Click **Add Condition**.
 3. Set the condition:
 
 | Products | Condition |
