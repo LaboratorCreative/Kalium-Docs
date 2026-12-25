@@ -8,9 +8,7 @@ description: >-
 
 A row separator gives the straight edge of a row a shape: a wave, a slope, torn paper. It takes the row's own color and lies over the row beside it, so nothing on the page moves.
 
-{% hint style="warning" %}
-Screenshot needed: a page whose layout has a row with a background color and a Wave on its Top edge, below a row with text. Show: the two rows with the wave between them. Crop out the header and the rest of the page. Caption: "A Wave on the top edge of a row".
-{% endhint %}
+<figure><img src="../.gitbook/assets/row-separators-wave.png" alt="A light row with a heading and text, and below it a dark red row whose top edge is a wave in the same red"><figcaption><p>A Wave on the top edge of a row</p></figcaption></figure>
 
 ### Add a separator
 
@@ -22,9 +20,7 @@ The rows and groups of a page layout or a footer can have one, except those insi
 4. Pick **Top** or **Bottom**, then a **Shape**.
 5. Click **Publish**.
 
-{% hint style="warning" %}
-Screenshot needed: in the same layout, open the row's settings, Style tab, Row Separators, with Wave picked under Top. Show: the Top and Bottom tabs, the thirteen shape pictures and the options below them. Caption: "Row settings, Style tab -> Row Separators".
-{% endhint %}
+<figure><img src="../.gitbook/assets/row-separators-settings.png" alt="A row's settings on the Style tab with Row Separators open: the Top and Bottom tabs, None and the twelve shapes with Wave picked, then Height, Flip, Invert, Color and In Front of Content" width="320"><figcaption><p>Row settings, Style tab -> Row Separators</p></figcaption></figure>
 
 One separator between two rows is enough: a **Bottom** on the first or a **Top** on the second.
 
@@ -72,9 +68,7 @@ The **Group** and **Cover** blocks have the same shapes and options.
 3. Pick **Top** or **Bottom**, then a **Shape**.
 4. Save the page.
 
-{% hint style="warning" %}
-Screenshot needed: a page with two full-width Groups, each with a background color, the second selected with a Curve on its Top edge. Show: both Groups in the editor and the Row Separators panel in the settings sidebar. Caption: "Row Separators on a Group block".
-{% endhint %}
+<figure><img src="../.gitbook/assets/row-separators-group-block.png" alt="Two full-width Group blocks in the editor, the second with a curved top edge, and the Row Separators panel in the settings sidebar with Curve picked under Top"><figcaption><p>Row Separators on a Group block</p></figcaption></figure>
 
 * A **Group** gives the shape its background color. A **Cover** is cut by it, in the page's color.
 * When the block sits inside another block with a background, pick the shape's **Color** yourself.
