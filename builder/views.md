@@ -117,6 +117,8 @@ Each has the same dialog, Display Conditions, drag order and last-match-wins rul
 * The **Global Header** and the **Global Footer** have a switch of their own. With it off, pages no other header or footer matches have none.
 * A header's or a footer's conditions are checked on every page of the site, where a view is checked only on its own kind of page.
 
+**Header** -> **Mega Menus** has the same dialog and title bar buttons, but a mega menu has no switch and no Display Conditions. It shows under the menu items that pick it. See [Mega Menus](../general/header/mega-menus.md).
+
 Every rule a view, a header or an element can use is on the next page:
 
 {% content-ref url="display-conditions.md" %}

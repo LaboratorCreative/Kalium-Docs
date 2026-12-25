@@ -56,6 +56,7 @@
   * [Transparent Header](general/header/transparent-header.md)
   * [Mobile Menu](general/header/mobile-menu.md)
   * [Menu Panels](general/header/menu-panels.md)
+  * [Mega Menus](general/header/mega-menus.md)
   * [Custom Headers](general/header/custom-headers.md)
   * [Header Settings for One Page](general/header/in-page-options.md)
 * [Footer](general/footer/README.md)

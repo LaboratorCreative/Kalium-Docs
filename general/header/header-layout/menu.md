@@ -1,7 +1,7 @@
 ---
 description: >-
-  The Menu element: which menu it shows, how submenus open, carets, the look of
-  its items in each state, and what it does on small screens.
+  The Menu element: which menu it shows, how submenus open, columns and mega
+  menus, carets, the look of its items, and what it does on small screens.
 ---
 
 # Menu
@@ -70,6 +70,30 @@ Screenshot needed: set the header Menu's Caret to Arrow, open the front page on 
 {% hint style="info" %}
 With **Follows**, add a **Caret**. Without one, a click can't open the submenu.
 {% endhint %}
+
+### List, columns or mega menu
+
+In a header's horizontal menu, each top-level item has its own choice of what opens under it. You set it on the menu item:
+
+1. Go to **Appearance** -> **Menus** and open a top-level item.
+2. Pick a **Dropdown**.
+3. Click **Save Menu**.
+
+| Dropdown | What opens |
+| --- | --- |
+| **List** (the default) | The items below it, in a dropdown |
+| **Columns** | The same items side by side, in a panel as wide as the site's content. The first level gives the columns their titles, and the deeper levels are the links under them |
+| **Mega Menu** | A panel you build in the Customizer, chosen from the list that shows under **Dropdown**. See [Mega Menus](../mega-menus.md) |
+
+{% hint style="warning" %}
+Screenshot needed: open Appearance -> Menus, set Dropdown to Columns on a top-level item with three or four items below it, each with links of its own, then open the front page on a desktop and hover that item. Show: the header with the open columns under it; crop out the page below. Caption: "A menu item with Dropdown set to Columns".
+{% endhint %}
+
+**Columns** suits a submenu of two levels. An item below without links of its own is a column with only a title. Columns that don't fit side by side go on a second line.
+
+The columns take the colors, text, border, radius and shadow of the **Submenu** options, as a list does. The panel's **Padding** and **Distance**, and the **Separator** between items, don't apply to them.
+
+**Columns** and **Mega Menu** need **Include Submenus** on, in a header. In a footer, a menu panel or the mobile menu, the item shows its normal submenu.
 
 ### Carets
 
@@ -156,6 +180,7 @@ Submenus open over the page, so they keep their own colors in both states.
 At and below the mobile menu's **Breakpoint**, a header hands its navigation over to the mobile menu:
 
 * With **Mobile** off in the Menu's **Visible On**, the default, the Menu hides below the breakpoint. Turn **Mobile** on to keep a short menu in place.
+* In a Menu kept in place, an item set to **Columns** opens as a list. A mega menu still opens.
 * A **Menu Trigger** becomes the mobile menu's toggle. In a header with no trigger, a hidden Menu turns into the toggle in its place.
 * The mobile menu shows the menu in its own layout, **Mobile Menu (location)** unless you change it.
 

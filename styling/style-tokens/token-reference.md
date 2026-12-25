@@ -70,7 +70,7 @@ The **Durations** are the theme's three transition speeds, for hover effects, me
 | --- | --- |
 | **Styling** | **Padding**, **Border Radius** and **Box Shadow** in **Buttons** and **Forms**, **Border Width** in **Forms**, **Custom Block Spacing** in **Layout**, **Width** and **Radius** in **Site Frame** |
 | **Styling** -> **Typography** | Each row of **Font Family**, **Weight**, **Font Size**, **Line Height** and **Letter Spacing**, except **Base Font**'s **Font Size** |
-| Elsewhere in the Customizer | Sizes, spacing, corners, shadows and delays in **Sidebars**, **Scroll to Top**, **Page Transitions** (its **Easing** too), **Image Placeholder**, the header's menu panels, WooCommerce's **Mini Cart**, **Product Badges** and **Size Guide**, and Portfolio |
+| Elsewhere in the Customizer | Sizes, spacing, corners, shadows and delays in **Sidebars**, **Scroll to Top**, **Page Transitions** (its **Easing** too), **Image Placeholder**, the header's menu panels and mega menus, WooCommerce's **Mini Cart**, **Product Badges** and **Size Guide**, and Portfolio |
 | Builder elements | **Margin**, **Padding**, **Border Radius**, **Box Shadow** and the Hover **Duration**, plus many elements' own gaps, paddings, radii, shadows and sizes. See [Element Settings](../../builder/element-settings.md) |
 | Color settings | Every color picker, through its first row of swatches |
 
@@ -90,6 +90,7 @@ These open in token mode with the token picked, and a reset returns to it.
 | **Fullscreen Menu** -> **Padding** | Spacing **L** |
 | **Off-Canvas Side Menu** -> **Padding** | Spacing **M** |
 | **Off-Canvas Top Menu** -> **Padding** | Spacing **XL**, above and below |
+| A mega menu's **Padding** | Spacing **XL** |
 | **Fullscreen Menu** -> Animation **Delay** | Durations **Fast** |
 | **Off-Canvas Side Menu** -> Animation **Delay** | Durations **Slow** |
 | A builder element's Hover **Duration** | Durations **Base** |

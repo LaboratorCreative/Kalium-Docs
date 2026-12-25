@@ -12,7 +12,7 @@ On a site in one language there's nothing to translate here. Type the text in yo
 
 ### What you can translate
 
-Every builder field that holds wording, in the header, the footer, the menu panels, the page, blog and store layouts, their cards and your social icons. For example:
+Every builder field that holds wording, in the header, the footer, the menu panels, the mega menus, the page, blog and store layouts, their cards and your social icons. For example:
 
 * A Text element's **Content**, a Heading's **Text**, a Button's **Label** and the Logo's **Text**
 * A Search's **Placeholder**, a Menu Trigger's **Text** and **Text when Open**, and My Account's **Guest Label** and **Customer Label**

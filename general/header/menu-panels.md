@@ -148,4 +148,4 @@ Only one panel is open at a time. Opening a panel moves keyboard focus into it, 
 
 While an **Off-Canvas Top Menu** in **Push** mode is open, a sticky header stops sticking until the panel closes.
 
-Next, a different header for some pages: [Custom Headers](custom-headers.md).
+Next, wide panels that open under the menu's own items: [Mega Menus](mega-menus.md).

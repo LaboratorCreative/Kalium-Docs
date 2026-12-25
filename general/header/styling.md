@@ -61,6 +61,7 @@ The same order holds for a footer and for the mobile menu, each with its own **L
 | The logo's size | The **Logo** element's **Logo Width** |
 | **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu** | Each panel's own **Style** tab |
 | **Mobile Menu** | The mobile menu's own **Style** tab |
+| **Mega Menus** | Each mega menu's own **Style** tab. See [Mega Menus](mega-menus.md) |
 | Colors once the header sticks | Each row's and element's **Sticky Header** section |
 | Colors while the header is transparent | Each row's and element's **Transparent Header** section |
 

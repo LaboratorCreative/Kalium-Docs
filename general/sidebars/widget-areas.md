@@ -90,6 +90,6 @@ One element shows one area. To give some pages other widgets, add a [view](../..
 
 ### In the footer and the menu panels
 
-The footer, the mobile menu, the fullscreen menu and the two off-canvas menus offer the **Widget Area** element too. The header doesn't. These places have no area of their own, so pick one in **Widget Area**, and the element has no **Sidebar Style** there: its widgets take the colors of their footer row or panel. See [Footer Layout](../footer/footer-layout.md#widgets-in-the-footer) and [Menu Panels](../header/menu-panels.md).
+The footer, the mobile menu, the fullscreen menu, the two off-canvas menus and mega menus offer the **Widget Area** element too. The header doesn't. These places have no area of their own, so pick one in **Widget Area**, and the element has no **Sidebar Style** there: its widgets take the colors of their footer row or panel. See [Footer Layout](../footer/footer-layout.md#widgets-in-the-footer) and [Menu Panels](../header/menu-panels.md).
 
 With widgets on the page, set their look in [Sidebar Styles](sidebar-styles.md).

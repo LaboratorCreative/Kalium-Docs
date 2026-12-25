@@ -103,7 +103,7 @@ For example, to show a notice to logged-out visitors only: edit the section, add
 
 It also has the settings every element shares, including **Show When**: [Element Settings](../../../builder/element-settings.md).
 
-You'll find the element in every page layout (Pages, the blog, your custom post types, the search page and the store's pages) and in the header, the footer and the menu panels. Cards, such as the **Post Card**, don't offer it.
+You'll find the element in every page layout (Pages, the blog, your custom post types, the search page and the store's pages) and in the header, the footer, the menu panels and mega menus. Cards, such as the **Post Card**, don't offer it.
 
 While **Template Parts Extension** is off in **Kalium** -> **Settings** -> **Template Parts**, the element is grayed out and reads *Template Parts is not enabled.*
 

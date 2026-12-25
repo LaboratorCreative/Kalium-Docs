@@ -1,5 +1,5 @@
 ---
-description: Fix the wrong header on a page, a missing menu or row, the mobile menu and its toggle, a sticky or transparent header that doesn't work, and a language switcher that shows nothing.
+description: Fix the wrong header on a page, a missing menu or row, a mega menu that doesn't open, the mobile menu and its toggle, a sticky or transparent header that doesn't work, and a language switcher that shows nothing.
 ---
 
 # Header and Menu Problems
@@ -179,6 +179,18 @@ The dropdown opens past the edge of the window, or a container around the Menu c
 1. Open the Menu element's **Submenu** section and turn on **Flip at the Edge**. It's on by default, and it opens a dropdown toward the side with room.
 2. Set **Alignment** in the same section. **End** suits a menu at the right edge of the header.
 3. Check **Overflow** on the row, column or Group around the Menu, in its **Advanced** tab under **Layout**. Set it back to **Default**.
+
+### A mega menu doesn't open
+
+The menu item has no mega menu chosen, or the one it had was deleted or is empty. Its normal submenu shows in its place.
+
+1. Go to **Appearance** -> **Menus** and open the item. It has to be a top-level item, since the items below have no **Dropdown**.
+2. Set **Dropdown** to **Mega Menu**, choose the mega menu and click **Save Menu**.
+3. Click **Edit in the builder** and check that **Panel Content** holds something.
+4. Open the header and check its **Menu** element: **Menu** shows the menu you edited, **Direction** is **Horizontal** and **Include Submenus** is on.
+5. Check the width of the window. At and below the mobile menu's **Breakpoint**, the mobile menu shows the normal submenu.
+
+See [Mega Menus](../general/header/mega-menus.md).
 
 ### The Language Switcher shows nothing
 

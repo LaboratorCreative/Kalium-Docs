@@ -14,7 +14,7 @@ A layout is rows of columns with elements in them. You add and arrange them in t
 * A column holds elements, one under another. It takes any element except another column. To split a column, add a **Row** inside it.
 * A **Group** holds elements directly, with no columns, stacked or side by side.
 * A header has three fixed rows, **Top Row**, **Main Row** and **Bottom Row**. Every other layout lets you add, move and remove rows.
-* In a page layout, a footer and the **Off-Canvas Top Menu**, a **Group** can also stand between the rows, in place of a row with one column.
+* In a page layout, a footer, a mega menu and the **Off-Canvas Top Menu**, a **Group** can also stand between the rows, in place of a row with one column.
 
 ### Add an element
 

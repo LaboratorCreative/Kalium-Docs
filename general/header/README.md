@@ -43,13 +43,14 @@ The site keeps the old header until you click **Publish**, so try things.
 
 1. [Header Layout](header-layout/README.md): templates, rows and columns.
 2. [Elements](header-layout/elements.md): the logo, the menu trigger, the cart and the rest.
-3. [Menu](header-layout/menu.md): dropdowns, carets and menu items.
+3. [Menu](header-layout/menu.md): dropdowns, columns, carets and menu items.
 4. [Styling](styling.md): background and colors.
 5. [Sticky Header](sticky-header.md) and [Transparent Header](transparent-header.md).
 6. [Mobile Menu](mobile-menu.md): what phones get.
 7. [Menu Panels](menu-panels.md): the fullscreen and off-canvas menus.
-8. [Custom Headers](custom-headers.md): another header for some pages.
-9. [Header Settings for One Page](in-page-options.md).
+8. [Mega Menus](mega-menus.md): wide panels under the menu's items.
+9. [Custom Headers](custom-headers.md): another header for some pages.
+10. [Header Settings for One Page](in-page-options.md).
 
 {% hint style="info" %}
 Coming from Kalium 4? [What Changes in Kalium 5](../../getting-started/migrating-from-kalium-4-to-5/what-changes.md) lists where each header option went.

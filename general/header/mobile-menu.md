@@ -37,7 +37,7 @@ A custom header's **Mobile Menu** section starts with **Inherit from Global Head
 
 The layout holds groups. Click **Add Element** under it to add one, then add elements inside the group: any of the header's elements except **Menu Trigger**, plus **Widget Area**. Click an element's name to open its settings.
 
-The starting layout is one group holding a **Menu** set to **Mobile Menu (location)**. To show the header's menu, set that **Menu** to **Main Menu (location)**. A **Menu** added here starts vertical, with its submenus as an accordion. See [Menu](header-layout/menu.md).
+The starting layout is one group holding a **Menu** set to **Mobile Menu (location)**. To show the header's menu, set that **Menu** to **Main Menu (location)**. A **Menu** added here starts vertical, with its submenus as an accordion. Items that open columns or a [mega menu](mega-menus.md) in the header show their normal submenu here. See [Menu](header-layout/menu.md).
 
 #### Templates
 
