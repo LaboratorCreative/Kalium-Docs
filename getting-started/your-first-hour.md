@@ -1,5 +1,7 @@
 ---
-description: Make a fresh Kalium site yours in seven short steps: your logo, colors and font, the header, and a page.
+description: >-
+  Make a fresh Kalium site yours in seven short steps: your logo, colors and
+  font, the header, and a page.
 ---
 
 # Your First Hour

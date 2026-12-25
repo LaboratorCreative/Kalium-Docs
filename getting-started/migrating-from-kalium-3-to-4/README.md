@@ -1,5 +1,7 @@
 ---
-description: Take a Kalium 3 site to Kalium 5: transfer your ThemeForest license, install the new theme and run the database upgrades.
+description: >-
+  Take a Kalium 3 site to Kalium 5: transfer your ThemeForest license, install
+  the new theme and run the database upgrades.
 ---
 
 # Upgrading from Kalium 3
