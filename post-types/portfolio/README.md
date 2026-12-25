@@ -1,14 +1,12 @@
 ---
-description: Showcasing your work, and giving other post types the same layouts.
+description: Show your projects in a filterable grid, each on a page in one of seven layouts.
 ---
 
 # Portfolio
 
-Kalium's portfolio module lists your projects in a filterable grid and gives each project one of seven page layouts. This page covers turning it on, what it needs, and where its settings live.
+Kalium lists your projects in a grid visitors can filter, and gives each project a page in one of seven layouts. You style the listings and the project pages in the Customizer, under **Appearance** -> **Customize** -> **Portfolio**, and each project keeps its own settings in the editor.
 
 <figure><img src="../../.gitbook/assets/portfolio-customizer-section.png" alt="The Customizer open on Content -> Portfolio, with the portfolio listing in the preview"><figcaption><p>Appearance -> Customize -> Content -> Portfolio</p></figcaption></figure>
-
-***
 
 ### Turn on the portfolio
 
@@ -18,59 +16,29 @@ The portfolio is off on a fresh install.
 2. Click the **Portfolio** tab.
 3. Turn on **Portfolio Extension**.
 
-The change saves on its own. A **Portfolio** menu appears in the WordPress sidebar, and a **Portfolio** section appears in the Customizer.
+The change saves on its own. A **Portfolio** menu appears in the WordPress sidebar, and a **Portfolio** section in the Customizer.
 
 <figure><img src="../../.gitbook/assets/portfolio-settings-extension.png" alt="Kalium -> Settings with steps marked: 1 the Settings menu, 2 the Portfolio tab, 3 the Portfolio Extension toggle turned on"><figcaption><p>Kalium -> Settings -> Portfolio</p></figcaption></figure>
 
+A project's settings are Advanced Custom Fields fields, so the portfolio also needs the **ACF Pro** plugin. Install it from **Kalium** -> **Plugins** (see [Bundled Plugins](../../getting-started/installation/bundled-plugins.md)).
+
 {% hint style="warning" %}
-Turn it on before you import projects with **Tools** -> **Import** -> **WordPress**. The importer skips portfolio items while the extension is off.
+Turn the portfolio on before you import projects with **Tools** -> **Import** -> **WordPress**. The importer skips portfolio items while the extension is off.
 {% endhint %}
 
-{% content-ref url="../../getting-started/theme-settings/portfolio.md" %}
-[portfolio.md](../../getting-started/theme-settings/portfolio.md)
-{% endcontent-ref %}
+### Build it in this order
 
-***
+1. [Creating a Portfolio Item](creating-a-portfolio-item/README.md): add your first project, pick its layout from the seven [Item Types](creating-a-portfolio-item/item-types.md) and fill its [Project Gallery](creating-a-portfolio-item/project-gallery.md).
+2. [Creating a Portfolio Page](creating-a-portfolio-page.md): decide where the list of projects lives, at its own address or on a page you build.
+3. [Portfolio Page](portfolio-page.md): set the cards, the grid, the filters and the pagination of your listings.
+4. [Project Page](project-page.md): set the links between projects, the share links and the gallery captions.
+5. [Portfolio Post Types](portfolio-post-types.md): give the same layouts to Case Studies, Services or any other post type, under its own name.
 
-### What it needs
+### Shared with the rest of your site
 
-The project settings are Advanced Custom Fields fields, so the portfolio needs the **ACF Pro** plugin. Install it from **Kalium** -> **Plugins**.
+* A project's container width, header, footer and custom CSS are in the **Kalium** sidebar of the editor, as on posts and pages. See [Kalium Sidebar](../../other/kalium-sidebar.md).
+* The like button on projects is Kalium's [Post Likes](../post-features/post-likes.md), which other post types can use too.
+* The portfolio has filters of its own, set on [Portfolio Page](portfolio-page.md). The [Taxonomy Filter](../post-features/taxonomy-filter.md) element adds the same kind of filter to the builder layouts of other post types.
+* [Features for Any Post Type](../post-features/README.md) lists what the blog, the portfolio and custom post types share.
 
-***
-
-### It isn't only for portfolios
-
-The module isn't tied to the Portfolio post type. On the same settings screen, **Portfolio Post Types** gives the whole module (project layouts, galleries, filters and hover effects) to any other public post type on your site.
-
-That's how a **Case Studies**, **Services** or **Projects** section gets Kalium's project layouts and keeps its own name everywhere your visitors see it. Each post type gets its own set of Portfolio options, separate from the others.
-
-{% content-ref url="portfolio-post-types.md" %}
-[portfolio-post-types.md](portfolio-post-types.md)
-{% endcontent-ref %}
-
-***
-
-### Where the settings live
-
-| Where | What it controls |
-| --- | --- |
-| **Kalium** -> **Settings** -> **Portfolio** | Whether the module is on, which post types use it, and each one's **Preselected Item Type** and **Default Archive Page** |
-| **Appearance** -> **Customize** -> **Content** -> **Portfolio** | How listings (**Portfolio Page**) and projects (**Project Page**) look site-wide |
-| **Parameters and Options**, on a page using the **Portfolio Page** template | That one listing |
-| **Parameters and Options**, on a project | That project's layout, gallery, links and hover colors |
-| The **Kalium** sidebar, in the block editor on a project | That project's **Layout**, **Header**, **Footer** and **Custom CSS** |
-
-The **Kalium** sidebar opens from the editor's toolbar. On a project it has the same panels as posts and pages:
-
-* **Layout**: **Custom Container Width** (with **Container Width** and **Max Container Width**) and **Custom Block Spacing**.
-* **Header**: **Header** (show or hide it), **Transparent Header**, **Sticky Header**, and a **Custom Logo** and **Sticky Logo** for this project.
-* **Footer**: **Footer** (show or hide it) on this project.
-* **Custom CSS**: CSS that loads only on this project.
-
-{% content-ref url="../../other/kalium-sidebar.md" %}
-[kalium-sidebar.md](../../other/kalium-sidebar.md)
-{% endcontent-ref %}
-
-{% hint style="info" %}
-**Project links returning a 404 error?** Go to **Settings** -> **Permalinks** and click **Save Changes** once.
-{% endhint %}
+If a project's address returns a 404 error, go to **Settings** -> **Permalinks** and click **Save Changes** once.

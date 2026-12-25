@@ -1,292 +1,145 @@
 ---
-description: Content that opens over the page, with triggers and display rules.
+description: >-
+  Build a popup, choose the pages it's on and what opens it, test it, and set
+  how often a visitor sees it.
 ---
 
 # Popups
 
-This page covers creating a popup and every popup setting: triggers, display frequency, layout, overlay, closing, animation and device visibility. Use popups to promote a sale, collect newsletter sign-ups, show an announcement or make an exit offer.
+A popup is content that opens over the page: a newsletter form, a sale notice, an offer for visitors about to leave. It needs two things before it opens anywhere: a display condition, which says on which pages, and a trigger, which says what opens it.
 
-### Getting Started
+### Create a newsletter popup
 
-#### Creating a Popup
+This one opens when a visitor moves to leave any page.
+
+{% stepper %}
+{% step %}
+#### Create the popup
 
 1. Go to **Kalium** -> **Template Parts**.
-2. Click **Add New**.
-3. In the **Add New Template Part** dialog, choose **Popup** and click **Create Popup**.
-4. Design your popup content using your preferred editor:
-   * **Gutenberg** (default): WordPress block editor
-   * **Elementor**: if installed and active
-   * **WPBakery**: if installed and active
-5. Configure the popup settings in the sidebar panels
-6. **Publish** when ready
+2. Click the **Popups** tab.
+3. Click **Add New**. **Popup** is already selected in the dialog.
+4. Click **Create Popup**.
+{% endstep %}
 
-Your popup will automatically appear on your site based on the conditions and triggers you configure.
+{% step %}
+#### Name and build it
 
-***
+1. Enter a title, for example *Newsletter Popup*.
+2. Build the content in the editor: a heading, a line of text and your newsletter form.
 
-### Settings Panels
+Like any template part, a popup can also be built in Elementor or WPBakery.
+{% endstep %}
 
-The popup settings are organized into panels in the editor sidebar. Each panel controls a specific aspect of your popup's behavior and appearance.
+{% step %}
+#### Choose its pages
 
-***
+1. Click the Kalium icon at the top right of the editor. The **Popup Settings** sidebar opens.
+2. Under **Display Conditions**, click **Add Condition**. The new condition reads **General Page** -> **Is** -> **Entire Site**. Leave it.
+{% endstep %}
 
-### Display Conditions
+{% step %}
+#### Add a trigger
 
-Control where your popup appears on your website. You can target specific pages, posts, categories, or other conditions to ensure your popup shows only to the right audience.
+1. Open **Popup Triggers** and click **Add Trigger**.
+2. In **Trigger Type**, pick **On Page Exit Intent**.
+{% endstep %}
 
-Read more about [Display Conditions](../settings/display-conditions.md) here.
+{% step %}
+#### Publish
 
-***
+Click **Publish**.
+{% endstep %}
+{% endstepper %}
+
+{% hint style="warning" %}
+Screenshot needed: a popup open in the block editor with the Popup Settings sidebar, Display Conditions holding one Entire Site condition and Popup Triggers open with one trigger set to On Page Exit Intent; the other panels collapsed so their names read. Show: the whole sidebar and part of the canvas. Mark the Kalium icon (1), the condition (2), Add Trigger (3) and Publish (4). Caption: "Popup Settings".
+{% endhint %}
+
+### Test it
+
+Open your site and move the pointer up and out of the page. The popup opens.
+
+{% hint style="warning" %}
+Screenshot needed: the front end with the newsletter popup open over a page. Show: the popup centered, the overlay behind it and the close button. Crop out the admin bar. Caption: "The popup over the page".
+{% endhint %}
+
+Close it and it won't open again in that tab, because **Display Frequency** starts at **Once Per Session**. To see it again:
+
+* Open the site in a new private window, or
+* Add an **On Click** trigger and leave **CSS Selector (optional)** empty. Any click then opens the popup, as often as you like. Remove the trigger when you're done.
+
+If it never opens, check that the popup has a condition that matches the page, has a trigger, and isn't **Disabled**.
 
 ### Popup Triggers
 
-Define what action causes your popup to appear. You can add multiple triggers, and the popup will show when **any one of them** is activated (first match wins).
+| Trigger Type | Opens the popup | Options |
+| --- | --- | --- |
+| **On Page Load** | When the page has loaded | **Delay (seconds)**, `0` by default |
+| **On Scroll** | When the visitor scrolls to a position | **Direction**: **Down** (default) or **Up**. **Scroll Position**: `50%` by default, in **%**, **PX** or **VH** |
+| **On Scroll to Element** | When an element scrolls into view | **CSS Selector**, such as `#pricing` |
+| **On Click** | When the visitor clicks an element | **CSS Selector (optional)**, such as `.open-offer`. Empty means any click |
+| **After Inactivity** | When the visitor has done nothing for a while | **Idle Time (seconds)**, `30` by default |
+| **On Page Exit Intent** | When the pointer leaves through the top of the window | None |
+| **Based on Visitor Activity** | When the visitor has done enough across their visits | **Activity Type**: **Page Views**, **Sessions**, **Clicks** or **Scroll Amount**. **Count** is `3` by default, and **Total Pixels** for **Scroll Amount** is `5000`. **Delay (seconds)** |
 
-{% tabs %}
-{% tab title="On Page Load" %}
-Shows the popup when the page finishes loading.
+Add as many triggers as you need. The first one to match opens the popup.
 
-| Option | Description                                 |
-| ------ | ------------------------------------------- |
-| Delay  | Seconds to wait before showing (default: 0) |
+**On Click** is how you open a popup from your own button or link: give the button a class and enter it as the selector. A click opens the popup every time, whatever **Display Frequency** says.
 
-**Use case:** Welcome messages, cookie notices, or announcements that should appear immediately.
-{% endtab %}
-
-{% tab title="On Scroll" %}
-Shows the popup when the visitor scrolls to a certain position on the page.
-
-| Option          | Description                                        |
-| --------------- | -------------------------------------------------- |
-| Direction       | Scroll direction to monitor: **Down** or **Up**    |
-| Scroll Position | How far to scroll before triggering (default: 50%) |
-
-The scroll position supports different units:
-
-* **Percentage (%)**: percentage of total page height
-* **Pixels (px)**: fixed pixel distance
-* **Viewport Height (vh)**: percentage of screen height
-
-**Use case:** Show a newsletter signup after visitors have engaged with your content.
-{% endtab %}
-
-{% tab title="On Scroll to Element" %}
-Shows the popup when a specific element becomes visible on screen.
-
-| Option       | Description                                                                |
-| ------------ | -------------------------------------------------------------------------- |
-| CSS Selector | The element to watch for (e.g., `#contact-form`, `.cta-section`, `footer`) |
-
-**Use case:** Trigger a popup when visitors reach your pricing section or contact form.
-{% endtab %}
-
-{% tab title="On Click" %}
-Shows the popup when the visitor clicks on a specific element.
-
-| Option       | Description                                |
-| ------------ | ------------------------------------------ |
-| CSS Selector | Element that triggers the popup (optional) |
-
-If no selector is provided, clicking anywhere on the page will trigger the popup.
-
-**Use case:** Create custom buttons or links that open your popup, like "Get a Quote" or "Learn More" buttons.
-{% endtab %}
-
-{% tab title="After Inactivity" %}
-Shows the popup after the visitor has been idle for a period of time (no mouse movement, scrolling, or keyboard activity).
-
-| Option    | Description                                        |
-| --------- | -------------------------------------------------- |
-| Idle Time | Seconds of inactivity before showing (default: 30) |
-
-**Use case:** Re-engage visitors who may have gotten distracted or are about to leave.
-{% endtab %}
-
-{% tab title="On Page Exit Intent" %}
-Shows the popup when the visitor moves their mouse toward the browser's close/back buttons (top of the viewport).
-
-This trigger has no additional options.
-
-**Use case:** Last-chance offers, discount codes, or "Wait! Before you go..." messages.
-{% endtab %}
-
-{% tab title="Based on Visitor Activity" %}
-Shows the popup based on cumulative visitor behavior tracked across their browsing session or multiple visits.
-
-| Activity Type     | Description                                                             |
-| ----------------- | ----------------------------------------------------------------------- |
-| **Page Views**    | Trigger after viewing X pages (default: 3)                              |
-| **Sessions**      | Trigger after X separate browsing sessions (default: 3)                 |
-| **Clicks**        | Trigger after X clicks anywhere on the site (default: 3)                |
-| **Scroll Amount** | Trigger after scrolling X total pixels across all pages (default: 5000) |
-
-All activity types also support an optional **Delay** setting to wait before showing the popup once the threshold is reached.
-
-**Use cases:**
-
-* Show a special offer to returning visitors (Sessions)
-* Reward engaged readers with exclusive content (Page Views)
-* Target highly engaged users (Scroll Amount)
-{% endtab %}
-{% endtabs %}
-
-***
+{% hint style="warning" %}
+Screenshot needed: the Popup Triggers panel with one trigger added and Trigger Type set to On Scroll. Show: Trigger Type, Direction, Scroll Position and the Add Trigger button. Crop out the rest of the sidebar. Caption: "Popup Triggers -> On Scroll".
+{% endhint %}
 
 ### Display Frequency
 
-Control how often the popup reappears after a visitor closes it.
+**Show Popup** sets how often the popup comes back after a visitor closes it:
 
-| Option               | Behavior                                                    |
-| -------------------- | ----------------------------------------------------------- |
-| **Once Per Session** | Shows once per browser session (resets when browser closes) |
-| **Once Per Day**     | Shows once every 24 hours                                   |
-| **Once Per Week**    | Shows once every 7 days                                     |
-| **Once Per Month**   | Shows once every 30 days                                    |
-| **One Time Only**    | Never shows again after being closed                        |
-| **Custom Interval**  | Specify exact seconds between displays                      |
+* **Once Per Session** (default): once, until the visitor closes the tab
+* **Once Per Day**
+* **Once Per Week**
+* **Once Per Month**
+* **One Time Only**
+* **Custom Interval**: your own **Interval (seconds)**, one day by default
 
-**Once Per Session** is the default.
-
-{% hint style="info" %}
-For important announcements, "Once Per Session" works well. For promotional popups, "Once Per Day" or "Once Per Week" is less intrusive.
-{% endhint %}
-
-***
+The count is kept in the visitor's browser, so a visitor on another device sees the popup again.
 
 ### Layout
 
-Configure the popup's size, position, and visual styling.
-
-#### Size
-
-| Option     | Description                                                                   |
-| ---------- | ----------------------------------------------------------------------------- |
-| **Width**  | Popup width (default: 60%). Supports responsive values for tablet and mobile. |
-| **Height** | Popup height. Leave empty to automatically fit the content.                   |
-
-#### Position
-
-| Option         | Values              |
-| -------------- | ------------------- |
-| **Horizontal** | Left, Center, Right |
-| **Vertical**   | Top, Center, Bottom |
-
-#### Offset
-
-Fine-tune the popup's position from the edges of the screen.
-
-| Option       | Description                       |
-| ------------ | --------------------------------- |
-| **X Offset** | Horizontal distance from the edge |
-| **Y Offset** | Vertical distance from the edge   |
-
-#### Scroll Lock
-
-When enabled, prevents the page from scrolling while the popup is open. Useful for important popups that require user attention.
-
-#### Style
-
-| Option            | Description                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------- |
-| **Background**    | Popup background color (supports theme colors)                                                       |
-| **Padding**       | Inner spacing around your content. Supports individual values for each side and responsive settings. |
-| **Border Radius** | Corner roundness. Supports individual values for each corner.                                        |
-| **Box Shadow**    | Drop shadow effect behind the popup                                                                  |
-
-***
+| Setting | What it does | Default |
+| --- | --- | --- |
+| **Width** | The popup's width, per device | `60%` of the screen, and at least 700px where the screen allows |
+| **Height** | The popup's height, per device | Empty, which fits the content |
+| **Horizontal** | **Left**, **Center**, **Right** | **Center** |
+| **Vertical** | **Top**, **Center**, **Bottom** | **Center** |
+| **X Offset**, **Y Offset** | Distance from the screen's edge, per device | Empty |
+| **Scroll Lock** | The page behind can't scroll while the popup is open | Off |
+| **Background** | The popup's background color | White |
+| **Padding** | Space around the content, per device | Empty |
+| **Border Radius** | Rounds the corners | Empty |
+| **Box Shadow** | A shadow behind the popup | None |
 
 ### Overlay
 
-Configure the backdrop that appears behind your popup.
-
-| Option              | Description                                                  |
-| ------------------- | ------------------------------------------------------------ |
-| **Overlay**         | Enable or disable the darkened backdrop                      |
-| **Overlay Color**   | Backdrop color with opacity (default: semi-transparent dark) |
-| **Overlay Blur**    | Blur the page content behind the overlay (0-10 pixels)       |
-| **Close on Click**  | Allow visitors to close the popup by clicking the overlay    |
-
-***
+* **Overlay**: a backdrop behind the popup. On by default.
+* **Close on Click**: a click on the backdrop closes the popup. On by default.
+* **Overlay Color**: a transparent dark gray by default.
+* **Overlay Blur**: blurs the page behind, `0` to `10`. `0` by default.
 
 ### Closing
 
-Configure how visitors can close the popup.
-
-#### Close Button
-
-| Option                | Description                                           |
-| --------------------- | ----------------------------------------------------- |
-| **Close Button**      | Show or hide the X button                             |
-| **Button Position**   | Inside or Outside the popup                           |
-| **Button Size**       | Size of the close button (supports responsive values) |
-| **Color**             | Icon color for normal and hover states                |
-| **Background**        | Background color for normal and hover states          |
-
-#### Keyboard
-
-| Option           | Description                                  |
-| ---------------- | -------------------------------------------- |
-| **Close on ESC** | Allow visitors to close using the Escape key |
-
-#### Auto-Close
-
-| Option         | Description                                 |
-| -------------- | ------------------------------------------- |
-| **Auto Close**       | Automatically close the popup after a delay |
-| **Auto Close Delay** | Seconds before auto-closing (default: 10)   |
-
-**Use case:** Time-limited announcements or messages that should disappear automatically.
-
-***
+* **Close Button**: shows the X. On by default.
+* **Button Position**: **Inside** (default) or **Outside** the popup.
+* **Button Size**: `24px` by default, per device.
+* **Color** and **Background**: the button's colors, each for **Normal** and **Hover**.
+* **Close on ESC**: the Escape key closes the popup. On by default.
+* **Auto Close**: closes the popup by itself after **Auto Close Delay**, `10` seconds by default. Off by default.
 
 ### Animation
 
-Configure the opening and closing effects for your popup.
-
-#### Effect
-
-| Type            | Description                     |
-| --------------- | ------------------------------- |
-| **None**        | No animation, appears instantly |
-| **Fade**        | Smooth opacity transition       |
-| **Zoom**        | Scales from small to full size  |
-| **Slide Up**    | Enters from the bottom          |
-| **Slide Down**  | Enters from the top             |
-| **Slide Left**  | Enters from the right           |
-| **Slide Right** | Enters from the left            |
-| **Bounce In**   | Playful bouncing effect         |
-
-**Fade** is the default.
-
-#### Duration
-
-Speed of the animation in seconds (default: 0.3). Lower values create snappier animations, higher values create smoother, slower effects.
-
-***
+* **Effect**: **None**, **Fade** (default), **Zoom**, **Slide Up**, **Slide Down**, **Slide Left**, **Slide Right** or **Bounce In**.
+* **Duration**: `0.3` seconds by default.
 
 ### Responsive
 
-Control which devices display your popup.
-
-| Option      | Description             |
-| ----------- | ----------------------- |
-| **Desktop** | Show on desktop screens |
-| **Tablet**  | Show on tablet devices  |
-| **Mobile**  | Show on mobile phones   |
-
-All devices are enabled by default. Disable any device type to hide the popup on that screen size.
-
-{% hint style="info" %}
-If your popup content doesn't work well on small screens, consider disabling mobile display or creating a separate mobile-optimized popup.
-{% endhint %}
-
-***
-
-### Best Practices
-
-1. **Don't be intrusive**: use appropriate display frequencies and consider user experience
-2. **Time your triggers**: let visitors engage with your content before showing popups
-3. **Keep it focused**: each popup should have one clear purpose and call-to-action
-4. **Test on all devices**: check that your popup looks good on desktop, tablet, and mobile
-5. **Provide easy exit**: always allow visitors to close the popup easily
-6. **Match your brand**: use colors and styling consistent with your website design
+**Visibility** picks the devices the popup opens on: **Desktop**, **Tablet** and **Mobile**, all on by default. If a popup doesn't fit a phone's screen, turn **Mobile** off and build a smaller popup for phones only.

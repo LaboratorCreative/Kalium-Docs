@@ -1,120 +1,96 @@
 ---
-description: >-
-  Managing Kalium from the command line, for automated deployments and people
-  who work in a terminal.
+description: Activate the license, install bundled plugins and set up a starter site from a terminal, for deploy scripts and staging sites.
 ---
 
-# WP CLI API
+# WP-CLI
 
-Kalium can be managed from the command line as well as from the WordPress admin. If you've never used a command line, **you don't need this section**: everything here can also be done from your dashboard.
-
-It exists for two groups of people:
-
-* **Agencies and developers** running automated deployments, staging pipelines or scripted site setups
-* **Anyone managing several Kalium sites** who would rather run one command than click through the same screens repeatedly
-
-***
+Kalium adds two command groups to WP-CLI, `wp kalium license` and `wp kalium starter-site`, and lets `wp plugin install` fetch its bundled plugins. They're for deploy scripts, staging pipelines and anyone who sets up several sites. Everything here can also be done in the admin.
 
 ### What you need
 
-**WP-CLI installed on your server.** It's the standard command-line tool for WordPress, and most managed WordPress hosts have it already. Run this to check:
+* WP-CLI on the server. `wp --version` prints a version number when it's there. Most managed WordPress hosts have it, and [wp-cli.org](https://wp-cli.org/) covers installing it.
+* Kalium as the active theme. The commands come from the theme, so on any other site WP-CLI answers that `kalium` is not a registered command.
+* A terminal in the site's root folder.
+
+`wp help kalium` lists the commands, and `wp help kalium starter-site install` explains one.
+
+{% hint style="warning" %}
+A command acts at once and asks no question. `starter-site install` first removes the starter site that's already installed, with its content. Take a backup before a command that changes content, and try it on a staging site first.
+{% endhint %}
+
+### License
 
 ```bash
-wp --version
+wp kalium license activate <license-key>
+wp kalium license deactivate
 ```
 
-If that returns a version number, you're ready. If not, your host's documentation will say whether it's available, and [wp-cli.org](https://wp-cli.org/) covers installing it yourself.
+| Command | On success | Stops with |
+| --- | --- | --- |
+| `activate` | `License activated successfully.` | `License is already activated.` when the site has a license, or the license server's own message for a wrong key or one with no activations left |
+| `deactivate` | `License deactivated successfully.` | `There is no active license to deactivate.` |
 
-**Kalium active** on the site you're working with. The commands come from the theme, so they only exist where it's running.
+Put the key in single quotes so the shell leaves it alone, or pass it from an environment variable in double quotes:
 
-***
+```bash
+wp kalium license activate 'sk_abc123def456ghi789'
+wp kalium license activate "$KALIUM_LICENSE_KEY"
+```
 
-### The command groups
+A site holds one license. Deactivate it on a site you take down or move to another domain, and the activation is free for the next one. See [License](../getting-started/license/README.md).
 
-Kalium adds two:
+### Bundled plugins
+
+With an active license, WP-CLI's own command installs a bundled plugin by its slug:
+
+```bash
+wp plugin install advanced-custom-fields-pro --activate
+```
+
+| Plugin | Slug |
+| --- | --- |
+| ACF Pro | `advanced-custom-fields-pro` |
+| WPB Page Builder | `js_composer` |
+| Slider Revolution | `revslider` |
+| Layer Slider | `LayerSlider` |
+
+The theme answers for these slugs, so `--skip-themes` makes the command fail. WP-CLI prints the download address, which contains your license key: keep that output out of public build logs. See [Bundled Plugins](../getting-started/installation/bundled-plugins.md).
+
+### Starter sites
+
+`wp kalium starter-site` lists, checks, installs, verifies and removes starter sites. Its commands are on [their own page](starter-sites.md).
+
+### A site in one script
+
+This sets up a licensed site with a starter site, and stops at the first command that fails. `bookstore` stands for an ID from `wp kalium starter-site list`.
+
+```bash
+#!/bin/sh
+set -e
+
+# Kalium is installed and active, and the key is in the environment
+wp kalium license activate "$KALIUM_LICENSE_KEY"
+
+# Can this server install the starter site?
+wp kalium starter-site check bookstore
+
+# Its plugins, then its content, then the image sizes
+wp kalium starter-site install bookstore --regenerate-thumbnails
+
+# Does the site match the starter site?
+wp kalium starter-site verify bookstore
+
+# A bundled plugin the starter site didn't bring
+wp plugin install advanced-custom-fields-pro --activate
+```
+
+To take a staging site down again:
+
+```bash
+wp kalium starter-site uninstall --all
+wp kalium license deactivate
+```
 
 {% content-ref url="starter-sites.md" %}
 [starter-sites.md](starter-sites.md)
-{% endcontent-ref %}
-
-List, check, install, verify and remove starter sites. Useful for setting up a new site in one step, or rebuilding a staging site from scratch.
-
-{% content-ref url="license-management.md" %}
-[license-management.md](license-management.md)
-{% endcontent-ref %}
-
-Activate and deactivate the theme license. This is the one agencies use most: activating a license as part of a deployment, or releasing it when a staging site is torn down.
-
-***
-
-### Finding your way around
-
-Every command has built-in help:
-
-```bash
-wp help kalium
-```
-
-That lists everything Kalium adds. For a specific command:
-
-```bash
-wp help kalium starter-site install
-```
-
-***
-
-### A note on safety
-
-{% hint style="warning" %}
-**Command-line changes are immediate and there's no confirmation step.** A command that installs a starter site does so straight away, and first removes any starter site already installed.
-
-**Take a backup before running anything that changes content**, and try commands on a staging site first.
-{% endhint %}
-
-Kalium doesn't back up your site. **Version Control** reinstalls the theme's files at another version, and leaves your content and settings as they are, so it can't undo a command. Use a backup plugin or your host's backup tool. A starter site you installed can be removed with `uninstall`, which puts back the settings it changed. See [Starter Sites](starter-sites.md#uninstall-a-starter-site).
-
-{% content-ref url="../getting-started/theme-settings/version-control.md" %}
-[version-control.md](../getting-started/theme-settings/version-control.md)
-{% endcontent-ref %}
-
-***
-
-### Adding custom code
-
-If you're here because you want to extend Kalium rather than automate it, the command line isn't the route. Custom PHP, CSS and JavaScript belong in a **Snippet** or a **child theme**:
-
-{% content-ref url="../other/custom-code.md" %}
-[custom-code.md](../other/custom-code.md)
-{% endcontent-ref %}
-
-***
-
-### If a command isn't found
-
-<details>
-
-<summary><code>wp: command not found</code></summary>
-
-WP-CLI isn't installed, or isn't on your path. Check with your host.
-
-</details>
-
-<details>
-
-<summary><code>'kalium' is not a registered wp command</code></summary>
-
-The Kalium theme isn't active on that site, or you're running the command from outside the WordPress installation. Change to the site's root folder first.
-
-</details>
-
-<details>
-
-<summary>A command fails with "Please register the theme in order to download starter site files!"</summary>
-
-Starter site files download only for a registered theme. Activate the license first, from the admin or with `wp kalium license activate`.
-
-</details>
-
-{% content-ref url="../troubleshooting/license-and-activation.md" %}
-[license-and-activation.md](../troubleshooting/license-and-activation.md)
 {% endcontent-ref %}

@@ -6,9 +6,7 @@ description: >-
 
 # Social Icons
 
-Your social profile links live in one place, and every Social Icons element, block and shortcode shows them from there. This page covers adding icons, social icons groups, and the ways to show a group on your site.
-
-***
+Your social profile links live in one place, and every Social Icons element, block and shortcode shows them from there.
 
 ### Add your social icons
 
@@ -32,9 +30,7 @@ To change an icon later, click its name. Drag icons to change their order. You c
 * **Link**: the profile's address. For **Email** it's the email address, and for **Phone** the phone number.
 * **Brand Color**: the network's color, used wherever an element's **Brand Color** covers a color, or a shortcode's color is `brand`. It starts on the network's official color.
 
-More than 40 networks are listed. If yours isn't, pick **Custom Icon** at the end of the list, then choose **Upload Icon** to use an image or SVG from the media library, or **Inline HTML** to paste SVG code.
-
-***
+If your network isn't listed, pick **Custom Icon** at the end of the list, then choose **Upload Icon** to use an image or SVG from the media library, or **Inline HTML** to paste SVG code.
 
 ### Social icons groups
 
@@ -86,8 +82,6 @@ When you delete a group, every element, block and shortcode that showed it shows
 
 Each group has a number, shown as **Social Icons Group** below its icons, with a shortcode example such as `[kalium_social_icons group="2"]`. The shortcode uses this number. A new group never takes a deleted group's number.
 
-***
-
 ### Show your icons
 
 | Where | How |
@@ -100,6 +94,10 @@ Each group has a number, shown as **Social Icons Group** below its icons, with a
 {% tabs %}
 {% tab title="The Social Icons element" %}
 Add a **Social Icons** element in the builder, then set it up:
+
+{% hint style="warning" %}
+Screenshot needed: select a Social Icons element in the footer builder and open its Content tab. Show: Group, Display and the Links section with Open in New Tab and Nofollow. Crop out the site preview. Caption: "Social Icons element, Content tab".
+{% endhint %}
 
 * **Content** tab: **Group** and **Display**, what each network shows: **Icon** (the default), **Label** or **Both**. The **Links** section has **Open in New Tab** (on by default) and **Nofollow**.
 * **Style** tab, **Icons** section: **Gap**, and **Icon Size** while the icon shows.
@@ -114,15 +112,11 @@ In a header, the **Style** tab adds **Sticky Header** and **Transparent Header**
 
 <figure><img src="../.gitbook/assets/social-icons-footer-element-style.png" alt="A Social Icons element selected in the footer builder, with the Style tab open on the Icons section showing Gap and Icon Size, and the Color and Shape sections below"><figcaption><p>Social Icons element, Style tab</p></figcaption></figure>
 
-A group without icons shows nothing.
-
-An element saved in Kalium 4 is read in these settings. Two of its looks have none: **Icon** and **Label** both off now shows the icons, and a **Brand** label color follows the icons' color.
-
-The settings every element shares are covered in [Element Settings](../builder/element-settings.md), and the element in [Elements](../builder/elements.md#social-icons).
+A group without icons shows nothing. The settings every element shares are covered in [Element Settings](../builder/element-settings.md).
 {% endtab %}
 
 {% tab title="The Social Icons block" %}
-In the block editor, add the **Social Icons** block from the **Kalium** category. It has the element's settings, except the **Sticky Header** and **Transparent Header** colors. See [The WordPress Block Editor](page-builders/block-editor.md#the-social-icons-block).
+In the block editor, add the **Social Icons** block from the **Kalium** category. It has the element's settings, except the **Sticky Header** and **Transparent Header** colors. See [The WordPress Block Editor](page-builders/block-editor.md).
 {% endtab %}
 
 {% tab title="The shortcode" %}
@@ -132,6 +126,6 @@ In the block editor, add the **Social Icons** block from the **Kalium** category
 [kalium_social_icons group="2" shape="circle" color="brand"]
 ```
 
-The attributes set the look, like the element's settings. They're listed in [Shortcodes](shortcodes.md), with the Kalium 4 attributes that still work.
+The attributes set the look, like the element's settings. They're listed in [Shortcodes](shortcodes.md).
 {% endtab %}
 {% endtabs %}

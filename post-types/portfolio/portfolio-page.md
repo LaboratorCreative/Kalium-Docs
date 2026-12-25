@@ -1,24 +1,20 @@
 ---
-description: The project grid, its columns, filters and hover effects.
+description: Set the cards, grid, filters, heading and pagination of your project listings.
 ---
 
 # Portfolio Page
 
-The Portfolio Page settings control how your projects are listed: the card layout, the grid, the filters, the heading and pagination. They apply to the portfolio archive and to every page using the **Portfolio Page** template.
+**Portfolio Page** in the Customizer sets how your projects are listed: the cards, the grid, the filters, the heading and the pagination. It applies to the portfolio archive and to every page that lists projects, unless that page changes a setting for itself (see [Creating a Portfolio Page](creating-a-portfolio-page.md)).
 
-To open them, go to **Appearance** -> **Customize** -> **Content** -> **Portfolio** -> **Portfolio Page**. The screen has a **General** tab and a **Style** tab.
+Go to **Appearance** -> **Customize** -> **Portfolio** -> **Portfolio Page**. The screen has a **General** and a **Style** tab. Where a toggle has an arrow beside it, the arrow opens that feature's own settings. Nothing goes live until you click **Publish**, so try things.
 
-<figure><img src="../../.gitbook/assets/portfolio-page-general-tab.png" alt="The Customizer on Portfolio Page, General tab, with the portfolio preview beside it"><figcaption><p>Content -> Portfolio -> Portfolio Page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/portfolio-page-general-tab.png" alt="The Customizer on Portfolio Page, General tab, with the portfolio preview beside it"><figcaption><p>Portfolio -> Portfolio Page</p></figcaption></figure>
 
-{% hint style="info" %}
-A post type you added under **Portfolio Post Types** has its own copy of these settings, in a Customizer section named after it. See [Portfolio Post Types](portfolio-post-types.md).
-{% endhint %}
-
-***
+A post type you added under [Portfolio Post Types](portfolio-post-types.md) has its own copy of these settings, in a Customizer section named after it.
 
 ### Layout
 
-Choose how each project card shows its title:
+How each card shows the project's title:
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Layout.jpg" alt="" width="325"><figcaption></figcaption></figure>
 
@@ -36,15 +32,13 @@ The title and subtitle show on top of the image when the visitor hovers over it.
 {% endtab %}
 {% endtabs %}
 
-***
-
 ### Grid Options
 
 <figure><img src="../../.gitbook/assets/portfolio-page-grid-options.png" alt="The Grid Options group of Portfolio Page, with Items per Page, Columns, Columns Gap and its style token toggle, and Layout Mode"><figcaption><p>Portfolio Page -> Grid Options</p></figcaption></figure>
 
 * **Items per Page:** How many projects load per page. It starts at 12. Set it to `-1` to show all projects.
 * **Columns:** Projects per row, set per device. It starts at 4 on desktop, 2 on tablet and 1 on mobile.
-* **Columns Gap:** The space between projects, per device. It starts at 30px. You can also pick a style token with the toggle beside the label.
+* **Columns Gap:** The space between projects, per device. It starts at 30px. The toggle beside the label makes it follow a [style token](../../styling/style-tokens/README.md) instead.
 * **Layout Mode:** **Masonry** or **Fit Rows**.
 
 {% tabs %}
@@ -61,23 +55,21 @@ Projects line up in rows, and each row starts below the tallest card of the row 
 {% endtab %}
 {% endtabs %}
 
-***
-
 ### Card Options
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options.jpg" alt="" width="336"><figcaption></figcaption></figure>
 
 #### Featured Image
 
-Opens the image settings of the card. This screen has its own **General** and **Style** tabs.
+The card's image and its hover layer, on a screen with its own **General** and **Style** tabs.
 
 {% tabs %}
 {% tab title="General" %}
 <figure><img src="../../.gitbook/assets/portfolio-page-featured-image-general.png" alt="Portfolio Page -> Featured Image on the General tab, with Hover Overlay, Offset and its style token toggle, Icon, Eye Icon, Image Size and Aspect Ratio"><figcaption><p>Portfolio Page -> Featured Image -> General</p></figcaption></figure>
 
-* **Hover Overlay:** Turns the colored layer shown on hover on or off.
+* **Hover Overlay:** The colored layer shown on hover. On by default. On layout **Type 2** the title, the subtitle and the like button sit on this layer, so turning it off leaves the image alone on the card.
 * **Offset:** The distance between the overlay and the edges of the image, per device. It can take a style token.
-* **Icon:** The icon in the middle of the overlay: **None**, **Eye Icon** or **Custom Icon**. Shown for layout **Type 1**.
+* **Icon:** The icon in the middle of the overlay: **None**, **Eye Icon** (the default) or **Custom Icon**. Shown for layout **Type 1**.
 * **Eye Icon:** **Static** or **Animated**, when Icon is **Eye Icon**.
 * **Custom Icon** and **Icon Width:** Your own image and its width, when Icon is **Custom Icon**.
 
@@ -101,19 +93,23 @@ Opens the image settings of the card. This screen has its own **General** and **
 {% endtab %}
 {% endtabs %}
 
-***
-
 #### Like Feature
 
-When on, each card shows a like button with its count, and visitors can like a project. It's on by default.
+Lets visitors like a project. On by default. The like button, with its count, shows in three places:
 
-Click the arrow beside the toggle to choose the **Icon**: **Heart**, **Thumb** or **Star**.
+* On the cards of layout **Type 2**. A **Type 1** card has no like button.
+* On the project's page, beside the share links.
+* In the lightbox, for projects of the Lightbox item type.
+
+The arrow opens the **Icon**: **Heart**, **Thumb** or **Star**.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Like Icon.jpg" alt="" width="327"><figcaption></figcaption></figure>
 
-Likes are a Kalium feature shared with other post types. See [Post Likes](../custom-post-types/post-likes.md).
+{% hint style="warning" %}
+Screenshot needed: open a portfolio listing on the site with Layout set to Type 2 and Like Feature on, and hover a card. Show: one card with its overlay, title, subtitle and the like button with its count. Crop to two or three cards. Caption: "The like button on a Type 2 card".
+{% endhint %}
 
-***
+Other post types can have likes too. See [Post Likes](../post-features/post-likes.md).
 
 #### Subtitle
 
@@ -128,8 +124,6 @@ Shows a line of text under the title of each card. It's on by default.
   * Subtitle (the project's own **Sub Title** field)
 * **Separator:** The text between categories or tags. It isn't used when Subtitle Content is **Subtitle**.
 
-***
-
 #### Reveal Effect
 
 The animation projects play as they scroll into view:
@@ -141,23 +135,17 @@ The animation projects play as they scroll into view:
 
 Each animation also has a **(one by one)** variant, which animates the projects in sequence instead of together.
 
-***
-
 #### Content Alignment
 
 Where the title and subtitle sit on the image: **Top Left**, **Top Right**, **Center**, **Bottom Left** (the default) or **Bottom Right**. Shown for layout **Type 2**.
-
-***
 
 ### Page Elements
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Page Elements.jpg" alt="" width="329"><figcaption></figcaption></figure>
 
-***
-
 #### Title & Description
 
-The heading above the projects. Turn it off to hide it. Click the arrow beside the toggle for its settings, on a **General** and a **Style** tab.
+The heading above the projects. On by default. Its settings are on a **General** and a **Style** tab.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Title and Description View.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -177,11 +165,9 @@ On the **General** tab:
 
 On the **Style** tab, **Typography** -> **Title** sets the heading's font, per device.
 
-***
-
 #### Filters
 
-Filter links above the grid let visitors narrow the projects by category or tag. The grid rearranges in place, and the address bar can follow the selection (see [Link Format](#link-format)).
+Filter links above the grid let visitors narrow the projects by category or tag, and the grid rearranges in place. **Filters** is a toggle, on by default, and its arrow opens the settings below.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Filters.jpg" alt="" width="321"><figcaption></figcaption></figure>
 
@@ -189,7 +175,7 @@ Filter links above the grid let visitors narrow the projects by category or tag.
 
 #### Show All
 
-Adds a link before the filter terms that clears the selection. With two filter rows, it clears that row only. **Show All Text** sets its text, "All" by default.
+Adds a link before the filter terms that clears the selection. On by default. With two filter rows, it clears that row only. **Show All Text** sets its text, "All" by default.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Filters - Reset.jpg" alt="" width="326"><figcaption></figcaption></figure>
 
@@ -220,9 +206,11 @@ Changes the heading when a visitor picks a filter. Shown while **Title & Descrip
 
 How filter selections show in the browser's address bar:
 
-* **None:** The address doesn't change.
+* **None:** The address doesn't change. This is the default.
 * **Hash (appended in the end of URL):** Adds the selection to the end of the address after a `#`.
 * **Absolute Link:** Changes the address to the term's archive link.
+
+With either of the last two, a visitor can copy the address and share the filtered list.
 
 #### Default Category and Default Tag
 
@@ -234,26 +222,18 @@ The term selected when the page loads. Each taxonomy you tick under **Filters** 
 
 Text shown before a row of filters. Leave it empty to show no label. Each taxonomy has its own.
 
-***
-
 #### Full Width Container
 
 Stretches the portfolio across the whole width of the window instead of the site's container.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Full Width Container.jpg" alt=""><figcaption><p>Full width portfolio container</p></figcaption></figure>
 
-Click the arrow beside the toggle for two more settings:
+The arrow opens two more settings:
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Full Width Container - Options.jpg" alt="" width="324"><figcaption></figcaption></figure>
 
 * **Portfolio Heading:** **Container** keeps the heading at the normal width. **Full Width** stretches it too.
 * **Stretch Items to the Edge:** Takes the side spacing off, so the projects touch the window edges. Set per device.
-
-{% hint style="info" %}
-If a setting here has no effect, the page may use the **Portfolio Page** template or a page builder element, which have their own options. See [Creating a Portfolio Page](creating-a-portfolio-page.md).
-{% endhint %}
-
-***
 
 #### Pagination
 
@@ -294,11 +274,9 @@ Where the pagination sits, for both types:
 * **Right**
 * **Space Between**: Spreads the links across the row. Shown for **Numbers** with a Display Type that includes Previous/Next.
 
-***
-
 #### Lightbox Type
 
-Settings for projects that use the [Lightbox](creating-a-portfolio-item/lightbox.md) item type, which open in a lightbox from the grid.
+Settings for projects of the [Lightbox](creating-a-portfolio-item/item-types.md#lightbox) item type, which open in a lightbox from the grid.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Lightbox Type.jpg" alt="" width="323"><figcaption></figcaption></figure>
 
@@ -307,8 +285,6 @@ Settings for projects that use the [Lightbox](creating-a-portfolio-item/lightbox
   * **None:** The address doesn't change.
   * **Hash (appended in the end of URL):** Adds the project to the end of the address after a `#`. This is the default.
   * **Absolute Link:** Changes the address to the project's own link.
-
-***
 
 ### Style tab
 
@@ -320,4 +296,10 @@ The **Style** tab of Portfolio Page holds **Typography** for three parts of the 
 
 <figure><img src="../../.gitbook/assets/portfolio-page-style-tab.png" alt="Portfolio Page on the Style tab, showing Typography with Filters, Card Title and Card Subtitle"><figcaption><p>Portfolio Page -> Style</p></figcaption></figure>
 
-These settings apply to this post type's portfolios only. See [Typography](../../styling/typography.md) for the site-wide fonts.
+These fonts apply to this post type's listings only. The site-wide fonts are in [Typography](../../styling/typography.md).
+
+Next, the pages your cards lead to:
+
+{% content-ref url="project-page.md" %}
+[project-page.md](project-page.md)
+{% endcontent-ref %}

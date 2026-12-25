@@ -7,11 +7,9 @@ description: >-
 
 # Image Placeholder
 
-Kalium wraps images in a placeholder that shows until the image loads. This page covers the placeholder's three types, its background choices, including **Blurred Preview**, and how to use your own icon.
+Kalium wraps images in a placeholder that shows until the image loads. It can be a plain color, a loading animation or your own icon, over a background you choose.
 
-The settings are in **Appearance** -> **Customize** -> **General** -> **Image Placeholder**. While this section is open, the preview holds every placeholder in its loading state, so you can see your changes. Most of them update without a reload.
-
-***
+The settings are in **Appearance** -> **Customize** -> **General** -> **Image Placeholder**. While this section is open, the preview holds every placeholder in its loading state, so try the choices and watch them change.
 
 ### Type
 
@@ -29,8 +27,6 @@ The **General** tab starts with **Type**. **Plain Color** is the default.
 * **Padding**: the space between the indicator and the placeholder's edge. It shows once **Alignment** is anything but centered.
 * **Animation Icon Size**: the indicator's size, 35px by default.
 
-***
-
 ### Background
 
 The **Style** tab's **Background** dropdown sets what fills the placeholder:
@@ -38,6 +34,10 @@ The **Style** tab's **Background** dropdown sets what fills the placeholder:
 * **Custom**: the **Custom Background** below. This is the default.
 * **Dominant Color**: each image's own main color, softened. See [Dominant Color](#dominant-color).
 * **Blurred Preview**: a blurred copy of the image, over the **Custom Background**, until the image fades in.
+
+{% hint style="warning" %}
+Screenshot needed: with the Image Placeholder section open so placeholders hold their loading state, capture the same row of product images three times, with Background on Custom, Dominant Color and Blurred Preview, and compose them into one image. Show: the three rows, labeled. Crop out the Customizer. Caption: "Custom, Dominant Color and Blurred Preview".
+{% endhint %}
 
 **Custom Background** shows for **Custom** and **Blurred Preview**. It takes a color, a gradient or an image. It starts on the **Borders** color of **Styling** -> **Colors**.
 
@@ -63,8 +63,6 @@ Kalium makes a tiny preview of each image and blurs it in the browser. It adds a
 
 <figure><img src="../.gitbook/assets/image-placeholder-blurred-preview.png" alt="The Image Placeholder Style tab with Background set to Blurred Preview and the Custom Background setting"><figcaption><p>General -> Image Placeholder -> Style</p></figcaption></figure>
 
-***
-
 ### Use your own icon
 
 1. Go to **Appearance** -> **Customize** -> **General** -> **Image Placeholder**.
@@ -73,3 +71,5 @@ Kalium makes a tiny preview of each image and blurs it in the browser. It adds a
 4. Set **Alignment**.
 5. Set **Animation Icon Size**.
 6. Click **Publish**.
+
+If images load slowly or look soft once they appear, see [Image Problems](../troubleshooting/image-problems.md).

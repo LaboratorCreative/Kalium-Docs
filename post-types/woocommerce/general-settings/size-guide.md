@@ -6,30 +6,19 @@ description: >-
 
 # Size Guide
 
-Kalium has size guides of its own, with no plugin. A **Size Guide** link on a product's page opens a chart you write, in a popup or an off-canvas panel. One guide can serve a whole category, so you don't add a chart to each product. This page covers turning them on, making a guide and picking its products, the Customizer's **Size Guide** options, and the places the link can show: above **Add to Cart**, beside the sizes or among the product's tabs.
+A **Size Guide** link on a product's page opens a chart you write, in a popup or an off-canvas panel. One guide can serve a whole category, so you don't add a chart to each product.
 
 <figure><img src="../../../.gitbook/assets/size-guide-popup.png" alt="A popup titled Size Guide over a T-shirt's page: a table with the chest, length and sleeve of sizes S to XXL in centimeters and inches, then How to measure, with a drawing of a T-shirt marked A, B and C and a line about each measurement"><figcaption><p>A T-shirt's size guide in a popup</p></figcaption></figure>
 
-***
-
 ### Turn on size guides
 
-Size guides are off by default.
+Turn on **Size Guide** in **Kalium** -> **Settings** -> **Shop** (see [Turn shop features on](README.md#turn-shop-features-on)). A guide is a template part, so **Template Parts** has to be on too, in **Kalium** -> **Settings** -> **Template Parts**.
 
-1. Go to **Kalium** -> **Settings** -> **Shop**.
-2. Turn on **Size Guide**.
-
-The **Shop** section shows while WooCommerce is active, and saves as soon as you change it.
-
-<figure><img src="../../../.gitbook/assets/size-guide-settings.png" alt="The Shop settings with the Wishlist and Compare switches off and the Swatches and Size Guide switches on"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
-
-With **Size Guide** off, no product shows its guide. Your guides stay in **Kalium** -> **Template Parts**, where their location reads **Size Guide (Disabled)**, and you can still edit them. The Customizer's **Size Guide** section asks you to turn it on, and the **Size Guide** element and tab are grayed out in the builder.
-
-***
+With **Size Guide** off, no product shows its guide. Your guides stay in **Kalium** -> **Template Parts**, where their location reads **Size Guide (Disabled)**, and you can still edit them.
 
 ### Make a size guide
 
-A size guide is a Section, one of Kalium's [Template Parts](../../../template-parts/what-are-template-parts.md). A product shows the link once a published guide matches it, and a product without a guide shows nothing.
+A size guide is a Section, one of Kalium's [Template Parts](../../../template-parts/what-are-template-parts.md). A product shows the link once a published guide matches it.
 
 {% stepper %}
 {% step %}
@@ -45,22 +34,26 @@ The editor opens in a new tab, with the guide already placed at **Size Guide**.
 #### Write it
 
 1. Enter a title, such as *T-Shirt Size Guide*. It's only for you: the heading visitors see is the Customizer's **Title**.
-2. Add a **Table** block with a row for each size, and put the sizes in the first column. For a row of headings, turn on **Header section** in the block's settings.
-3. Type the measurements. Kalium doesn't calculate or convert them: visitors see what you type.
+2. Add a **Table** block with a row for each size you sell, named as in the product's options, and put the sizes in the first column. For a row of headings, turn on **Header section** in the block's settings.
+3. Type the measurements, and say whether they're the body's or the product's own. Kalium doesn't calculate or convert them: visitors see what you type.
 4. Add any text and images, such as a drawing that shows how to measure.
+
+Use a real table rather than a picture of one. Its text stays readable on a phone, and screen readers can read it out.
 {% endstep %}
 
 {% step %}
 #### Pick its products
 
-For every product, skip this step: a guide without conditions shows on every product no other guide matches.
+A guide without conditions shows on every product no other guide matches. To show it on some products only:
 
 1. Click the Kalium icon at the top right of the editor. The **Section Settings** sidebar opens.
 2. Under **Display Conditions**, click **Add Condition**.
-3. Set the condition for the products the guide is for:
-   * **A category's products:** **Current Post** -> **Has** -> **Term** -> **Product categories**, then the categories. Their subcategories count too.
-   * **A brand's or a tag's products:** the same, with **Product brands** or **Product tags**.
-   * **Products you choose:** **Singular Content** -> **Is** -> **Custom Post Type Single** -> **Products**, then the products.
+3. Set the condition:
+
+| Products | Condition |
+| --- | --- |
+| A category's, a tag's or a brand's | **Current Product** -> **Has** -> **Category**, **Tag** or **Brand**. Subcategories count too |
+| Products you choose | **Singular Content** -> **Is** -> **Custom Post Type Single** -> **Products**, then the products |
 {% endstep %}
 
 {% step %}
@@ -76,20 +69,7 @@ Click **Publish**. The products' pages now show the **Size Guide** link above **
 For a category's products, don't pick **WooCommerce** -> **Product Category Archive**. That's the page that lists the category, so the guide would show on none of its products.
 {% endhint %}
 
-Your guides are in **Kalium** -> **Template Parts**, on the **Sections** tab. Any section becomes a size guide once its **Location**, under **Placement**, is **Size Guide** in the **WooCommerce - Single** group. You can also build one with Elementor or WPBakery, as any section. See [Creating a Section](../../../template-parts/creating-template-parts/creating-a-section/README.md).
-
-***
-
-### What a good size guide holds
-
-* **One guide for each kind of product.** T-shirts, pants and shoes aren't measured the same way.
-* **Every size you sell**, named as in the product's options.
-* **The measurements that decide the fit**, such as the chest and length of a T-shirt. Say whether they're the body's or the product's own, since the two differ.
-* **Both centimeters and inches**, if you sell abroad.
-* **How to measure**, with a line about each measurement and a drawing.
-* **A real table, not a picture of one.** Its text stays readable on a phone, and screen readers can read it out.
-
-***
+Your guides are in **Kalium** -> **Template Parts**, on the **Sections** tab. Any section becomes a size guide once its **Location**, under **Placement**, is **Size Guide** in the **WooCommerce - Single** group, so you can also build one with Elementor or WPBakery. See [Creating a Section](../../../template-parts/creating-template-parts/creating-a-section/README.md), and [Display Conditions](../../../builder/display-conditions.md) for building a rule.
 
 ### One guide for a category, another for the rest
 
@@ -97,18 +77,12 @@ A product shows one guide. A guide whose conditions match the product comes befo
 
 | Guide | Condition |
 | --- | --- |
-| Shoes | **Current Post** -> **Has** -> **Term** -> **Product categories** -> *Shoes* |
+| Shoes | **Current Product** -> **Has** -> **Category** -> *Shoes* |
 | Every other product | None |
 
-When the conditions of several guides match, the one with the lowest **Priority** shows, and of two with the same number, the newest. The same goes for several guides without conditions. **Priority** is beside the guide's **Location**, under **Placement** in its **Section Settings**. A new guide starts at 10.
+When the conditions of several guides match, the one with the lowest **Priority** shows, and of two with the same number, the newest. The same goes for several guides without conditions. **Priority** is beside the guide's **Location**, and a new guide starts at 10.
 
-To leave some products without a guide, such as gift cards, give the guide for the rest a condition: **Current Post** -> **Has Not** -> **Term** -> **Product categories** -> *Gift Cards*. It then matches the shoes too, so set its **Priority** to 20, and they keep their own guide.
-
-{% content-ref url="../../../template-parts/settings/display-conditions.md" %}
-[display-conditions.md](../../../template-parts/settings/display-conditions.md)
-{% endcontent-ref %}
-
-***
+To leave some products without a guide, such as gift cards, give the guide for the rest a condition: **Current Product** -> **Has Not** -> **Category** -> *Gift Cards*. It then matches the shoes too, so set its **Priority** to 20, and they keep their own guide.
 
 ### Customizer options
 
@@ -128,14 +102,14 @@ Go to **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**
 {% tab title="Style" %}
 <figure><img src="../../../.gitbook/assets/size-guide-customizer-style.png" alt="The Size Guide section's Style tab with Off-Canvas picked: Separators, Background, Titles and Text on the site's own colors, then Padding, Border, Border Radius, Box Shadow and Offset, all empty"><figcaption><p>WooCommerce -> General Settings -> Size Guide -> Style</p></figcaption></figure>
 
-The same options as the [Mini Cart](mini-cart.md#style)'s, in the same order. All but **Offset** style the popup and the panel alike.
+All but **Offset** style the popup and the panel alike.
 
 * **Separators**: the color of the line under the title. It starts on the site's **Borders** color.
 * **Background**, **Titles** and **Text**: the guide's colors. They start on the site's own.
 * **Padding** (per device): the space around the title and around the guide. The **M** Spacing token, 20px, when empty.
-* **Border** (per device): a line around the guide, with its style, width and color. None when empty.
+* **Border** (per device): a line around the guide. None when empty.
 * **Border Radius** (per device): rounds the guide's corners. They're square when empty.
-* **Box Shadow**: a shadow around the guide. None when empty.
+* **Box Shadow**: none when empty.
 * **Offset** (per device), for **Off-Canvas**: the gap between the panel and the edges of the screen, **Vertical** and **Horizontal**. The popup keeps its own 30px.
 
 On phones the guide fills the screen, so **Offset** and **Border Radius** don't apply there.
@@ -144,15 +118,21 @@ On phones the guide fills the screen, so **Offset** and **Border Radius** don't 
 
 <figure><img src="../../../.gitbook/assets/size-guide-off-canvas.png" alt="The same size guide in a panel along the right side of the T-shirt's page, with the table, the drawing and the lines on how to measure"><figcaption><p>Open In set to Off-Canvas</p></figcaption></figure>
 
-***
+Visitors close the guide with its close button, a click outside it or Escape. A **Table** block wider than the guide scrolls sideways with its first column in view, which is why the sizes go there.
 
 ### Where the link shows
 
+The link shows on a product's own page only, in one of three places. **Catalog Mode** keeps it.
+
 #### On the product page
 
-The link is the **Size Guide** element of the product page's layout. All four templates hold it, between **Product Price** and **Add to Cart**, and so does the layout of a site updated from Kalium 4. Its options set the text, the ruler icon and whether it's a link or a button. See [Product Page](../product-page.md#size-guide).
+The link is the **Size Guide** element of the product page's layout. All four templates hold it, between **Product Price** and **Add to Cart**. Its options:
 
-**Catalog Mode** keeps the link.
+* **Label**: the link's text. When empty, the Customizer's **Title**.
+* **Icon**: a ruler before the text. On by default.
+* **Display**: **Link** (the default) or **Button**. For a button, **Size**, **Border**, **Box Shadow** and **Effects** on the **Advanced** tab change the button itself, so a **Width** of 100% makes it fill its row.
+
+A product without a guide shows nothing there.
 
 #### Beside the sizes
 
@@ -160,8 +140,7 @@ To show the link beside the sizes a customer picks from, set the Customizer's **
 
 <div><figure><img src="../../../.gitbook/assets/size-guide-product-page.png" alt="A T-shirt's summary with the Size Guide link on its own line, between the price and the sizes S to XXL"><figcaption><p>Attribute set to None</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/size-guide-attribute.png" alt="The same summary with the Size Guide link at the end of the row of sizes"><figcaption><p>Attribute set to Size</p></figcaption></figure></div>
 
-* **The list holds the attributes of Products -> Attributes.** One added on a product itself isn't in it.
-* **Products without that option show the link where the Size Guide element is.** So does every product in **Catalog Mode**, which hides the options.
+The list holds the attributes of **Products** -> **Attributes**, not one added on a product itself. A product whose variations don't use that attribute shows the link where the **Size Guide** element is, and so does every product in **Catalog Mode**, which hides the options.
 
 #### Among the product's tabs
 
@@ -180,87 +159,12 @@ A click on the tab opens the guide in its popup or panel, and the tab that was o
 
 The tab's **Title** is its label, the Customizer's **Title** when empty. A product without a guide has no such tab. To keep the tab alone, hide the **Size Guide** element.
 
-***
-
-### How the guide opens
-
-* **On phones**, the popup and the panel fill the screen.
-* **To close it**, visitors click its close button or outside it, or press Escape.
-* **A Table block wider than the guide scrolls sideways**, and its first column stays in view, so keep the sizes there. With a table of another kind, the whole guide scrolls sideways.
-* **Its images and embedded videos load when it opens**, not with the page.
-
-The link shows on a product's own page only, not on product cards or on a product shown inside another page.
-
-***
-
 ### Translating a size guide
 
-* **The guide** is a Section, so WPML offers it for translation with your other content.
-* **The Customizer's Title** prints in the site's language while it's empty. A title you typed is translated in WPML's **String Translation**.
-* **The element's Label and the tab's Title** are builder text. See [Translating header, footer and layout text](../../../translation/translating-with-wpml.md#translating-header-footer-and-layout-text).
-
-***
+The guide is a Section, so WPML offers it for translation with your other content. The Customizer's **Title** prints in the site's language while it's empty, and a title you typed is translated in WPML's **String Translation**. The element's **Label** and the tab's **Title** are builder text: see [Translating Builder Text](../../../translation/translating-builder-text.md).
 
 ### Size guide plugins
 
-Kalium doesn't read the charts of other plugins. The createIT Size Guide plugin keeps working and shows its own link. To keep it, leave **Size Guide** off in **Kalium** -> **Settings** -> **Shop**, so products don't show two. To move to Kalium's guides, turn **Size Guide** on, make the plugin's charts as guides, then deactivate the plugin.
+Kalium doesn't read the charts of other plugins. To keep a size guide plugin, leave **Size Guide** off, so products don't show two links. To move to Kalium's guides, turn **Size Guide** on, make the plugin's charts as guides, then deactivate the plugin.
 
-***
-
-### Common questions
-
-<details>
-
-<summary>The Size Guide element is grayed out in the builder.</summary>
-
-**Size Guide** is off in **Kalium** -> **Settings** -> **Shop**.
-
-</details>
-
-<details>
-
-<summary>Does Kalium calculate the sizes?</summary>
-
-No. The guide shows what you type. Kalium doesn't work out sizes, turn centimeters into inches or read a product's dimensions.
-
-</details>
-
-<details>
-
-<summary>A product doesn't show the link.</summary>
-
-**Size Guide** is off in **Kalium** -> **Settings** -> **Shop**, no published guide matches the product, or its layout holds neither the **Size Guide** element nor its tab. See [The size guide's link doesn't show](../../../troubleshooting/shop-problems.md#the-size-guides-link-doesnt-show) for what to check, in order.
-
-</details>
-
-<details>
-
-<summary>I made a guide for a category, and none of its products show it.</summary>
-
-Its condition is **WooCommerce** -> **Product Category Archive**, the page that lists the category. Set it to **Current Post** -> **Has** -> **Term** -> **Product categories** instead.
-
-</details>
-
-<details>
-
-<summary>A product shows the wrong guide.</summary>
-
-Several guides match it, and the one with the lowest **Priority** shows. Remove the conditions of the guide for the rest, or give the guide you want a lower number than the others. See [One guide for a category, another for the rest](#one-guide-for-a-category-another-for-the-rest).
-
-</details>
-
-<details>
-
-<summary>Attribute is set to Size, and a product still shows the link above its options.</summary>
-
-Its variations don't use that attribute. In the product's **Product data** -> **Attributes**, the attribute has to come from **Products** -> **Attributes** and have **Used for variations** checked.
-
-</details>
-
-{% content-ref url="../product-page.md" %}
-[product-page.md](../product-page.md)
-{% endcontent-ref %}
-
-{% content-ref url="../../../template-parts/settings/placement.md" %}
-[placement.md](../../../template-parts/settings/placement.md)
-{% endcontent-ref %}
+Next, [Product Videos](product-videos.md) puts videos in a product's gallery, next to its images.

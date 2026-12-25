@@ -4,9 +4,13 @@ description: The button that returns visitors to the top of a long page.
 
 # Scroll to Top
 
-The **Scroll to Top** button takes visitors back to the top of a page with one click. This page covers turning it on, when it appears, and its icon and style.
+The **Scroll to Top** button takes visitors back to the top of a page with one click.
 
-To show it on your site:
+{% hint style="warning" %}
+Screenshot needed: a page of the site scrolled down to the footer, with the Scroll to Top button showing at the bottom right. Show: the button and enough of the footer to place it. Crop out the rest of the page. Caption: "The Scroll to Top button".
+{% endhint %}
+
+### Turn it on
 
 1. Go to **Appearance** -> **Customize** -> **General**.
 2. Turn on **Scroll to Top**.
@@ -17,8 +21,6 @@ To show it on your site:
 
 Once it's on, the button shows across the whole site whenever its trigger is met.
 
-***
-
 ### Trigger
 
 Two settings decide when it appears:
@@ -28,27 +30,19 @@ Two settings decide when it appears:
 
 <figure><img src="../.gitbook/assets/Scroll to Top Trigger.jpg" alt="" width="327"><figcaption><p>When to show the <strong>Scroll to Top</strong> button</p></figcaption></figure>
 
-***
-
 ### Position and icon
 
 * **Position**: **Bottom Right** (the default), **Bottom Left**, **Bottom Center**, **Top Right**, **Top Left** or **Top Center**.
 * **Icon**: opens the icon picker. It starts on an up arrow. Pick any icon, or **Custom** for an SVG from your Media Library.
 * **Visible On**, in the **Responsive** section: **Desktop**, **Tablet** and **Mobile**, all on by default.
 
-***
-
 ### Style
 
 The **Style** tab groups the button's look into four sections:
 
 * **Color**: **Icon** and **Background**, each with a **Normal** and a **Hover** color.
-* **Size & Spacing** (per device): **Size** of the button, 40px by default. **Icon Size**, **Auto** by default, which is 45% of the button. **Spacing**, the distance from the edges of the screen, which starts on the **M** spacing token.
+* **Size & Spacing** (per device): **Size** of the button, 40px by default. **Icon Size**, **Auto** by default, which is 45% of the button. **Spacing**, the distance from the edges of the screen, which starts on the **M** spacing [style token](../styling/style-tokens/README.md).
 * **Border**: **Border** and **Border Radius**. The radius starts on the **Circle** token, 50%, so the button is round.
 * **Box Shadow**: **Normal** and **Hover**. A **Normal** shadow stays on hover until **Hover** sets its own.
 
 <figure><img src="../.gitbook/assets/scroll-to-top-style-tab.png" alt="The Scroll to Top Style tab with the Color, Size & Spacing, Border and Box Shadow sections"><figcaption><p>General -> Scroll to Top -> Style</p></figcaption></figure>
-
-{% content-ref url="../styling/style-tokens/README.md" %}
-[README.md](../styling/style-tokens/README.md)
-{% endcontent-ref %}

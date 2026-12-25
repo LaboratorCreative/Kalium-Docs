@@ -1,67 +1,53 @@
 ---
-description: Translate the theme from inside WordPress, with no external tools.
+description: >-
+  Translate Kalium's wording, or change it, from the WordPress dashboard with
+  the Loco Translate plugin.
 ---
 
 # Translating with Loco Translate
 
-Loco Translate is a WordPress plugin for translating themes and plugins, Kalium included. It manages translation files from your WordPress dashboard, with no external software.
-
-{% embed url="https://wordpress.org/plugins/loco-translate/" %}
-
-### Why Use Loco Translate?
-
-Not every language is pre-translated in the theme. If your language isn't included, or you want to customize certain text strings, Loco Translate lets you create and manage these translations.
-
-### Installing Loco Translate
+[Loco Translate](https://wordpress.org/plugins/loco-translate/) is a free plugin that edits a theme's translation from the WordPress dashboard. Use it to translate Kalium into a language it doesn't have yet, or to change a few words in a translation it does have.
 
 <figure><img src="../.gitbook/assets/loco-translate.jpg" alt=""><figcaption></figcaption></figure>
 
-Install the Loco Translate plugin:
+### Install the plugin
 
-1. Navigate to **Plugins** -> **Add New Plugin** in your WordPress dashboard.
+1. Go to **Plugins** -> **Add New Plugin**.
 2. Search for **Loco Translate**.
-3. Click **Install Now**, then **Activate** the plugin.
+3. Click **Install Now**, then **Activate**.
 
-Once installed, Loco Translate will appear in your WordPress dashboard menu.
-
-### Translating Kalium Strings
+### Translate Kalium
 
 1. Go to **Loco Translate** -> **Themes**.
-2. Select **Kalium** from the list of themes.
-3. If your desired language is not listed, click on **New Language**.
-   * Choose the language you want to translate Kalium into.
-   * Select the **location** where the translation file will be saved.
-   * Click **Start Translating**.
-4. You'll see a list of text strings used in Kalium. Click on any string to translate it.
-   * Enter the translation in the text box below.
-   * Save your progress frequently by clicking the **Save** button.
+2. Click **Kalium**.
+3. Click **New language**.
+4. Choose your language.
+5. For the location, pick **Custom**.
+6. Click **Start translating**.
+7. Click a text in the list and type its translation in the box below it.
+8. Click **Save**.
 
 {% hint style="warning" %}
-Don't pick the theme's own `languages` folder: a theme update replaces it.
+Screenshot needed: Loco Translate -> Themes -> Kalium -> New language, with a language chosen and the Custom location selected. Show: the language field, the three location choices and the Start translating button. Crop out the WordPress admin menu. Caption: "Pick the Custom location".
 {% endhint %}
 
-### Saving and Applying Translations
+Loco Translate writes the `.po` and `.mo` files when you save. You don't have to translate every text: the ones you skip stay as they were.
 
-Once you've finished translating:
+**Custom** is the one location nothing overwrites. **System** is the folder Kalium's own translation updates install into, so an update can replace your work there, and **Author** is the theme's folder, which every theme update replaces.
 
-1. Click the **Save** button to store your translations.
-2. Loco Translate will automatically generate and save the necessary `.po` and `.mo` files needed to display your translations on the site.
+### Change a translation Kalium already has
 
-### Updating Translations
+Follow the same steps, and choose the language your site runs in. In the **Custom** file, translate only the texts you want to change. Loco Translate loads your file first, and the rest keeps coming from Kalium's translation.
 
-If you update Kalium or any of its plugins, some new strings may need translation. To update your translations:
+### After a Kalium update
 
-1. Go to **Loco Translate** -> **Themes**.
-2. Select **Kalium**.
-3. Choose the language you've been working on.
-4. Click **Sync** to pull in any new strings that require translation.
-5. Translate the new strings and save your work.
+A new version of Kalium can add texts. To pick them up:
 
-### Managing and Exporting Translation Files
+1. Go to **Loco Translate** -> **Themes** -> **Kalium**.
+2. Click your language.
+3. Click **Sync**.
+4. Translate the new texts and click **Save**.
 
-If you want to share your translations or move them to another site:
+### What Loco Translate doesn't cover
 
-1. Go to **Loco Translate** -> **Themes**.
-2. Select **Kalium**.
-3. Choose the language you've been working on.
-4. On the top right area click on the :arrow\_down: **PO** or **ZIP** button to download the files.
+Loco Translate edits Kalium's own wording. Text you typed into the builder, such as a header button's label, isn't in its list: change it where you typed it. On a site in several languages, see [Translating Builder Text](translating-builder-text.md).

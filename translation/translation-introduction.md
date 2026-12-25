@@ -1,81 +1,44 @@
 ---
-description: How Kalium handles translation, and which tool suits your site.
+description: >-
+  Install Kalium's translation for your language, then pick the tool for a
+  site in one language or in several.
 ---
 
-# Translation introduction
+# Translating Your Site
 
-This page covers the languages Kalium ships translations for, how to install them, and which tool to use to translate a single-language site or run a multilingual one.
+A Kalium site has two kinds of text. The theme's own wording, such as *Read more* or *Add to cart*, comes from a translation file. What you type yourself, in pages, posts and the builder, is yours to write or translate.
 
-Every text Kalium prints can be translated, and the theme works with any language WordPress supports.
+### Install Kalium's translation
 
-### Available Languages
+Kalium's translations come from its own server, through the button WordPress uses for its own:
 
-Kalium has translations for 30 languages, downloaded from Kalium's translation server:
-
-| :flag\_de: German       | :flag\_at: German _(AT)_ | :flag\_ch: German _(CH)_     |
-| ----------------------- | ------------------------ | ---------------------------- |
-| :flag\_fr: French       | :flag\_es: Spanish       | :flag\_al: Albanian          |
-| :flag\_it: Italian      | :flag\_nl: Dutch         | :flag\_be: Dutch _(BE)_      |
-| :flag\_cn: Chinese (CN) | :flag\_jp: Japanese      | :flag\_kr: Korean            |
-| :flag\_se: Swedish      | :flag\_gr: Greek         | :flag\_ru: Russian           |
-| :flag\_pl: Polish       | :flag\_lt: Lithuanian    | :flag\_bg: Bulgarian         |
-| :flag\_si: Slovenian    | :flag\_pt: Portuguese    | :flag\_br: Portuguese _(BR)_ |
-| :flag\_no: Norwegian    | :flag\_tr: Turkish       | :flag\_cz: Czech             |
-| :flag\_fi: Finnish      | :flag\_sk: Slovak        | :flag\_ro: Romanian          |
-| :flag\_hu: Hungarian    | :flag\_dk: Danish        | :flag\_ua: Ukrainian         |
-
-The current list, with how much of each language is translated, is on the [Kalium Translation Portal](https://translate.kaliumtheme.com/projects/kalium/). For any other language, translate the theme yourself with one of the tools below.
-
-To switch to one of the available languages:
-
-1. Go to **Settings** -> **General** in your WordPress dashboard.
-2. Change the **Site Language** to the language you want, for example Deutsch for German.
+1. Go to **Settings** -> **General**.
+2. Set **Site Language** to your language, for example *Deutsch*.
 3. Click **Save Changes**.
 4. After a few minutes, go to **Dashboard** -> **Updates**.
 5. Click **Update Translations**.
 
 <figure><img src="../.gitbook/assets/update-translations.jpg" alt=""><figcaption></figcaption></figure>
 
-The theme folder ships only the `kalium.pot` template, in `kalium/languages`. The translation for your site's language comes from Kalium's server, through the same **Update Translations** button WordPress uses for its own.
+The [Kalium Translation Portal](https://translate.kaliumtheme.com/projects/kalium/) lists the languages Kalium is translated into and how complete each one is. You can add or correct translations there, and they're reviewed before they're published. If a translation reads wrong on your site, tell [Kalium support](https://kaliumtheme.com/go/kalium-support).
 
-If you find a translation that doesn't seem accurate, report it to [Kalium support](https://kaliumtheme.com/go/kalium-support).
+### Sites in one language
 
-***
+To translate Kalium into a language it doesn't have yet, or to change its wording, use one of these:
 
-### Single Language Sites
+1. [Translating with Loco Translate](translating-with-loco-translate.md), from the WordPress dashboard. Start here.
+2. [Translating with Poedit](translating-with-poedit.md), in an app on your computer.
 
-If your site runs in one language, you only need to translate the theme's strings. Use one of these:
+Text you type into the builder, such as a button's label in the header, isn't in the translation file. On a site in one language, you type it in that language.
 
-* **WordPress plugin**: [Loco Translate](https://wordpress.org/plugins/loco-translate/) translates the strings from your WordPress dashboard. See [translating-with-loco-translate.md](translating-with-loco-translate.md "mention").
-* **App**: [Poedit](https://poedit.net/) edits the theme's `.po` files on your computer. See [translating-with-poedit.md](translating-with-poedit.md "mention").
+### Sites in several languages
 
-***
+A multilingual site needs a plugin. Kalium works with [WPML](https://kaliumtheme.com/go/wpml), [Polylang](https://wordpress.org/plugins/polylang/) and [TranslatePress](https://wordpress.org/plugins/translatepress-multilingual/). Set up the plugin and translate your pages with it, then go on with these:
 
-### Multilingual Sites
+1. [Translating with WPML](translating-with-wpml.md), if WPML is your plugin.
+2. [Translating Builder Text](translating-builder-text.md): the text in your header, footer and layouts, with any of the three.
+3. [Adding a Language Switcher](adding-a-language-switcher.md), so visitors can change language.
 
-A site in several languages needs a multilingual plugin. Kalium works with three:
+### Right-to-left languages
 
-* [**WPML**](https://kaliumtheme.com/go/wpml): a paid plugin that translates pages, posts, theme strings and more. See [translating-with-wpml.md](translating-with-wpml.md "mention").
-* [**Polylang**](https://wordpress.org/plugins/polylang/): a free plugin, with paid add-ons for more features.
-* [**TranslatePress**](https://wordpress.org/plugins/translatepress-multilingual/): translates each page as it's shown, from the page itself.
-
-With any of the three, Kalium gives you:
-
-* **The Language Switcher element**, which lists the site's languages in the header, the footer or a menu panel. See [adding-a-language-switcher.md](adding-a-language-switcher.md "mention").
-* **Translatable builder text.** The text you type into the header, the footer and the builder layouts, such as a Text element's **Content** or a Button's **Label**, can be translated:
-  * **WPML** lists it under **WPML** -> **String Translation**, in the `kalium` domain.
-  * **Polylang** lists it under **Languages** -> **Translations**, in the `kalium` group.
-  * **TranslatePress** translates it on the page, like the rest of the page's text.
-
-With WPML and Polylang, builder text is listed only after you click **Publish** in the Customizer. See [Translating header, footer and layout text](translating-with-wpml.md#translating-header-footer-and-layout-text).
-
-***
-
-### Contributing to Translations
-
-To translate Kalium into a language that isn't complete yet, or to suggest a better translation:
-
-1. Visit the [Kalium Translation Portal](https://translate.kaliumtheme.com/projects/kalium/), powered by GlotPress.
-2. Translate the theme's strings or propose changes to existing translations.
-
-Your contributions are reviewed before they're published.
+Set **Site Language** to a right-to-left language, such as Arabic or Hebrew, and Kalium's layout follows that direction. Kalium has no setting for it. If a part of your site doesn't mirror, report it to [Kalium support](https://kaliumtheme.com/go/kalium-support).

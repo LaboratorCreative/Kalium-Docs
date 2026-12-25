@@ -1,161 +1,61 @@
 ---
-description: What changed in Kalium 4, and how to move a site across.
+description: Take a Kalium 3 site to Kalium 5: transfer your ThemeForest license, install the new theme and run the database upgrades.
 ---
 
-# Migrating from Kalium 3 to 4
+# Upgrading from Kalium 3
 
-Upgrading from **Kalium 3** is more than a simple update. Kalium 4 moved your settings to a new format, and Kalium 5 converts Kalium 4's settings in turn, so a Kalium 3 site's settings are converted in two steps.
+A Kalium 3 site reaches Kalium 5 in one sitting, with two extra things to do on the way. With Kalium 4 we moved from ThemeForest to our own platform, so your license has to be transferred ([why we moved](https://kaliumtheme.com/platform-change)). And your settings are converted twice: once to Kalium 4's format, then to Kalium 5's.
 
-With Kalium 4, we also moved from the ThemeForest marketplace to our own platform, so a Kalium 3 license from ThemeForest has to be transferred before you can update. For the reasons behind this change, you can [read more here](https://kaliumtheme.com/platform-change).
+### 1. Create a staging site
 
-This page covers creating a staging site, transferring your license, and running the database upgrades.
+Do the whole upgrade on a copy of your site first, and back up the live site before you repeat it there. [Migrating from Kalium 4 to 5](../migrating-from-kalium-4-to-5/README.md) shows three ways to make the copy.
 
-{% hint style="info" %}
-**Upgrading to Kalium 5 from Kalium 3?** Kalium 5 runs both upgrades: first the Kalium 4 database upgrade, then the Kalium 5 one. See [Database upgrades on Kalium 5](#database-upgrades-on-kalium-5) below.
-{% endhint %}
+### 2. Transfer your license and install Kalium
 
-## 1. Create a Staging Website
+Both ways below need your Kalium 3 purchase code. On ThemeForest, open your profile menu at the top right, go to **Downloads**, find Kalium and choose **License Certificate & Purchase Code**. The file that downloads holds the code.
 
-The safest way to upgrade is to create a staging copy of your current site. There are several ways to create a staging site, including the following methods:
+<div><figure><img src="../../.gitbook/assets/transfer-purchase-code.jpg" alt="" width="375"><figcaption><p>How to get the Purchase Code</p></figcaption></figure> <figure><img src="../../.gitbook/assets/transfer-purchase-code-2.jpg" alt="" width="375"><figcaption><p>Purchase code can be found here</p></figcaption></figure></div>
 
 {% tabs %}
-{% tab title="Using WP Toolkit" %}
-**Using WP Toolkit**
+{% tab title="From your dashboard" %}
+{% embed url="https://www.youtube.com/watch?v=iN4sqbo59T0" %}
 
-{% embed url="https://www.youtube.com/watch?v=bKrNZENgils" fullWidth="false" %}
+Kalium 3 transfers the license and installs the new theme for you.
 
-This free and straightforward method allows you to quickly create a staging site by cloning your existing WordPress installation. WP Toolkit manages the process, including copying files and the database, to set up a separate staging environment in few seconds.
+1. In the WordPress admin, go to **Laborator** -> **Kalium 4**.
+2. Scroll to **Transfer Your License & Upgrade to Kalium 4**.
+3. Enter the email address you want for your account, and paste the purchase code.
+4. Confirm that you've read the migration steps, and click **Upgrade Now**.
 
-1. Log in to **cPanel** and open **WP Toolkit**.
-2. Select the WordPress installation you want to create a staging site for.
-3. In the **Dashboard** tab click **Clone** link right below the tabs.
-4. Clone the site in **staging** subdomain.
+The transfer and the update run in the background, then the new Kalium dashboard opens. The button installs the newest released version of Kalium, even though the screen names Kalium 4.
 {% endtab %}
 
-{% tab title="Using WordPress Plugins" %}
-**Using WordPress Plugins**
-
-{% embed url="https://www.youtube.com/watch?v=_YLHGuWf80k" %}
-
-This method involves using plugins to create a staging site and provides a straightforward way to duplicate your site for testing.
-
-Popular plugins for this purpose include:
-
-* **All-in-One WP Migration:** Provides an easy way to export and import your site for staging purposes.
-* **UpdraftPlus:** Offers staging features in its premium version.
-
-{% hint style="info" %}
-When creating a staging site from the WordPress admin dashboard, ensure that the necessary PHP limits are configured to prevent the process from failing. This includes increasing the **memory limit**, **max execution time**, and **upload size**.
-{% endhint %}
-{% endtab %}
-
-{% tab title="Using WP-CLI" %}
-**Using WP-CLI**
-
-{% embed url="https://www.youtube.com/watch?t=0&v=Mgsg1LdbiCw" %}
-
-This method is for more advanced users. [WP-CLI](https://wp-cli.org) is a command-line tool for managing WordPress installations. This method automates the process and is ideal for users familiar with command-line interfaces. Unlike some WP plugins, it doesn't require any additional costs.
-
-We'll create a staging site within the same environment as your live site. We assume you have:
-
-* Blank Database: `my_staging_db`
-* Live Site Path: `/path/to/live-site/`
-* Staging Site Path: `/path/to/staging-site/`
-
-Step-by-Step Process:
-
-1.  Navigate to the Live Site Directory:
-
-    ```sh
-    cd /path/to/live-site/
-    ```
-2.  Copy Files to the Staging Directory:
-
-    ```sh
-    cp -r . /path/to/staging-site/
-    ```
-3.  Export the Live Site Database:
-
-    ```bash
-    wp db export /path/to/staging-site/my-exported-db.sql
-    ```
-4.  Move to the Staging Site Directory:
-
-    ```bash
-    cd /path/to/staging-site/
-    ```
-5.  Remove .htaccess to Avoid Redirection Issues:
-
-    ```bash
-    rm .htaccess
-    ```
-6.  Update the Database details in the Configuration File:
-
-    ```bash
-    wp config set DB_NAME my_staging_db
-    wp config set DB_USER my_user
-    wp config set DB_PASSWORD my_pass
-    wp config set DB_HOST localhost
-    ```
-7.  Import the Live Site Database into the Staging Database:
-
-    ```bash
-    wp db import my-exported-db.sql
-    ```
-8.  Replace All URLs in the Database:
-
-    ```bash
-    wp search-replace 'my-live-site.com' 'staging.my-live-site.com'
-    ```
-
-Your staging site should now be up and running with the copied content and database from your live site.
+{% tab title="By hand" %}
+1. Go to [kaliumtheme.com/transfer-license](https://kaliumtheme.com/transfer-license/).
+2. Enter the email address you want for your account. If you already have a Freemius account, use its address.
+3. Paste the purchase code and click **Transfer License**. An account is created for you, and an email arrives with a login link.
+4. Download Kalium from your account, install it over Kalium 3 and activate the license. [Install and Activate Kalium](../installation/README.md) has the steps.
 {% endtab %}
 {% endtabs %}
 
-## 2. Migrate from Kalium 3
+### 3. Database Upgrade
 
-There are two ways to transfer your license and update the theme: automatic and manual migration.
+Once the license is active, the admin shows a **Database Upgrade Required** notice. On a site coming from Kalium 3 it holds five upgrades and shows which one it's on, starting at **1 / 5**:
 
-**Automatic Migration** runs from your WordPress dashboard. You transfer your license and update your theme in a few clicks.&#x20;
-
-**Manual Migration** is for those who need or prefer to handle the upgrade by hand: you transfer your license and update the theme yourself, in several steps.&#x20;
-
-{% content-ref url="migrating-automatically.md" %}
-[migrating-automatically.md](migrating-automatically.md)
-{% endcontent-ref %}
-
-{% content-ref url="migrating-manually.md" %}
-[migrating-manually.md](migrating-manually.md)
-{% endcontent-ref %}
-
-### Database upgrades on Kalium 5
-
-When a Kalium 3 site is updated to Kalium 5, it needs two database upgrades, and Kalium 5 runs both:
-
-1. The Kalium 4 upgrade, which converts your Kalium 3 settings.
-2. The Kalium 5 upgrade, which converts the result to Kalium 5.
-
-Each one shows its own **Database Upgrade Required** notice with a **Run Upgrade** button. The notices appear one at a time: the Kalium 5 notice shows only after the Kalium 4 upgrade has completed. Run them in that order, on your staging site first.
-
-You can check both results under **Tools** -> **Site Health** -> **Info** -> **Kalium Theme** -> **Database upgrades**.
-
-Before you run the Kalium 5 upgrade, read what it converts and what to check afterwards:
-
-{% content-ref url="../migrating-from-kalium-4-to-5/README.md" %}
-[README.md](../migrating-from-kalium-4-to-5/README.md)
-{% endcontent-ref %}
-
-### Extra support after the transfer
-
-TODO(verify): whether the 3-month support offer below still applies to license transfers made today.
-
-After transferring your license, you will receive an additional 3 months of support.&#x20;
-
-* **If your support subscription is inactive**, this will give you 3 months of support and updates.&#x20;
-* **If you have an active support subscription**, it will be extended by 3 months. For example, if your support ends on January 1, 2025, it will now end on April 1, 2025.
+1. The Kalium 4 upgrade converts your Kalium 3 settings. Click **Run Upgrade** and wait until the button reads **Upgrade completed!**
+2. Three upgrades from later Kalium 4 versions follow. They start by themselves, one after the other.
+3. The Kalium 5 upgrade comes last and waits for its own **Run Upgrade**. Read [Migrating from Kalium 4 to 5](../migrating-from-kalium-4-to-5/README.md) before you click it: that page says what it converts, what to check afterward and how to go back.
 
 {% hint style="warning" %}
-**Important:** Only users who purchased Kalium from ThemeForest **before October 1, 2024**, are eligible to receive an extra 3 months of free support and updates when transferring their license to Kalium 4.
+Screenshot needed: a Kalium 3 site right after Kalium 5 is installed and its license activated. Show: the "Database Upgrade Required" notice for the first upgrade, with the "1 / 5" counter, "Run Upgrade" and "Review Upgrade Instructions"; crop out the rest of the admin. Caption: "The first of five upgrades on a site coming from Kalium 3".
 {% endhint %}
 
-After your 3 months of support expire, you can choose to renew your license to continue receiving future updates and support. Renewing isn't required for your website to keep working: websites built with Kalium stay fully operational without it. We recommend renewing to keep access to updates, starter sites, and dedicated support.
+Keep the page open while an upgrade runs. If a step doesn't finish, the notice lists it and keeps its button. Click **Run Upgrade** again: steps that succeeded aren't repeated.
+
+A premium font your Kalium 3 site listed but never installed is downloaded during the Kalium 5 upgrade. If that download fails, install the font later from **Kalium** -> **Typography**.
+
+To confirm the result, go to **Tools** -> **Site Health** -> **Info** -> **Kalium Theme** and read **Database upgrades**. Each upgrade shows the date it was applied, or how many of its steps succeeded.
+
+<figure><img src="../../.gitbook/assets/migrating-automatically-database-upgrades.png" alt="The Kalium Theme section of Site Health Info, open on the Database upgrades row, listing each upgrade with the date it was applied"><figcaption><p>Tools -> Site Health -> Info -> Kalium Theme</p></figcaption></figure>
+
+When the copy looks right, repeat the same steps on your live site. [What Changes in Kalium 5](../migrating-from-kalium-4-to-5/what-changes.md) tells you where your options are now.

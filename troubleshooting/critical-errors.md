@@ -1,145 +1,77 @@
 ---
-description: White screens, PHP errors, and getting back into a site you can't reach.
+description: Get back into a site that shows a white screen or a critical error, and find what caused it.
 ---
 
 # Critical Errors and Blank Pages
 
-This page covers a white screen, the message "There has been a critical error on this website", and pages that come up empty. A critical error means PHP stopped running. The message alone almost never says why, so the job is to narrow it down quickly.
+A white screen or "There has been a critical error on this website" means PHP stopped while building the page. The message doesn't say why, so the steps below narrow it down to a plugin, the theme or a snippet. None of them deletes anything.
 
-{% hint style="success" %}
-**None of this deletes anything.** Everything below is reversible.
-{% endhint %}
+### The site shows a critical error
 
-***
+A plugin, the theme or a code snippet failed, most often right after an update.
 
-### First: find out what the error actually says
+1. Check the inbox of the site's admin email address. WordPress sends a message there with a link that opens the admin in recovery mode, where the plugin or theme that failed is paused. Log in through it, then update or deactivate what it names.
+2. If no email arrives, [rename the plugins folder](README.md#test-for-a-plugin-conflict) to deactivate every plugin at once. If the site comes back, a plugin is the cause.
+3. If the site is still down, reinstall the theme:
+   1. With FTP or your host's file manager, rename `wp-content/themes/kalium` to `kalium-old`.
+   2. Download Kalium from your Kalium account.
+   3. Upload it as `wp-content/themes/kalium`.
+   4. Reload the site, then clear your caches.
 
-WordPress hides the details from visitors by default. Turning the log on takes a minute and usually names the exact file and line.
+Your settings are in the database, so they come back with the plugin or the theme.
 
-Add these two lines to `wp-config.php`, above the line that says `/* That's all, stop editing! */`:
+### I can't tell what failed
 
-```php
-define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_LOG', true );
-```
+WordPress hides the error from visitors. The debug log names the file and the line.
 
-Reload the page that fails, then open `wp-content/debug.log`. The last entries name the cause.
+1. Open `wp-config.php` and add these lines above `/* That's all, stop editing! */`:
 
-{% hint style="warning" %}
-**Remove these lines when you're done.** Leaving debugging on can expose information about your site to visitors. While errors show on the page, the **System Status** card on **Kalium** -> **Home** flags **Error messages are shown to visitors**.
-{% endhint %}
+   ```php
+   define( 'WP_DEBUG', true );
+   define( 'WP_DEBUG_LOG', true );
+   define( 'WP_DEBUG_DISPLAY', false );
+   ```
 
-If you can reach your admin, also check the **System Status** card on **Kalium** -> **Home**. It flags a memory limit under 128 MB and a PHP version that WordPress considers too old. Kalium needs **PHP 7.4 or newer** and **at least 128 MB of memory**.
+2. Reload the page that fails.
+3. Open `wp-content/debug.log` and read the last entries.
+4. Remove the three lines when you're done.
 
-{% content-ref url="../getting-started/dashboard.md" %}
-[dashboard.md](../getting-started/dashboard.md)
-{% endcontent-ref %}
-
-***
-
-### The whole site is down
-
-You'll need FTP access or your host's file manager for this.
-
-{% stepper %}
-{% step %}
-#### Rule out plugins
-
-1. Rename the folder `wp-content/plugins` to `plugins-off`
-2. Reload your site
-
-**If the site comes back**, a plugin is the cause. Rename the folder back to `plugins`, then go to **Plugins** in your admin and disable them one at a time until the problem returns.
-{% endstep %}
-
-{% step %}
-#### Rule out the theme
-
-If the site is still down:
-
-1. Rename `wp-content/themes/kalium` to `kalium-old`
-2. Download a fresh copy of the theme from your Laborator account
-3. Upload it as `kalium`
-4. Reload
-{% endstep %}
-{% endstepper %}
-
-{% hint style="info" %}
-Renaming the plugins folder disables everything at once. It's the fastest way to answer "is it a plugin?" Nothing is lost; your settings are all in the database and come back when you rename the folder.
-{% endhint %}
-
-***
+The third line keeps errors off the page. Without it, visitors see them, and the **System Status** card on **Kalium** -> **Dashboard** flags **Error messages are shown to visitors**.
 
 ### The site works but I can't reach the admin
 
-1. Disable all plugins by renaming `wp-content/plugins` over FTP
-2. Log in
-3. Rename the folder back and reactivate plugins one at a time
+Something that loads only in the admin failed, or a code snippet did.
 
-**If that doesn't work**, rename the Kalium folder so WordPress falls back to a default theme, log in, then reinstall Kalium from your account.
+1. If you added or changed a snippet before it started, add this line to `wp-config.php`. Every snippet stops running, and the admin opens again:
 
-{% hint style="info" %}
-**If a code snippet is the cause**, there's a faster way in. Add this to `wp-config.php`:
+   ```php
+   define( 'KALIUM_SNIPPETS_SAFE_MODE', true );
+   ```
 
-```php
-define( 'KALIUM_SNIPPETS_SAFE_MODE', true );
-```
+2. Fix or disable the snippet, then remove the line. See [When a Snippet Goes Wrong](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md).
+3. If no snippet is involved, follow the steps under [The site shows a critical error](#the-site-shows-a-critical-error).
 
-Every snippet stops running and your admin is reachable again. Remove the line once you've fixed the snippet.
-{% endhint %}
+### One page is blank and the rest of the site works
 
-{% content-ref url="../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md" %}
-[troubleshooting-snippets.md](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md)
-{% endcontent-ref %}
+Something else is printing in that page's place, or its layout has nothing that prints the content.
 
-***
+1. Go to **Kalium** -> **Template Parts** and look for a Page part whose **Conditions** match the page. Narrow its conditions, or click **Disable** under its name.
+2. Go to **Appearance** -> **Customize** -> **Pages** and check that the layout holds a **Post Content** element. If the page matches a view with its own conditions, check that view's layout too. See [Pages](../post-types/pages.md).
+3. If the page was built with Elementor or WPBakery, check that the plugin is active. Without it the page's content can't print.
 
-### One page is blank but the rest of the site works
+### The error mentions a PHP version, or a TypeError
 
-This is rarely a real error. Usually something is replacing that page, or its layout has nothing that prints the content.
+Your host changed the PHP version, and an older theme or plugin doesn't run on it.
 
-**Check first:**
+1. Read your PHP version in **Tools** -> **Site Health** -> **Info** -> **Server**. Kalium needs PHP 7.4 or newer, and the **System Status** card shows **PHP version is too old** when WordPress no longer supports yours.
+2. Update Kalium and its bundled plugins.
+3. If you can't reach the admin, ask your host to switch PHP back one version, then update.
 
-1. **Is a Template Part replacing it?** Open **Kalium** -> **Template Parts** and look for a *Page* type whose display conditions match that page.
-2. **Does the page's layout print its content?** Pages are laid out in **Appearance** -> **Customize** -> **Pages**. The page's text shows where the layout holds a **Post Content** element. If a page view with Display Conditions matches the page, check that view's layout too. See [Pages](../post-types/pages.md) and [Views](../builder/views.md).
-3. **Was the page built with a page builder that's now inactive?** A page built in WPBakery or Elementor shows nothing if the plugin is disabled.
+### After the site is back
 
-Disable the matching template part, add the missing element, or reactivate the builder plugin, and reload.
+Find the cause before you carry on:
 
-{% content-ref url="settings-not-applying.md" %}
-[settings-not-applying.md](settings-not-applying.md)
-{% endcontent-ref %}
-
-***
-
-### Only the portfolio breaks
-
-A missing Advanced Custom Fields Pro doesn't cause a critical error on portfolio pages: the theme reads saved portfolio settings without it. It does hide the portfolio item settings in the editor. Install and activate it from **Kalium** -> **Plugins**, then look for another cause in the error message.
-
-{% content-ref url="plugin-conflicts.md" %}
-[plugin-conflicts.md](plugin-conflicts.md)
-{% endcontent-ref %}
-
-***
-
-### PHP version errors
-
-An error mentioning a PHP version, or a `TypeError`, usually means your host upgraded PHP underneath you.
-
-1. Check your PHP version in **Tools** -> **Site Health** -> **Info** -> **Server**. The **System Status** card shows **PHP version is too old** when WordPress reports that your version no longer receives security updates.
-2. Update Kalium and all its bundled plugins: the latest versions carry the compatibility fixes
-3. If the site is down and you can't reach the admin, ask your host to move PHP back one version temporarily, then update
-
-***
-
-### If you get the site back
-
-Once it's running again, work out what caused it before carrying on:
-
-* **A plugin**: check whether it has an update, or find an alternative
-* **A code snippet**: check the Template Parts list for one showing an **Error** status
-* **The update didn't finish**: check that the top bar of **Kalium** -> **Home** shows the version you expect, and that no **Database Upgrade Required** notice is waiting. See [Problems After Updating](after-an-update.md)
-* **Server limits**: ask your host to raise the memory limit to 256 MB
-
-{% content-ref url="bad-hosting-environment.md" %}
-[bad-hosting-environment.md](bad-hosting-environment.md)
-{% endcontent-ref %}
+* A plugin: update it, or replace it.
+* A snippet: the Template Parts list marks a failed snippet with **Error**. Hover it for the message.
+* An update that didn't finish: check that the top bar of **Kalium** -> **Dashboard** shows the version you expect and that no **Database Upgrade Required** notice is waiting. See [Problems After Updating](after-an-update.md).
+* A server limit: check the **System Status** card. See [Hosting Problems](bad-hosting-environment.md).

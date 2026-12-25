@@ -1,71 +1,74 @@
 ---
-description: Store-wide options, including Catalog Mode, the mini cart, product badges, the free shipping bar, swatches, the quantity field, the wishlist, compare, size guides and the checkout steps.
+description: Where the options for the whole store are, and the six switches that turn Kalium's shop features on.
 ---
 
 # General Settings
 
-General Settings holds the options that apply to the whole store, wherever a product, the cart or the checkout shows. Open it in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**.
+The options that apply across the store are in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings**. Six of the store's features are optional, and you turn them on in **Kalium** -> **Settings** -> **Shop**.
 
 <figure><img src="../../../.gitbook/assets/general-settings-sections.png" alt="The General Settings section listing Product Images, Product Badge, Swatches, Wishlist, Compare, Size Guide, Mini Cart, Free Shipping Bar, Checkout and Store Notice"><figcaption><p>Appearance -> Customize -> WooCommerce -> General Settings</p></figcaption></figure>
 
-The section lists its options in four groups:
+{% hint style="warning" %}
+Screenshot needed: open Appearance -> Customize -> WooCommerce -> General Settings, with the Free Shipping Bar switch on. Show: the whole section with its four group headings (Store, Product, Shopping Tools, Cart & Checkout) and every row under them, cropped to the Customizer's sidebar. It replaces the figure above, which shows the list before it had groups. Caption: "Appearance -> Customize -> WooCommerce -> General Settings".
+{% endhint %}
 
-| Group | Option | What it sets |
+### The Customizer's sections
+
+| Group | Section | What it sets |
 | --- | --- | --- |
-| **Store** | [**Catalog Options**](#catalog-options) | **Catalog Mode**, then WooCommerce's own display and sorting options for the shop. |
-| | [**Product Images**](../product-images.md) | WooCommerce's own section: the sizes it saves product images at. |
-| | [**Store Notice**](../store-notice.md) | WooCommerce's own section: a message shown across the store. |
-| **Product** | [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges on products. |
-| | [**Swatches**](swatches.md) | How a variable product's options show: buttons, colors and images in place of dropdowns. |
-| | [**Quantity**](#quantity) | The look of the quantity field on product pages, the cart and the mini cart. |
-| | [**Size Guide**](size-guide.md) | Where a product's size guide opens, its width and colors, and where its link shows. |
-| **Shopping Tools** | [**Wishlist**](wishlist.md) | The wishlist button's icons and colors, and what a click on a saved product does. |
-| | [**Compare**](compare.md) | The compare button's icons and colors, the comparison's rows, and the compare bar's colors. |
-| **Cart & Checkout** | [**Mini Cart**](mini-cart.md) | The cart that opens from the header's **Cart** element, as a drawer or a popup, and whether it opens after a product is added. |
-| | [**Free Shipping Bar**](free-shipping-bar.md) | A switch that shows the free shipping progress bar. The arrow beside it opens the bar's messages and colors. |
-| | [**Checkout**](#checkout) | The **Checkout Steps** options, then WooCommerce's own checkout fields and policy options. |
+| **Store** | [**Catalog Options**](catalog-options.md) | **Catalog Mode**, and WooCommerce's display and sorting options for the shop |
+| | [**Product Images**](product-images.md) | The sizes WooCommerce saves product images at |
+| | [**Store Notice**](store-notice.md) | A message shown across the store |
+| **Product** | [**Product Badge**](product-badges.md) | The Sale, Featured, Out of Stock and Backorder badges |
+| | [**Swatches**](swatches.md) | A variable product's options as buttons, colors and images |
+| | [**Quantity**](#quantity) | The look of the quantity field |
+| | [**Size Guide**](size-guide.md) | Where a product's size guide opens, and how it looks |
+| | [**Shared Gallery Media**](shared-gallery-media.md) | Images and videos shown in the gallery of many products |
+| **Shopping Tools** | [**Wishlist**](wishlist.md) | The wishlist button's icons and colors |
+| | [**Compare**](compare.md) | The Compare button, the comparison's rows and the bar's colors |
+| **Cart & Checkout** | [**Mini Cart**](mini-cart.md) | The cart that opens from the header, as a drawer or a popup |
+| | [**Free Shipping Bar**](free-shipping-bar.md) | A switch for the bar, with an arrow that opens its messages and colors |
+| | **Checkout** | The [Checkout Steps](checkout-steps.md) options, then WooCommerce's own fields for the [Checkout](../checkout.md) |
 
-The [Buy Now](buy-now.md) button and [Product Videos](product-videos.md) have no section here. Both are turned on in **Kalium** -> **Settings** -> **Shop**. Buy Now's options are in the product page's **Add to Cart** element, and the videos' are in its **Product Gallery** element.
+[Buy Now](buy-now.md) and [Product Videos](product-videos.md) have no section here. Their options are on the product page's **Add to Cart** and **Product Gallery** elements.
 
-***
+### Turn shop features on
 
-### Catalog Options
+Go to **Kalium** -> **Settings** -> **Shop** and turn a feature's switch on. The section shows while WooCommerce is active, and a change saves as you make it.
 
-These apply to every page of the [Product Catalog](../product-catalog/README.md), whichever [catalog view](../product-catalog/README.md#catalog-views) it shows:
+<figure><img src="../../../.gitbook/assets/product-videos-settings.png" alt="The Shop settings with the Product Videos switch on, below Wishlist, Compare, Swatches, Size Guide and Buy Now"><figcaption><p>Kalium -> Settings -> Shop</p></figcaption></figure>
 
-* **Catalog Mode**: lets customers browse but not buy. See [Catalog Mode](../product-catalog/README.md#catalog-mode).
-* **Hide Prices**: hides the prices too. It shows while **Catalog Mode** is on.
-* **Shop page display** and **Category display**: whether the shop page and the category pages show products, categories or both. The [Product Categories](../product-catalog/README.md#product-categories) element follows them while its **Show** is **Auto**.
-* **Default product sorting**: the order products are listed in. The Products Loop follows it while its **Order By** is **Default**. See [Choose which products are listed](../product-catalog/README.md#choose-which-products-are-listed).
+| Switch | Starts | What it turns on |
+| --- | --- | --- |
+| [**Wishlist**](wishlist.md) | Off | The wishlist button, the **Wishlist Page**, and the wishlist's block, shortcode and elements |
+| [**Compare**](compare.md) | Off | The Compare button, the bar that holds the marked products, and the comparison |
+| [**Swatches**](swatches.md) | On | Buttons, colors and images in place of a variable product's dropdowns |
+| [**Size Guide**](size-guide.md) | Off | The **Size Guide** link on product pages. It also needs **Template Parts** on, in **Kalium** -> **Settings** -> **Template Parts** |
+| [**Buy Now**](buy-now.md) | Off | A second button beside **Add to Cart** that goes straight to the checkout |
+| [**Product Videos**](product-videos.md) | Off | Videos in a product's gallery, and the links that add them in the product editor |
 
-The last three are WooCommerce's own.
+**Wishlist**, **Compare** and **Buy Now** show options of their own once they're on. Each feature's page lists them.
 
-***
+While a feature is off, its Customizer section asks you to turn it on, and the builder grays out its elements with the same note, such as *Turn on Wishlist in Kalium → Settings → Shop.* An element already in a layout stays there and shows nothing on the site until the feature is back on.
+
+{% hint style="info" %}
+Coming from Kalium 4? An updated site starts with **Swatches** off, so its products keep their dropdowns until you turn it on. See [What Changes in Kalium 5](../../../getting-started/migrating-from-kalium-4-to-5/what-changes.md).
+{% endhint %}
 
 ### Quantity
 
-The look of the quantity field on product pages, the cart and the mini cart:
+**Quantity** styles the quantity field on product pages, in the cart and in the mini cart.
 
-* **Style**:
-  * **Classic**: one frame around the number, the plus and the minus. The default.
-  * **Divided**: a line between the number and each button.
-  * **Filled**: a colored field without a border.
-  * **Minimal**: round buttons beside the number, without a frame.
-  * **Native**: the browser's own number field, with its small arrows in place of the plus and minus. Each browser draws the arrows its own way.
+* **Style**: **Classic** (the default) puts one frame around the number and its buttons. **Divided** adds a line between them, **Filled** is a colored field without a border, **Minimal** has round buttons and no frame, and **Native** is the browser's own number field.
 * **Width**: the field's width on product pages, 120px by default. The cart and the mini cart keep a smaller field.
-* **Border Radius**: rounds the field, and the plus and minus with it. Left empty, it follows **Styling** -> **Forms** -> **Border Radius**. **Minimal** doesn't have it, since its buttons are always round.
-* **Field Background**: the color of a **Filled** field.
-* **Plus and Minus**: the **Icon** and **Background** colors of the two buttons, **Normal** and on **Hover**. **Native** doesn't have them.
+* **Border Radius**: when empty, it follows **Styling** -> **Forms** -> **Border Radius**. **Minimal** doesn't have it.
+* **Field Background**, for **Filled**.
+* **Plus and Minus**: the **Icon** and **Background** colors of the two buttons, **Normal** and **Hover**. **Native** doesn't have them.
 
-On product pages, the field is always as tall as the **Add to cart** button beside it.
+On product pages the field is as tall as the **Add to cart** button beside it. A product with **Sold individually** checked has no field.
 
-***
+{% hint style="warning" %}
+Screenshot needed: open a simple product's page five times in the Customizer, once for each Style of General Settings -> Quantity (Classic, Divided, Filled, Minimal, Native). Show: only the quantity field and the Add to cart button beside it, the five crops stacked or side by side in one image. Caption: "Classic, Divided, Filled, Minimal and Native".
+{% endhint %}
 
-### Checkout
-
-The section opens with two options under the **Checkout Steps** heading:
-
-* **Step Numbers**: numbers each step. On by default.
-* **Type**: the look of every **Checkout Steps** element whose **Style** is **Global**: **Classic**, **Stepper**, **Progress Bar** or **Pills**. It shows while **Step Numbers** is on.
-
-They apply wherever a cart or checkout layout places the **Checkout Steps** element. See [Checkout Steps](checkout-steps.md). WooCommerce's checkout fields and policy options follow.
+Nothing in the Customizer goes live until you click **Publish**, so try a style and watch the preview. [Product Badges](product-badges.md) is a good section to start with.

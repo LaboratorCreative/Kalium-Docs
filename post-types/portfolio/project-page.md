@@ -1,22 +1,20 @@
 ---
-description: The settings shared by every project, whichever layout it uses.
+description: Set the links between projects, the share links, the lightbox and the gallery captions for every project.
 ---
 
 # Project Page
 
-Each project has its own settings in **Parameters and Options**. This page covers the settings every project shares: navigation between projects, social sharing, the lightbox and the gallery.
+**Project Page** in the Customizer holds what all your projects share, whichever item type each one uses: the links to the previous and next project, the share links, the lightbox and the gallery captions. A project's own layout and media are set on the project (see [Creating a Portfolio Item](creating-a-portfolio-item/README.md)).
 
-To open them, go to **Appearance** -> **Customize** -> **Content** -> **Portfolio** -> **Project Page**.
+Go to **Appearance** -> **Customize** -> **Portfolio** -> **Project Page**.
 
 <figure><img src="../../.gitbook/assets/Project Page Options.jpg" alt="" width="332"><figcaption><p>Project page options</p></figcaption></figure>
 
-A post type you added under **Portfolio Post Types** has its own **Project Page**, in a Customizer section named after it.
-
-***
+A post type you added under [Portfolio Post Types](portfolio-post-types.md) has its own **Project Page**, in a Customizer section named after it.
 
 ### Navigation
 
-Turn on **Navigation** to show links to the previous and next project. Click the arrow beside the toggle for its settings, on a **General** and a **Style** tab.
+Turn on **Navigation** to show links to the previous and next project. It's off by default. The arrow beside the toggle opens its settings, on a **General** and a **Style** tab.
 
 <figure><img src="../../.gitbook/assets/project-page-navigation-general.png" alt="Project Page -> Navigation on the General tab, showing the three Layout choices and the Options group"><figcaption><p>Project Page -> Navigation</p></figcaption></figure>
 
@@ -34,9 +32,7 @@ The three choices show as pictures, in this order:
 
 <figure><img src="../../.gitbook/assets/project-page-navigation-type-3.png" alt="A project page with navigation Type 3: compact arrows fixed at the bottom of the window" width="375"><figcaption><p>Type 3</p></figcaption></figure>
 
-{% hint style="info" %}
-A [Fullscreen](creating-a-portfolio-item/fullscreen.md) project always uses Type 2 or Type 3. With any other layout chosen here, it shows Type 3 at the bottom right.
-{% endhint %}
+A [Fullscreen](creating-a-portfolio-item/item-types.md#fullscreen) project uses Type 2 or Type 3 only. With Type 1 chosen here it shows Type 3, and its Type 3 always sits at the bottom right, whatever **Alignment** says.
 
 #### Options
 
@@ -74,13 +70,13 @@ A project can link to projects of your choice instead. In the project's **Parame
 
 See [Prev-Next Navigation](creating-a-portfolio-item/README.md#prev-next-navigation) for its fields.
 
-***
-
 ### Social Sharing
 
-Share links on the project, so visitors can post it to a social network. On by default. Click the arrow beside the toggle for its settings.
+Share links on the project, so visitors can post it to a social network. On by default. The like button sits beside them while **Like Feature** is on in [Portfolio Page](portfolio-page.md).
 
 <figure><img src="../../.gitbook/assets/project-page-social-sharing.png" alt="Project Page -> Social Sharing, showing Layout with Labels and Icons, and the Share Networks list"><figcaption><p>Project Page -> Social Sharing</p></figcaption></figure>
+
+The arrow beside the toggle opens two settings:
 
 * **Layout:** **Labels** shows the network names. **Icons** shows icons only, and is the default.
 * **Share Networks:** The networks to show. Click **Add Element** to add one, and remove one with **Remove** in its settings. The choices are:
@@ -97,24 +93,32 @@ Share links on the project, so visitors can post it to a social network. On by d
   * Telegram
   * Print
 
-***
+{% hint style="warning" %}
+Screenshot needed: open a project on the site with Social Sharing and Like Feature on, once with Layout set to Labels and once with Icons. Show: the like button and the share links only, the two versions one above the other. Caption: "Like and share with Labels (top) and Icons (bottom)".
+{% endhint %}
+
+On Columned and Zig Zag projects, **Share and Like Position** moves this row before or after the gallery (see [Item Types](creating-a-portfolio-item/item-types.md)).
 
 ### Lightbox
 
-Opens gallery images in a lightbox when a visitor clicks them. On by default.
+Opens gallery images in a lightbox when a visitor clicks them. On by default. The viewer's own controls are in [Lightbox](../../other/lightbox.md).
 
-{% hint style="info" %}
-This setting is for the images in a project's gallery. Projects of the [Lightbox](creating-a-portfolio-item/lightbox.md) item type have their own settings under [Portfolio Page](portfolio-page.md#lightbox-type).
-{% endhint %}
-
-***
+This toggle is for the images in a project's gallery. Projects of the [Lightbox](creating-a-portfolio-item/item-types.md#lightbox) item type are set up under [Lightbox Type](portfolio-page.md#lightbox-type) in Portfolio Page.
 
 ### Gallery
 
-Settings for the images in project galleries.
+Settings for the images of every [Project Gallery](creating-a-portfolio-item/project-gallery.md).
 
 * **Image Captions:** Shows image captions. On by default.
 * **Caption Position:** **Hover** shows a caption when the visitor hovers over the image. **Below** shows it under the image. Shown while captions are on.
 * **Image Size:** The size gallery images load at, **Large** by default, or a custom size set in **Custom Size**.
 
-A project's own **Image Captions Position**, in its **Project Gallery** settings, can replace the caption position for that project.
+{% hint style="warning" %}
+Screenshot needed: open a project with a captioned gallery image on the site, once with Caption Position set to Hover (hovering the image) and once with Below. Show: one gallery image with its caption in each state, side by side. Caption: "Caption Position: Hover (left) and Below (right)".
+{% endhint %}
+
+A project can replace the caption position with its own **Image Captions Position**, and a gallery item the size with its own **Image Size**. Both are in the project's **Project Gallery** tab.
+
+### Fonts
+
+**Project Page** has no font settings. A project's title and text use the site's headings and base font, set in [Typography](../../styling/typography.md).

@@ -7,140 +7,89 @@ description: >-
 
 # Kalium Sidebar
 
-The **Kalium** sidebar is a panel in the block editor that holds settings for the post, page or portfolio item you're editing, and for nothing else. This page covers how to open it, its panels and every setting in them, which post types get which panels, and what **Inherit** means.
-
-***
-
-### Open the Kalium sidebar
-
-1. Open the post, page or portfolio item in the block editor.
-2. Click the **Kalium** icon in the editor's top bar.
-3. Open the panel you need, for example **Layout**.
-4. Change the settings.
-5. Save the post or page.
-
-If the icon isn't in the top bar, open the editor's options menu (⋮) and choose **Kalium**. To put the icon back, click the star beside the sidebar's title (**Pin to toolbar**).
+The **Kalium** sidebar holds the settings of the one post, page or portfolio item you're editing: its container width, its header and footer, its own CSS.
 
 <figure><img src="../.gitbook/assets/kalium-sidebar-open.png" alt="The block editor on a page, with the Kalium icon in the top bar marked 1 and the Layout panel of the open Kalium sidebar marked 2, above the Header, Footer and Custom CSS panels"><figcaption><p>The Kalium sidebar</p></figcaption></figure>
 
-The settings are saved with the post when you click **Save** or **Update**, and **Undo** and **Redo** in the editor reach them too.
+### Open it
 
-{% hint style="info" %}
-The sidebar is part of the block editor. A post edited in the classic editor, or in a page builder's own editor, keeps the settings it has saved and still applies them, but shows no controls for them.
-{% endhint %}
+1. Open the post, page or portfolio item in the block editor.
+2. Click the **Kalium** icon in the editor's top bar.
+3. Open a panel, for example **Layout**, and change its settings.
+4. Save the post or page.
 
-***
+If the icon isn't in the top bar, open the editor's options menu (⋮) and choose **Kalium**. The star beside the sidebar's title (**Pin to toolbar**) puts the icon back.
 
-### Which panels a post type gets
+The settings are saved with the post, and the editor's **Undo** and **Redo** reach them too.
+
+### Which panels show
 
 | Content | Panels |
 | --- | --- |
-| **Posts** | **Layout**, **Header**, **Footer**, **Custom CSS**, and the panel of the post's format: **Video**, **Audio**, **Post Gallery**, **Quote** or **Link** |
-| **Pages** | **Layout**, **Header**, **Footer**, **Custom CSS** |
-| **Portfolio items**, and every post type assigned to the portfolio | **Layout**, **Header**, **Footer**, **Custom CSS** |
-| **Products** | **Layout**, **Header**, **Footer**, **Custom CSS** are registered for products. See the note below. |
-| **Custom post types** | **Layout**, when the post type supports custom fields and is shown in the REST API. **Featured Video** and **Featured Slider**, while each is on for the post type |
+| Posts | **Layout**, **Header**, **Footer**, **Custom CSS**, and the panel of the post's format |
+| Pages | **Layout**, **Header**, **Footer**, **Custom CSS** |
+| Portfolio items, and every post type assigned to the portfolio | **Layout**, **Header**, **Footer**, **Custom CSS** |
+| Custom post types | **Layout**, when the post type supports custom fields and is shown in the REST API. **Featured Video** and **Featured Slider**, while each is on for the post type |
+| Products | None. WooCommerce edits products in the classic editor, which has no Kalium sidebar |
 
-The panels show in this order: **Featured Video**, **Featured Slider**, **Layout**, **Header**, **Footer**, **Custom CSS**, then the format panel. **Custom CSS** starts closed.
+The sidebar belongs to the block editor. A post edited in the classic editor, or in a page builder's own editor, shows no controls for these settings, but the values it has saved still apply. The same goes for a product.
 
-TODO(verify): whether the product edit screen shows these panels. The code registers them for products, but WooCommerce edits products in the classic editor, which has no Kalium sidebar (conflict C4). A product keeps any values it has saved.
+### Inherit
 
-A custom post type comes from a plugin or your own code. Most post type plugins offer custom fields and the REST API as options. Turning on **Featured Video** or **Featured Slider** for a post type, in **Kalium** -> **Settings** -> **Custom Post Types**, gives it custom fields. See [Custom Post Types](../post-types/custom-post-types/README.md).
+A setting on **Inherit** follows the site: what you set in **Appearance** -> **Customize** applies to this page too. Any other choice applies to this page whatever the site says. A switch that's off, such as **Custom Container Width**, and a field left empty, such as **Custom Logo**, follow the site the same way.
 
-***
-
-### What Inherit means
-
-A setting on **Inherit** follows the site: what you set in **Appearance** -> **Customize** applies to this page too. Pick another choice and this page goes its own way, whatever the site setting says. Switch back to **Inherit** to follow the site again.
-
-The same goes for a switch that is off, such as **Custom Container Width**, and for a field you leave empty, such as **Custom Logo**. A new post starts on **Inherit** in the **Header** and **Footer** panels, with the **Layout** switches off and **Custom CSS** empty, so it looks like the rest of the site until you change something.
-
-***
+A new post starts with everything on **Inherit**, off or empty, so it looks like the rest of the site until you change something.
 
 ### Layout
 
-The page's own container width and the space between its blocks. These are the settings of **Appearance** -> **Customize** -> **Styling** -> **Layout**, for this page alone.
+The page's own container width and block spacing, in place of the site's from [Layout](../styling/layout.md). The block editor shows the width too.
 
-**Custom Container Width**\
-Sets a container width for this page alone. The two settings below show while it's on.
+1. Open the post or page in the block editor.
+2. Open the **Kalium** sidebar.
+3. Open the **Layout** panel.
+4. Turn on **Custom Container Width**.
+5. Pick a **Container Width**.
+6. Optional: turn on **Custom Block Spacing** and pick a **Block Spacing**.
+7. Save the post or page.
 
-**Container Width**\
-**Full Width**, **L**, **M**, **S** or **Custom**. Hover a size to see its width. It starts on **L**.
+<figure><img src="../.gitbook/assets/layout-kalium-sidebar.png" alt="The block editor's Kalium sidebar with the Layout panel open: Custom Container Width on, marked 4, the Container Width bar, marked 5, and Custom Block Spacing on, marked 6, with Block Spacing"><figcaption><p>Kalium sidebar -> Layout</p></figcaption></figure>
 
-**Max Container Width**\
-Shown for **Custom**. The maximum content width in pixels, from 600 to 2600.
-
-**Custom Block Spacing**\
-Sets the space between blocks for this page alone.
-
-**Block Spacing**\
-Shown while **Custom Block Spacing** is on. **No Spacing**, **XX Small**, **X Small**, **Small**, **Medium**, **Large**, **X Large**, **XX Large** or **Custom**. It starts on **Medium**.
-
-**Custom Spacing**\
-Shown for **Custom**. The space per device, in the unit you choose.
-
-The page's container width replaces the site's on that page, and the block editor shows it too. See [Layout](../styling/layout.md) and [Pages](../post-types/pages.md).
-
-***
+| Setting | What it does |
+| --- | --- |
+| **Custom Container Width** | Gives this page its own container width. Off by default |
+| **Container Width** | **Full Width**, **L**, **M**, **S** or **Custom**. Hover a size to see its width. Starts on **L** |
+| **Max Container Width** | For **Custom**: the content's maximum width, from 600 to 2600 pixels |
+| **Custom Block Spacing** | Gives this page its own space between blocks. Off by default |
+| **Block Spacing** | **No Spacing**, **XX Small**, **X Small**, **Small**, **Medium**, **Large**, **X Large**, **XX Large** or **Custom**. Starts on **Medium** |
+| **Custom Spacing** | For **Custom**: the space, per device, in the unit you choose |
 
 ### Header
 
-**Header**\
-**Inherit**, **Show** or **Hide**. **Hide** removes the header from this page and hides the other settings in the panel. **Show** shows the **Global Header** on this page even while it's switched off.
+| Setting | What it does |
+| --- | --- |
+| **Header** | **Inherit**, **Show** or **Hide**. **Hide** removes the header from this page and hides the rest of the panel. **Show** shows the **Global Header** here even while it's switched off |
+| **Transparent Header** | **Inherit**, **On** or **Off**. **On** lays the header over the content |
+| **Spacing** | For a transparent header that's **On**: the space above the content in pixels, in place of the header's own. Empty, the header's own applies, and `0` removes it |
+| **Sticky Header** | **Inherit**, **On** or **Off** |
+| **Custom Logo** | Click **Select Logo** to give this page its own logo |
+| **Logo Width** | Once a **Custom Logo** is picked: its width in pixels, per device |
+| **Sticky Logo** | The logo shown once the header sticks. Hidden while **Sticky Header** is **Off** |
+| **Sticky Logo Width** | Once a **Sticky Logo** is picked: its width in pixels once the header sticks |
 
-**Transparent Header**\
-**Inherit**, **On** or **Off**. **On** lays the header over the content on this page. **Off** keeps it from being transparent here.
-
-**Spacing**\
-Shown when **Transparent Header** is **On**. The space above the content in pixels, in place of the header's own. Left empty, the header's own applies. `0` removes it.
-
-**Sticky Header**\
-**Inherit**, **On** or **Off**. **On** makes the header stick on this page. **Off** keeps it from sticking.
-
-**Custom Logo**\
-Click **Select Logo** to give this page its own logo.
-
-**Logo Width**\
-Shown once you pick a **Custom Logo**. The logo's width in pixels, per device.
-
-**Sticky Logo**\
-The logo shown once the header sticks. Hidden while **Sticky Header** is **Off**.
-
-**Sticky Logo Width**\
-Shown once you pick a **Sticky Logo**. Its width in pixels once the header sticks.
-
-Each setting, and how it combines with the header's own, is covered on [In-Page Options](../general/header/in-page-options.md).
-
-***
+[Header Settings for One Page](../general/header/in-page-options.md) explains how each one combines with the header's own settings.
 
 ### Footer
 
-**Footer**\
-**Inherit**, **Show** or **Hide**.
+**Footer** is **Inherit**, **Show** or **Hide**.
 
 * **Hide** removes the footer from this page. A footer you placed with a template part still shows.
-* **Show** shows the **Global Footer** on this page even while it's switched off. A footer you added whose Display Conditions match the page still takes its place.
-
-See [Footer](../general/footer/README.md).
-
-***
+* **Show** shows the **Global Footer** here even while it's switched off. A footer you added whose Display Conditions match the page still takes its place.
 
 ### Custom CSS
 
-**Custom CSS**\
-CSS for this page alone. Write the CSS itself, without `<style>` tags. Any tags are removed when you save.
+CSS for this page alone. Write the CSS itself, without `<style>` tags, which are removed when you save. The panel starts closed.
 
-Write `{{ID}}` where you need the page's ID, for example in `.postid-{{ID}}` or `.page-id-{{ID}}`. It's replaced with the ID when the page shows.
-
-For CSS that applies to the whole site, or to more than one page, see [Adding Custom Code](custom-code.md).
-
-***
-
-### Featured Video and Featured Slider
-
-The posts of a custom post type with **Featured Video** on show a **Featured Video** panel: **Video**, **Poster** and **Aspect Ratio**. With **Featured Slider** on, a **Featured Slider** panel: **Slides** and **Include Featured Image**. Each setting is described on [Featured Video](../post-types/custom-post-types/featured-video.md) and [Featured Slider](../post-types/custom-post-types/featured-slider.md).
-
-***
+Write `{{ID}}` where you need the page's ID, for example in `.postid-{{ID}}` or `.page-id-{{ID}}`. For CSS that applies to more than one page, see [Adding Custom Code](custom-code.md).
 
 ### Post format panels
 
@@ -154,27 +103,23 @@ A post shows one more panel, for its format. Change the post's **Format** in the
 | **Quote** | Quote | **Quote**, **Author** |
 | **Link** | Link | **Link URL**, **Open in New Tab** |
 
-A standard post, or one in another format, shows no format panel. Each setting is described on [Creating a Blog Post](../post-types/blog/creating-a-blog-post.md).
+A standard post shows no format panel. See [Creating a Blog Post](../post-types/blog/creating-a-blog-post.md).
 
-***
+{% hint style="warning" %}
+Screenshot needed: edit a blog post, set its Format to Video, open the Kalium sidebar and expand the Video panel. Show: the sidebar with the Video panel open (Video File, Video Resolution, Auto Play Video) under the other panels. Crop out the post's content. Caption: "The Video panel of a post in the Video format".
+{% endhint %}
 
-### Settings per device
+### Featured Video and Featured Slider
 
-**Logo Width** and **Custom Spacing** hold a value per device. Pick the device with the icons beside the setting's name. They follow the editor's own preview device: switching one switches the other. A device left empty takes the value of the next larger device.
-
-***
+A custom post type with **Featured Video** on shows a **Featured Video** panel (**Video**, **Poster** and **Aspect Ratio**), and with **Featured Slider** on, a **Featured Slider** panel (**Slides** and **Include Featured Image**). You turn the two on per post type in **Kalium** -> **Settings** -> **Custom Post Types**. See [Featured Video and Slider](../post-types/post-features/featured-video-and-slider.md).
 
 ### Where the settings apply
 
-* **On the post or page itself.** In a list of posts, only the format settings apply, where the card's **Post Image** has **Post Format Content** on, and the **Featured Video** and **Featured Slider** settings, through the card's **Post Image**.
-* **On the Shop page's archives.** The settings of the page set as your WooCommerce Shop page also apply to the shop's product category and tag archives. The same goes for the page set as your posts page and the blog. See [In-Page Options](../general/header/in-page-options.md#where-these-settings-apply) for the header settings there.
-* **Translations.** With WPML, a translation takes the original's values. Change them on the original: a change made on a translation is replaced when it's saved.
+* On the post or page itself. In a list of posts, a card shows only the format content and the featured video or slider, through its **Post Image** element.
+* The settings of the page set as your posts page apply to the blog's main page, and those of the WooCommerce Shop page to the shop and its product category and tag pages.
+* With WPML, a translation takes the original's values. Change them on the original, since a change made on a translation is replaced when it's saved.
 
-***
-
-### Parameters and Options
-
-The **Parameters and Options** box below the editor remains for portfolio settings only: a portfolio item's layout and project details, and the **Portfolio Settings** of a page that uses the Portfolio template. Everything else it held is in the Kalium sidebar now, or is set in the builder.
+Portfolio items have one more place for their settings, the box below the editor:
 
 {% content-ref url="parameters-and-options.md" %}
 [parameters-and-options.md](parameters-and-options.md)

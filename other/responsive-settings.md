@@ -1,148 +1,57 @@
 ---
 description: >-
-  How to set a different value for desktop, tablet and mobile, and why a site
-  can look fine on a computer but wrong on a phone.
+  How a setting holds a different value for desktop, tablet and mobile, the
+  screen widths behind the three, and how to hide an element on one of them.
 ---
 
 # Responsive Settings
 
-Your site reflows to fit whatever screen it's viewed on, but a layout that fits a phone can still look wrong on it. This page covers the settings that hold a value per device, and where to change columns, text size, visibility and the mobile menu for phones and tablets.
+A setting with a small device icon beside its name holds a value per device: **Desktop**, **Tablet** and **Mobile**. A heading can be 48px on a desktop and 28px on a phone, and a grid four columns wide can be one.
 
-Many Kalium settings can hold a different value per device. A heading that's 48px on a desktop can be 28px on a phone. A grid that's four columns wide can be one.
+### Set a value for one device
 
-***
-
-### Setting a different value per device
-
-Look for the small **device icon** beside a setting's name. Where it appears, the setting is responsive.
-
-1. Find the setting, for example a font size, a gap or a column count.
+1. Find the setting, for example a font size, a gap or **Columns**.
 2. Pick the device: click the device icon beside the setting, or a device button at the bottom of the Customizer.
-3. Set the value for that device.
+3. Set the value.
 4. Click **Publish**.
 
 <figure><img src="../.gitbook/assets/responsive-settings-columns-mobile.png" alt="The Products Loop element's Columns setting with its device icon open on Mobile, marked 2, and the Customizer's device buttons at the bottom of the panel, also marked 2, with the preview on Mobile"><figcaption><p>Columns per device, in the builder and at the bottom of the Customizer</p></figcaption></figure>
 
-Picking a device in one place switches it in the other, and in the preview. The devices cover these widths:
+Picking a device in one place switches it in the other, in the preview, and in the builder's dock.
 
-* **Desktop** values apply on every screen, unless you set a value for a smaller device.
-* **Tablet** values apply on screens up to 992px wide.
-* **Mobile** values apply on screens up to 768px wide.
+### A device left empty takes the larger device's value
 
-**A device with no value set inherits from the next size up.** So a value set for desktop applies to tablet and mobile until you give those their own, and a tablet value also reaches phones. Change only the sizes that need it.
+A value set for **Desktop** applies on tablets and phones until you give those their own, and a **Tablet** value also reaches phones. So change only the devices that need it.
 
-The builder works the same way. See [Responsive editing](../builder/README.md#responsive-editing).
+This is the usual reason a site looks right on a computer and wrong on a phone: the setting has a desktop value and nothing for **Mobile**. Two columns you set to **6/12** in the builder stay side by side on a phone until you set their **Width** to **12/12** for **Mobile**. See [Building a Layout](../builder/building-a-layout.md#column-settings).
 
-{% hint style="info" %}
-Getting this wrong is the most common cause of "it looks fine on my computer but broken on my phone". Before assuming something is a bug, check whether the setting has a device icon and what the mobile value is.
-{% endhint %}
+Try it on your blog: open **Blog** -> **Archive Page**, click the cog of the **Posts Loop**, pick **Mobile** beside **Columns**, and switch between 1 and 2 while the preview is on a phone.
 
-***
+### The screen widths behind the devices
 
-### Changing the number of columns on mobile
+In the Customizer's own settings, such as those under **Styling**:
 
-Lists of posts and products are laid out in the builder, and their **Columns** setting is on the list's element. It holds a value per device, from 1 to 6.
+| Device | Applies on |
+| --- | --- |
+| **Desktop** | Every screen, unless a smaller device has its own value |
+| **Tablet** | Screens up to 992px wide |
+| **Mobile** | Screens up to 768px wide |
 
-{% tabs %}
-{% tab title="Blog, search and custom post type archives" %}
-The **Posts Loop** element of the layout, for example in **Appearance** -> **Customize** -> **Blog** -> **Archive Page**. A new Posts Loop has 3 columns on desktop, 2 on tablet and 1 on mobile. See [Archive Page](../post-types/blog/archive-page.md#posts-loop).
-{% endtab %}
-
-{% tab title="Shop" %}
-The **Products Loop** element in **Appearance** -> **Customize** -> **WooCommerce** -> **Product Catalog**. If the page has a **Columns Switcher**, a customer's pick there overrides the desktop **Columns** for that customer. See [Products Loop](../post-types/woocommerce/product-catalog/README.md#products-loop).
-{% endtab %}
-
-{% tab title="Portfolio" %}
-**Columns** under **Grid Options** in **Appearance** -> **Customize** -> **Portfolio** -> **Portfolio Page**. See [Portfolio Page](../post-types/portfolio/portfolio-page.md).
-{% endtab %}
-{% endtabs %}
-
-To change an element's columns per device:
-
-1. Open the layout, for example **Blog** -> **Archive Page**.
-2. In the dock, click the cog on the **Posts Loop**'s title bar.
-3. Pick **Mobile** with the device icon beside **Columns**.
-4. Set **Columns** to 1.
-5. Click **Publish**.
-
-One column is usually right for phones. Two can work for a product grid if the images are simple.
-
-***
-
-### Changing text size on mobile
-
-1. Go to **Appearance** -> **Customize** -> **Styling** -> **Typography**.
-2. Click the setting's field, for example **H1**.
-3. Pick **Mobile** in the setting's label.
-4. Set the size.
-5. Click **Publish**.
-
-Phones get their own size and your desktop layout is untouched.
-
-Headings are the usual culprit. A 56px display heading that looks striking on a desktop is overwhelming on a phone, where 28 to 32px is more typical.
-
-{% content-ref url="../styling/typography.md" %}
-[typography.md](../styling/typography.md)
-{% endcontent-ref %}
-
-A builder element's own **Typography** setting holds values per device too. See [Element Settings](../builder/element-settings.md).
-
-***
-
-### Hiding something on mobile
-
-Several places list the three devices, so you can turn one off:
-
-* **Builder elements**: **Visible On**, in the **Content** tab's **Responsive** section. See [Element Settings](../builder/element-settings.md).
-* **The sticky header**: **Enable On**, in a header's **Sticky Header** settings. See [Sticky Header](../general/header/sticky-header.md).
-* **The transparent header**: **Enable On**, in a header's **Transparent Header** settings. See [Transparent Header](../general/header/transparent-header.md).
-* **Template parts**: **Visibility**, in a part's Container Settings. See [Container Settings](../template-parts/settings/container-settings.md).
-
-Where no such control exists, a CSS snippet with a media query will do it.
-
-***
-
-### When the mobile menu takes over
-
-**Breakpoint**, in **Appearance** -> **Customize** -> **Header** -> **Global Header** -> **Mobile Menu**, sets the screen width at and below which the mobile menu replaces the header. It's 768px by default.
-
-Raise it if your menu has many items and starts wrapping on tablets. Lower it if you have few items and want the full menu on smaller screens.
-
-**Visible On** and column widths in the builder use fixed widths. **Mobile** is narrower than 768px, and **Desktop** starts at a width that depends on what you build:
+In the builder, **Mobile** is narrower than 768px too, and **Desktop** starts at a width that depends on what you build. **Tablet** is everything between the two.
 
 | Where | Desktop starts at |
 | --- | --- |
-| A page's layout: blog, shop, pages, search and custom post types | 992px |
+| A page's layout: pages, blog, search, custom post types and the store | 992px |
 | Headers, footers, menu panels and cards | 1200px |
 
-**Tablet** is everything between the two. These widths don't follow **Breakpoint**, so changing it doesn't move where an element hidden on **Mobile** disappears.
+One more width is yours to set. **Breakpoint**, in **Header** -> **Global Header** -> **Mobile Menu**, is the screen width at and below which the mobile menu takes the header's place, 768px by default. It moves the mobile menu only: the widths above stay where they are. See [Mobile Menu](../general/header/mobile-menu.md).
 
-{% content-ref url="../general/header/mobile-menu.md" %}
-[mobile-menu.md](../general/header/mobile-menu.md)
-{% endcontent-ref %}
+### Hide something on one device
 
-***
+Every builder element has **Visible On**, in its **Content** tab's **Responsive** section, with **Desktop**, **Tablet** and **Mobile** buttons. Turn one off and the element is hidden on that device. See [Element Settings](../builder/element-settings.md#show-or-hide-an-element).
 
-### Making images fit better on mobile
+The sticky header and the transparent header have **Enable On** for the same three devices, and a template part has **Visibility**.
 
-When a grid reflows to one column, images with different shapes can make the page look untidy: one portrait, one landscape, one square.
+### Check on a real phone
 
-Set an **Aspect Ratio** on the card's **Post Image** element. Every image is then shown in the same shape, and the grid stays even at any width. **Aspect Ratio** holds a value per device too. See [Post Card](../post-types/blog/post-card.md).
-
-***
-
-### Checking your work
-
-The Customizer has device preview buttons at the bottom of the panel, for desktop, tablet and mobile. They're the quickest way to check a change without leaving the screen.
-
-They're a preview, not a real phone. Before launching, open the site on an actual device: real phones have different fonts, a different scrollbar and a browser bar that takes up space.
-
-***
-
-### When something is wrong on mobile only
-
-Problems that only appear on phones (content hidden behind the header, sideways scrolling, hover effects that don't work) have their own article:
-
-{% content-ref url="../troubleshooting/mobile-problems.md" %}
-[mobile-problems.md](../troubleshooting/mobile-problems.md)
-{% endcontent-ref %}
+The device buttons resize the preview. They don't show a phone's fonts, its scrollbar or the browser bar that takes room on a real one, so open the site on a phone before you launch. For problems that show on phones only, see [Mobile and Responsive Problems](../troubleshooting/mobile-problems.md).

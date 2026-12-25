@@ -1,149 +1,99 @@
 ---
-description: Where to start when something isn't working.
+description: Four checks that fix most problems, a list that sends each symptom to its page, and the plugin conflict test.
 ---
 
 # Where to Start
 
-Most problems with a WordPress site come from a small number of causes. Working through them in order resolves most issues before you need to contact anyone.
+Most problems on a WordPress site come from a stale cache, an outdated plugin, a server limit, or an optimization plugin rewriting the theme's code. Run the four checks first, then find your symptom in the list below them.
 
-{% hint style="info" %}
-**Just updated from Kalium 4?** Start with [Problems After Updating](after-an-update.md#after-updating-from-kalium-4-to-5). It covers the database upgrade and what can look different afterwards.
-{% endhint %}
+If the site is down and you can't reach the admin, go straight to [Critical Errors and Blank Pages](critical-errors.md).
 
-***
-
-### Start here: the four checks
-
-Do these first, in this order. They fix more problems than everything else on this page combined.
+### The four checks
 
 {% stepper %}
 {% step %}
 #### Clear every cache
 
-Your caching plugin, your host's own cache, and any CDN such as Cloudflare. Then reload the page with a hard refresh (**Ctrl+Shift+R**, or **Cmd+Shift+R** on a Mac).
+Clear your caching plugin's cache, your host's cache and any CDN such as Cloudflare. Then reload the page with a hard refresh: **Ctrl+Shift+R**, or **Cmd+Shift+R** on a Mac.
 
-A surprising number of "the theme is broken" reports are a browser or a CDN showing yesterday's files.
+To see the page as a visitor does, open it in a private browser window. The Customizer preview and a logged-in admin often skip the cache, so a change can look right to you and old to everyone else.
 {% endstep %}
 
 {% step %}
-#### Update your plugins
+#### Update Kalium and your plugins
 
-Open **Kalium** -> **Plugins** and update anything with a newer version available. A theme update often expects newer plugins than you have installed.
+The top bar of **Kalium** -> **Dashboard** shows the theme's version, and the screen reads **New update available** when a newer one is out. **Kalium** -> **Changelog** lists what each release fixed.
+
+Update the four bundled plugins in **Kalium** -> **Plugins**, and every other plugin in **Dashboard** -> **Updates**. A theme update often expects newer plugins than the ones installed.
 {% endstep %}
 
 {% step %}
-#### Check the System Status card
+#### Read the System Status card
 
-Go to **Kalium** -> **Home** and look at the **System Status** card. It lists anything on your server that needs attention, such as **Memory limit is too low** or **Theme API server is inaccessible**, or reads **No issues detected**. Each issue links to where you can fix it.
-
-For the full picture, go to **Tools** -> **Site Health** -> **Info** and open the **Kalium Theme** section. It shows your license, the theme's **Database upgrades**, whether Laborator's server is reachable (**API server**), and any **Child theme templates not used**. WordPress's own **Server** section on the same screen lists your PHP version and limits.
-
-Kalium needs **PHP 7.4 or newer** and **at least 128 MB of memory**. Many problems are a server below those numbers.
+Go to **Kalium** -> **Dashboard**. The **System Status** card lists what needs attention, such as **Memory limit is too low** or **Theme API server is inaccessible**, with a link to where you fix it. With nothing to report it reads **No issues detected**.
 
 {% hint style="warning" %}
-Screenshot needed: the System Status card on Kalium -> Home, listing one issue.
+Screenshot needed: go to Kalium -> Dashboard on a site whose PHP memory limit is under 128 MB. Show: the System Status card with the Memory limit is too low row and its link; crop out the quick links and the license card. Caption: "The System Status card lists what your server needs".
 {% endhint %}
 
-{% content-ref url="../getting-started/dashboard.md" %}
-[dashboard.md](../getting-started/dashboard.md)
-{% endcontent-ref %}
+**Tools** -> **Site Health** -> **Info** -> **Kalium Theme** has the detail: your license, the database upgrades, whether Kalium's API server answers, and child theme templates that aren't used. See [Dashboard](../getting-started/dashboard.md).
+
+Both can be hidden. White Label's **Hide Extras** removes the card and **Hide Site Health Section** removes the section, and on a multisite network only network administrators can open Site Health.
 {% endstep %}
 
 {% step %}
 #### Turn off CSS and JavaScript optimization
 
-In WP Rocket, Autoptimize, LiteSpeed Cache or similar, temporarily switch off **minify**, **combine** and **delay JavaScript**, then reload.
+In WP Rocket, Autoptimize, LiteSpeed Cache or a similar plugin, switch off minify, combine and delay JavaScript, clear its cache, and reload.
 
-If the problem disappears, turn the settings back on one at a time until it returns. You've found the cause.
-
-{% hint style="info" %}
-These optimization features work by rewriting your site's code, and sometimes they rewrite it wrongly. They're the most common cause of "it worked yesterday" problems that aren't caching.
-{% endhint %}
+If the problem is gone, turn the settings back on one at a time until it returns. To keep the one that caused it, exclude the theme's scripts in `wp-content/themes/kalium/assets/js/` from it.
 {% endstep %}
 {% endstepper %}
 
-***
-
 ### Find your problem
 
-{% content-ref url="after-an-update.md" %}
-[after-an-update.md](after-an-update.md)
-{% endcontent-ref %}
+| What you see | Where to look |
+| --- | --- |
+| A white screen, or "There has been a critical error on this website" | [Critical Errors and Blank Pages](critical-errors.md) |
+| Something broke right after a theme update, or a **Database Upgrade Required** notice shows | [Problems After Updating](after-an-update.md) |
+| A failed install, a timeout, or a warning about memory | [Hosting Problems](bad-hosting-environment.md) |
+| You changed a setting and the site didn't change | [A Setting Isn't Working](settings-not-applying.md) |
+| The wrong header, a missing menu, the mobile menu, a sticky or transparent header | [Header and Menu Problems](header-and-menus.md) |
+| The footer, a sidebar or its widgets | [Footer and Sidebar Problems](footer-and-sidebar-problems.md) |
+| It looks right on a computer and wrong on a phone | [Mobile and Responsive Problems](mobile-problems.md) |
+| Blurry, cropped, slow or missing images | [Image Problems](image-problems.md) |
+| A font that doesn't show, or a size that's ignored | [Font Problems](font-problems.md) |
+| Add to cart, the mini cart, a store page, the wishlist, swatches, filters | [Shop Problems](shop-problems.md) |
+| A section, popup or header template part that doesn't appear | [Template Part Problems](template-part-problems.md) |
+| A snippet that broke the site or does nothing | [When a Snippet Goes Wrong](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md) |
+| A starter site that won't install, or installed without its images | [Starter Site Import Problems](starter-site-imports.md) |
+| The license key, activations, or updates that don't arrive | [License and Activation Problems](license-and-activation.md) |
+| A bundled plugin that won't update, two lightboxes, a page builder, a gray map | [Plugin Problems and Conflicts](plugin-conflicts.md) |
+| A child theme that looks broken, or a template copy that's ignored | [Child Theme Problems](child-theme-problems.md) |
+| Visitors see a holding page | **Maintenance Mode** is on. See [Maintenance Mode](../other/maintenance-mode.md) |
+| The AI Assistant is missing, or an AI app won't connect | [AI Assistant and MCP Problems](ai-problems.md) |
 
-{% content-ref url="critical-errors.md" %}
-[critical-errors.md](critical-errors.md)
-{% endcontent-ref %}
+### Test for a plugin conflict
 
-{% content-ref url="starter-site-imports.md" %}
-[starter-site-imports.md](starter-site-imports.md)
-{% endcontent-ref %}
+When the four checks change nothing, this finds whether a plugin or the theme is the cause. Use a staging copy if you have one, since visitors see the site change while you test.
 
-{% content-ref url="settings-not-applying.md" %}
-[settings-not-applying.md](settings-not-applying.md)
-{% endcontent-ref %}
+1. Go to **Plugins** -> **Installed Plugins** and deactivate every plugin except the ones the problem needs, such as WooCommerce for a store problem.
+2. Reload the page. If the problem is gone, activate the plugins one at a time and reload after each. The one that brings it back is the cause.
+3. If the problem is still there, activate a default WordPress theme such as Twenty Twenty-Five. If it shows there too, the theme isn't the cause.
 
-{% content-ref url="header-and-menus.md" %}
-[header-and-menus.md](header-and-menus.md)
-{% endcontent-ref %}
+If you can't reach the admin, deactivate every plugin at once with FTP or your host's file manager:
 
-{% content-ref url="mobile-problems.md" %}
-[mobile-problems.md](mobile-problems.md)
-{% endcontent-ref %}
+1. Rename the folder `wp-content/plugins` to `plugins-off`.
+2. Reload the site. If it comes back, a plugin is the cause.
+3. Log in and open **Plugins** -> **Installed Plugins**. WordPress deactivates the plugins it can't find.
+4. Rename the folder back to `plugins`, then activate the plugins one at a time. Their settings are still in the database.
 
-{% content-ref url="image-problems.md" %}
-[image-problems.md](image-problems.md)
-{% endcontent-ref %}
+### Before you contact support
 
-{% content-ref url="shop-problems.md" %}
-[shop-problems.md](shop-problems.md)
-{% endcontent-ref %}
+Send these with your ticket:
 
-{% content-ref url="plugin-conflicts.md" %}
-[plugin-conflicts.md](plugin-conflicts.md)
-{% endcontent-ref %}
-
-{% content-ref url="license-and-activation.md" %}
-[license-and-activation.md](license-and-activation.md)
-{% endcontent-ref %}
-
-{% content-ref url="child-theme-problems.md" %}
-[child-theme-problems.md](child-theme-problems.md)
-{% endcontent-ref %}
-
-{% content-ref url="manage-options-in-customizer.md" %}
-[manage-options-in-customizer.md](manage-options-in-customizer.md)
-{% endcontent-ref %}
-
-{% content-ref url="bad-hosting-environment.md" %}
-[bad-hosting-environment.md](bad-hosting-environment.md)
-{% endcontent-ref %}
-
-***
-
-### The two-minute conflict test
-
-When you can't tell what's causing something, this finds it quickly:
-
-1. **Switch off all plugins** except the ones Kalium needs. Does the problem stop?
-2. If yes, turn them back on **one at a time**, checking after each. The one that brings the problem back is your answer.
-3. If no, switch to a default WordPress theme like Twenty Twenty-Four. If the problem persists there too, it isn't the theme.
-
-{% hint style="warning" %}
-Do this on a staging copy if you have one. If you don't, do it at a quiet time: visitors will see the site change while you work.
-{% endhint %}
-
-***
-
-### Before contacting support
-
-Having these ready will get you a useful answer much faster:
-
-* **What you see**, and on which page (a link helps)
-* **What you expected instead**
-* **When it started**, and what changed around then: an update, a new plugin, a migration
-* **Your site info**: in **Tools** -> **Site Health** -> **Info**, click **Copy site info to clipboard** and paste the result into your ticket
-* **Whether the four checks above changed anything**
-
-{% hint style="info" %}
-If your site is completely down and you can't reach your admin at all, go straight to [Critical Errors](critical-errors.md). It covers getting back in.
-{% endhint %}
+* What you see, and a link to the page.
+* What you expected to see.
+* When it started and what changed then: an update, a new plugin, a move to another host.
+* Your site info. Go to **Tools** -> **Site Health** -> **Info**, click **Copy site info to clipboard** and paste it.
+* Which of the four checks changed anything.

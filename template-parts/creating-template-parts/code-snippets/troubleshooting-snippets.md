@@ -1,146 +1,92 @@
 ---
 description: >-
-  What to do when a snippet misbehaves, including getting back into a locked
-  admin.
+  Find and switch off a snippet that misbehaves, stop every snippet with Safe
+  Mode, and get back into an admin a snippet locked you out of.
 ---
 
 # When a Snippet Goes Wrong
 
-Snippets are built on the assumption that code sometimes breaks, and Kalium has several layers of protection against a bad snippet.
+In almost every case the fix starts the same way: go to **Kalium** -> **Template Parts**, click the **Snippets** tab and click **Disable** under the snippet. Nothing is deleted, and the site is back as it was.
 
-**Start here:** in almost every case, the fix is to open **Kalium** -> **Template Parts**, switch to the **Snippets** tab and click **Disable** under the offending snippet. Nothing is deleted and your site returns to normal immediately.
+### A snippet is marked Error and switched off
 
-***
+The code failed while the site was running, and Kalium disabled it so the page could finish loading.
 
-### The protection you get
+1. Hover the **Error** mark in the list for the message and the line.
+2. Edit the snippet and fix that line.
+3. Click **Publish**.
 
-You don't have to do anything to get these. They're always on.
+A failure PHP can't recover from, such as running out of memory, shows the visitor a "Please reload the page" screen once. The snippet is disabled the same way.
 
-**A syntax error is caught when you save.** The save is refused, the error names the line, and your code stays in the editor. Nothing reaches your site.
+### Publishing is refused
 
-**Publishing is tested first.** Publishing a PHP snippet (or updating a published one, or enabling one from the list) loads a page of your site in the background with the code active. If it fails, the snippet stays off and you're shown the error.
+The message says which of two things happened: a syntax error on the line it names, or the site didn't load when Kalium tested it with the code running. Fix the code and publish again. Your code stays in the editor meanwhile.
 
-**A failure switches the snippet off.** If a snippet fails while your site is running, Kalium disables it there and then. The page finishes loading, the list shows an **Error** status, and a notice appears in your admin. Hover the Error for the message and line number.
+### A PHP snippet does nothing
 
-**Even the worst failures are handled.** For the rare kind PHP cannot recover from (running out of memory, for instance) visitors see a brief "please reload" page once, and the snippet is disabled the same way.
+Check, in this order:
 
-***
+1. The snippet is published, and not **Disabled** or marked **Error**.
+2. **Snippets Safe Mode** is off in **Kalium** -> **Settings** -> **Template Parts**.
+3. **Execution Scope** fits. A **Frontend** snippet doesn't run in the admin, and an **Admin** one doesn't run on the site.
+4. If it has a **Placement**, the page reaches that location. Remove the placement to run the code as the theme loads.
 
-### Snippets Safe Mode
+[PHP Snippets](php-snippets.md) explains scope and placement.
 
-Sometimes a snippet doesn't crash the site but breaks something in a way you need to investigate, and you'd rather stop all snippets while you work out which one it is.
+### A CSS or JavaScript snippet does nothing
 
-**Snippets Safe Mode**, at **Kalium** -> **Settings** -> **Template Parts**, stops **every** snippet from running, without disabling any of them. Your snippets stay exactly as they are; they simply don't run while it's on.
+Its **Placement** is empty, so it's never attached to the page. Set CSS to **Enqueue Scripts** and JavaScript to **WP Footer**.
 
-A yellow notice appears on the Template Parts screens to remind you, with an **Open settings** link.
+If the styles load and still change nothing, a more specific rule elsewhere wins over yours. Make your selector more specific.
+
+### A script fails with "kalium is not defined" or an error about $
+
+* `kalium` is not defined: the snippet is placed before the theme's scripts. Set its **Placement** to **WP Footer**.
+* An error about `$`: turn on **Enqueue as File** and enter `jquery` in **Dependencies**, or write `jQuery` in place of `$`.
+
+### A snippet runs twice
+
+It has two placements and the page reaches both. Turn on **Run Once** under **Snippet Settings**.
+
+### Something broke and you don't know which snippet did it
+
+**Snippets Safe Mode** stops every snippet at once without disabling any of them.
+
+1. Go to **Kalium** -> **Settings** -> **Template Parts** and turn on **Snippets Safe Mode**.
+2. Check that the problem is gone. If it isn't, no snippet is the cause.
+3. In the Template Parts list, disable your snippets.
+4. Turn **Snippets Safe Mode** off.
+5. Enable the snippets one at a time, checking the site after each. The one that brings the problem back is the cause.
 
 <figure><img src="../../../.gitbook/assets/troubleshooting-snippets-safe-mode.png" alt="The Template Parts settings with Snippets Safe Mode switched on"><figcaption><p>Kalium -> Settings -> Template Parts</p></figcaption></figure>
 
-Turn it on and confirm the problem goes away. Then disable your snippets in the list, turn Safe Mode off, and enable them one at a time until the problem returns. The last one you enabled is the culprit.
+While it's on, a notice on the Template Parts screens reads *Snippets Safe Mode is on: no snippet runs until it is turned off.*, with an **Open settings** link.
 
-***
+{% hint style="warning" %}
+Screenshot needed: Kalium -> Template Parts with Snippets Safe Mode on. Show: the yellow notice with its Open settings link above the list. Crop out the admin menu and the rows below the first two. Caption: "The Safe Mode notice".
+{% endhint %}
 
-### If you can't reach your admin at all
+### You can't reach the admin at all
 
-Getting back in needs access to your site's files, through your hosting file manager or FTP.
+You need access to the site's files, through your host's file manager or FTP.
 
-1. Open the file `wp-config.php` in your site's main folder
-2. Add this line **above** the line that says `/* That's all, stop editing! */`:
+1. Open `wp-config.php` in the site's main folder.
+2. Add this line above the one that reads `/* That's all, stop editing! */`:
 
 ```php
 define( 'KALIUM_SNIPPETS_SAFE_MODE', true );
 ```
 
-3. Save the file
+3. Save the file. Every snippet stops running and the admin opens again.
+4. Fix or disable the snippet that caused it.
+5. Remove the line from `wp-config.php`.
 
-Every snippet stops running and your admin is reachable again. Fix or disable the snippet that caused it, then **remove the line** to bring your other snippets back.
+While the line is there, the switch in **Kalium** -> **Settings** can't turn snippets back on, and says Safe Mode is forced on by the constant.
 
-{% hint style="warning" %}
-While that line is in `wp-config.php`, the Safe Mode switch in **Kalium** -> **Settings** cannot turn snippets back on: the file wins, and the setting says it's forced on by the `KALIUM_SNIPPETS_SAFE_MODE` constant. Remember to take the line out once you're done.
-{% endhint %}
+### PHP or JavaScript can't be chosen
 
-{% content-ref url="../../../getting-started/installation/child-theme.md" %}
-[child-theme.md](../../../getting-started/installation/child-theme.md)
-{% endcontent-ref %}
+Both need an administrator account. A user who can edit template parts without being an administrator can write CSS only.
 
-***
+### Enqueue as File is missing
 
-### Working through a problem
-
-<details>
-
-<summary>A snippet switched itself to Disabled</summary>
-
-It failed while running. Hover the **Error** status in the list for the message and the line number, fix the code, and publish again.
-
-</details>
-
-<details>
-
-<summary>Publishing is refused</summary>
-
-Read the message. It tells you which of two things happened. Either your code has a syntax error on the line named, or the safe activation check found your site doesn't load with the code active. Both point at the code.
-
-</details>
-
-<details>
-
-<summary>A PHP snippet does nothing</summary>
-
-Work down this list:
-
-1. Is it **Published**, and not showing **Error**?
-2. Is **Snippets Safe Mode** off?
-3. Check **Execution Scope**, a _Frontend_ snippet never runs in the admin, and an _Admin_ one never runs on your public site.
-4. If it has a **Placement**, try removing it. Locations that fire very early in the page never run snippets.
-
-</details>
-
-<details>
-
-<summary>A CSS or JavaScript snippet does nothing</summary>
-
-Almost always **Placement**. Styles and scripts need one. Set CSS to **Enqueue Scripts** from the **Head** group, and JavaScript to **WP Footer** from the **Footer** group. An empty placement means the code is never attached to the page.
-
-</details>
-
-<details>
-
-<summary>The snippet runs twice</summary>
-
-Two placements are firing on the same page. Turn on **Run Once** under Snippet Settings.
-
-</details>
-
-<details>
-
-<summary>A path or address in my snippet is wrong after moving the site</summary>
-
-Check whether the address is written out in full in your code. Placeholders like `{{HOME_URL}}` are filled in each time the snippet's code is written out, so they follow the site on their own; a hard-coded address does not. Replace it with the matching placeholder.
-
-</details>
-
-<details>
-
-<summary>I don't see Enqueue as File</summary>
-
-**Snippet Files** is off, or the folder `wp-content/uploads/kalium-snippets/` isn't writable. **Kalium** -> **Settings** -> **Template Parts** shows which: the line under the setting reports whether the folder is **Writable** or **Not writable**. Snippets still work either way; they just run from the database.
-
-</details>
-
-<details>
-
-<summary>I can't choose PHP or JavaScript</summary>
-
-Those require an administrator account. Users who can edit Template Parts but aren't administrators can write CSS snippets only.
-
-</details>
-
-***
-
-### Good habits
-
-* **Add one snippet at a time** and check your site after each. Then you always know what changed.
-* **Use the Duplicate action before experimenting.** The copy is created Disabled with all its settings, so you can edit freely and keep the original as a fallback.
-* **Name snippets by what they do.** When you're disabling things to find a problem, useful names save real time.
-* **Disable rather than delete.** A disabled snippet costs nothing and can be turned back on.
+**Snippet Files** is off, or the snippets folder can't be written to. Go to **Kalium** -> **Settings** -> **Template Parts**: the line under **Snippet Files** reads **Writable** or **Not writable**. Snippets work either way. Without files they run from the database.

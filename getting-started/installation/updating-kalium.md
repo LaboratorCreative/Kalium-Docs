@@ -1,113 +1,73 @@
 ---
-description: Keeping the theme current, and what to check afterward.
+description: Update Kalium, do the three checks that follow, and go back to an earlier version if you need to.
 ---
 
 # Updating Kalium
 
-Kalium updates like any other WordPress theme. Keeping it current gives you the latest features, fixes and security updates. This page covers the update itself, the notices you may see afterward, and how to go back to an earlier version.
+Kalium updates like any other WordPress theme. Before you start, back up your files and database, and check that your license is active: an update can't be downloaded without one. To renew, see [License](../license/README.md).
 
-{% hint style="warning" %}
-**Before you update:** back up your website and database, and make sure your Kalium license is active. Updates can't be downloaded without one. If it has expired, renew it in your [Kalium account](https://kaliumtheme.com/account).
-{% endhint %}
+Updating from Kalium 4 to Kalium 5 is a bigger step. Read [Migrating from Kalium 4 to 5](../migrating-from-kalium-4-to-5/README.md) first.
 
-## Update the theme
+### Update the theme
 
-Pick the way that suits you. The first two are the usual ones: WordPress downloads and installs the update for you.
+WordPress downloads and installs the update for you in the first two ways. Use the other two only when those fail.
 
 {% tabs %}
 {% tab title="From Updates" %}
-1. Log in to your WordPress dashboard.
-2. Go to **Dashboard** -> **Updates**. A new version of Kalium is listed here when one is available.
-3. Select Kalium and click **Update Themes**.
+1. Go to **Dashboard** -> **Updates**.
+2. Select Kalium under **Themes**.
+3. Click **Update Themes**.
 {% endtab %}
 
 {% tab title="From Themes" %}
 1. Go to **Appearance** -> **Themes**.
-2. Find Kalium.
-3. Click **Update Now**. The link shows only when an update is available.
+2. On Kalium's card, click **Update now**. The link shows only when an update is available.
 {% endtab %}
 
 {% tab title="Upload a zip" %}
-{% hint style="info" %}
-Use a manual update only when the automatic one isn't possible. It takes more steps, and each one is a chance for something to go wrong.
-{% endhint %}
-
-1. Log in to your [Kalium account](https://kaliumtheme.com/account).
-2. Open the **Downloads** tab and click **Download**.
-3. In WordPress, go to **Appearance** -> **Themes**.
-4. Click **Add New Theme** at the top of the page, then **Upload Theme**.
-5. Select or drag the downloaded **kalium.\[version].zip** file.
-6. Click **Replace active with uploaded**.
+1. Log in to your [Kalium account](https://kaliumtheme.com/account), open **Downloads** and click **Download**.
+2. In WordPress, go to **Appearance** -> **Themes**.
+3. Click **Add Theme**, then **Upload Theme**.
+4. Select **kalium.zip** and click **Install Now**.
+5. Click **Replace installed with uploaded**.
 {% endtab %}
 
 {% tab title="FTP" %}
-{% hint style="info" %}
-Use a manual update only when the automatic one isn't possible. It takes more steps, and each one is a chance for something to go wrong.
-{% endhint %}
-
-1. Log in to your [Kalium account](https://kaliumtheme.com/account).
-2. Open the **Downloads** tab and click **Download**.
-3. Delete the existing `kalium` folder inside `~/wp-content/themes`.
-4. Extract the zip file and upload the folder to your WordPress theme directory. See [Installing theme via FTP](installing-theme-via-ftp.md).
+1. Log in to your [Kalium account](https://kaliumtheme.com/account), open **Downloads** and click **Download**.
+2. Unzip **kalium.zip** on your computer.
+3. On the server, delete the `kalium` folder inside `wp-content/themes/`.
+4. Upload the new `kalium` folder in its place.
 {% endtab %}
 {% endtabs %}
 
-## After the update
+The **System Status** card on **Kalium** -> **Dashboard** tells you when you're behind: it shows **Theme version is outdated**, names the new version and links to **Dashboard** -> **Updates**.
 
-{% stepper %}
-{% step %}
-### Clear the caches
+### After the update
 
-Clear your browser cache, your caching plugins and your server cache. Old cached files can cause visual issues or other problems after an update.
-{% endstep %}
+1. Clear your caches: the browser's, your caching plugin's and the server's. [Where to Start](../../troubleshooting/README.md) shows how.
+2. Run the database upgrade if a **Database Upgrade Required** notice appears (see below).
+3. Look through your site. If something is off, see [Problems After Updating](../../troubleshooting/after-an-update.md).
 
-{% step %}
-### Run the database upgrade, if asked
+### Database Upgrade Required
 
-Some updates need to convert the settings stored in your database. They show a **Database Upgrade Required** notice in the WordPress admin. See [Database Upgrade Required](#database-upgrade-required) below.
-{% endstep %}
-
-{% step %}
-### Check your site
-
-Look through your website and make sure everything works as before. If something doesn't, see [Problems After Updating](../../troubleshooting/after-an-update.md).
-{% endstep %}
-{% endstepper %}
-
-## Database Upgrade Required
-
-After an update that changes how settings are stored, a **Database Upgrade Required** notice appears in the WordPress admin.
+Some updates change how settings are stored, and show this notice in the WordPress admin until the upgrade runs.
 
 1. Back up your site.
-2. Click **Review Upgrade Instructions**, if the notice shows it, and read them.
+2. Click **Review Upgrade Instructions**, if the notice has that button, and read them.
 3. Click **Run Upgrade**.
-4. Wait until the notice reports **Upgrade completed!**
+4. Wait until the button reads **Upgrade completed!**
 
-<details>
-
-<summary>A step didn't finish</summary>
-
-The notice lists the step by name and keeps its button. Click **Run Upgrade** again to retry the steps that failed.
-
-</details>
-
-{% hint style="info" %}
-**Updating from Kalium 4 to Kalium 5** always shows this notice, and it stays until you run the upgrade. Read [Migrating from Kalium 4 to 5](../migrating-from-kalium-4-to-5/README.md) before you run it. A new Kalium 5 installation never shows the notice.
+{% hint style="warning" %}
+Screenshot needed: the WordPress admin of a site that was just updated across a version with a database upgrade, before the upgrade runs. Show: the "Database Upgrade Required" notice with its "Run Upgrade" and "Review Upgrade Instructions" buttons; crop out the rest of the admin. Caption: "The notice an update shows when it has settings to convert".
 {% endhint %}
 
-## The System Status card
+If a step doesn't finish, the notice lists it by name and keeps its button. Click **Run Upgrade** again: only the steps that failed run again.
 
-The **System Status** card on **Kalium** -> **Home** shows **Theme version is outdated** when a newer version of Kalium is available. It names the new version and links to **Dashboard** -> **Updates**.
+A new installation never shows the notice, and a site whose license isn't activated doesn't either.
 
-## Go back to an earlier version
+### Go back to an earlier version
 
-Kalium doesn't keep copies of earlier theme versions on your server. If an update causes a problem, go to **Kalium** -> **Settings** -> **Version Control** to reinstall any released version of Kalium.
-
-{% hint style="success" %}
-Version Control replaces the theme files only. Your settings, content and uploads aren't touched.
-{% endhint %}
-
-Downloading a version needs an active license, as theme updates do.
+If an update causes a problem, **Kalium** -> **Settings** -> **Version Control** reinstalls any released version of Kalium. It replaces the theme's files and leaves your settings, content and uploads alone. Like an update, it needs an active license.
 
 {% content-ref url="../theme-settings/version-control.md" %}
 [version-control.md](../theme-settings/version-control.md)

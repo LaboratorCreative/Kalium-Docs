@@ -1,12 +1,14 @@
 ---
-description: Show customers how close their cart is to free shipping, in the mini cart and wherever a store layout places the bar.
+description: Show customers how close their cart is to free shipping, in the mini cart drawer and wherever a store layout places the bar.
 ---
 
 # Free Shipping Bar
 
-The Free Shipping Bar shows how much more a customer needs to spend to get free shipping. This page covers setting up free shipping in WooCommerce, turning the bar on, placing it on store pages, and its messages and colors.
+The Free Shipping Bar tells customers how much more they need to spend to get free shipping, and fills up as their cart grows.
 
-***
+{% hint style="warning" %}
+Screenshot needed: set up free shipping with a minimum order amount of 150, turn the bar on, and open the Cart Page (Standard template) with a cart worth about 100. Show: the bar above the cart table, with its message and the progress partly filled, and the first rows of the cart. Caption: "The bar above the cart, two thirds of the way to free shipping".
+{% endhint %}
 
 ### Set up free shipping in WooCommerce
 
@@ -54,11 +56,7 @@ The bar follows WooCommerce's free shipping method, so it needs one with a minim
 {% endstep %}
 {% endstepper %}
 
-{% hint style="info" %}
-The bar shows only while the free shipping method of the customer's shipping zone is enabled and requires a minimum order amount: **A minimum order amount**, or a minimum amount with a coupon (either one, or both). With **No requirement** or **A valid free shipping coupon**, there is no bar.
-{% endhint %}
-
-***
+The bar shows only while the free shipping method of the customer's shipping zone is enabled and requires a minimum order amount, alone or with a coupon. With **No requirement** or **A valid free shipping coupon**, there's no bar.
 
 ### Turn on the bar
 
@@ -68,15 +66,13 @@ The bar shows only while the free shipping method of the customer's shipping zon
 
 <figure><img src="../../../.gitbook/assets/free-shipping-bar-switch.png" alt="General Settings: 1 marks the Free Shipping Bar switch, turned on, 2 the arrow that opens its options"><figcaption><p>WooCommerce -> General Settings</p></figcaption></figure>
 
-While the switch is on, the bar shows in the mini cart drawer, and wherever a store layout holds a **Free Shipping Bar** element. Turn it off and the bar shows nowhere, elements included.
-
-***
+Turn the switch off and the bar shows nowhere, its elements included.
 
 ### Where the bar shows
 
-**In the mini cart drawer.** The drawer shows the bar at its foot, above the subtotal, whenever the switch is on. There's nothing to place.
+The [Mini Cart](mini-cart.md)'s drawer shows the bar above its subtotal whenever the switch is on, with nothing to place. The popup doesn't show it.
 
-**On store pages, as an element.** The **Free Shipping Bar** element shows the bar where you put it in a layout. These layouts offer it:
+On store pages, the **Free Shipping Bar** element shows the bar where you put it in a layout. These layouts offer it:
 
 * **Product Catalog**
 * **Product Page**
@@ -94,11 +90,13 @@ Of the shipped templates, only the Cart Page's **Standard** places it, above the
 
 <figure><img src="../../../.gitbook/assets/free-shipping-bar-add-list.png" alt="The add list of the Checkout Page layout: 1 marks the + at the top of a column, 2 Free Shipping Bar in the Shop group"><figcaption><p>Checkout Page, add list</p></figcaption></figure>
 
-A layout holds one Free Shipping Bar. The element has no options of its own: its messages and colors are the ones set below, and it shares the settings every element has, such as **Visible On**. See [Element Settings](../../../builder/element-settings.md).
+A layout holds one Free Shipping Bar. The element has no options of its own beyond the [settings every element has](../../../builder/element-settings.md), such as **Visible On**. Its messages and colors are the ones set below.
 
 The bar updates with the cart, without a reload. If a customer changes their shipping country to a zone with no free shipping, the bar disappears.
 
-***
+{% hint style="warning" %}
+Screenshot needed: with the bar on and Mini Cart's Type set to Drawer, add a product and open the drawer. Show: the drawer's lower half, with the bar above the subtotal and the View cart and Checkout buttons. Caption: "The bar in the mini cart drawer".
+{% endhint %}
 
 ### Messages and colors
 
@@ -116,10 +114,12 @@ Both messages take two shortcodes:
 * `[amount_left]`: the amount left to reach free shipping.
 * `[min_amount]`: the minimum amount for free shipping.
 
-For example: "Spend [min_amount] for free delivery. You're [amount_left] away."
+For example: *Spend \[min\_amount] for free delivery. You're \[amount\_left] away.*
 {% endtab %}
 
 {% tab title="Style" %}
 **Progress Bar** sets three colors: **Background**, **Progress** and **Stripes**.
 {% endtab %}
 {% endtabs %}
+
+Next, [Checkout Steps](checkout-steps.md) show customers how far they are from a completed order.

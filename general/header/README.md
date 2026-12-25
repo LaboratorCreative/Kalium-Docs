@@ -1,65 +1,56 @@
 ---
 description: >-
-  The Header section of the Customizer: the Global Header, custom headers, and
-  what each header's settings hold.
+  Where the header is edited, what a new site starts with, and the first
+  changes to make: the logo, the menu and a button.
 ---
 
 # Header
 
-Every header in Kalium is built in the Customizer with the builder. This page shows how the **Header** section is organized and points you to the page for each part of it.
-
-To open it, go to **Appearance** -> **Customize** -> **Header**.
+You build the header at **Appearance** -> **Customize** -> **Header**. Every site has a **Global Header**, and you can add custom headers for some pages.
 
 <figure><img src="../../.gitbook/assets/header-list.png" alt="The Header section of the Customizer, listing Global Header, a custom header named Page Header (4.x) with its switch, and the Add Header button"><figcaption><p>Appearance -> Customize -> Header</p></figcaption></figure>
 
-***
+A new site starts with the logo on the left and a menu on the right. On phones a toggle takes the menu's place and opens the mobile menu, a panel that slides in from the left. The header doesn't stick and isn't transparent until you turn those on.
 
-### The list of headers
+### First changes
 
-The **Header** section is a list:
+#### Change the logo
 
-* **Global Header**, always first. It shows on every page that no other header takes.
-* **Custom headers** you add, each with its own switch. A custom header shows only where its Display Conditions match.
-* **Add Header**, at the end, which creates a new custom header.
+Go to **Appearance** -> **Customize** -> **General** -> **Brand**, turn on **Site Logo**, pick the image and set **Logo Width**. See [Brand and Logo](../brand-and-logo.md).
 
-Click a header's name to open its settings. Each header has its own layout, sticky and transparent behavior, mobile menu, menu panels and style, so two headers can look and behave differently.
+#### Change the menu
 
-{% content-ref url="custom-headers.md" %}
-[custom-headers.md](custom-headers.md)
-{% endcontent-ref %}
+1. Go to **Appearance** -> **Menus** and create your menu.
+2. Under **Menu Settings**, tick **Main Menu** and **Mobile Menu**.
+3. Click **Save Menu**.
 
-***
+The header shows the menu in **Main Menu**, and phones the one in **Mobile Menu**. Leave **Mobile Menu** unticked and phones list your site's pages.
 
-### Inside a header
+#### Add a button
 
-A header's settings have two tabs, **General** and **Style**.
+1. Go to **Appearance** -> **Customize**, rest the pointer on the header in the preview and click **Edit Global Header**.
+2. In the dock under the preview, click **+** on the column that holds the menu and pick **Button**.
+3. Enter its **Label** and **Link**.
+4. Click **Publish**.
 
-#### General
+{% hint style="warning" %}
+Screenshot needed: open Appearance -> Customize on a new site and rest the pointer on the preview's header. Show: the header with the Edit Global Header button over it; crop out the sidebar. Caption: "Edit Global Header in the preview".
+{% endhint %}
 
-* **Header Layout**: the header's rows, columns and elements, edited in the builder along the bottom of the preview. See [Header Layout](header-layout/README.md).
-* **Templates**: ready-made layouts to start from, under **Header Layout** and in the dock's **Templates** tab. See [Templates](templates.md).
-* **Sticky Header**: keeps the header on screen as the page scrolls. See [Sticky Header](sticky-header.md).
-* **Transparent Header**: lays the header over the top of the page's content. See [Transparent Header](transparent-header.md).
-* **Mobile Menu**: what the header shows at and below its mobile breakpoint. See [Mobile Menu](mobile-menu.md).
-* **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu**, under **Off-Canvas**: the panels a **Menu Trigger** opens. Each one is listed only while the header's layout holds a Menu Trigger that opens it. See [Menu Panels](menu-panels.md).
-* **Display Conditions**, on custom headers only: where the header shows. See [Custom Headers](custom-headers.md).
+The site keeps the old header until you click **Publish**, so try things.
 
-#### Style
+### Where to go next
 
-The **Style** tab styles the header as a whole: **Background**, **Text**, **Links**, **Border**, **Box Shadow** and **Margin Bottom**. Rows and elements have style settings of their own. See [Styling](styling.md).
-
-***
-
-### The logo
-
-The logo is the **Logo** element in **Header Layout**. It shows the logo set in **Appearance** -> **Customize** -> **General** -> **Brand**, or an image of its own. See [Brand and Logo](../../styling/brand-and-logo.md) and [Elements](header-layout/elements.md).
-
-***
-
-### Per-page settings
-
-Each page, post and portfolio item can hide the header or show the Global Header, and change its transparent and sticky behavior and its logo. These settings are in the **Header** panel of the Kalium sidebar in the block editor. See [In-Page Options](in-page-options.md).
+1. [Header Layout](header-layout/README.md): templates, rows and columns.
+2. [Elements](header-layout/elements.md): the logo, the menu trigger, the cart and the rest.
+3. [Menu](header-layout/menu.md): dropdowns, carets and menu items.
+4. [Styling](styling.md): background and colors.
+5. [Sticky Header](sticky-header.md) and [Transparent Header](transparent-header.md).
+6. [Mobile Menu](mobile-menu.md): what phones get.
+7. [Menu Panels](menu-panels.md): the fullscreen and off-canvas menus.
+8. [Custom Headers](custom-headers.md): another header for some pages.
+9. [Header Settings for One Page](in-page-options.md).
 
 {% hint style="info" %}
-Updating from Kalium 4? The update rebuilds your Kalium 4 header as the **Global Header**. See [What Changes](../../getting-started/migrating-from-kalium-4-to-5/what-changes.md).
+Coming from Kalium 4? [What Changes in Kalium 5](../../getting-started/migrating-from-kalium-4-to-5/what-changes.md) lists where each header option went.
 {% endhint %}

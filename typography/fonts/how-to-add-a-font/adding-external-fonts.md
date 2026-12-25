@@ -4,15 +4,11 @@ description: Add a font from another service by pasting the URL of its styleshee
 
 # Adding External Fonts
 
-An External font comes from a stylesheet another service hosts, one that holds `@font-face` rules. This page adds one by its URL and sets up its variants.
-
-***
-
-### Add the font
+An External font comes from a stylesheet another service hosts, one that holds `@font-face` rules. You paste the stylesheet's URL and Kalium reads the variants from it.
 
 {% stepper %}
 {% step %}
-#### Choose External Fonts
+### Choose External Fonts
 
 1. Go to **Kalium** -> **Typography**.
 2. Click **Add Font**.
@@ -21,7 +17,7 @@ An External font comes from a stylesheet another service hosts, one that holds `
 {% endstep %}
 
 {% step %}
-#### Paste the stylesheet URL
+### Paste the stylesheet URL
 
 1. Paste the stylesheet's address into **Font Stylesheet URL:**.
 2. Check the variants that appear below the field. Kalium reads them from the stylesheet as soon as you paste a URL.
@@ -32,16 +28,13 @@ For example, to add Merriweather from Google's own stylesheet, the URL is `https
 {% endstep %}
 
 {% step %}
-#### Save the font
+### Save the font
 
-1. Optional: under **Apply Font**, tick where the font applies.
-2. Click **Save Changes**.
+Click **Save Changes**.
 {% endstep %}
 {% endstepper %}
 
-Then pick the font in **Appearance** -> **Customize** -> **Styling** -> **Typography** or a builder element's **Typography**, where it's listed under **Theme Fonts**. See [How to Add a Font](README.md#use-the-font-on-your-site).
-
-***
+The font is now listed under **Theme Fonts** in every **Font Family** list. To assign it, see [Typography](../../../styling/typography.md).
 
 ### Variants
 
@@ -51,13 +44,7 @@ Each variant is a **Font Variant** box with three fields:
 * **Font Style:** **Normal** or **Italic**.
 * **Font Weight:** from **Thin (100)** to **Black (900)**.
 
-The buttons below the boxes:
+**Remove**, in a box's title bar, deletes that variant, and you can drag the boxes to change their order. The buttons below the boxes:
 
-* **Fetch font variants** reads the stylesheet again and replaces the variants. Kalium asks you to confirm when there are variants already.
+* **Fetch font variants** reads the stylesheet again and replaces the variants, after asking you to confirm. Kalium reads variants on its own only when the URL is the first thing you enter, so click this after you change the URL of a font that already has variants.
 * **Add font variant** adds an empty box, for a variant you fill in by hand.
-
-**Remove**, in a box's title bar, deletes that variant. Drag the boxes to change their order.
-
-{% hint style="info" %}
-Variants are read only when the URL is the first thing you enter. If you change the URL of a font that has variants, click **Fetch font variants**.
-{% endhint %}

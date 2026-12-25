@@ -1,254 +1,191 @@
 ---
-description: >-
-  The wrong header shows, the menu is missing, the mobile menu toggle doesn't
-  appear, the sticky or transparent header doesn't work, or a submenu is cut off.
+description: Fix the wrong header on a page, a missing menu or row, the mobile menu and its toggle, a sticky or transparent header that doesn't work, and a language switcher that shows nothing.
 ---
 
 # Header and Menu Problems
 
-This page covers the header showing the wrong way: the wrong header on a page, a missing menu, the mobile menu toggle, the sticky and transparent header, and submenus. Every header is built in **Appearance** -> **Customize** -> **Header**, so most fixes are a setting there. How each part works is on the [Header](../general/header/README.md) pages.
-
-{% hint style="info" %}
-**Update Kalium first**, then clear your caches. Several header and menu bugs have been fixed in past releases.
-{% endhint %}
-
-***
+Every header is built in **Appearance** -> **Customize** -> **Header**, so most fixes are a setting there. If a fix changes nothing, update Kalium and [clear your caches](README.md#the-four-checks) first.
 
 ### The wrong header shows
 
-A page gets one header. Kalium picks it in this order:
+A page gets one header: a Header template part that matches the page, else the last custom header in the list that is switched on and matches, else the **Global Header**.
 
-1. **A Header template part** whose Display Conditions match the page replaces every header.
-2. **The custom headers**, in the order of the list. **The last one that is switched on and whose conditions match wins.**
-3. **The Global Header**, when no custom header matches and its switch is on.
-4. **No header**, when no custom header matches and the Global Header is off.
+1. Go to **Kalium** -> **Template Parts** and look for a Header part whose **Conditions** match the page and that isn't **Disabled**. It replaces every header in the Customizer.
+2. Go to **Appearance** -> **Customize** -> **Header** and look for a custom header lower in the list that matches the page too. Drag the narrow one below the broad one.
+3. Open each custom header's **Display Conditions**. A header with none shows nowhere, and **General Page** **Is** **Entire Site** matches every page.
+4. Open the page in the block editor and check the Kalium sidebar's **Header** panel. **Hide** removes the header, and **Show** shows the Global Header even while it's switched off.
 
-**Check first:**
-
-1. **Kalium** -> **Template Parts**: is an active *Header* part matching the page?
-2. **Appearance** -> **Customize** -> **Header**: is a custom header lower in the list matching the page too? Drag the narrow header below the broad one.
-3. Each custom header's **Display Conditions**: a header with none shows nowhere, and **General Page** **Is** **Entire Site** matches every page.
-4. The page's own setting: in the block editor, open the Kalium sidebar's **Header** panel. **Hide** removes the header, and **Show** shows the Global Header even while it's switched off.
+Reordering saves at once and changes the live site. Switches and conditions wait for **Publish**. To see which header a page gets, browse the Customizer preview to it. See [Custom Headers](../general/header/custom-headers.md).
 
 {% hint style="warning" %}
-**Reordering saves at once**, without **Publish**, and changes the live site right away. Switches and Display Conditions save with **Publish**.
+Screenshot needed: go to Appearance -> Customize -> Header on a site with the Global Header and two custom headers. Show: the list of headers with their switches and drag handles; crop out the preview. Caption: "The last header that is on and matches the page wins".
 {% endhint %}
 
-To see which header a page gets, browse the Customizer preview to that page. The preview shows the header that wins there.
+### No header shows
 
-{% content-ref url="../general/header/custom-headers.md" %}
-[custom-headers.md](../general/header/custom-headers.md)
-{% endcontent-ref %}
+Four things remove the header from a page. Most likely first:
 
-#### No header at all
+1. No custom header matches the page and the Global Header's switch is off. Go to **Appearance** -> **Customize** -> **Header** and turn the **Global Header** on.
+2. The page's own **Header** is set to **Hide**. Open the page in the block editor and set it to **Inherit** in the Kalium sidebar's **Header** panel.
+3. A Page template part matches the page with **Show Header** off. Open it in **Kalium** -> **Template Parts** and turn **Show Header** on.
+4. Maintenance Mode is on. Its page has no header.
 
-* **The Global Header's switch is off**, and no custom header matches the page.
-* **The page's Header is set to Hide** in the Kalium sidebar.
+A page without a header has no mobile menu and no menu panels either, since both belong to the header.
 
-Without a header, the page also has no mobile menu and no menu panels, since both belong to the header.
+### The Top Row is missing on phones
 
-***
+The row's **Visible On** leaves **Mobile** out, as the **Top Bar** and **Shop** templates set it.
+
+1. Open the header and click the cog on the **Top Row**'s title bar.
+2. On the **Content** tab, turn on **Mobile** in **Visible On**.
+3. Click **Publish**.
+
+### I can't delete a header row
+
+The header's three rows are fixed. Remove a row's columns and it takes no space on the site, or click the cog on its title bar, then **Hide**, to keep its content for later. See [Header Layout](../general/header/header-layout/README.md).
+
+### An element is grayed out in the add list
+
+The element needs something that isn't active yet, and its warning icon says what.
+
+| Element | Needs |
+| --- | --- |
+| **My Account**, **Cart Totals**, **Cart** | WooCommerce |
+| **Wishlist** | **Wishlist** on and a **Wishlist Page** picked in **Kalium** -> **Settings** -> **Shop** |
+| **Compare** | **Compare** on in **Kalium** -> **Settings** -> **Shop** |
+| **Language Switcher** | WPML, Polylang or TranslatePress |
+
+See [Elements](../general/header/header-layout/elements.md).
 
 ### The menu doesn't show
 
-The menu is the **Menu** element in the header's **Header Layout**. Open the header, then check the Menu element.
+The menu is the **Menu** element of the header's layout.
 
-**Check first:**
+1. Open the header and look for a **Menu** element in the dock under the preview. Add one if there is none.
+2. Check its **Menu** setting. A location, such as **Main Menu (location)**, shows the menu assigned to it in **Appearance** -> **Menus**.
+3. Check that it isn't hidden: **Visible On** in the **Content** tab, **Show When** in the **Advanced** tab, and **Hide** in the header of its settings.
+4. Check the width of the window. At and below the mobile menu's **Breakpoint**, a header Menu hides and the mobile menu takes over, unless **Mobile** is on in its **Visible On**.
 
-1. **Is there a Menu element?** Look for it in the dock under the preview. Add one from the add list if it's missing. See [Menu](../general/header/header-layout/menu.md).
-2. **Which menu does it show?** Its **Menu** setting picks a location, **Main Menu (location)** or **Mobile Menu (location)**, or a menu by name. A location shows whichever menu you assigned to it in **Appearance** -> **Menus**.
-3. **Is it hidden?** Check **Visible On** in the element's **Content** tab, its **Show When** rules in the **Advanced** tab, and whether it's hidden in the builder, its name grayed out with a crossed-out eye. See [Element Settings](../builder/element-settings.md).
-4. **Is it a small screen?** At and below the mobile menu's **Breakpoint**, a header Menu hides by default and the mobile menu takes over. Turning on **Mobile** in its **Visible On** keeps it.
+See [Menu](../general/header/header-layout/menu.md).
 
-#### The menu shows my pages instead of my menu
+### The menu lists my pages instead of my menu
 
-The Menu is set to a location that has no menu assigned. A location with no menu lists the site's pages instead.
+The Menu element is set to a location that has no menu assigned, and an empty location lists the site's pages.
 
-1. Go to **Appearance** -> **Menus**.
-2. Select your menu.
-3. Under **Menu Settings**, tick **Main Menu** (or **Mobile Menu** for the mobile menu).
-4. Click **Save Menu**.
+1. Go to **Appearance** -> **Menus** and select your menu.
+2. Under **Menu Settings**, tick **Main Menu**, or **Mobile Menu** for the mobile menu.
+3. Click **Save Menu**.
 
-Or set the Menu element's **Menu** to the menu by name.
+You can also set the Menu element's **Menu** to the menu by name.
 
-#### The menu colors don't apply
+### The menu colors don't apply
 
-* **Each link color has Normal, Hover and Active states.** Changing only Normal leaves the others at their defaults, which looks like the setting being ignored when you move the pointer over the menu.
-* **A Menu whose Link colors are at their defaults follows its surroundings**: the row's **Menu Links**, then the header's **Links**. If the colors come from somewhere you didn't expect, check the row's and the header's **Style** tabs. See [Menu](../general/header/header-layout/menu.md#where-the-link-colors-come-from).
-* **The header is transparent or stuck.** It then shows its **Transparent Header** or **Sticky Header** colors. See [Transparent Header](../general/header/transparent-header.md) and [Sticky Header](../general/header/sticky-header.md).
+Each link color has **Normal**, **Hover** and **Active** states, and a Menu at its defaults takes its colors from the row and the header.
 
-***
+1. Set all three states. A change to **Normal** alone looks ignored as soon as the pointer moves over the menu.
+2. If the colors come from somewhere else, check **Menu Links** on the row's **Style** tab, then **Links** on the header's.
+3. If the header is transparent or stuck, set the colors in the row's **Transparent Header** or **Sticky Header** section.
+
+See [Menu](../general/header/header-layout/menu.md).
 
 ### The mobile menu toggle doesn't appear
 
-At and below the mobile menu's **Breakpoint**, the header shows a toggle that opens the mobile menu.
+The header has nothing to turn into the toggle. A **Menu Trigger** is the toggle, and without one a visible Menu with **Mobile** off in its **Visible On** becomes it below the breakpoint.
 
-**Check first:**
+1. Open the header in **Appearance** -> **Customize** -> **Header**.
+2. Add a **Menu Trigger** where the toggle should go.
+3. Set its **Opens** to **Mobile Menu**.
+4. Click **Publish**.
 
-1. **Does the header hold a toggle?** A **Menu Trigger** whose **Opens** is **Mobile Menu** is the toggle. Any other Menu Trigger opens the mobile menu below the breakpoint too.
-2. **With no Menu Trigger**, one of the header's Menus turns into the toggle below the breakpoint. It must be visible and have **Mobile** off in its **Visible On**.
-3. **Is there a header on this page?** No header means no mobile menu (see [No header at all](#no-header-at-all)).
+See [Mobile Menu](../general/header/mobile-menu.md).
 
-**The fix:** add a **Menu Trigger** where the toggle should go and set its **Opens** to **Mobile Menu**.
+### The mobile menu appears at the wrong screen width
 
-{% content-ref url="../general/header/mobile-menu.md" %}
-[mobile-menu.md](../general/header/mobile-menu.md)
-{% endcontent-ref %}
+**Breakpoint** sets the width at and below which the mobile menu takes over. It's 768px by default.
 
-#### The mobile menu appears at the wrong screen width
+1. Open the header, then its **Mobile Menu** section.
+2. On a header you added, turn off **Inherit from Global Header**. While it's on, the Global Header's breakpoint applies and the setting is hidden.
+3. Set **Breakpoint**, the last setting on the **General** tab. Raise it if the menu wraps onto two lines on tablets.
 
-**Breakpoint**, last on the **General** tab of the header's **Mobile Menu** section, sets the width at and below which the mobile menu takes over. It's 768px by default.
+### The mobile menu doesn't open, or closes at once
 
-Raise it if your menu wraps onto two lines on tablets. Lower it if your menu is short and should stay in the header on smaller screens.
+The theme's script didn't run, in most cases because an optimization plugin combines or delays JavaScript.
 
-On a header you added, check **Inherit from Global Header** in its **Mobile Menu** section. While it's on, the Global Header's breakpoint applies.
+1. [Turn off JavaScript optimization](README.md#the-four-checks) and clear your caches.
+2. Test on a phone.
+3. If it still fails, open the browser's console on a computer and look for an error from another plugin.
 
-#### The mobile menu doesn't open, or closes immediately
+### The mobile menu is empty, or shows the wrong menu
 
-Almost always a JavaScript problem.
+The mobile menu shows the Menu in its own **Layout**, which starts on **Mobile Menu (location)**.
 
-1. Open your browser's developer console and look for errors.
-2. In your optimization plugin, switch off **combine JavaScript** and **delay JavaScript**.
-3. Clear your caches and test on a real phone, not just a narrow browser window.
+Assign a menu to the **Mobile Menu** location in **Appearance** -> **Menus**, or set that Menu to **Main Menu (location)** to show the header's menu.
 
-#### The mobile menu is empty, or shows the wrong menu
+### The bottom items sit in the middle of the mobile menu or a side panel
 
-The mobile menu shows the Menu in its own **Layout**, which starts on **Mobile Menu (location)**. Assign a menu to the **Mobile Menu** location in **Appearance** -> **Menus**, or set that Menu to **Main Menu (location)** to show the header's menu.
-
-***
+They are in a second group at the root of the panel's layout, and root groups share the panel's height. Move the items into the same group as the **Menu** and set that group's **Horizontal Alignment** to **Space Between**. See [Mobile Menu](../general/header/mobile-menu.md).
 
 ### The sticky header doesn't stick
 
-**Check first:**
+Each header has its own **Sticky Header** switch and settings, and a page can turn it off for itself.
 
-1. **Is Sticky Header on for this header?** Each header has its own switch, in its **General** tab. Turning it on for the Global Header doesn't turn it on for the headers you add.
-2. **Enable On**, in the header's **Sticky Header** settings: is the device you're testing on picked?
-3. **The page's own setting:** the Kalium sidebar's **Header** panel can set **Sticky Header** to **Off** for that page.
-4. **Offset**: the header sticks only after the page scrolls that far.
+1. Open the header that shows on the page and turn on **Sticky Header** on its **General** tab. Turning it on for the Global Header doesn't turn it on for the headers you add.
+2. In its **Sticky Header** settings, check that **Enable On** includes the device you're testing on.
+3. Check **Offset**. The header sticks only after the page scrolls that far.
+4. Check **Sticky Rows**. A row that isn't picked scrolls away with the page.
+5. Open the page in the block editor and check **Sticky Header** in the Kalium sidebar's **Header** panel.
 
-<details>
+Related cases:
 
-<summary>The header disappears as I scroll down</summary>
+* The header disappears as you scroll down: **Mode** is **Auto Hide**. Set it to **Standard**.
+* The sticky colors or logo don't change: they're set on each row and element, in its **Sticky Header** section, and the sticky logo is on the **Logo** element's **Content** tab.
+* It stops sticking while a panel is open: an **Off-Canvas Top Menu** with **Reveal Mode** on **Push** unsticks the header while it's open.
 
-**Mode** is **Auto Hide**, which hides the bar while visitors scroll down and brings it back as they scroll up. Set it to **Standard** to keep it on screen.
+See [Sticky Header](../general/header/sticky-header.md). For an element in a page layout that should stick, see [Element Settings](../builder/element-settings.md).
 
-</details>
+### The header is never transparent
 
-<details>
+**Transparent Header** is off for the header that shows on the page, or its conditions or devices leave the page out.
 
-<summary>Only part of the header sticks</summary>
+1. Open the header and turn on **Transparent Header**.
+2. Check its **Display Conditions**. With none, it's transparent nowhere.
+3. Check that **Enable On** includes the device you're testing on.
+4. Open the page in the block editor and check **Transparent Header** in the Kalium sidebar's **Header** panel. **Off** keeps it solid on that page.
 
-**Sticky Rows** sets which rows stick. A row that doesn't stick scrolls away with the page.
+The header is never transparent on a password-protected page or while Maintenance Mode is on. See [Transparent Header](../general/header/transparent-header.md).
 
-</details>
-
-<details>
-
-<summary>The sticky colors or logo don't change</summary>
-
-They're set on each row and element, in the **Sticky Header** section of its settings, and an empty one changes nothing. The sticky logo is on the **Logo** element's **Content** tab.
-
-</details>
-
-<details>
-
-<summary>It stops sticking while a panel is open</summary>
-
-An **Off-Canvas Top Menu** with **Reveal Mode** set to **Push** unsticks the header while it's open.
-
-</details>
-
-{% content-ref url="../general/header/sticky-header.md" %}
-[sticky-header.md](../general/header/sticky-header.md)
-{% endcontent-ref %}
-
-{% hint style="info" %}
-**An element in a page layout doesn't stick?** An element whose **Position** is **Sticky** moves only inside what holds it, and an **Overflow** other than **Default** or **Visible** on a container around it keeps it from sticking. See [Element Settings](../builder/element-settings.md).
-{% endhint %}
-
-***
-
-### The transparent header doesn't work
-
-<details>
-
-<summary>The header is never transparent</summary>
-
-1. Check that **Transparent Header** is on for the header that shows on the page.
-2. Check its **Display Conditions**. With no conditions at all, it's transparent nowhere.
-3. Check **Enable On** for the device you're testing on.
-4. Check the page's own **Transparent Header** in the Kalium sidebar's **Header** panel. **Off** keeps it from being transparent.
-
-The header is never transparent on a password-protected post or page, or while maintenance mode is on.
-
-</details>
-
-<details>
-
-<summary>The header is transparent on every page</summary>
+### The header is transparent on every page
 
 Its **Display Conditions** start on **General Page** **Is** **Entire Site**. Narrow them, for example to **Front Page**.
 
-</details>
-
-<details>
-
-<summary>The links are invisible</summary>
+### The links are invisible on a transparent header
 
 A transparent header starts with white text and links, which disappear over a light page. Set the row's colors in its **Transparent Header** section, or keep the header transparent only on pages with a dark top.
 
-</details>
+### The page's content is hidden behind the header
 
-<details>
+A transparent header sits over the page, and **Spacing** is what pushes the content down. It's set per device.
 
-<summary>The content is hidden behind the header</summary>
+1. Open the header, then **Transparent Header**.
+2. Click the device icon beside **Spacing** and set a value for each device that needs one.
+3. Click **Publish**.
 
-Set **Spacing** in the header's **Transparent Header** settings. It's per device, so set it for each device you need. The page's own **Spacing** in the Kalium sidebar replaces it on that page.
-
-</details>
-
-{% content-ref url="../general/header/transparent-header.md" %}
-[transparent-header.md](../general/header/transparent-header.md)
-{% endcontent-ref %}
-
-***
+A page's own **Spacing** in the Kalium sidebar replaces it on that page.
 
 ### A submenu is cut off
 
-**Check first:**
+The dropdown opens past the edge of the window, or a container around the Menu clips it.
 
-1. **Flip at the Edge**, in the Menu element's **Submenu** section, is on by default. With it on, a dropdown that would open past the edge of the window opens toward the side with room. Turn it back on if it's off.
-2. **Alignment**, in the same section, sets where the dropdown sits under its item: **Start**, **Center** or **End**. A menu at the right edge of the header fits better with **End**.
-3. **Overflow** on the row, column or Group around the Menu, in its **Advanced** tab's **Layout** section. Anything other than **Default** or **Visible** can clip a dropdown that opens outside it. Set it back to **Default**.
+1. Open the Menu element's **Submenu** section and turn on **Flip at the Edge**. It's on by default, and it opens a dropdown toward the side with room.
+2. Set **Alignment** in the same section. **End** suits a menu at the right edge of the header.
+3. Check **Overflow** on the row, column or Group around the Menu, in its **Advanced** tab under **Layout**. Set it back to **Default**.
 
-{% content-ref url="../general/header/header-layout/menu.md" %}
-[menu.md](../general/header/header-layout/menu.md)
-{% endcontent-ref %}
+### The Language Switcher shows nothing
 
-***
+The translation plugin returned no other language for that page.
 
-### After updating from Kalium 4
+1. Check that the plugin has more than one language set up.
+2. Check the element's **Missing Translations**. On **Skip**, a page translated into no other language lists only the current one.
+3. Check **Hide Current Language**. In a design that lists every language, it can leave nothing to show.
 
-The update rebuilds your Kalium 4 header as the **Global Header**. Most problems afterwards are one of these:
-
-* **A header shows on the wrong pages.** The transparent header's **Day of Month**, **Month** and **Year** rules were dropped. Check its conditions and those of each custom header.
-* **A page's own header styling** became a custom header shown on that page, named after the page or **Page Header (4.x)**. Edit or delete it in the **Header** list.
-* **Off-canvas widgets** are in the **Off-Canvas Top (Legacy)** and **Off-Canvas Side (Legacy)** widget areas.
-* **The breadcrumb bar is gone.** Add the **Breadcrumb** element to the header. See [Breadcrumbs](../other/breadcrumbs.md).
-* **Your own CSS stopped matching.** Kalium 4's header markup is gone, so CSS written against it may no longer apply.
-
-{% content-ref url="../getting-started/migrating-from-kalium-4-to-5/what-changes.md" %}
-[what-changes.md](../getting-started/migrating-from-kalium-4-to-5/what-changes.md)
-{% endcontent-ref %}
-
-***
-
-### My header settings stopped working entirely
-
-A **Header template part** is very likely replacing the header on those pages. Where one applies, the headers in the Customizer no longer govern that page.
-
-Check **Kalium** -> **Template Parts** for an active Header part whose conditions match.
-
-{% content-ref url="settings-not-applying.md" %}
-[settings-not-applying.md](settings-not-applying.md)
-{% endcontent-ref %}
+When a language links to the home page instead of the page, the page has no translation in that language. Translate it, or set **Missing Translations** to **Skip**. See [Adding a Language Switcher](../translation/adding-a-language-switcher.md).

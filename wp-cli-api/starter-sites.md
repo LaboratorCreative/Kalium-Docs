@@ -1,41 +1,31 @@
 ---
-description: >-
-  List, check, install, verify and remove starter sites from the command line,
-  with every subcommand and option.
+description: List, check, install, verify and remove starter sites with wp kalium starter-site.
 ---
 
 # Starter Sites
 
-This page covers the `wp kalium starter-site` commands: listing the starter sites, checking a server, installing one in a single step or in parts, verifying an install and removing it.
+`wp kalium starter-site` does from a terminal what **Kalium** -> **Starter Sites** does in the admin. Starter site files download only with an activated license, so run `wp kalium license activate` first. See [WP-CLI](README.md).
 
-The commands do what **Kalium** -> **Starter Sites** does in the admin. They're useful for automated deployments, staging pipelines and setting up a site without the dashboard.
+```bash
+wp kalium starter-site list
+wp kalium starter-site check bookstore
+wp kalium starter-site install bookstore --regenerate-thumbnails
+```
 
-### Namespace
+### What every command takes
 
-All commands are under `wp kalium starter-site`. A starter site is named by its ID, which `list` shows.
+| Argument or option | Meaning |
+| --- | --- |
+| `<id>` | The starter site's ID, as `list` shows it. Required everywhere but in `list` and `uninstall --all` |
+| `--builder=<builder>` | The page builder the starter site is made with: `gutenberg`, `elementor` or `wpb` (WPBakery). It matters only when a starter site comes in more than one. Left out, the first in the starter site's **builders** column is used |
 
-***
-
-### Commands
-
-#### List Starter Sites
-
-Lists the starter sites available to install.
+### list
 
 ```bash
 wp kalium starter-site list [--builder=<builder>] [--installed]
 ```
 
-**Options**
-
-| Option                | Description                                                         |
-| --------------------- | ------------------------------------------------------------------- |
-| `--builder=<builder>` | Lists only the starter sites built with that builder: `gutenberg`, `elementor` or `wpb` (WPBakery) |
-| `--installed`         | Lists only installed starter sites                                  |
-
-**Example output**
-
-The IDs, names and builders below are examples. Run the command to see the current list.
+`--builder` lists only the starter sites that come in that builder, and `--installed` only the installed one. It's marked with `*`:
 
 ```
 +---+-------------+-----------+----------------+
@@ -46,280 +36,106 @@ The IDs, names and builders below are examples. Run the command to see the curre
 +---+-------------+-----------+----------------+
 ```
 
-The installed starter site is marked with `*`. The **builders** column lists the builders the starter site comes in, in order. The first is the one the other commands use when you leave out `--builder`.
+The IDs and names above are examples. Run the command for the current list.
 
-***
-
-#### Check the Server
-
-Checks whether the site meets what installing a starter site needs, as the admin's install dialog does before it starts.
+### check
 
 ```bash
 wp kalium starter-site check <id> [--builder=<builder>]
 ```
 
-**Arguments and options**
+Runs the checks the admin's install dialog runs before it starts, one row each with `ok`, `warning` or `error`:
 
-| Argument or option    | Description                                    |
-| --------------------- | ---------------------------------------------- |
-| `<id>`                | **Required.** ID of the starter site to check for |
-| `--builder=<builder>` | Builder of the starter site                    |
+| Check | Passes when | Otherwise |
+| --- | --- | --- |
+| `memory` | PHP's memory limit is 256 MB or more, or unlimited | warning |
+| `zip` | PHP's Zip extension is installed | error |
+| `disk` | The uploads folder has room for the starter site's media, and for its plugins when some aren't installed | error |
+| `api` | The site can reach Laborator's server | error |
+| `time` | PHP's time limit is 0 or at least 30 seconds | warning |
 
-It prints one row per check, with its `id`, `status` (`ok`, `warning` or `error`) and a message that names both numbers:
+It ends with *This site can install the starter site.*, or fails with *This site cannot install the starter site.* when a check is an error. Warnings don't fail it.
 
-| Check    | Passes when                                                                 | Otherwise |
-| -------- | --------------------------------------------------------------------------- | --------- |
-| `memory` | PHP's memory limit is 256 MB or more, or unlimited                          | warning   |
-| `zip`    | PHP's Zip extension is installed                                            | error     |
-| `disk`   | The uploads folder has room for the starter site's media, and for its plugins when some aren't installed | error |
-| `api`    | The site can reach Laborator's server                                       | error     |
-| `time`   | PHP's time limit is 0 or at least 30 seconds                                | warning   |
-
-The command ends with *This site can install the starter site.*, or fails with *This site cannot install the starter site.* when any check is an error. Warnings don't fail it.
-
-**Example**
-
-```bash
-wp kalium starter-site check bookstore
-```
-
-***
-
-#### Install a Starter Site
-
-Installs a starter site in one step: its plugins, then its content.
+### install
 
 ```bash
 wp kalium starter-site install <id> [--builder=<builder>] [--regenerate-thumbnails]
 ```
 
-**Arguments and options**
+Installs a starter site in one go. It runs these as separate WP-CLI processes:
 
-| Argument or option        | Description                                     |
-| ------------------------- | ----------------------------------------------- |
-| `<id>`                    | **Required.** ID of the starter site to install |
-| `--builder=<builder>`     | Builder to install it with                      |
-| `--regenerate-thumbnails` | Regenerates the starter site's image sizes after the install |
-
-`install` runs these steps, each as its own WP-CLI process:
-
-1. `uninstall --all`, when a starter site is already installed. One starter site is installed at a time.
-2. `install-plugins`, for the required plugins.
-3. `import-content`, for the content.
-4. `regenerate-thumbnails`, with `--regenerate-thumbnails`.
+1. `uninstall --all`, when a starter site is already installed. Only one is installed at a time.
+2. `install-plugins`
+3. `import-content`
+4. `regenerate-thumbnails`, with `--regenerate-thumbnails`
 
 {% hint style="warning" %}
-`install` removes the starter site that's already installed, with its content, before it starts. It asks no question.
+`install` removes the starter site that's already installed, with its content, and asks no question.
 {% endhint %}
 
-**Example**
-
 ```bash
-# Install the Bookstore starter site with its first listed builder
-wp kalium starter-site install bookstore
-
-# Install it with WPBakery and regenerate the image sizes
+# With WPBakery, and with the image sizes regenerated
 wp kalium starter-site install bookstore --builder=wpb --regenerate-thumbnails
 ```
 
-***
-
-#### Install Plugins Only
-
-Installs and activates the plugins a starter site needs, without importing content. Plugins already installed are only activated.
+### The steps one at a time
 
 ```bash
 wp kalium starter-site install-plugins <id> [--builder=<builder>]
-```
-
-**Arguments and options**
-
-| Argument or option    | Description                          |
-| --------------------- | ------------------------------------ |
-| `<id>`                | **Required.** ID of the starter site |
-| `--builder=<builder>` | Builder of the starter site          |
-
-**Example**
-
-```bash
-wp kalium starter-site install-plugins bookstore --builder=wpb
-```
-
-***
-
-#### Import Content Only
-
-Imports a starter site's content. Install its plugins first.
-
-```bash
 wp kalium starter-site import-content <id> [--builder=<builder>]
-```
-
-**Arguments and options**
-
-| Argument or option    | Description                          |
-| --------------------- | ------------------------------------ |
-| `<id>`                | **Required.** ID of the starter site |
-| `--builder=<builder>` | Builder of the starter site          |
-
-`import-content` doesn't remove a starter site that's already installed. Only `install` does. When the site already has content that keeps some of the starter site's posts from their own IDs, the command prints a warning and installs those posts beside it.
-
-**Example**
-
-```bash
-wp kalium starter-site import-content bookstore --builder=wpb
-```
-
-***
-
-#### Regenerate Thumbnails
-
-Regenerates the image sizes of the images a starter site imported. Other images in the Media Library aren't touched.
-
-```bash
 wp kalium starter-site regenerate-thumbnails <id> [--builder=<builder>]
 ```
 
-**Arguments and options**
+| Command | What it does |
+| --- | --- |
+| `install-plugins` | Installs and activates the plugins the starter site needs. A plugin that's already installed is only activated |
+| `import-content` | Imports the content. Run `install-plugins` first. It doesn't remove a starter site that's already installed. When content on the site keeps some of the starter site's posts from their own IDs, it prints a warning and imports those posts beside what's there |
+| `regenerate-thumbnails` | Regenerates the image sizes of the images the starter site imported. Other images in the Media Library aren't touched |
 
-| Argument or option    | Description                          |
-| --------------------- | ------------------------------------ |
-| `<id>`                | **Required.** ID of the starter site |
-| `--builder=<builder>` | Builder of the starter site          |
+The command line has no time limit, so each step runs to its end in one go. The Portfolio post type is registered while a command runs, so a starter site's portfolio items are imported even with Portfolio off.
 
-**Example**
-
-```bash
-wp kalium starter-site regenerate-thumbnails bookstore --builder=wpb
-```
-
-***
-
-#### Verify an Install
-
-Compares an installed starter site with the starter site's own content, and reports what differs.
+### verify
 
 ```bash
 wp kalium starter-site verify <id> [--builder=<builder>]
 ```
 
-**Arguments and options**
+Compares an installed starter site with the starter site's own content. Each row gives the number of differences and the first five:
 
-| Argument or option    | Description                                   |
-| --------------------- | --------------------------------------------- |
-| `<id>`                | **Required.** ID of the starter site to verify |
-| `--builder=<builder>` | Builder of the starter site                   |
-
-It prints one row per check, with the number of differences and the first five:
-
-| Check        | Compares                                                                         |
-| ------------ | -------------------------------------------------------------------------------- |
-| `IDs`        | Each post and term is on the site under its own ID                               |
-| `Origin`     | No content, meta or option still holds the demo's own address                    |
-| `Media`      | Each imported image's files exist, and its data matches the starter site's       |
+| Check | Compares |
+| --- | --- |
+| `IDs` | Each post and term is on the site under its own ID |
+| `Origin` | No content, meta or option still holds the demo's own address |
+| `Media` | Each imported image's files exist, and its data matches the starter site's |
 | `References` | Featured images, galleries, links and settings name the posts, terms and images they should |
-| `Counts`     | The number of posts of each type and terms of each taxonomy                      |
+| `Counts` | The number of posts of each type and terms of each taxonomy |
 
-The command ends with *The site matches the pack.*, or fails with the number of differences. When the content file was deleted after the install, `verify` downloads it again, so it needs the same connection and license as an install.
+It ends with *The site matches the pack.*, or fails with the number of differences. If the content file was deleted after the install, `verify` downloads it again, which needs the same connection and license as an install.
 
-**Example**
-
-```bash
-wp kalium starter-site verify bookstore
-```
-
-***
-
-#### Uninstall a Starter Site
-
-Removes an installed starter site: the content, media and settings it added, and the settings it changed go back to what they were.
+### uninstall
 
 ```bash
 wp kalium starter-site uninstall [<id>] [--all]
 ```
 
-**Arguments and options**
+Removes the content, media and settings an installed starter site added, and puts the settings it changed back as they were. `--all` removes every installed starter site, the last installed first.
 
-| Argument or option | Description                                                        |
-| ------------------ | ------------------------------------------------------------------ |
-| `<id>`             | ID of the starter site to uninstall. Required unless you use `--all` |
-| `--all`            | Uninstalls every installed starter site, the last installed first  |
-
-**Example**
+The admin's uninstall installs and activates the starter site's plugins first, and deactivates them afterward. The command does neither, and content a plugin keeps in its own tables, such as Slider Revolution's sliders or a forms plugin's forms, is removed only while that plugin is active. It prints a warning for what stays. To remove everything:
 
 ```bash
-wp kalium starter-site uninstall bookstore
-
-# Remove whatever is installed
-wp kalium starter-site uninstall --all
-```
-
-Unlike the admin's uninstall, the command doesn't install or activate the starter site's plugins first, and doesn't deactivate them afterwards. Content a plugin keeps in its own tables, such as Slider Revolution's sliders or a forms plugin's forms, is removed only while that plugin is active. The command prints a warning for what stays. To remove everything, run `install-plugins` for the same starter site first.
-
-***
-
-### Typical Workflow
-
-{% tabs %}
-{% tab title="Quick Installation" %}
-```bash
-# 1. List the starter sites
-wp kalium starter-site list
-
-# 2. Check the server
-wp kalium starter-site check bookstore
-
-# 3. Install the starter site
-wp kalium starter-site install bookstore --regenerate-thumbnails
-```
-{% endtab %}
-
-{% tab title="Step-by-Step Installation" %}
-```bash
-# 1. Install the required plugins
-wp kalium starter-site install-plugins bookstore --builder=wpb
-
-# 2. Import the content
-wp kalium starter-site import-content bookstore --builder=wpb
-
-# 3. Regenerate image sizes (optional)
-wp kalium starter-site regenerate-thumbnails bookstore --builder=wpb
-
-# 4. Compare the result with the starter site (optional)
-wp kalium starter-site verify bookstore --builder=wpb
-```
-{% endtab %}
-
-{% tab title="Cleanup" %}
-```bash
-# Activate the plugins so their content is removed too, then uninstall
 wp kalium starter-site install-plugins bookstore
 wp kalium starter-site uninstall bookstore
 ```
-{% endtab %}
-{% endtabs %}
 
-***
+### Errors
 
-### Error Handling
+| Message | Cause |
+| --- | --- |
+| *ID is required.* | `uninstall` was run with neither an ID nor `--all` |
+| *Starter site not found.* | No starter site has that ID, or it doesn't come in the builder you named |
+| *No starter sites found.* | `list` has nothing to show |
+| *Starter site is not installed.* | `uninstall` named a starter site that isn't installed |
+| *Error: Could not determine download URL for plugin: ...* | A plugin can't be downloaded |
+| *Please register the theme in order to download starter site files!* | The license isn't activated on this site |
 
-The command stops with an error when:
-
-* The ID is missing: *ID is required.*
-* No starter site has that ID, or none comes in the builder you named: *Starter site not found.*
-* `list` finds nothing to show: *No starter sites found.*
-* `uninstall` names a starter site that isn't installed: *Starter site is not installed.*
-* A plugin can't be downloaded: *Error: Could not determine download URL for plugin: ...*
-* A download is refused because the theme isn't registered: *Please register the theme in order to download starter site files!*
-* An import step reports an error. Notices that don't stop an install print as warnings.
-
-***
-
-### Notes
-
-* Leaving out `--builder` uses the starter site's first builder, the first entry in the **builders** column of `list`.
-* The builders are `gutenberg`, `elementor` and `wpb`. `--builder` matters only when a starter site comes in more than one.
-* `install` runs `install-plugins`, `import-content` and `regenerate-thumbnails` as separate processes.
-* The command line has no time limit, so each import step runs to its end in one go.
-* The Portfolio post type is registered while a starter site command runs, so portfolio items in a starter site are imported even when Portfolio is off.
-* Starter site files download only for a registered theme. Activate the license first. See [License Management](license-management.md).
+An import step that reports an error stops the command too. Notices that don't stop an install print as warnings.

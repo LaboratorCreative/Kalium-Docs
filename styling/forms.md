@@ -1,89 +1,68 @@
 ---
-description: The look of every form field, from contact forms to checkout.
+description: >-
+  Set the layout, colors, border, padding and shadow of form fields across the
+  site, from contact forms to checkout.
 ---
 
 # Forms
 
-These settings set the look and layout of every form on your site, including contact forms, search forms, comment sections, checkout pages and more. Find them under **Appearance** -> **Customize** -> **Styling** -> **Forms**.
+**Styling** -> **Forms** sets the look of form fields across the site: contact forms, search, comments and the checkout. The text inside fields and their labels are set in **Styling** -> **Typography** (**Inputs** and **Labels**), and form buttons in **Styling** -> **Buttons**.
+
+Go to **Appearance** -> **Customize** -> **Styling** -> **Forms**, and click **Preview Style Guide** in the title bar to try your changes on a sample form.
 
 <figure><img src="../.gitbook/assets/forms-general-style-guide.png" alt="The Forms General tab with Form Layout and Legacy Form Style, beside the Style Guide's sample form in the preview"><figcaption><p>Styling -> Forms -> General</p></figcaption></figure>
 
 ### General
 
-The General tab sets the layout type of your forms and holds the switch for the legacy form style.
-
-#### Form Layout
-
-The basic structure of your forms, with two layout types:
+**Form Layout** is **Type 1** (the default), which boxes each field, or **Type 2**, which underlines it.
 
 <figure><img src="../.gitbook/assets/forms-layout.jpg" alt="" width="345"><figcaption></figcaption></figure>
 
-#### Type 1
-
-The default layout. Form fields are boxed.
-
-#### Type 2
-
-A more minimal layout, where form fields are underlined instead of boxed.
-
-{% hint style="info" %}
-**Legacy Form Style**\
-This toggle is for sites migrated from Kalium 3 that want to keep the old Kalium forms. It's not recommended: the option is legacy and will be removed in future updates.
-{% endhint %}
-
-***
+**Legacy Form Style** gives the contact form and the comment form the look they had in Kalium 3. It's off by default.
 
 ### Style
-
-In the Style tab, you can customize various aspects of the form fields:
 
 #### Input & Textarea
 
 <figure><img src="../.gitbook/assets/forms-input-textarea.png" alt="The Forms Style tab's Input & Textarea settings from Placeholder to Border Radius, with the token toggles beside Border Width, Padding and Border Radius"><figcaption><p>Styling -> Forms -> Style, Input & Textarea</p></figcaption></figure>
 
-* **Placeholder**: Set the text color for the placeholder in form fields.
-* **Text**: Customize the text color for three states, Normal, Hover and Focus.
-* **Background**: The field background for the same three states. Type 1 only.
-* **Border**: Define the border color for the three states, Normal, Hover and Focus.
-* **Border Width**: Adjust the thickness of the border around form fields.
-* **Padding**: Control the space inside the form fields to adjust the size and spacing of the text.
-* **Border Radius**: Set how rounded the corners of the form fields are.
+| Setting | Starts on |
+| --- | --- |
+| **Placeholder** | A shade of your **Text** color |
+| **Text**: **Normal**, **Hover**, **Focus** | Your **Text** color, for all three |
+| **Background**: **Normal**, **Hover**, **Focus** (Type 1 only) | Your **Site Background** color, for all three |
+| **Border**: **Normal**, **Hover**, **Focus** | A shade of **Color 8**, a shade of **Color 5** on hover, and your **Links** color on focus |
+| **Border Width**, 0 to 5px, per device | The **Base** border width token, 1px |
+| **Padding**, per device, each side on its own | 6px above and below, 12px left and right |
+| **Border Radius**, per device (Type 1 only) | 3px on each corner |
 
-**Border Width**, **Padding**, **Border Radius** and the **Box Shadow** settings can follow a Style Token. **Border Width** starts on the **Base** border width token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
+**Text**, **Links** and **Site Background** are the settings of [Colors](colors.md): a field state you leave alone follows them. **Border Width** takes a **Border Width** token, **Padding** a **Spacing** token and **Border Radius** a **Radius** token. See [Style Tokens](style-tokens/README.md).
 
 #### Box Shadow
 
-A shadow around the form fields, for the three states (Normal, Hover and Focus).
+Type 1 only. One shadow per state, as typed values or a **Shadows** token:
+
+* **Normal** starts as a faint shadow: 1px down, 2px of blur, black at 5% opacity.
+* **Hover** starts on Normal's color.
+* **Focus** starts as a ring: a 4px spread in the border's Focus color at 10% opacity.
 
 <figure><img src="../.gitbook/assets/forms-box-shadow.png" alt="The Forms Box Shadow settings Normal, Hover and Focus"><figcaption><p>Styling -> Forms -> Style, Box Shadow</p></figcaption></figure>
 
-{% hint style="info" %}
-Some style settings are hidden when using Type 2, as it lacks a regular border: **Background**, **Border Radius** and the three **Box Shadow** settings appear only for Type 1.
-{% endhint %}
-
 #### Textarea
+
+**Height** is the height of text areas, per device. It starts at 120px and runs from 50 to 400.
 
 <figure><img src="../.gitbook/assets/forms-textarea.jpg" alt="" width="340"><figcaption></figcaption></figure>
 
-* **Height**: Set the height of the textarea field to control how much text space is available.
-
 #### Checkbox & Radio
+
+* **Checked**: the color of a ticked checkbox or a selected radio button. It starts on the border's Focus color.
+* **Border Radius**: the corners, per device, 3px to start. Takes a **Radius** token.
 
 <figure><img src="../.gitbook/assets/forms-checkbox-radio.png" alt="The Forms Checkbox & Radio settings Checked and Border Radius"><figcaption><p>Styling -> Forms -> Style, Checkbox & Radio</p></figcaption></figure>
 
-* **Checked**: Define the color that appears when a checkbox or radio button is selected.
-* **Border Radius**: Set the roundness of the checkbox and radio button corners.
+### Form plugins
 
-### Will Form Styling Apply to Other Form Plugins?
+Kalium styles the fields themselves, so a form plugin's fields take these settings wherever the plugin's own stylesheet doesn't override them. Ninja Forms, WPForms and Forminator also get rules of their own in the theme, so their forms match the rest.
 
-Kalium has been tested with the most widely used form plugins. The theme styles the form fields themselves, so its styling reaches any plugin's fields as long as the plugin is not painting over them.&#x20;
-
-In your form plugin's settings, select the **Theme Styled** option, or the nearest equivalent, so the plugin stops applying its own field styles and Kalium's come through.
-
-The supported plugins include&#x20;
-
-* Contact Form 7
-* WPForms
-* Fluent Forms
-* Forminator
-* Ninja Forms
+The width of the content these forms sit in is next, in [Layout](layout.md).

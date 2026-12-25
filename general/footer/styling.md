@@ -1,99 +1,77 @@
 ---
 description: >-
-  The footer's background and colors, a row's colors, background and Container
-  Width, column widths, and the spacing between columns and elements.
+  The footer's colors and background, a row's own colors, text size, lines
+  between rows, spacing, and Fixed Footer.
 ---
 
 # Styling
 
-The footer is styled at three levels: the whole footer, in its **Style** tab, then each row and each column in the builder. This page covers the footer's colors and background, a row's colors, background and width, column widths, and spacing.
-
-A row's or a column's settings win over the footer's inside that row or column.
-
-***
+A footer takes its colors and background from its **Style** tab. Each row can set its own over them, and text size, borders and spacing are set on the rows and elements in the builder.
 
 ### The footer's colors and background
 
-1. Go to **Appearance** -> **Customize** -> **Footer**.
-2. Open the footer, for example **Global Footer**.
-3. Click the **Style** tab.
-4. Set the settings you need.
-5. Click **Publish**.
+Go to **Appearance** -> **Customize** -> **Footer**, open the footer and click the **Style** tab. The preview updates as you change a color.
 
-| Setting | What it colors |
-| --- | --- |
-| **Background** | Behind the whole footer: a color, a gradient or an image |
-| **Text** | The footer's text |
-| **Headings** | The footer's headings, including **Heading** elements and widget titles |
-| **Links** | The footer's links, **Normal** and **Hover**. Menus in the footer take these colors too, unless a row sets **Menu Links** |
+| Setting | What it colors | Starts on |
+| --- | --- | --- |
+| **Background** | Behind the whole footer: a color, a gradient or an image | **Color 6** |
+| **Text** | The footer's text | The site's text color |
+| **Headings** | **Heading** elements and widget titles | The site's headings color |
+| **Links** | Links, **Normal** and **Hover**. Menus follow them unless a row sets **Menu Links** | The site's link colors |
 
 <figure><img src="../../.gitbook/assets/styling-footer-style-tab.png" alt="A footer's Style tab, showing the Background, Text, Headings and Links color pickers"><figcaption><p>Footer Style tab</p></figcaption></figure>
 
-**Background** starts on the sixth color of your Style Tokens palette, and **Text**, **Headings** and **Links** on the site's own text, heading and link colors. Until you change them, the footer follows those colors. Each footer has its own **Style** tab, and a footer you add with **Blank** starts on these defaults. The preview updates as you change them.
-
-See [Style Tokens](../../styling/style-tokens/README.md) and [Colors](../../styling/colors.md).
-
-***
+Each footer has its own **Style** tab. Until you change it, a footer follows the site's palette, set in [Colors](../../styling/colors.md).
 
 ### A row's colors and background
 
-1. Open the footer.
-2. In the dock, click the cog on the row's title bar.
-3. Click the **Style** tab.
-4. In **Background**, set the row's background for each device: a color, a gradient or an image.
-5. In **Colors**, set **Text**, **Headings**, **Links** or **Menu Links**.
-6. Click **Publish**.
+Click the cog on a row's title bar and open the **Style** tab.
+
+* **Background**, set per device, sits over the footer's.
+* **Text**, **Headings** and **Links**, under **Colors**, replace the footer's inside the row.
+* **Menu Links** (**Normal**, **Hover** and **Active**) colors the row's menus, which **Links** doesn't reach. A **Menu** or **Language Switcher** with colors of its own keeps them.
 
 <figure><img src="../../.gitbook/assets/styling-row-style.png" alt="A footer row's settings in the dock, Style tab, with the Background section closed and the Colors section open showing Text, Headings, Links and Menu Links"><figcaption><p>Row settings, Style tab</p></figcaption></figure>
 
-* **Links** colors the row's links, **Normal** and **Hover**. It doesn't color menus.
-* **Menu Links** colors the menus in the row, **Normal**, **Hover** and **Active**. A **Menu** or **Language Switcher** that sets its own colors keeps them.
-* A row's **Background** sits over the footer's **Background**.
+Try it on the copyright row: its own background and a softer text color set it apart from the rows above.
 
-A good use: make the last row, with the copyright line, quieter than the rows above it, with its own background and a softer text color.
+### Text size and font
 
-***
+Open a row's settings, go to the **Advanced** tab and set **Typography**, in the **Text** section. It holds the font, size, line height, letter spacing and case, for each device. On a row it sets the row's plain text. Every element has the same setting on the same tab, so a **Heading**, a **Menu** or a **Widget Area** can have a size of its own.
 
-### A full-width row
+{% hint style="warning" %}
+Screenshot needed: Appearance -> Customize -> Footer -> Global Footer, click the cog on a row's title bar, open the Advanced tab and expand the Text section. Show: the row's settings with Typography open on its font size field; crop out the preview. Caption: "Row settings, Advanced tab".
+{% endhint %}
 
-A row's content sits in the site's container width by default. To widen it:
+The site's fonts are set in [Typography](../../styling/typography.md).
 
-1. Open the footer.
-2. In the dock, click the cog on the row's title bar.
-3. On the **Content** tab, open the **Container** section.
-4. In **Container Width**, choose **Full Width**.
-5. Click **Publish**.
+### Lines between rows
 
-<figure><img src="../../.gitbook/assets/styling-row-container-width.png" alt="A footer row's settings in the dock, Content tab, with the Container section open and Container Width set to Full Width"><figcaption><p>Container Width</p></figcaption></figure>
+The **Columns** and **Widgets** templates draw a thin line above the copyright row. It's the row's **Border**, on the **Advanced** tab: give any row a top border to add such a line, or clear it to remove one. **Brand** sets its copyright row apart with a row **Background** in place of a line.
 
-**Full Width** runs the row's content across the whole window, keeping the site's side padding. **Container Width** also offers **Default**, **Edge to Edge**, **L**, **M**, **S** and **Custom**. See [Row settings](../../builder/README.md#row-settings) for what each does.
+### Width and spacing
 
-***
-
-### Column widths
-
-Each column has a **Width**, set per device. To balance a row of two columns, for example a narrow one for the logo and a wide one for links:
-
-1. Open the footer.
-2. In the dock, click the cog on the first column's title bar.
-3. In **Width**, choose **3/12**.
-4. Leave the other column on **Auto**, so it takes the room that's left.
-5. Pick **Tablet** or **Mobile** with the device buttons, and set **Width** again, for example **12/12** to stack the columns on phones.
-6. Click **Publish**.
-
-<figure><img src="../../.gitbook/assets/styling-column-width.png" alt="A footer column's settings in the dock, Content tab, with Width set to Auto, followed by Direction, Horizontal Alignment and Vertical Alignment"><figcaption><p>Column Width</p></figcaption></figure>
-
-**Width** offers **Auto**, **Content Fit**, **1/12** to **12/12**, and **Custom**, which shows **Custom Width** in percent. See [Add a column](adding-editing-content.md#add-a-column).
-
-***
-
-### Spacing
-
-* **Between columns:** a row's **Horizontal Gap** and **Vertical Gap**, per device, on the row's **Content** tab. **Vertical Gap** is the space between columns that wrap onto a new line.
-* **Between elements in a column:** the column's **Gap**, per device, on its **Content** tab.
-* **Above and below a row:** each row that holds something has some space above and below it. Set the row's **Padding**, on its **Advanced** tab, to change it.
-* **Around any element:** **Margin** and **Padding**, on the element's **Advanced** tab.
+* A row's content sits in the site's container width. To run it across the window, set the row's **Container Width** to **Full Width**, in the **Container** section of its **Content** tab.
+* Between columns: the row's **Horizontal Gap**, and **Vertical Gap** for columns that wrap onto a new line. Both are per device, on the row's **Content** tab.
+* Between the elements of a column: the column's **Gap**.
+* Above and below a row: each row that holds something has some space of its own, which the row's **Padding**, on the **Advanced** tab, replaces.
+* Around one element: its **Margin** and **Padding**.
 
 <figure><img src="../../.gitbook/assets/styling-row-gaps.png" alt="A footer row's settings in the dock, Content tab, showing Horizontal Gap at 24 px and Vertical Gap at 0 px"><figcaption><p>Row gaps</p></figcaption></figure>
 
-The Gap settings take a number and a unit, or a Spacing token. The settings every element shares are on [Element Settings](../../builder/element-settings.md).
+The gaps take a number and a unit, or a spacing token from [Style Tokens](../../styling/style-tokens/README.md). Column widths are covered on [Building a Layout](../../builder/building-a-layout.md), and the settings every element shares on [Element Settings](../../builder/element-settings.md).
+
+### Fixed Footer
+
+A fixed footer sits behind the page. As a visitor reaches the end of the page, the content scrolls away and uncovers it.
+
+1. On the footer's **General** tab, turn on **Fixed Footer**.
+2. Pick an **Effect**: **None** (the default), **Fade** or **Slide**.
+3. In **Enable On**, pick the devices. It starts on **Desktop** and **Tablet**, so phones keep an ordinary footer until you add **Mobile**.
+4. Click **Publish**.
+
+<figure><img src="../../.gitbook/assets/footer-fixed-footer.png" alt="A footer's General tab with Fixed Footer turned on, showing Effect set to None and Enable On with desktop and tablet selected"><figcaption><p>Fixed Footer</p></figcaption></figure>
+
+Each footer has its own **Fixed Footer**. A footer taller than the window can still be scrolled to its last line, and **Fade** and **Slide** follow the visitor's reduced motion setting.
+
+To give part of the site a footer of its own, go on to [Custom Footers](custom-footers.md).

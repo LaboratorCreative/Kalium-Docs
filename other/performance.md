@@ -1,150 +1,47 @@
 ---
 description: >-
-  The seven Performance settings in Kalium -> Settings, and the things that
-  make a bigger difference than any of them.
+  The Performance settings in Kalium -> Settings: which theme and WordPress
+  files load, and how much JPEG images are compressed.
 ---
 
 # Performance
 
-This page covers the seven settings on Kalium's Performance screen, where the font loading settings are, and what to fix first when a site is slow.
-
-The settings are finishing touches. Your images, your hosting and the number of plugins you run make a far bigger difference, so get those right first (see [The things that matter more](#the-things-that-matter-more)).
-
-To open the screen:
+The **Performance** settings decide which of the theme's and WordPress's own files load on your pages, and how much WordPress compresses JPEG images.
 
 1. Go to **Kalium** -> **Settings**.
 2. Click **Performance**.
 
-Settings on this screen save as soon as you change them. There is no Save button.
+Each setting saves as soon as you change it.
 
 <figure><img src="../.gitbook/assets/performance-settings.png" alt="The Performance settings with the Theme, WordPress Libraries and Images groups"><figcaption><p>Kalium -> Settings -> Performance</p></figcaption></figure>
 
-{% hint style="info" %}
-These settings aren't theme options, so a Customizer export doesn't carry them to another site. Set them again on each site.
-{% endhint %}
-
-***
-
 ### Theme
 
-#### Enqueue style.css
-
-**Off by default.** Loads the theme's `style.css` file on the front end. The file holds only the theme's details, such as its name and version, and no styling, so you don't need it on. A site that saved this setting before keeps its choice.
-
-It doesn't affect your child theme's own `style.css`.
-
-#### Preload Theme Icons
-
-**Off by default.** Loads the theme's icon font ahead of the stylesheet that asks for it, so icons don't appear a moment after the rest of the page.
-
-***
+* **Enqueue style.css**: loads the theme's `style.css` on the front end. Off by default. The file holds the theme's name and version and no styling, so you don't need it. A child theme's own `style.css` loads either way.
+* **Preload Theme Icons**: loads the theme's icon font ahead of the stylesheet that asks for it, so icons don't appear a moment after the rest of the page. Off by default.
 
 ### WordPress Libraries
 
-#### Always Include jQuery
-
-**Off by default.** Kalium loads jQuery only where something needs it. Turn this on only if a plugin breaks without it. Some older plugins assume jQuery is always there.
-
-#### jQuery Migrate Script
-
-**On by default.** It shows only while **Always Include jQuery** is on. It's a compatibility layer for old jQuery code. If no plugin on your site uses old jQuery code, turn it off to save a file.
-
-#### WordPress Emoji Script
-
-**On by default, which means the script loads.** Turn it off to drop it.
-
-WordPress loads this script to support emoji in older browsers. Browsers with built-in emoji support still show emoji with it off.
-
-#### WordPress Embed Script
-
-**On by default, which means the script loads.** Turn it off to drop it.
-
-This script shows embedded posts from other WordPress sites. With it off, they become plain links. YouTube, X and other embeds don't use it.
-
-***
+* **Always Include jQuery**: Kalium loads jQuery only where something needs it. Turn this on if a plugin breaks without it. Off by default.
+* **jQuery Migrate Script** (shown while **Always Include jQuery** is on): a compatibility layer for old jQuery code. On by default. Turn it off if none of your plugins needs it.
+* **WordPress Emoji Script**: shows emoji in older browsers. On by default. With it off, browsers with built-in emoji still show them.
+* **WordPress Embed Script**: shows embedded posts from other WordPress sites. On by default. With it off, those embeds become plain links. YouTube and other video embeds don't use it.
 
 ### Images
 
-#### JPEG Image Quality
+* **JPEG Image Quality**: how much WordPress compresses JPEG images, from 50% to 100%. Empty, WordPress uses its own 82%. After a change, regenerate your thumbnails so existing images follow it. [Image Problems](../troubleshooting/image-problems.md) has the steps.
 
-How much WordPress compresses your JPEG images, from 50% to 100%. Left empty, WordPress uses its own default, 82%.
+### What these settings leave out
 
-After you change it, regenerate your thumbnails so existing images are compressed again. The setting's description links to the steps.
+* Fonts have their own loading settings, in **Kalium** -> **Settings** -> **Typography**. See [Font Loading](../typography/fonts/font-loading.md).
+* These settings are saved apart from the Customizer's options, so an export doesn't carry them to another site. Set them again there.
 
-***
+### When the site is still slow
 
-### Font loading
+These settings are finishing touches. Images, hosting and plugins weigh far more:
 
-Font settings are in **Kalium** -> **Settings** -> **Typography**, under **Font Loading**: **Font Preload**, **Pull Google Fonts**, **Reinstall Fonts**, **Font Import Placement** and **Font Face Rendering**.
+* [Image Problems](../troubleshooting/image-problems.md), for images that are too large or load slowly.
+* [Hosting Problems](../troubleshooting/bad-hosting-environment.md), for a slow server.
+* [Plugin Problems and Conflicts](../troubleshooting/plugin-conflicts.md), for a plugin that slows pages down or breaks them once a caching plugin minifies or delays scripts.
 
-Two of them help speed most:
-
-* **Pull Google Fonts** downloads your Google Fonts and serves them from your own server. It's off by default.
-* **Font Face Rendering** decides what visitors see while a font downloads. **Swap**, the default, shows the text right away in a fallback font.
-
-{% content-ref url="../typography/typography-settings.md" %}
-[typography-settings.md](../typography/typography-settings.md)
-{% endcontent-ref %}
-
-***
-
-### The things that matter more
-
-If your site is slow, these make a far bigger difference than any setting above.
-
-#### 1. Your images
-
-Images are usually the biggest cause of a slow site.
-
-* **Resize before uploading.** 2000px on the longest edge is plenty. A photo straight from a phone is several times larger than any screen needs.
-* **Compress them**, with an image optimization plugin or before uploading.
-* **Set sensible image sizes** in each area, and regenerate thumbnails afterwards.
-
-{% content-ref url="../troubleshooting/image-problems.md" %}
-[image-problems.md](../troubleshooting/image-problems.md)
-{% endcontent-ref %}
-
-#### 2. Your hosting
-
-Cheap shared hosting is slow in a way no setting can fix. If your site is slow and your images are already optimized, this is usually why.
-
-{% content-ref url="../troubleshooting/bad-hosting-environment.md" %}
-[bad-hosting-environment.md](../troubleshooting/bad-hosting-environment.md)
-{% endcontent-ref %}
-
-#### 3. Your plugins
-
-Every active plugin adds work to every page load. Deactivate and **delete** anything you're not using. A deactivated plugin still takes up space and still needs updating.
-
-#### 4. A caching plugin
-
-One good caching plugin makes more difference than every setting on the Performance screen combined.
-
-{% hint style="warning" %}
-**Be careful with the optimization features**\
-Minify, combine and delay JavaScript. They can speed a site up, and they're also the most common cause of broken menus, sliders and galleries.
-
-Turn them on **one at a time**, checking your site after each. If something breaks, you know which one did it.
-{% endhint %}
-
-{% content-ref url="../troubleshooting/plugin-conflicts.md" %}
-[plugin-conflicts.md](../troubleshooting/plugin-conflicts.md)
-{% endcontent-ref %}
-
-#### 5. Load styles only where they're needed
-
-If you have a long stylesheet that only applies to your shop, a CSS snippet with conditions loads it on shop pages and nowhere else.
-
-{% content-ref url="../template-parts/creating-template-parts/code-snippets/css-and-javascript-snippets.md" %}
-[css-and-javascript-snippets.md](../template-parts/creating-template-parts/code-snippets/css-and-javascript-snippets.md)
-{% endcontent-ref %}
-
-***
-
-### Measuring it
-
-Test before and after you change anything, or you're guessing.
-
-**PageSpeed Insights** and **GTmetrix** are both free. Test the same page each time, and test more than once. The first load after a change is always slower, because caches are empty.
-
-Pay attention to how the page _feels_ as well as the score. A site that scores 85 and shows text instantly is better than one scoring 95 that sits blank for two seconds.
+A stylesheet that only one part of the site needs, such as the shop, can load there alone as a [CSS snippet](../template-parts/creating-template-parts/code-snippets/css-and-javascript-snippets.md) with conditions.

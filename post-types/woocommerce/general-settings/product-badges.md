@@ -1,81 +1,75 @@
 ---
-description: The Sale, Featured, Out of Stock and Backorder labels on your products.
+description: The Sale, Featured, Out of Stock and Backorder badges on your products, their shape and colors, and which one a product shows.
 ---
 
 # Product Badges
 
-These settings control the look of your product badges and which ones show. You can find them under **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Product Badge**.
+A badge marks a product that's on sale, featured, out of stock or on backorder. It shows on the product's card and on the gallery of its page. Set the badges' look, and which ones show, in **Appearance** -> **Customize** -> **WooCommerce** -> **General Settings** -> **Product Badge**.
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-1.jpg" alt=""><figcaption></figcaption></figure>
 
-{% hint style="info" %}
-On the product page, the **Product Gallery** element's **Badge** has a **Badge Style** of its own. Its default, **Default**, follows the style set here. See [Product Page](../product-page.md).
-{% endhint %}
+### Which badge a product shows
 
-## Badge Style
+A product shows one badge: the first of these that applies to it.
 
-Choose one of these styles for your product badges:
+| Order | Badge | Reads |
+| --- | --- | --- |
+| 1 | **Out of Stock** | *Out of stock* |
+| 2 | **Backorder** | *Available on backorder* |
+| 3 | **Sale** | *Sale!*, or the discount as a percentage |
+| 4 | **Featured** | *Featured* |
+
+A featured product on sale shows *Sale!*, and *Out of stock* once it sells out.
+
+### Badge Style
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-layout.jpg" alt="" width="340"><figcaption></figcaption></figure>
 
-{% tabs %}
-{% tab title="Normal" %}
-A standard badge shape.
+* **Normal** (the default): a label. **Outline** draws it as an outline in place of a filled label.
+* **Circle**: a round badge, with three options. **Size** (per device) goes from 30 to 200, in pixels or percent. **Radius** starts at 100, a full circle, and lower values square the badge. **Square Size** keeps the badge as tall as it is wide, so longer text such as *Out of stock* doesn't stretch it.
+* **Triangle**: fills a corner of the image. It has a **Size** (per device) too.
 
-* **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
-* **Outline**: Toggle to switch between an outlined version or a filled badge.
+**Upper Case**, on every style, prints the text in capitals.
 
 <div><figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badge-default.jpg" alt="" width="334"><figcaption><p>Default Badge</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badge-default-outline.jpg" alt="" width="336"><figcaption><p>Outlined Badge</p></figcaption></figure></div>
-{% endtab %}
 
-{% tab title="Circle" %}
-A circular badge style.
-
-* **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
-* **Size**: Adjust the size range of the badge.
-* **Radius**: Set the border radius for a more rounded badge.
-* **Square Size**: Toggle to keep the badge square, so it does not stretch with longer text such as "Out of stock."
-{% endtab %}
-
-{% tab title="Triangle" %}
-A triangular badge that can be used on the edges of the image.
-
-* **Upper Case**: Toggle this option to automatically convert badge text to uppercase.
-* **Size**: Adjust the size range for the badge.
-{% endtab %}
-{% endtabs %}
+{% hint style="warning" %}
+Screenshot needed: on the shop page, set Badge Style to Circle, then to Triangle, with a product on sale in view. Show: the same product card twice, side by side, cropped to its image with the badge on it. Caption: "Circle and Triangle".
+{% endhint %}
 
 ### Sale Badge
 
-Options related only to the sale badge
-
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-percentage.jpg" alt="" width="338"><figcaption></figcaption></figure>
 
-**Show as Percentage**: Toggle this option to display the sale discount as a percentage instead of the default "SALE!" text.
-
-Here is an example of how they look:
+**Show as Percentage** prints how much the sale takes off in place of *Sale!*. A variable product shows the biggest discount among its variations.
 
 <div><figure><img src="../../../.gitbook/assets/sale-badge-percentage.jpg" alt="" width="72"><figcaption><p>Sale Badge With<br>Percentage  </p></figcaption></figure> <figure><img src="../../../.gitbook/assets/sale-badge (1).jpg" alt="" width="74"><figcaption><p>Default WooCommerce <br>Sale Badge</p></figcaption></figure></div>
 
-
-## Enabled Badges
-
-Select which badges you want to display on your products:
+### Enabled Badges
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badges-enabled.jpg" alt="" width="334"><figcaption></figcaption></figure>
 
-* **Sale**
-* **Featured**
-* **Out of Stock**
-* **Backorder**
+**Sale**, **Featured**, **Out of Stock** and **Backorder** are all checked to start with. Uncheck one and products skip it for the next badge that applies to them, if any.
 
-## Style
-
-Customize the colors for each badge type:
+### Style
 
 <figure><img src="../../../.gitbook/assets/woocommerce-general-settings-badge-style.jpg" alt="" width="349"><figcaption></figcaption></figure>
 
-* **Sale**: Choose the text color and background color for sale badges.
-* **Featured**: Select the text color and background color for featured product badges.
-* **Out of Stock**: Adjust the text color and background color for out-of-stock badges.
-* **Backorder**: Set the text color and background color for products on backorder.
+On the **Style** tab, each of the four badges has a **Text** and a **Background** color.
+
+### The Sale Badge element
+
+The badge is printed by an element named **Sale Badge**, which shows whichever of the four badges the product has. Product cards hold it as an element of their own, and on the product page it's listed inside **Product Gallery**. To leave badges out of one card or of the gallery, hide the element there.
+
+Each **Sale Badge** element can have its own look:
+
+* **Badge Style**: **Default** follows the Customizer. **Regular** (the Customizer's **Normal**), **Circle** and **Triangle** set a style for this element alone, with its **Outline**, **Size**, **Square Size** and **Border Radius**.
+* **Triangle Orientation**, on product cards: **Top Right**, **Top Left**, **Bottom Right** or **Bottom Left**.
+* **Corner**, in the gallery: **Top Right** (the default), **Top Left**, **Bottom Left** or **Bottom Right**.
+* **Offset** (per device), in the gallery: the badge's distance from its corner, 20px when empty. A **Triangle** has none.
+
+See [Product Card Elements](../product-catalog/product-card-elements.md) for placing the badge on a card, and [Product Gallery](../product-gallery.md) for the gallery.
+
+With the YITH WooCommerce Badge Management plugin active, its badges show in place of Kalium's.
+
+Next, [Swatches](swatches.md) turn a variable product's dropdowns into buttons, colors and images.

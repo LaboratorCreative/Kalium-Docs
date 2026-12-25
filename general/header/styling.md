@@ -1,81 +1,69 @@
 ---
 description: >-
-  Set a header's background, text and link colors, border, shadow and the
-  space below it, in the header's Style tab.
+  A header's Style tab: background, text and link colors, border, shadow and
+  the space below it. Which color wins, and where the rest of the look is set.
 ---
 
 # Styling
 
-Each header has a **Style** tab that styles the header as a whole: its background, its text and link colors, its border and shadow, and the space below it. This page covers those options, and where the rest of the header's look is set.
-
-***
+Each header has a **Style** tab for the header as a whole: its background, its colors, its border and shadow, and the space below it. Rows and elements set their own looks inside it.
 
 ### Style a header
 
 1. Go to **Appearance** -> **Customize** -> **Header**.
-2. Click **Global Header**, or a header you added.
+2. Click **Global Header**, or a custom header.
 3. Click the **Style** tab.
-4. Change the options you need.
+4. Change the options you need. The preview follows each change.
 5. Click **Publish**.
 
 <figure><img src="../../.gitbook/assets/styling-style-tab.png" alt="The Global Header's Style tab, showing Background, Text, Links, Border, Box Shadow and Margin Bottom"><figcaption><p>Appearance -> Customize -> Header -> Global Header -> Style</p></figcaption></figure>
 
-Every header has its own Style tab: the **Global Header** and each header you add. A header you copy with **Start from** or **Duplicate** takes the Style options of the header it copies. See [Custom Headers](custom-headers.md).
-
-***
-
 ### The Style tab
 
-None of these options has a default. A header whose Style tab you leave untouched prints no styles of its own. The preview follows each change as you make it.
+None of these options has a default: a header whose **Style** tab you leave alone prints no styles of its own.
 
-**Background**\
-The header's background: a color, an image or a gradient. It sits behind the rows, so a row's own background paints over it.
+| Option | What it sets |
+| --- | --- |
+| **Background** | A color, an image or a gradient behind the rows. A row's own background paints over it. |
+| **Text** | The color of text in the header, headings included. |
+| **Links** | The link colors, **Normal**, **Hover** and **Active**. They also reach the menus and the **Menu Trigger**. |
+| **Border** | A border around the header. Each side has its own width, style and color, per device. |
+| **Box Shadow** | A shadow under the header. |
+| **Margin Bottom** | The space between the header and the content below it, per device. |
 
-**Text**\
-The color of text in the header, headings included.
+Once the header sticks, the bar takes the header's **Background** color. See [Sticky Header](sticky-header.md).
 
-**Links**\
-The link colors, for **Normal**, **Hover** and **Active**. They also reach a Menu and a Menu Trigger left at their default colors.
+While the header is transparent, its **Background**, **Border** and **Box Shadow** step aside, and **Margin Bottom** moves nothing, since the header lies over the content. See [Transparent Header](transparent-header.md).
 
-**Border**\
-A border around the header. Each side takes its own width, style and color, and you can set it per device.
+### Which color wins
 
-**Box Shadow**\
-A shadow under the header.
+A color can be set at three levels, and the closest one to the element wins:
 
-**Margin Bottom**\
-The space between the header and the content below it, per device.
+1. The element's own color, once you change it.
+2. The row's colors, on the row's Style tab. **Menu Links** colors the row's **Menu**, **Language Switcher**, **Cart**, **Wishlist**, **Compare** and **My Account** elements, and **Links** its other links.
+3. The header's **Links** and **Text**, on its **Style** tab.
 
-{% hint style="info" %}
-The header's **Background** color is also the color of the bar once the header sticks. With no Background set, the stuck bar takes the **Site Background** from **Styling** -> **Colors**. See [Sticky Header](sticky-header.md).
-{% endhint %}
+With none of the three set, an element shows its default. A **Menu**'s links start at the site's headings color, with the link hover color for **Hover**.
 
-***
+So set a color as high as it applies. To recolor every menu in the header, set the header's **Links**. For one row, set the row's **Menu Links**. Change an element only where it should differ.
 
-### How the Style tab works with rows and elements
+The same order holds for a footer and for the mobile menu, each with its own **Links**. The sticky and the transparent colors follow it too: an element's empty sticky color takes the row's sticky **Links** or **Menu Links**.
 
-The Style tab styles the header box. Rows and elements set their own looks inside it, and theirs win:
-
-* A row's **Background** and colors win over the header's inside that row.
-* An element's own colors win over the row's and the header's.
-
-While the header is transparent, its **Background**, **Border** and **Box Shadow** step aside, and **Margin Bottom** moves nothing, since the header lies over the content. Transparent colors are set on the rows and elements. See [Transparent Header](transparent-header.md).
-
-***
-
-### Where the rest of the header's look is set
-
-Several looks are set on a row, an element or a panel, not in the Style tab:
+### Where the rest of the look is set
 
 | Look | Where to set it |
 | --- | --- |
-| The header's padding and height | Each row's **Padding**, and its **Min Height** under **Advanced** -> **Size** |
+| The header's height and padding | Each row's **Min Height** under **Advanced** -> **Size**, and its **Padding** |
 | A full width header | Each row's **Container Width** |
-| Menu links, submenus and pill buttons | The **Menu** element's own settings |
-| The menu button's colors | The **Menu Trigger** element's settings |
+| The menu's font and size | The **Menu** element's **Text**, in its Style tab's **Links** section. Submenus have their own **Text** in **Submenu**. |
+| Menu links, dropdowns and button-style items | The **Menu** element's Style tab |
+| The hamburger icon's colors and size | The **Menu Trigger** element's Style tab |
+| The logo's size | The **Logo** element's **Logo Width** |
 | **Fullscreen Menu**, **Off-Canvas Side Menu** and **Off-Canvas Top Menu** | Each panel's own **Style** tab |
-| **Mobile Menu** | The Mobile Menu's own **Style** tab |
-| Colors once the header sticks | Each row and element's **Sticky Header** section |
-| Colors while the header is transparent | Each row and element's **Transparent Header** section |
+| **Mobile Menu** | The mobile menu's own **Style** tab |
+| Colors once the header sticks | Each row's and element's **Sticky Header** section |
+| Colors while the header is transparent | Each row's and element's **Transparent Header** section |
 
-The settings every row and element shares, such as Margin, Padding, Size, Border and Effects, are covered in [Element Settings](../../builder/element-settings.md). The header's rows and elements are covered in [Header Layout](header-layout/README.md) and [Elements](header-layout/elements.md), the Menu in [Menu](header-layout/menu.md), and the panels in [Menu Panels](menu-panels.md) and [Mobile Menu](mobile-menu.md).
+The rows are on [Header Layout](header-layout/README.md), the elements on [Elements](header-layout/elements.md) and [Menu](header-layout/menu.md), and the panels on [Menu Panels](menu-panels.md) and [Mobile Menu](mobile-menu.md).
+
+Next, keep the header on screen as visitors scroll: [Sticky Header](sticky-header.md).

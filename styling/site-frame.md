@@ -1,45 +1,27 @@
 ---
-description: An optional border around the whole site.
-layout:
-  width: default
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
-    visible: true
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
+description: An optional border around the whole site, with its color, width, corners and entrance animation.
 ---
 
 # Site Frame
 
-Site Frame is an optional border around your entire site. It is usually used by creative sites that want a distinctive way to present their services or products.
+Site Frame draws a border around your whole site, inside the browser window.
 
-To enable the Site Frame go to **Appearance** -> **Customize** -> **Styling** -> **Site Frame** and click the toggle on the right to enable it:
+To turn it on, go to **Appearance** -> **Customize** -> **Styling** and click the switch beside **Site Frame**. Then open the section to set its look. The preview shows each change as you make it.
 
 <figure><img src="../.gitbook/assets/site-frame-switch.png" alt="The Styling panel's list of sections with the Site Frame switch turned on, pointed out by a note"><figcaption><p>Appearance -> Customize -> Styling</p></figcaption></figure>
 
-These options set the look of the frame, and the preview shows each change as you make it:
-
-* **Color**: The color of the border.
-* **Width**: The width of the border, responsive value. It starts at 25px.
-* **Radius**: The radius of the border, responsive value.
-* **Animation**: The entrance animation when the page first loads: **No Animation**, **Fade In** (the default) or **Slide In**.
-* **Duration**: The duration of animation (_in seconds_). Shown while an animation is set.
-* **Delay**: The time to wait before animation starts (_in seconds_). Shown while an animation is set.
-* **Visible On**: Toggle the device viewports where the site frame / border will be shown. Desktop and Tablet are on by default, so the frame is hidden on mobile until you turn it on.
-
-**Width** can follow a **Border Width** token, and **Radius** a **Radius** token. See [Settings That Follow a Token](style-tokens/settings-that-follow-a-token.md).
-
-With [Page Transitions](../other/page-transitions.md) on, the frame stays in place from page to page and its entrance animation doesn't play again on the next page.
+| Setting | What it sets | Default |
+| --- | --- | --- |
+| **Color** | The frame's color | Your **Borders** color |
+| **Width** | The frame's width, per device, or a **Border Width** token | 25px |
+| **Radius** | How rounded the frame's corners are, per device, or a **Radius** token | 0 |
+| **Animation** | How the frame enters when the page first loads: **No Animation**, **Fade In** or **Slide In** | **Fade In** |
+| **Duration** (shown while an animation is set) | The animation's length, in seconds | 0.45 |
+| **Delay** (shown while an animation is set) | The wait before the animation starts, in seconds | 0.3 |
+| **Visible On** | The devices that show the frame | **Desktop** and **Tablet**, so phones show no frame until you turn it on |
 
 <figure><img src="../.gitbook/assets/site-frame-options.png" alt="The Site Frame section with Color, Width, Radius, Animation, Duration, Delay and Visible On, and the frame around the site in the preview"><figcaption><p>Styling -> Site Frame</p></figcaption></figure>
+
+With [Page Transitions](../other/page-transitions.md) on, the frame stays in place from page to page, and its entrance animation doesn't play again on the next page.
+
+To check everything you set in **Styling** on one page, open the [Style Guide](style-guide.md).

@@ -1,30 +1,12 @@
 ---
 description: >-
-  Set the colors of links, text, headings, the site background and overlays,
-  and see how the color tokens reach Elementor and the block editor.
+  Set the colors of links, text, headings, the site background and the overlay
+  behind popups.
 ---
 
 # Colors
 
-The **Colors** section sets the colors of links, text, headings, the site background and overlays. This page covers its settings, the palette they start on, and how the same colors reach Elementor and the block editor.
-
-***
-
-### The palette is the color tokens
-
-The site's palette is the **Colors** set of Style Tokens, **Color 1** to **Color 8** and any colors you add, in **Appearance** -> **Customize** -> **Styling** -> **Style Tokens** -> **Colors**. The palettes you can pick from, and the ones you save, are there too.
-
-Every setting in the **Colors** section starts on one of those tokens. Change **Color 1** in Style Tokens and the links, the text selection and everything else on **Color 1** change with it.
-
-{% content-ref url="style-tokens/README.md" %}
-[README.md](style-tokens/README.md)
-{% endcontent-ref %}
-
-{% content-ref url="style-tokens/settings-that-follow-a-token.md" %}
-[settings-that-follow-a-token.md](style-tokens/settings-that-follow-a-token.md)
-{% endcontent-ref %}
-
-***
+The **Colors** section sets the colors of links, text, headings, the site background and the overlay behind popups. Every setting starts on one of your color tokens, **Color 1** to **Color 8**, so changing a token or picking another palette in [Style Tokens](style-tokens/README.md) recolors everything on it.
 
 ### Set a color
 
@@ -35,9 +17,7 @@ Every setting in the **Colors** section starts on one of those tokens. Change **
 
 <figure><img src="../.gitbook/assets/colors-picker-token-swatches.png" alt="The Colors section with the Links Hover swatch marked 2 and its color picker open, the row of Colors token swatches marked 3"><figcaption><p>Styling -> Colors</p></figcaption></figure>
 
-The color settings have a reset button that returns them to their default. Click **Preview Style Guide** in the section's title bar to see the colors in use on one page. See [Style Guide](style-guide.md).
-
-***
+Each setting has a reset button that returns it to its default. To watch the colors in use while you change them, click **Preview Style Guide** in the section's title bar.
 
 ### Global Colors
 
@@ -48,7 +28,7 @@ The color settings have a reset button that returns them to their default. Click
 | **Text Selection** | Selected text, **Text** and **Background** | The **Site Background** color, on a **Color 1** background |
 | **Borders** | The default border color used across the theme | **Color 5** |
 
-***
+Buttons and form fields take their starting colors from **Links** and **Site Background**, so set these first.
 
 ### Headings
 
@@ -57,16 +37,12 @@ The color settings have a reset button that returns them to their default. Click
 | **Headings (H1 - H6)** | Every heading level | **Color 4** |
 | **Heading 1 (H1)** to **Heading 6 (H6)** | One heading level | **Headings (H1 - H6)** |
 
-Leave a level on its default and it follows **Headings (H1 - H6)**.
-
-***
-
 ### Other Colors
 
 | Setting | What it colors | Starts on |
 | --- | --- | --- |
 | **Site Background** | The page background | **Color 7** |
-| **Overlay** | The backdrop behind popups, lightboxes and off-canvas panels | **Color 4** at 20% opacity |
+| **Overlay** | The backdrop behind popups, lightboxes and off-canvas panels | **Color 4** |
 
 **Site Background** has three tabs, and the tab you pick is the background type:
 
@@ -74,50 +50,18 @@ Leave a level on its default and it follows **Headings (H1 - H6)**.
 * **Gradient**: a gradient.
 * **Image**: an image with its **Resolution**, **Position**, **Size** (**Auto**, **Cover** or **Contain**), **Repeat** and **Attachment** (**Scroll** or **Fixed**).
 
-Settings that follow **Site Background**, such as **Text Selection** -> **Text**, take its color.
+{% hint style="warning" %}
+Screenshot needed: Styling -> Colors, click the Site Background swatch and open its Image tab with an image picked. Show: the Color, Gradient and Image tabs and the Resolution, Position, Size, Repeat and Attachment fields; crop out the settings above Other Colors. Caption: "Site Background, Image tab".
+{% endhint %}
 
-Footer colors are set on each footer's **Style** tab. See [Footer Styling](../general/footer/styling.md).
+Header and footer colors are set on each header's and footer's own **Style** tab. See [Header Styling](../general/header/styling.md) and [Footer Styling](../general/footer/styling.md).
 
-***
+### The same colors in Elementor and the block editor
 
-### Elementor and the block editor
-
-The color tokens are also the palette of Elementor and the block editor. Change a token in the Customizer, and both editors show the new color, with no sync step.
-
-{% tabs %}
-{% tab title="Elementor" %}
-When you pick a color in an Elementor widget, the **Global Colors** list includes:
-
-* **Theme Color 1** to **Theme Color 8**, and every color you added, named after its token, for example **Theme Custom Color 1**.
-* The heading colors you changed in **Styling** -> **Colors**, such as **Theme Headings (H1 - H6)** and **Theme Heading 1 (H1)**. A heading color left on its default isn't listed.
+Elementor's **Global Colors** list and the block editor's color palette show your color tokens, named **Theme Color 1** and on, and a widget or block set to one follows the token. Elementor also lists the heading colors you changed here, such as **Theme Headings (H1 - H6)**.
 
 <figure><img src="../.gitbook/assets/Elementor Base Palette.jpg" alt="" width="295"><figcaption><p>Kalium's colors in Elementor's Global Colors</p></figcaption></figure>
 
-A widget that uses one of these global colors follows the token, so a later change to the token reaches the widget too. See [Elementor](../other/page-builders/elementor.md).
-{% endtab %}
+Each color token also has a CSS variable, `--k-color-1` and on, for your own CSS. See [Token Reference](style-tokens/token-reference.md).
 
-{% tab title="Block editor" %}
-The color palette of blocks lists the same colors, named **Theme Color 1** and on. See [Block Editor](../other/page-builders/block-editor.md).
-{% endtab %}
-{% endtabs %}
-
-***
-
-### CSS variables
-
-Every color token has a CSS variable you can use in **Additional CSS** or a child theme:
-
-```css
-var(--k-color-1)
-var(--k-color-2)
-/* ... */
-var(--k-color-8)
-```
-
-A color you add gets a variable that starts with `--k-color-`, for example `--k-color-custom-1`. Find it, with a **Copy var()** button, on the token's **Settings** tab in Style Tokens.
-
-To use a color with its own opacity, mix it with `transparent`:
-
-```css
-background: color-mix(in srgb, var(--k-color-1), transparent 50%);
-```
+Next, set the fonts and sizes of your text in [Typography](typography.md).

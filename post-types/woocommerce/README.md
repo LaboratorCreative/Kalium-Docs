@@ -1,53 +1,24 @@
 ---
-description: Set up WooCommerce with Kalium, and find where each part of the store is customized.
+description: Set up WooCommerce with Kalium, find where each part of the store is designed, and learn how the store's pages are laid out.
 cover: ../../.gitbook/assets/kalium-woocommerce.jpg
 coverY: -9.286821705426357
-layout:
-  width: default
-  cover:
-    visible: true
-    size: full
-    mask: none
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
-    visible: true
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
 ---
 
-# WooCommerce
+# Overview
 
-Kalium's store runs on WooCommerce, the eCommerce plugin for WordPress. This page covers installing WooCommerce, creating and assigning the Shop page, adding products, and where Kalium customizes each part of the store.
+Kalium's store runs on WooCommerce. WooCommerce's own settings, in **WooCommerce** -> **Settings**, run the store: payments, shipping, taxes and emails. How the store looks is set in **Appearance** -> **Customize** -> **WooCommerce**.
 
-### Installing WooCommerce
+### Install WooCommerce
 
-WooCommerce is a free plugin from the WordPress plugin directory.
-
-1. Go to **Plugins** -> **Add New Plugin** in your WordPress dashboard.
+1. Go to **Plugins** -> **Add New Plugin**.
 2. Search for "WooCommerce".
-3. Click **Install Now** on the WooCommerce card.
-4. Click **Activate**.
+3. Click **Install Now** on the WooCommerce card, then **Activate**.
 
 {% hint style="warning" %}
-Screenshot needed: Plugins -> Add New Plugin with "WooCommerce" searched and its Install Now button.
+Screenshot needed: go to Plugins -> Add New Plugin and search for "WooCommerce". Show: the WooCommerce card with its Install Now button, cropped to the search field and the first row of results. Caption: "Plugins -> Add New Plugin".
 {% endhint %}
 
-### Creating the Shop Page
-
-After you activate WooCommerce, it offers its setup guide. The guide creates the store's pages (Shop, Cart, Checkout and My Account) and sets the currency, payments and shipping. Follow it to set everything up at once.
-
-If you skipped the guide, create and assign the Shop page yourself.
+WooCommerce then offers its setup guide, which creates the Shop, Cart, Checkout and My Account pages and sets the currency, payments and shipping. If you skipped it, create and assign the Shop page yourself:
 
 {% stepper %}
 {% step %}
@@ -72,52 +43,74 @@ If you skipped the guide, create and assign the Shop page yourself.
 {% endstep %}
 {% endstepper %}
 
-WooCommerce now shows your products on that page. The Cart, Checkout and My Account pages are assigned the same way, in **WooCommerce** -> **Settings** -> **Advanced**.
+The Cart, Checkout and My Account pages are assigned the same way, in **WooCommerce** -> **Settings** -> **Advanced**.
 
-### Adding Products
+Products are added in **Products** -> **Add New Product**, in WooCommerce's own editor. It has no Kalium sidebar.
 
-1. Go to **Products** -> **Add New Product**.
-2. Enter the product's details:
-   * **Product name**: a clear, descriptive name.
-   * **Product description**: the full description, in the main content area.
-   * **Product data**: below the content area. Set the product type (simple, grouped, external/affiliate or variable), the price, the inventory, the shipping details and more.
-   * **Product short description**: a brief description shown beside the product images on the product page.
-   * **Product categories** and **Product tags**: help customers find the product.
-   * **Product image** and **Product gallery**: the main image and any extra images. The gallery can have [videos](general-settings/product-videos.md) too.
-3. Click **Publish**.
+### Design your store
 
-For each product type, see WooCommerce's own documentation:
+**Appearance** -> **Customize** -> **WooCommerce** lists the store's parts. Work through them in this order:
 
-* [Adding a simple product](https://woocommerce.com/document/managing-products/add-product/#adding-a-simple-product)
-* [Adding a Grouped product](https://woocommerce.com/document/managing-products/add-product/#adding-a-grouped-product)
-* [Adding an external/affiliate product](https://woocommerce.com/document/managing-products/add-product/#adding-an-external-affiliate-product)
-* [Adding a variable product](https://woocommerce.com/document/variable-product/)
-
-### Customizing WooCommerce
-
-WooCommerce's own settings, in **WooCommerce** -> **Settings**, run the store: payments, shipping, taxes and emails. How the store looks is set in **Appearance** -> **Customize** -> **WooCommerce**, which lists:
-
-* [**General Settings**](general-settings/README.md): store-wide options, the [Mini Cart](general-settings/mini-cart.md), [Product Badge](general-settings/product-badges.md), [Free Shipping Bar](general-settings/free-shipping-bar.md), [Swatches](general-settings/swatches.md), [Quantity](general-settings/README.md#quantity), [Wishlist](general-settings/wishlist.md), [Compare](general-settings/compare.md), [Size Guide](general-settings/size-guide.md) and [Checkout Steps](general-settings/checkout-steps.md). It also opens WooCommerce's [Product Images](product-images.md), **Checkout** and [Store Notice](store-notice.md).
-* [**Product Catalog**](product-catalog/README.md): the shop page, product search and product archives, laid out in **Catalog Layout**, with the [product cards](product-catalog/product-card.md), the [Category Card](product-catalog/category-card.md) and the [Product Filters](product-catalog/product-filters.md).
-* [**Product Page**](product-page.md): each product's page, laid out in **Product Page Layout**.
-* [**Cart**](cart.md): the **Cart Page**, and the **Empty Cart Page** shown while the cart is empty.
-* [**Checkout Page**](checkout.md): the checkout form and the order review.
-* [**My Account**](my-account.md): the **Login/Register Page**, the **Account Page** and the **Thank You Page**, the order confirmation shown after checkout.
+1. [General Settings](general-settings/README.md): what applies to the whole store, such as the mini cart, product badges and swatches. Set your image sizes in [Product Images](general-settings/product-images.md) first. The same page lists the shop features turned on in **Kalium** -> **Settings** -> **Shop**, such as the wishlist and Buy Now.
+2. [Product Catalog](product-catalog/README.md): the shop page and every product archive, with their [filters](product-catalog/product-filters.md), the [Product Card](product-catalog/product-card.md) and the [Category Card](product-catalog/category-card.md).
+3. [Product Page](product-page.md): each product's page, with its [gallery](product-gallery.md).
+4. [Cart](cart.md): the cart, and the cart while it's empty.
+5. [Checkout](checkout.md): the checkout form and the order review.
+6. [My Account](my-account.md): the login and register forms, the customer's account, and the order confirmation.
 
 <figure><img src="../../.gitbook/assets/woocommerce-customizer-sections.png" alt="The Customizer's WooCommerce panel listing General Settings, Product Catalog, Product Page, Cart, Checkout Page and My Account"><figcaption><p>Appearance -> Customize -> WooCommerce</p></figcaption></figure>
 
-Every page in this list except General Settings is a layout you build in the builder, from rows, columns and elements. Each one can have views, so a product category, for example, can have a catalog layout of its own. See [How the Builder Works](../../builder/README.md) and [Views](../../builder/views.md).
+If a plugin's button or field goes missing from one of these pages, see [Plugins on Store Pages](plugins-on-store-pages.md).
 
-The Cart Page, Empty Cart Page, Checkout Page, Login/Register Page, Account Page and Thank You Page each have a **Layout Builder** switch, on by default. Turn it off and WooCommerce prints that page its own way.
+### How the store's pages are laid out
 
-The [Buy Now](general-settings/buy-now.md) button is turned on in **Kalium** -> **Settings** -> **Shop**, and styled in the **Product Page** layout. [Product Videos](general-settings/product-videos.md) are turned on there too, and added to each product in its editor.
+Every page in that list except General Settings is a layout you build in [the builder](../../builder/README.md), from rows, columns and elements. The layout places the pieces. What they do (prices, stock, coupons, payments) is still WooCommerce's.
 
-What other plugins add to the store's pages is covered in [Plugins on Store Pages](plugins-on-store-pages.md).
+Each section opens its layout in the dock under the preview. Click **Show Page in Preview**, the eye icon in the section's title bar, to see that page of your store, and try things: nothing reaches your site until you click **Publish**.
 
-### Helpful Resources
+#### The Layout Builder switch
 
-* [**WooCommerce**](https://woocommerce.com/): news and updates from WooCommerce.
-* [**WooCommerce Documentation**](https://docs.woocommerce.com/): guides and videos to get started.
-* [**WooCommerce Guided Tour Videos**](https://woocommerce.com/guided-tour-videos/): how-to videos on WooCommerce's features.
-* [**WooCommerce Community Forums**](https://wordpress.org/support/plugin/woocommerce/): ask questions and get help from the community.
-* [**WooCommerce Built-In Shortcodes**](https://docs.woocommerce.com/document/woocommerce-shortcodes/): the shortcodes WooCommerce offers.
+Six pages open with a **Layout Builder** switch, on by default: **Cart Page**, **Empty Cart Page**, **Checkout Page**, **Login/Register Page**, **Account Page** and **Thank You Page**. The Product Catalog and the Product Page have no switch.
+
+To hand a page back to WooCommerce:
+
+1. Go to **Appearance** -> **Customize** -> **WooCommerce** and open the page, for example **Cart** -> **Cart Page**.
+2. Turn **Layout Builder** off.
+3. Click **Publish**.
+
+The page then shows its own content and WooCommerce's own template, and its layout, views and builder are hidden. Each switch works apart from the others.
+
+{% hint style="warning" %}
+Screenshot needed: open Appearance -> Customize -> WooCommerce -> Cart -> Cart Page on a site whose Cart page holds WooCommerce's Cart block. Show: the Layout Builder switch and the note below it, cropped to the top of the sidebar. Caption: "The note below Layout Builder".
+{% endhint %}
+
+While the switch is on, the layout shows in place of whatever the Cart, Checkout or My Account page itself holds. A note below the switch tells you when that page holds something:
+
+* *This page holds a WooCommerce block. The layout prints in its place, and WooCommerce keeps treating the store as block based in its settings.*
+* *This page holds content of its own. The layout prints in its place, so that content does not show.*
+
+The cart and checkout layouts run WooCommerce's classic cart and checkout. To keep WooCommerce's Cart or Checkout block, turn that page's **Layout Builder** off.
+
+#### Adding your own content
+
+To add a message, your returns policy or a banner to a store page, put it in the layout:
+
+* A **Text** or **Heading** element, for a few lines.
+* A **Section** element, for content built in the editor. See [Inserting a Section](../../template-parts/creating-template-parts/creating-a-section/inserting-a-section.md).
+* A plugin's shortcode, in a **Text** element.
+
+A Section template part placed at a WooCommerce location that a layout prints, such as **Cart Before** or **Product Summary**, doesn't show while the layout is in use. Use the **Section** element.
+
+#### Views
+
+Every layout takes views, so one product category can have its own catalog, or some products their own page. **Duplicate**, the copy icon in the section's title bar, makes the first one. See [Views](../../builder/views.md).
+
+#### Child theme templates
+
+A layout prints in place of the WooCommerce template for its page, a child theme's copy included: `archive-product.php`, `taxonomy-product-*.php`, `single-product.php`, `cart/cart.php`, `checkout/form-checkout.php` and `myaccount/my-account.php`. **Tools** -> **Site Health** -> **Info** lists such copies under **Kalium Theme**, as **Child theme templates not used**.
+
+To use your copy of a cart, checkout or account template, turn that page's **Layout Builder** off. A template that a plugin loads from its own folder still loads, and a child theme's `myaccount/form-login.php` still shows inside the **Login/Register Form** element.
+
+{% content-ref url="general-settings/README.md" %}
+[README.md](general-settings/README.md)
+{% endcontent-ref %}

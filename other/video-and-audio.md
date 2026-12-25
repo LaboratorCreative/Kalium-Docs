@@ -1,148 +1,50 @@
 ---
 description: >-
-  Which player Kalium uses for video and audio, and how autoplay, repeat and
-  YouTube behave.
+  The player Kalium gives the video and audio in your content, and its
+  autoplay, repeat and YouTube settings.
 ---
 
 # Video and Audio
 
-Kalium replaces WordPress's plain media player with a themed one, so video and audio match the rest of your site.
-
-The settings are at **Appearance** -> **Customize** -> **General** -> **Media**, and they apply to every video and audio on your site at once.
+Kalium plays the video and audio in your content in a player of its own, styled to match the site. The settings are in **Appearance** -> **Customize** -> **General** -> **Media**.
 
 <figure><img src="../.gitbook/assets/video-audio.jpg" alt="" width="349"><figcaption></figcaption></figure>
 
-***
+### What the settings reach
 
-### Media Player
+They apply to video and audio added with WordPress's `[video]` and `[audio]` shortcodes, which is also what the classic editor inserts.
 
-**Video.js**\
-Kalium's themed player. This is the default, and it's what makes video match your site's styling. It is loaded on demand, only where the page holds a video or audio element, so it costs nothing on pages without one.
+* The block editor's **Video**, **Audio** and **Embed** blocks print players of their own, and these settings don't change them.
+* A featured video follows its own **Playback** setting, and the videos of a product's gallery follow **Video Playback**. See [Featured Video and Slider](../post-types/post-features/featured-video-and-slider.md) and [Product Videos](../post-types/woocommerce/general-settings/product-videos.md).
+* A video opened in the [lightbox](lightbox.md) follows the lightbox's own **Autoplay Videos**.
 
-**Browser Native**\
-The player built into the visitor's browser. It differs from browser to browser, but it is the lightest option.
+### Media settings
 
-Stay on **Video.js** unless you have a reason not to.
-
-***
-
-### Player Skin
-
-Only appears when **Media Player** is Video.js.
-
-**Minimal**\
-A clean, understated set of controls. This is the default.
-
-**Standard**\
-The fuller control bar.
-
-***
-
-### Autoplay Videos
-
-**Disable**\
-Videos wait for the visitor to press play. This is the default, and the safest.
-
-**Always**\
-Videos start on page load.
-
-**When Visible on Viewport**\
-Videos start when they scroll into view. This is the one to use if you want autoplay at all.
+* **Media Player**: **Video.js** (the default), Kalium's styled player, or **Browser Native**, the player built into each visitor's browser. Video.js loads only on pages that hold a video or audio.
+* **Player Skin** (shown for **Video.js**): **Minimal** (the default) or **Standard**.
+* **Autoplay Videos**: **Disable**, **Always** or **When Visible on Viewport**. Nothing autoplays until you pick one of the last two.
+* **Auto Repeat**: starts a video or audio again when it ends.
+* **Default YouTube Player** (shown for **Video.js**): plays YouTube videos in YouTube's own player. Off by default, so they play in Kalium's. Vimeo videos always play in Vimeo's own player.
 
 {% hint style="warning" %}
-**Browsers block autoplay with sound.** Kalium mutes an autoplaying video for you so the browser lets it start. Audio is never muted, since muted audio would play in silence. TODO(verify): whether a video autoplayed by the site-wide **When Visible on Viewport** setting is muted too; the theme mutes **Always** and the `autoplay` attribute.
-
-**Always** frequently doesn't work as expected, because a browser may decline to play a video the visitor hasn't scrolled to yet. **When Visible on Viewport** is far more reliable.
+Screenshot needed: one self-hosted video on a page, captured with Player Skin on Minimal and again on Standard, the controls visible in both, composed side by side. Show: the two players, labeled. Crop out the rest of the page. Caption: "The Minimal and Standard player skins".
 {% endhint %}
 
-***
+### Autoplay and sound
 
-### Auto Repeat
+Browsers refuse to start a video that has sound before the visitor has touched the page.
 
-Restarts video or audio from the beginning when it finishes.
+* **Always** starts every video when the page loads. Kalium mutes these videos so the browser lets them start. Audio is never muted, so a browser may hold it back.
+* **When Visible on Viewport** is meant to start a video as it scrolls into view. Kalium doesn't mute these videos, so a browser may refuse to start them.
 
-It suits a short background clip, and is irritating for anything with sound.
+### One video at a time
 
-***
-
-### Default YouTube Player
-
-Only appears when **Media Player** is Video.js.
-
-**On**\
-YouTube videos use YouTube's own player, with its branding and suggested videos at the end.
-
-**Off**\
-YouTube videos use Kalium's player, matching everything else on your site.
-
-***
-
-### Overriding these on one video
-
-The site-wide settings apply everywhere, but an attribute on an individual shortcode always wins. So you can autoplay one video without autoplaying all of them:
+An attribute on a shortcode overrides the site-wide setting for that one player. This video autoplays, muted, while the rest of the site stays on **Disable**:
 
 ```
-[video src="film.mp4" autoplay="on-viewport" playsinline="yes"]
+[video src="film.mp4" autoplay="on" playsinline="yes"]
 ```
 
-Kalium adds several attributes WordPress doesn't have, including `playsinline` (play inline on iPhone rather than going fullscreen), `object_fit`, and `poster` on audio.
+In the classic editor, the preview keeps WordPress's plain player. Kalium's player shows on the site.
 
-{% content-ref url="shortcodes.md" %}
-[shortcodes.md](shortcodes.md)
-{% endcontent-ref %}
-
-***
-
-### Common questions
-
-<details>
-
-<summary>Every video on my site autoplays</summary>
-
-That's **Autoplay Videos** here, not the individual videos.
-
-</details>
-
-<details>
-
-<summary>A featured video ignores Autoplay Videos and Auto Repeat</summary>
-
-Expected. The **Playback** of a custom post type's **Featured Video** decides when it starts and whether it repeats. See [Featured Video](../post-types/custom-post-types/featured-video.md). For the videos in a product's gallery, **Video Playback** decides. See [Product Videos](../post-types/woocommerce/general-settings/product-videos.md).
-
-</details>
-
-<details>
-
-<summary>A video won't autoplay</summary>
-
-Browsers block audible autoplay. Kalium mutes an autoplaying video so it can start, unless the shortcode sets a `muted` attribute of its own. Audio with sound may not autoplay at all. Prefer **When Visible on Viewport**.
-
-</details>
-
-<details>
-
-<summary>The video looks different in the editor than on the site</summary>
-
-Expected. Kalium deliberately leaves the editor's media preview alone, so you see the plain player there and the themed one on your site. Check the front end.
-
-</details>
-
-<details>
-
-<summary>My audio player is tiny</summary>
-
-Without a poster image, audio defaults to a narrow bar. Give it a `width`, or a `poster`.
-
-</details>
-
-<details>
-
-<summary>Videos are slow to load</summary>
-
-Host long videos on YouTube or Vimeo rather than uploading them to your site. Self-hosted video is the heaviest thing most sites serve.
-
-</details>
-
-{% content-ref url="performance.md" %}
-[performance.md](performance.md)
-{% endcontent-ref %}
+[Shortcodes](shortcodes.md) lists the attributes Kalium adds to `[video]` and `[audio]`, such as `playsinline`, `object_fit` and a `poster` for audio.

@@ -4,21 +4,19 @@ description: >-
   are underlined.
 ---
 
-# Link Styles
+# Links
 
-This page covers the two tabs of **Styling** -> **Links**. **Styled** picks an animated style for the links in your content. **Plain** sets whether the other links are underlined.
+**Styling** -> **Links** has two tabs. **Styled** picks an animated style for the links in your content, and **Plain** sets whether the other links are underlined.
 
-Go to **Appearance** -> **Customize** -> **Styling** -> **Links**.
+Go to **Appearance** -> **Customize** -> **Styling** -> **Links**, and click **Preview Style Guide** in the title bar to watch both kinds of link in the preview while you choose.
 
 <figure><img src="../.gitbook/assets/link-styles-styled-tab.png" alt="The Links Styled tab with the Standard, Underline, Swap and Fill thumbnails, Underline picked, and its Line Options"><figcaption><p>Styling -> Links -> Styled</p></figcaption></figure>
 
 Link colors are set by **Links** in **Styling** -> **Colors**. See [Colors](colors.md).
 
-***
-
 ### Styled
 
-**Link Style** applies to links in running text: the text of posts, pages, excerpts and comments, and elements that use it, such as a **Text**, **Post Title** or product card **Title** element with **Apply Link Style** on. Pick a style from its thumbnails:
+**Link Style** applies to links in running text: the text of posts, pages, excerpts and comments. A builder element with **Apply Link Style** turned on, such as **Text**, **Post Title** or a product card's **Title**, uses it too (see [Elements](../builder/elements.md)). Pick a style from its thumbnails:
 
 | Link Style | What it does |
 | --- | --- |
@@ -45,9 +43,11 @@ Under **Line Options**:
 {% tab title="Swap" %}
 Under **Swap Options**, **Direction** sets where the text moves: **Top** or **Bottom**.
 
-{% hint style="info" %}
-Swap doesn't support links that wrap onto more than one line. They may look distorted.
+{% hint style="warning" %}
+Screenshot needed: Styling -> Links -> Styled with Swap picked. Show: the four thumbnails with Swap selected and Swap Options with Direction below them; crop out the preview. Caption: "Swap link style options".
 {% endhint %}
+
+Swap doesn't support links that wrap onto more than one line. They may look distorted.
 {% endtab %}
 
 {% tab title="Fill" %}
@@ -66,8 +66,6 @@ With **Background** and **Direction** set to **Top**, **Show Underline** appears
 
 For **Underline** and **Fill**. Turn it on to run the effect in reverse: the link starts in its hover look and loses it on hover.
 
-***
-
 ### Plain
 
 **Text Decoration** sets the underline of every link the Link Style doesn't reach, and of every link while **Link Style** is **Standard**.
@@ -77,6 +75,4 @@ For **Underline** and **Fill**. Turn it on to run the effect in reverse: the lin
 
 Set **Normal** to **None** and **Hover** to **Underline** to show the underline on hover only.
 
-{% hint style="info" %}
-Click **Preview Style Guide** in the section's title bar to see your links in the Style Guide, in the preview. See [Style Guide](style-guide.md).
-{% endhint %}
+Buttons are next: they start on your link colors. See [Buttons](buttons.md).
