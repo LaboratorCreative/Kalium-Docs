@@ -64,9 +64,38 @@ A date in a custom field can be compared with words, so the list stays current:
 * **View**: **Grid** or **Carousel**.
 * **Columns** (per device), named **Slides to Show** for a carousel. A tablet left unset shows up to 2 and a phone 1.
 * **Gap** (per device): the space between cards.
-* **Masonry**, for a grid with more than one column: cards of different heights pack into columns.
+* **Masonry**, for a grid of any card but a list card: **Off** (the default), **Automatic** or **Pattern**. **Automatic** packs cards of different heights into the columns. **Pattern** shows the posts in tiles of different sizes.
 
 A carousel has the **Navigation** and **Motion** panels of [the Carousel block](block-editor.md).
+
+### Show posts in tiles of different sizes
+
+A pattern gives some posts a large tile and others a small one, and the tiles together fill the grid with no empty space.
+
+<figure><img src="../../.gitbook/assets/posts-list-pattern.jpg" alt="Eight blog posts in two rounds of one pattern: a large tile, two small ones and a wide one below them, each filled by the post's photo with its title on it"><figcaption><p>Eight posts in the Feature pattern</p></figcaption></figure>
+
+1. In the **Layout** panel, set **Masonry** to **Pattern**.
+2. Click a pattern: **Feature**, **Zigzag**, **Large and Two**, **Hero**, **Magazine**, **Tall Side**, **Towers** or **Mosaic**. It repeats for as many posts as the list has.
+3. The line below says how many posts complete the pattern. With another number, the last posts fill even rows. Click the button under it, such as **Show 8 Posts**, to complete the pattern.
+
+**Tile Shape** is the shape of a small tile a quarter of the grid wide: **Square (1:1)** (the default), **4:3**, **3:2**, **4:5** or **Custom**. A wider shape makes the whole pattern lower. **Gap** is the space between the tiles, and **Columns** is hidden.
+
+A card with its text on the image, such as **Venice**, fills each tile with the photo. With text below the image, a tile grows when the text needs more room. A card with the image beside the text, such as **Oslo**, needs wide tiles.
+
+#### Make your own pattern
+
+Click **Custom**. It starts from the pattern you had, drawn as a small map under **Tiles**.
+
+<figure><img src="../../.gitbook/assets/posts-list-pattern-settings.png" alt="The Masonry setting on Pattern, the pattern pictures with Custom selected, and the map of four tiles with the width and height of the fourth" width="279"><figcaption><p>A custom pattern with its fourth tile selected</p></figcaption></figure>
+
+* Click a tile to set its **Width**, from 1/4 to **Full**, and its **Height**: **Small**, **Medium** or **Large**.
+* The buttons below the map move the tile earlier or later, duplicate it or remove it.
+* **Add Tile** adds one, up to 24.
+* Dashes on the map mark a space no tile fills. Change the size of a tile or add another.
+
+#### Tablets and phones
+
+A tablet shows the desktop's pattern, and a phone one post per row. To give either a pattern of its own, switch the editor's preview to **Tablet** or **Mobile** and pick one.
 
 ### Pages of posts
 
@@ -95,6 +124,22 @@ kalium_posts_list( [
 	'post_type' => 'event',
 	'columns'   => [ 'desktop' => 3 ],
 	'query'     => [ 'postsPerPage' => 9 ],
+] );
+```
+
+`pattern` takes the name of a ready pattern, such as `large-and-two`, or tiles by their width in 12 columns and their height:
+
+```php
+kalium_posts_list( [
+	'post_type' => 'post',
+	'pattern'   => [
+		'tiles' => [
+			[ 'width' => 8, 'height' => 'large' ],
+			[ 'width' => 4, 'height' => 'small' ],
+			[ 'width' => 4, 'height' => 'small' ],
+		],
+		'ratio' => '4/3',
+	],
 ] );
 ```
 
