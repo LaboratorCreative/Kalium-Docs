@@ -1,8 +1,8 @@
 ---
 description: >-
   Every element the builder offers, which layouts offer it, and the options of
-  the general ones: Group, Heading, Text, Button, Image, Search, Date and
-  Payment Icons.
+  the general ones: Group, Marquee, Heading, Text, Button, Image, Search, Date
+  and Payment Icons.
 ---
 
 # Elements
@@ -27,6 +27,7 @@ An element is one piece of a layout: a heading, an image, a menu, a list of post
 | Element | Page layouts | Header, footer and menu panels | Post cards | Product cards | Category Card |
 | --- | --- | --- | --- | --- | --- |
 | Row, Column, Group | Yes | Yes | Yes | Yes | Group only |
+| Marquee | Yes | Yes | No | No | No |
 | Text | Yes | Yes | Yes | Yes | Yes |
 | Overlay | No | No | Yes | Yes | Yes |
 | Heading, Button, Image, Date | Yes | Yes | No | No | No |
@@ -34,7 +35,7 @@ An element is one piece of a layout: a heading, an image, a menu, a list of post
 | Section, Payment Icons | Yes | Yes | No | No | No |
 | Widget Area | Yes | Footer and panels | No | No | No |
 
-Page layouts are those of Pages, the blog, custom post types, the search page and the store. Menu panels are the mobile menu, the fullscreen menu and the two off-canvas menus.
+Page layouts are those of Pages, the blog, custom post types, the search page and the store. Menu panels are the mobile menu, the fullscreen menu and the two off-canvas menus. A mega menu offers **Marquee** too.
 
 ### Layout elements
 
@@ -54,6 +55,29 @@ Page layouts are those of Pages, the blog, custom post types, the search page an
 In the header, the footer and the menu panels, a group starts laid out like the column it sits in. In cards and page layouts, its elements stack until you set a **Direction**, and **Gap** shows once you do.
 
 A group has a **Background** (per device) on its **Style** tab, except in the product cards, where it takes the cards' **Visibility** and **Placement**. Between a page layout's rows, it also has a row's **Container Width** and colors.
+
+#### Marquee
+
+**Marquee** moves the elements inside it sideways in an endless loop: an announcement bar in the header, a line of large type across a page, a strip of logos. Add it inside a column or a group.
+
+It starts with one **Heading**. Click **+** on its title bar to add **Text**, **Heading**, **Image**, **Button**, **Date**, **Logo**, **Social Icons**, **Payment Icons** or a **Group** of them. Add each one once: the marquee repeats them to fill its width.
+
+* **Direction**: **Left** (the default) or **Right**.
+* **Speed**: in pixels per second, 50 by default. The slider goes from 10 to 300, and you can type a higher number.
+* **Gap** (per device): the space between the elements, 40px by default.
+* **Vertical Alignment**: **Top**, **Center** (the default) or **Bottom**.
+* **On Hover**: **Pause** (the default), **Slow Down** or **Keep Moving** while the mouse is over it.
+* **Icon**, in the **Separator** section: an icon between the elements. None by default.
+* **Size** and **Color** (**Style** tab), once an icon is picked. Empty, they follow the marquee's text.
+* **Fade Edges** (**Style** tab, per device): how wide the fade is on both sides. Empty for none.
+
+For a marquee as wide as the screen, set its row's **Container Width** to **Edge to Edge**.
+
+A marquee stands still for visitors whose device asks for less motion, and they can scroll it by hand.
+
+<figure><img src="../.gitbook/assets/marquee-announcement-bar.png" alt="The Global Header in the Customizer: three texts with stars between them move in a dark bar at the top of the preview, and in the builder below, the Marquee that holds them has its settings open"><figcaption><p>An announcement bar made with a Marquee</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/marquee-type-and-logos.png" alt="A line of very large type with a star after it, running from one side of the screen to the other, and below it a row of logos that fade out at both sides"><figcaption><p>Large type and a strip of logos</p></figcaption></figure>
 
 ### Content elements
 
