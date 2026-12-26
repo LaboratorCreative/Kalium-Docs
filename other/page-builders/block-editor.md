@@ -1,12 +1,12 @@
 ---
 description: >-
-  The nine blocks Kalium adds to the WordPress block editor, with the settings
-  of Social Icons, Before/After, Carousel and Product Card.
+  The ten blocks Kalium adds to the WordPress block editor, with the settings
+  of Social Icons, Before/After, Carousel, Auto Type and Product Card.
 ---
 
 # The WordPress Block Editor
 
-The block editor is part of WordPress and opens when you create a page or a post. Kalium adds nine blocks to its inserter, in a category named **Kalium**.
+The block editor is part of WordPress and opens when you create a page or a post. Kalium adds ten blocks to its inserter, in a category named **Kalium**.
 
 <figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Posts List, Taxonomy Filter, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
@@ -21,6 +21,7 @@ To add one, click the block inserter (the **+** button) and scroll to the **Kali
 | **Social Icons** | One of your social icons groups | Always |
 | **Before/After** | Two images in one frame, split by a divider the visitor drags | Always |
 | **Carousel** | Slides that visitors swipe or step through, each holding any blocks | Always |
+| **Auto Type** | A line of text with a part that types itself, phrase after phrase | Always |
 | **Wishlist** | The products a visitor saved. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md) | While WooCommerce is active |
 | **Product Card** | Your store's product card | Inside the **Product Template** of WooCommerce's **Product Collection** block |
 
@@ -127,6 +128,48 @@ The **Styles** tab's **Arrows and Pagination** panel holds **Color**, and for th
 With every slide in view, the arrows and pagination hide. A video or audio in a slide stops when its slide leaves.
 
 To turn blocks into a carousel, choose **Carousel** in the **Transform** menu of a **Gallery**, for a slide per image, or of any selected blocks, for a slide per block.
+
+### The Auto Type block
+
+A line of text with a part that types itself, deletes itself and types the next phrase: "We design websites for you", then "online shops", then "brands". You write the sentence in the page as it should read, and the marked part is the one that types.
+
+1. Add an **Auto Type** block and write the text that comes first.
+2. Press Enter and write the first phrase. Press Enter again for each further phrase, or paste several lines at once and each becomes a phrase.
+3. Press Enter in an empty phrase, or click after the phrase, and write the rest of the sentence.
+4. Click **Play** on the toolbar to see it type. **Stop**, or any edit, brings you back to writing.
+5. Save the page.
+
+The text before or after the phrases can stay empty. The list under the line shows every phrase. Click one to edit it in the line, drag its handle to sort, or focus the handle and press the up and down arrow keys. **Add Phrase** adds one at the end.
+
+<figure><img src="../../.gitbook/assets/auto-type-writing.png" alt="An Auto Type line reading We design online shops for you, with online shops marked, the list of its three phrases under it and the block toolbar with Type This and Play"><figcaption><p>Writing an Auto Type line</p></figcaption></figure>
+
+Already have the sentence? A **Paragraph** or a **Heading** turns into an Auto Type through **Transform to** on its toolbar. Then select the words that should type and click **Type This**: they become the first phrase. An Auto Type turns back into a **Paragraph** or a **Heading** the same way, with the first phrase only.
+
+**Animation** panel:
+
+* **Typing Speed** and **Deleting Speed**: characters per second, 15 and 30 by default. A higher number is faster.
+* **Pause After Phrase**: how many seconds a finished phrase stays, 2 by default.
+* **Start Delay**: seconds before the first phrase, 0 by default.
+* **Change Phrases With**: **Delete** (the default) or **Fade**.
+* **Loop**: on by default. **Number of Loops** ends it on the last phrase after that many rounds. Empty, it never ends.
+* **Random Order**: off by default.
+* **Start With**: **Typing** (the default), or **First Phrase**, which is there when the page opens, waits, and is then deleted.
+
+**Cursor** panel:
+
+* **Style**: **Line** (the default), **Block**, **Underscore**, **Custom** with a **Character** of your own, or **None**.
+* **Hide When Finished**, for a line that ends: off by default.
+
+The toolbar picks the HTML element, **Heading 2** by default, and the alignment. In the **Styles** tab the whole line has the color, typography, spacing and border settings of a heading. The **Typed Text** panel gives the typing part a **Color**, **Highlight Color**, **Font**, **Appearance** and **Decoration** of its own, and the **Cursor** panel a **Color**. Empty, the cursor follows the typed text. **Font** shows when WordPress knows a font, such as one added in its Font Library.
+
+<figure><img src="../../.gitbook/assets/auto-type-styles.png" alt="The Auto Type line with its phrase in blue italic, beside the Typed Text and Cursor panels of the Styles tab"><figcaption><p>Auto Type -> Styles</p></figcaption></figure>
+
+* Phrases take bold, italic and other formats, but no links. The text around them takes links too.
+* The content below stays in place while phrases change length: the line keeps the height of the tallest one.
+* It types while it is on the screen. Screen readers hear the sentence once, with every phrase in it.
+* Visitors who ask their device for less motion see the first phrase standing still, without a cursor.
+
+WPBakery's **Auto Type** element is separate, and its text is not converted. See [WPBakery](wpbakery.md).
 
 ### The Product Card block
 
