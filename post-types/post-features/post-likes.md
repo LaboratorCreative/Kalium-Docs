@@ -27,9 +27,33 @@ The element is offered in the single layout and the post card of a post type wit
 <figure><img src="../../.gitbook/assets/post-likes-like-button.png" alt="The Like Button element's settings in the dock, showing its Icon and Count settings"><figcaption><p>Like Button settings</p></figcaption></figure>
 
 * **Icon**: **Heart** (the default), **Thumb** or **Star**.
-* **Count**: **Always** (the default) shows the count beside the icon, **On Hover** reveals it under the pointer, and **None** shows the icon alone.
-* **Icon Size** (per device), on the **Style** tab.
-* **Color** (**Style** tab): **Normal** and **Hover**.
+* **Animation**: what plays when a visitor likes the post. **Sparkles** (the default), **Ring**, **Confetti**, **Floating Icons**, **Heartbeat** or **None**. Visitors whose device asks for reduced motion see none.
+* **Count**: **Always** (the default) keeps the count in view, **On Hover** shows it in place of the icon after half a second under the pointer, and **None** shows the icon alone. On a touch screen, **On Hover** shows the count for a moment after a tap.
+* **Count Position** (shown while **Count** is **Always**): **After** (the default), **Before**, **Above** or **Below** the icon, or **Badge**, a small label on its corner.
+
+The **Style** tab has three sections.
+
+**Icon**
+
+* **Icon Size**, per device.
+* **Color**: **Normal**, **Hover** and **Liked**, the color of a post the visitor has liked.
+* **Animation Color**: the icon's color unless you pick one. Not shown for **Heartbeat** and **None**, which have nothing to color.
+
+**Shape**
+
+* **Shape**: **None** (the default), **Circle** or **Square**, with a **Radius** for the square.
+* **Around**: **Icon**, or **Icon and Count** to put both in one pill. Shown while the count stands beside, above or below the icon.
+* **Padding**, per device: the space between the shape and what it holds.
+* **Fill**: **Solid** for a background, **Outline** for a ring, or **Both**.
+* **Background** and **Outline Color**: **Normal**, **Hover** and **Liked**.
+* **Outline Width**.
+
+**Count**
+
+* **Typography**.
+* **Color**: **Normal**, **Hover** and **Liked**.
+* **Background** (with **Badge**): the site's accent color unless you pick one. The number turns white or black to stay readable on it.
+* **Gap**: the space between the count and the icon.
 
 The shortcode `[kalium_ajax_like_button]` prints the same button for the current post. Add `id="123"` for another post. See [Shortcodes](../../other/shortcodes.md).
 

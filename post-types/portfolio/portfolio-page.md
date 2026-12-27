@@ -101,7 +101,10 @@ Lets visitors like a project. On by default. The like button, with its count, sh
 * On the project's page, beside the share links.
 * In the lightbox, for projects of the Lightbox item type.
 
-The arrow opens the **Icon**: **Heart**, **Thumb** or **Star**.
+The arrow opens two options:
+
+* **Icon**: **Heart**, **Thumb** or **Star**.
+* **Animation**: what plays when a visitor likes a project. **Sparkles** (the default), **Ring**, **Confetti**, **Floating Icons**, **Heartbeat** or **None**.
 
 <figure><img src="../../.gitbook/assets/Portfolio Page - Card Options - Like Icon.jpg" alt="" width="327"><figcaption></figcaption></figure>
 
