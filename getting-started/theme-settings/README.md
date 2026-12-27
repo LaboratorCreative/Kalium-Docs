@@ -22,7 +22,7 @@ Each section is documented with the feature it belongs to.
 | **Shop** | **Wishlist**, **Compare**, **Swatches**, **Size Guide**, **Buy Now** and **Product Videos**. Shown while WooCommerce is active | [General Settings](../../post-types/woocommerce/general-settings/README.md) |
 | **Typography** | **Typography Extension**, how fonts load and where they're stored, **Import Fonts** and **Export Fonts** | [Font Loading](../../typography/fonts/font-loading.md) |
 | **Performance** | Which theme and WordPress scripts load, and **JPEG Image Quality** | [Performance](../../other/performance.md) |
-| **Integrations** | **Google Maps API Key** and **Slider Revolution 7** | [Integrations](../../other/integrations.md) |
+| **Integrations** | **Google Maps API Key**, **OpenStreetMap Style URL** and **Slider Revolution 7** | [Integrations](../../other/integrations.md) |
 | **AI & MCP** | **AI**, **AI Assistant**, **Default Effort**, **Site Brief** and the **Connect over MCP** steps. Shown on WordPress 7.2 or later | [AI & MCP Settings](../ai-settings.md) |
 | **Version Control** | Installs any released version of Kalium | [Version Control](version-control.md) |
 | **White Label** | Your own branding in place of Kalium's, and switches that hide dashboard pages. Shown when your license includes White Label | [White Label](white-label.md) |

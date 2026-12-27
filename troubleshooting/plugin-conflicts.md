@@ -51,6 +51,16 @@ Google needs an API key before it draws a map. Most likely first:
 
 The gray box usually prints the reason. See [Integrations](../other/integrations.md).
 
+### A Map block shows a list of places instead of a map
+
+The map couldn't be drawn, so visitors get its pins as a list. Log in as an editor and open the page: a message above the list names the reason. Most likely first:
+
+1. An ad blocker, a firewall or a cookie plugin stops the map's files.
+2. With Google Maps, Google refused the key. Go through the list for the gray box above.
+3. With OpenStreetMap, the map service didn't answer. Try again later, or set another one in **OpenStreetMap Style URL**.
+
+See [Map](../other/page-builders/map.md).
+
 ### Menus, sliders or galleries stop working with a caching plugin
 
 The plugin combines, defers or delays the theme's JavaScript, which breaks what runs on scripts and can leave images hidden behind their placeholder.
@@ -101,11 +111,11 @@ See [Critical Errors and Blank Pages](critical-errors.md).
 
 ### A Kalium block or element is missing from the page builder
 
-Kalium adds nine blocks, and four of them depend on something else. WPBakery's elements follow the same switches.
+Kalium adds twelve blocks, and four of them depend on something else. WPBakery's elements follow the same switches.
 
 | Block or element | Shows while |
 | --- | --- |
-| **Posts List**, **Taxonomy Filter**, **Social Icons**, **Before/After**, **Carousel** | Always |
+| **Posts List**, **Taxonomy Filter**, **Social Icons**, **Before/After**, **Carousel**, **Marquee**, **Auto Type**, **Map** | Always |
 | **Portfolio Items**, and WPBakery's **Portfolio**, **Masonry Portfolio**, **Portfolio Item** and **Like + Share** | **Portfolio Extension** is on in **Kalium** -> **Settings** -> **Portfolio** |
 | **Content Section** | **Template Parts Extension** is on in **Kalium** -> **Settings** -> **Template Parts** |
 | **Wishlist**, and WPBakery's **Products Carousel** | WooCommerce is active |

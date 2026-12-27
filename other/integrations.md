@@ -1,28 +1,39 @@
 ---
 description: >-
-  The Integrations settings in Kalium -> Settings: the Google Maps API Key and
-  Slider Revolution 7, and the plugins Kalium works with.
+  The Integrations settings in Kalium -> Settings: the Google Maps API Key, the
+  OpenStreetMap Style URL and Slider Revolution 7, and the plugins Kalium works
+  with.
 ---
 
 # Integrations
 
-The **Integrations** settings hold the two things Kalium needs from you to work with an outside service or plugin: a **Google Maps API Key**, and the choice of **Slider Revolution 7**. Other plugins need no setting.
+The **Integrations** settings hold what Kalium needs from you to work with an outside service or plugin: a **Google Maps API Key**, an **OpenStreetMap Style URL** and the choice of **Slider Revolution 7**. Other plugins need no setting.
 
 1. Go to **Kalium** -> **Settings**.
 2. Click **Integrations**.
 
 Each setting saves as soon as you change it. They're saved apart from the Customizer's options, so an export doesn't carry them to another site.
 
-<figure><img src="../.gitbook/assets/integrations-settings.png" alt="The Integrations settings with the Google Maps API Key field and the Slider Revolution 7 switch"><figcaption><p>Kalium -> Settings -> Integrations</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/integrations-settings.png" alt="The Integrations settings with the Google Maps API Key and OpenStreetMap Style URL fields and the Slider Revolution 7 switch"><figcaption><p>Kalium -> Settings -> Integrations</p></figcaption></figure>
 
 ### Google Maps API Key
 
-Google asks every site that shows one of its maps for an API key. Without one, a map shows as a gray box with a warning. Kalium uses the key for the **Map** element in [WPBakery](page-builders/wpbakery.md) and for Google Map fields in ACF.
+Google asks every site that shows one of its maps for an API key. Without one, the **Map** element in [WPBakery](page-builders/wpbakery.md) and Google Map fields in ACF show a gray box with a warning. The [Map](page-builders/map.md) block works without a key too, with one pin and fewer options.
 
 1. Create a key by following [Google's guide to API keys](https://developers.google.com/maps/documentation/javascript/get-api-key), with the **Maps JavaScript API** enabled.
 2. Paste it into **Google Maps API Key**.
+3. To search addresses with Google in the **Map** block, enable the **Geocoding API** for the key as well.
 
 In the Google Cloud console, restrict the key to your own domain. Anyone can read a key from a page's source, and Google bills the key's owner.
+
+### OpenStreetMap Style URL
+
+Every OpenStreetMap map of the [Map](page-builders/map.md) block uses the free maps of [OpenFreeMap](https://openfreemap.org/), and needs no key. OpenFreeMap doesn't guarantee that it's always up. For a busy site, use a provider with a plan of its own, such as MapTiler or Stadia Maps, or your own server:
+
+1. Copy the address of a MapLibre style from your provider. Your key is part of that address.
+2. Paste it into **OpenStreetMap Style URL**.
+
+All maps then use it. Leave the field empty to go back to OpenFreeMap. In your provider's account, restrict the key to your own domain, since anyone can read it from a page's source.
 
 ### Slider Revolution 7
 

@@ -1,12 +1,12 @@
 ---
 description: >-
-  The ten blocks Kalium adds to the WordPress block editor, with the settings
-  of Social Icons, Before/After, Carousel, Auto Type and Product Card.
+  The twelve blocks Kalium adds to the WordPress block editor, with the settings
+  of Social Icons, Before/After, Carousel, Marquee, Auto Type and Product Card.
 ---
 
 # The WordPress Block Editor
 
-The block editor is part of WordPress and opens when you create a page or a post. Kalium adds ten blocks to its inserter, in a category named **Kalium**.
+The block editor is part of WordPress and opens when you create a page or a post. Kalium adds twelve blocks to its inserter, in a category named **Kalium**.
 
 <figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Posts List, Taxonomy Filter, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
@@ -21,7 +21,9 @@ To add one, click the block inserter (the **+** button) and scroll to the **Kali
 | **Social Icons** | One of your social icons groups | Always |
 | **Before/After** | Two images in one frame, split by a divider the visitor drags | Always |
 | **Carousel** | Slides that visitors swipe or step through, each holding any blocks | Always |
+| **Marquee** | Text, images and logos that move sideways in an endless loop | Always |
 | **Auto Type** | A line of text with a part that types itself, phrase after phrase | Always |
+| **Map** | Places on Google Maps or OpenStreetMap, with pins and popups. See [Map](map.md) | Always |
 | **Wishlist** | The products a visitor saved. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md) | While WooCommerce is active |
 | **Product Card** | Your store's product card | Inside the **Product Template** of WooCommerce's **Product Collection** block |
 
@@ -128,6 +130,36 @@ The **Styles** tab's **Arrows and Pagination** panel holds **Color**, and for th
 With every slide in view, the arrows and pagination hide. A video or audio in a slide stops when its slide leaves.
 
 To turn blocks into a carousel, choose **Carousel** in the **Transform** menu of a **Gallery**, for a slide per image, or of any selected blocks, for a slide per block.
+
+### The Marquee block
+
+Blocks that move sideways in an endless loop: an announcement, a line of large type or a strip of logos. It is the builder's [Marquee element](../../builder/elements.md#marquee) for your pages and posts.
+
+1. Add a **Marquee** block and write the first text.
+2. Press Enter and write the next one, or use the **+** at the end of the row to add a **Heading**, **Image**, **Buttons**, **Icon**, **Site Logo**, **Site Title**, **Social Icons** or a **Group**.
+3. Select the marquee and click **Play** on the toolbar to see it move. **Stop**, or selecting another block, ends it.
+4. Save the page.
+
+Add each item once: the marquee repeats them to fill its width. In the editor the row stands still and scrolls sideways.
+
+<figure><img src="../../.gitbook/assets/marquee-block.png" alt="A Marquee block with Free shipping, New arrivals and Easy returns, an orange star after each, the block toolbar with Play, and the Gap, On Hover, Fade Edges and Separator settings in the sidebar"><figcaption><p>A Marquee block with a star as its separator</p></figcaption></figure>
+
+**Marquee** panel:
+
+* **Direction**: **Left** (the default) or **Right**.
+* **Speed**: pixels per second, 50 by default.
+* **Gap** (per device): the space between items in pixels, 40 by default.
+* **On Hover**: **Pause** (the default), **Slow Down** or **Keep Moving**.
+* **Fade Edges** (per device): the width over which items fade out at both sides, over any background. Off by default.
+* **Separator**: an icon after every item. None by default.
+
+The toolbar's vertical alignment sets where shorter items sit, centered by default. The **Styles** tab has the marquee's color, typography, spacing and border settings and, once an icon is picked, a **Separator** panel with its **Color** and **Size**. Empty, they follow the marquee's text.
+
+A **Heading** keeps the size and color your theme gives headings. Use a **Paragraph** for text that follows the marquee's own.
+
+For a marquee as wide as the screen, set the block's alignment to **Full width**. To turn blocks into a marquee, choose **Marquee** in the **Transform** menu of a **Gallery**, for an item per image, or of several selected blocks.
+
+A marquee stands still for visitors whose device asks for less motion, and they can scroll it by hand.
 
 ### The Auto Type block
 
