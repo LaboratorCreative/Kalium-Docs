@@ -17,6 +17,7 @@ The elements a [Product Page](product-page.md) layout offers besides the Core on
 | [**Product Price**](#product-price) | The price |
 | **Size Guide** | The link that opens the product's size guide. See [Size Guide](general-settings/size-guide.md) |
 | [**Add to Cart**](#add-to-cart) | WooCommerce's form for the product's type: the quantity and button, a variable product's options, a grouped product's list or an external product's link. It also holds the **Buy Now** button |
+| [**Sticky Add to Cart**](#sticky-add-to-cart) | A bar with the product and its button, once the page's own button has scrolled out of view |
 | **Wishlist** | The button that saves the product to the wishlist. See [Wishlist](general-settings/wishlist.md) |
 | **Compare** | The button that marks the product for comparison. See [Compare](general-settings/compare.md) |
 | [**Brand**](#brand) | The product's brands, as logos, names or both |
@@ -32,7 +33,7 @@ The elements a [Product Page](product-page.md) layout offers besides the Core on
 | **Free Shipping Bar** | The progress bar toward free shipping. See [Free Shipping Bar](general-settings/free-shipping-bar.md) |
 | **WooCommerce Hook** | What plugins add to one of the product's hooks. See [Plugins on Store Pages](plugins-on-store-pages.md) |
 
-Each goes in a layout once, except **Wishlist Products** and **WooCommerce Hook**. **Size Guide**, **Wishlist**, **Compare** and the **Buy Now** button show once their feature is on in **Kalium** -> **Settings** -> **Shop**. No template holds **Brand**, **Product Description**, **Product Attributes** or **Wishlist Products**.
+Each goes in a layout once, except **Wishlist Products** and **WooCommerce Hook**. **Size Guide**, **Wishlist**, **Compare** and the **Buy Now** button show once their feature is on in **Kalium** -> **Settings** -> **Shop**. No template holds **Sticky Add to Cart**, **Brand**, **Product Description**, **Product Attributes** or **Wishlist Products**.
 
 An element shows nothing where a plugin removes the WooCommerce piece it stands for, so a plugin that hides prices or the add to cart form still does.
 
@@ -78,6 +79,30 @@ The element's own options are all for the **Buy Now** button. See [Buy Now](gene
 * A variable product's options show as buttons, colors and images while **Swatches** is on. See [Swatches](general-settings/swatches.md).
 * What happens after a product is added is **Add to Cart Behavior**, in [Mini Cart](general-settings/mini-cart.md).
 * In **Catalog Mode** the element shows nothing. See [Catalog Options](general-settings/catalog-options.md).
+
+### Sticky Add to Cart
+
+A bar that shows the product and one button once the page's own **Add to Cart** button has scrolled out of view at the top. Add the element anywhere in the layout: it takes no room there, and the bar stands at the edge of the screen.
+
+In the **Content** section:
+
+* **Look** (per device): **Bar** (the default), as wide as the screen, or **Card**, which floats over the page.
+* **Position** (per device): **Bottom** (the default) or **Top**, below a sticky header.
+* **Image**: the product's image. On by default.
+
+On the **Style** tab, **Background** colors the bar, and its text turns dark or light to stay readable. The **Advanced** tab has its **Border**, **Box Shadow** and **Typography**. To show the bar on phones only, set the element's **Visible On**.
+
+The bar follows the form on the page:
+
+* It shows the options chosen, their price and image, and the quantity.
+* Its button does what the page's own button does. While an option is missing, it reads *Select options* and leads to the first one.
+* When WooCommerce can't add the product, for example because too few are in stock, the bar says why.
+* At the bottom it hides as the footer comes into view.
+* A product without an **Add to Cart** button has no bar, for example one that is out of stock or has no price.
+
+In the Customizer the bar shows from the start, so you can select and style it.
+
+<figure><img src="../../.gitbook/assets/sticky-add-to-cart-bar.png" alt="The bar with the product, its price and Add to cart at the bottom of a product page, on desktop and on a phone"><figcaption><p>The bar on desktop and on a phone</p></figcaption></figure>
 
 ### Brand
 
