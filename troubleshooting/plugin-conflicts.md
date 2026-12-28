@@ -111,11 +111,11 @@ See [Critical Errors and Blank Pages](critical-errors.md).
 
 ### A Kalium block or element is missing from the page builder
 
-Kalium adds twelve blocks, and four of them depend on something else. WPBakery's elements follow the same switches.
+Kalium adds thirteen blocks, and four of them depend on something else. WPBakery's elements follow the same switches.
 
 | Block or element | Shows while |
 | --- | --- |
-| **Posts List**, **Taxonomy Filter**, **Social Icons**, **Before/After**, **Carousel**, **Marquee**, **Auto Type**, **Map** | Always |
+| **Posts List**, **Taxonomy Filter**, **Social Icons**, **Before/After**, **Carousel**, **Marquee**, **Overlay**, **Auto Type**, **Map** | Always |
 | **Portfolio Items**, and WPBakery's **Portfolio**, **Masonry Portfolio**, **Portfolio Item** and **Like + Share** | **Portfolio Extension** is on in **Kalium** -> **Settings** -> **Portfolio** |
 | **Content Section** | **Template Parts Extension** is on in **Kalium** -> **Settings** -> **Template Parts** |
 | **Wishlist**, and WPBakery's **Products Carousel** | WooCommerce is active |

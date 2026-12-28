@@ -1,12 +1,13 @@
 ---
 description: >-
-  The twelve blocks Kalium adds to the WordPress block editor, with the settings
-  of Social Icons, Before/After, Carousel, Marquee, Auto Type and Product Card.
+  The thirteen blocks Kalium adds to the WordPress block editor, with the settings
+  of Social Icons, Before/After, Carousel, Marquee, Overlay, Auto Type and Product
+  Card.
 ---
 
 # The WordPress Block Editor
 
-The block editor is part of WordPress and opens when you create a page or a post. Kalium adds twelve blocks to its inserter, in a category named **Kalium**.
+The block editor is part of WordPress and opens when you create a page or a post. Kalium adds thirteen blocks to its inserter, in a category named **Kalium**.
 
 <figure><img src="../../.gitbook/assets/block-editor-kalium-blocks.png" alt="The block inserter on the Kalium category, showing Posts List, Taxonomy Filter, Portfolio Items, Content Section, Social Icons, Before/After and Carousel"><figcaption><p>Block inserter -> Kalium</p></figcaption></figure>
 
@@ -22,6 +23,7 @@ To add one, click the block inserter (the **+** button) and scroll to the **Kali
 | **Before/After** | Two images in one frame, split by a divider the visitor drags | Always |
 | **Carousel** | Slides that visitors swipe or step through, each holding any blocks | Always |
 | **Marquee** | Text, images and logos that move sideways in an endless loop | Always |
+| **Overlay** | Text, buttons or links over an image or a video, shown on hover or always | Always |
 | **Auto Type** | A line of text with a part that types itself, phrase after phrase | Always |
 | **Map** | Places on Google Maps or OpenStreetMap, with pins and popups. See [Map](map.md) | Always |
 | **Wishlist** | The products a visitor saved. See [Wishlist](../../post-types/woocommerce/general-settings/wishlist.md) | While WooCommerce is active |
@@ -160,6 +162,49 @@ A **Heading** keeps the size and color your theme gives headings. Use a **Paragr
 For a marquee as wide as the screen, set the block's alignment to **Full width**. To turn blocks into a marquee, choose **Marquee** in the **Transform** menu of a **Gallery**, for an item per image, or of several selected blocks.
 
 A marquee stands still for visitors whose device asks for less motion, and they can scroll it by hand.
+
+### The Overlay block
+
+Blocks laid over other blocks, shown on hover or always: a caption or social links over a photo, a linked category tile, text over a video, a team member's card. For text on a background that is always visible, use WordPress's own **Cover**.
+
+An Overlay has two parts. **Content** is what lies below, such as an image, and **Layer** is what lies over it. Both take any blocks.
+
+1. Add an **Overlay** block and choose its image.
+2. Click **Layer** on the toolbar and write the title and the text, or add other blocks.
+3. Select the Overlay and click **Play** on the toolbar to see it as a visitor does.
+4. Save the page.
+
+The Layer stays open while you work in it, and steps aside while you work on the Content. **Content** and **Layer** on the toolbar go from one to the other. With nothing in the Overlay selected, point at it to see the effect.
+
+<figure><img src="../../.gitbook/assets/overlay-block.jpg" alt="An Overlay block with a picture of a red building, its Layer selected and open over it with the title Red Wall, the block toolbar with the position, Link, Content and Layer, and the Layer settings in the sidebar"><figcaption><p>An Overlay with its Layer open</p></figcaption></figure>
+
+Select the Overlay for the **Overlay** panel:
+
+* **Show Layer**: **On Hover** (the default), **Always** or **Until Hover**, which hides it while the pointer is over the Overlay.
+* **Animation**: **Fade** by default, with eleven others, **None** among them.
+* **Duration**: in milliseconds.
+* **Stagger**: the Layer's blocks come in one after another. Off by default.
+* **Content Effect**: **Zoom In**, **Zoom Out**, **Grayscale** or **Blur**, for the images and videos of the Content on hover. **None** by default.
+* **Aspect Ratio**: **Original** (the default) keeps the image's own shape. A ratio, or **Custom**, sets the Overlay's shape, and the image fills it.
+
+**Animation** and **Stagger** hide while the Layer always shows.
+
+Select the **Layer** for the rest:
+
+* On the toolbar, the position of its blocks, centered by default, and **Link**, which makes the whole Layer a link. Links inside it keep their own click. In a **Query Loop**, turn on **Link to the post**.
+* **Space Between**: the first block goes to the top and the last to the bottom.
+* **Inset** (per device): the space between the Layer and the edges of the Overlay.
+* **Backdrop Blur**: blurs the image behind the Layer, 0 to 50.
+* The **Styles** tab has its colors, padding, block spacing, border and shadow. The background is dark with white text until you set your own, which can be a gradient.
+
+To turn blocks into an Overlay, choose **Overlay** in the **Transform** menu of an **Image**, whose caption moves to the Layer, of a **Cover** with an image or a video, or of any selected blocks. **Ungroup** brings the plain blocks back.
+
+* A name that should always be visible goes under the Overlay, as a normal block.
+* On a touch screen the first tap shows the Layer and the next one follows a link.
+* With more text than the image has room for, the Overlay grows and the image fills it.
+* In a synced pattern each copy can have its own texts and image. The link of the whole Layer is the same in all of them.
+* In a panel of **Expanding Panels**, hovering shows the Layer only when the whole Layer is a link. Without one, set **Show Layer** to **Always**.
+* Visitors who ask their device for less motion see the Layer fade in and out.
 
 ### The Auto Type block
 

@@ -8,7 +8,7 @@ description: >-
 
 The content of a page is built with the WordPress block editor, Elementor or WPBakery, and Kalium adds its own elements to each. A site can mix them, one builder per page.
 
-* [The WordPress Block Editor](block-editor.md) is part of WordPress, with nothing to install. Start here if you're not sure. Kalium adds twelve blocks.
+* [The WordPress Block Editor](block-editor.md) is part of WordPress, with nothing to install. Start here if you're not sure. Kalium adds thirteen blocks.
 * [Elementor](elementor.md) is a visual editor with a live preview. Install it from **Plugins** -> **Add New Plugin**. Kalium adds three widgets.
 * [WPBakery](wpbakery.md) comes with Kalium and is licensed through it. Install **WPB Page Builder** from **Kalium** -> **Plugins**. Kalium adds 26 elements.
 
