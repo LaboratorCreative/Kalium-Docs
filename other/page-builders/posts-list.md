@@ -12,6 +12,8 @@ The **Posts List** block shows posts of one type on any page: the latest from yo
 
 It's for regular pages. The blog, the shop and a post type's archive have a layout of their own in the Customizer. See [Archive Page](../../post-types/blog/archive-page.md) and [Product Catalog](../../post-types/woocommerce/product-catalog/README.md).
 
+New to the block? [Build a Page with Posts Lists](https://kaliumtheme.com/docs/tutorials/build-a-page-with-posts-lists/) walks through it with pictures.
+
 ### Add a posts list
 
 1. Edit a page, click the **+** button and add **Posts List** from the **Kalium** category.
@@ -31,20 +33,24 @@ In the **Query** panel:
 
 * **Source**: **Query** (the default) shows the posts of the type. **Related to the current post** shows posts that share terms with the one being viewed, and nothing on any other page. **Hand-picked** shows the ones you choose, in the order you pick them.
 * **Number of posts**: 1 to 100. It starts at 6, and at 8 for products.
+* **Offset**: how many posts to skip from the start. It shows for the **Query** source.
 * **Order**: **Newest first** is the default. Products also have **Price low to high**, **Price high to low**, **Best selling** and **Top rated**. **Random** changes the order once a day. **Custom field** orders by a field's value and leaves out posts without it.
 
-The **Filters** panel, shown for the **Query** source, narrows the posts. Open its menu to add a filter, and remove one there to clear it.
+The **Filters** panel, shown for the **Query** source, narrows the posts. **Categories**, **Tags** and **Exclude current post** show from the start. Products show **Product categories** and **Product tags**, and a custom post type its first two taxonomies.
+
+<figure><img src="../../.gitbook/assets/posts-list-query-filters.png" alt="The Query panel with Number of posts and Offset side by side, and the Filters panel below it with Categories, Tags and Exclude current post" width="280"><figcaption><p>Offset beside the number of posts, and the filters that show from the start</p></figcaption></figure>
+
+The other filters are in the menu of the panel, the three dots. Click one to add it. Click it again to remove it, which clears it.
 
 | Filter | What it does |
 | --- | --- |
-| **Categories**, **Tags** and the type's other taxonomies | **Is any of**, **Is all of** or **Is none of** the terms you pick |
+| **Categories**, **Tags** and the type's other taxonomies | **Is any of**, **Is all of** or **Is none of** the terms you pick. Once you pick a category, **Include child terms** (on by default) counts its subcategories too |
 | **Exclude current post** | Leaves out the post the list is on. On by default |
 | **Exclude posts** | Leaves out the posts you pick |
 | **Author**, **Search words** | Posts by an author, or with the words |
 | **Published** | The last 7, 30 or 90 days, the last 12 months, or between two dates |
 | **Parent** | The children of one page, or of the current page |
 | **Sticky posts** | Blog posts only: **First**, **Only sticky posts** or **Left out** |
-| **Offset** | Skips posts from the start |
 | **Skip posts shown above** | Leaves out posts that lists higher on the page already show, except lists with pagination or a filter |
 | **Custom field** | A field's name, a **Condition** and a **Value** |
 | **On sale**, **Featured**, **In stock only**, **Price** | Products only |
@@ -64,7 +70,7 @@ A date in a custom field can be compared with words, so the list stays current:
 * **View**: **Grid** or **Carousel**.
 * **Columns** (per device), named **Slides to Show** for a carousel. A tablet left unset shows up to 2 and a phone 1.
 * **Gap** (per device): the space between cards.
-* **Masonry**, for a grid of any card but a list card: **Off** (the default), **Automatic** or **Pattern**. **Automatic** packs cards of different heights into the columns. **Pattern** shows the posts in tiles of different sizes.
+* **Masonry**, for a grid of any card but a list card: **Off** (the default), **Automatic** or **Pattern**. **Automatic** packs cards of different heights into the columns, and **Image Size** below it can replace the size and shape of the image in the card: **Medium**, **Large** and **Full Size** show each image whole, so the cards differ in height. It starts on **Same as the Card**. **Pattern** shows the posts in tiles of different sizes.
 
 A carousel has the **Navigation** and **Motion** panels of [the Carousel block](block-editor.md).
 
@@ -86,10 +92,11 @@ A card with its text on the image, such as **Venice**, fills each tile with the 
 
 Click **Custom**. It starts from the pattern you had, drawn as a small map under **Tiles**.
 
-<figure><img src="../../.gitbook/assets/posts-list-pattern-settings.png" alt="The Masonry setting on Pattern, the pattern pictures with Custom selected, and the map of four tiles with the width and height of the fourth" width="279"><figcaption><p>A custom pattern with its fourth tile selected</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/posts-list-pattern-settings.png" alt="The Masonry setting on Pattern, the pattern pictures with Custom selected, and the map of four tiles with its buttons above and the width and height of the fourth below" width="279"><figcaption><p>A custom pattern with its fourth tile selected</p></figcaption></figure>
 
-* Click a tile to set its **Width**, from 1/4 to **Full**, and its **Height**: **Small**, **Medium** or **Large**.
-* The buttons below the map move the tile earlier or later, duplicate it or remove it.
+* Click a tile to select it, then set its **Width**, from 1/4 to **Full**, and its **Height**: **Small**, **Medium** or **Large**.
+* Click the selected tile again to go to the next width. Option-click a tile (Alt-click on Windows) to go to its next height.
+* The buttons above the map move the tile earlier or later, duplicate it or remove it.
 * **Add Tile** adds one, up to 24.
 * Dashes on the map mark a space no tile fills. Change the size of a tile or add another.
 
