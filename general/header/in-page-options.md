@@ -29,8 +29,10 @@ Each setting starts on **Inherit** or empty, which leaves the header as you set 
 | **Spacing** | Shown when **Transparent Header** is **On**. The space above the content, in pixels, in place of the header's own **Spacing**. Empty, the header's own applies, and `0` removes it. |
 | **Sticky Header** | **Inherit** follows the header's switch. **On** makes the header stick even when its switch is off. **Off** keeps it from sticking. |
 | **Custom Logo** | Click **Select Logo** to give the page its own logo. It replaces the image of the header's **Logo** element. |
+| **Dark Mode Logo** | Shown once you pick a **Custom Logo**, while [Dark Mode](../../styling/dark-mode.md#use-another-logo-in-dark-mode) is on. The logo's version for dark mode. |
 | **Logo Width** | Shown once you pick a **Custom Logo**. The logo's width in pixels, per device. |
 | **Sticky Logo** | The logo shown once the header sticks, in place of the Logo element's sticky **Logo Image**. Hidden while **Sticky Header** is **Off**. |
+| **Dark Mode Sticky Logo** | Shown once you pick a **Sticky Logo**, while Dark Mode is on. Its version for dark mode. |
 | **Sticky Logo Width** | Shown once you pick a **Sticky Logo**. Its width in pixels, one value for every device. |
 
 **On** for **Transparent Header** or **Sticky Header** still follows the header's **Enable On** devices. On a device left out there, the header isn't transparent, or doesn't stick, whatever the page says.

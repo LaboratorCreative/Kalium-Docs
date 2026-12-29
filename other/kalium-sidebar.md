@@ -72,8 +72,10 @@ The page's own container width and block spacing, in place of the site's from [L
 | **Spacing** | For a transparent header that's **On**: the space above the content in pixels, in place of the header's own. Empty, the header's own applies, and `0` removes it |
 | **Sticky Header** | **Inherit**, **On** or **Off** |
 | **Custom Logo** | Click **Select Logo** to give this page its own logo |
+| **Dark Mode Logo** | Once a **Custom Logo** is picked, while [Dark Mode](../styling/dark-mode.md#use-another-logo-in-dark-mode) is on: its version for dark mode |
 | **Logo Width** | Once a **Custom Logo** is picked: its width in pixels, per device |
 | **Sticky Logo** | The logo shown once the header sticks. Hidden while **Sticky Header** is **Off** |
+| **Dark Mode Sticky Logo** | Once a **Sticky Logo** is picked, while Dark Mode is on: its version for dark mode |
 | **Sticky Logo Width** | Once a **Sticky Logo** is picked: its width in pixels once the header sticks |
 
 [Header Settings for One Page](../general/header/in-page-options.md) explains how each one combines with the header's own settings.

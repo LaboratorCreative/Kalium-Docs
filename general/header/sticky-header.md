@@ -71,6 +71,7 @@ The elements' **Sticky Header** and **Transparent Header** sections hold the sam
 | **Logo** | **Logo Image** and **Logo Width** in the **Content** tab, **Title Color** and **Tagline Color** in the **Style** tab |
 | **Menu** | **Link**, plus **Background** and **Text** when its **Display** is **Buttons** |
 | **Language Switcher** | **Link** |
+| **Dark Mode** | **Icon Color** |
 | **Menu Trigger** | **Color** |
 | **Search** | **Icon Color**, **Field Background**, **Field Text**, **Field Border** |
 | **Social Icons** | **Color**, **Label Color**, **Shape Color**, each **Normal** and **Hover** |
@@ -103,7 +104,7 @@ To let the page show through the stuck bar, set the header's **Background** to a
 Screenshot needed: with Sticky Header on, open the Global Header's Logo element in the dock, Content tab, and open its Sticky Header section. Show: Logo Image with a picked logo and Logo Width; crop out the preview. Caption: "Logo element, Sticky Header section".
 {% endhint %}
 
-The section shows while the Logo's **Image** is **Site Logo** or **Custom**. To shrink the same logo as the header sticks, set **Logo Width** alone.
+The section shows while the Logo's **Image** is **Site Logo** or **Custom**. To shrink the same logo as the header sticks, set **Logo Width** alone. With [Dark Mode](../../styling/dark-mode.md#use-another-logo-in-dark-mode) on, you can pick the image's version for dark mode under **Dark Mode Logo**.
 
 ### Sticky and transparent together
 

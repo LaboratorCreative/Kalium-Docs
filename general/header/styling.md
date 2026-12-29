@@ -40,7 +40,7 @@ While the header is transparent, its **Background**, **Border** and **Box Shadow
 A color can be set at three levels, and the closest one to the element wins:
 
 1. The element's own color, once you change it.
-2. The row's colors, on the row's Style tab. **Menu Links** colors the row's **Menu**, **Language Switcher**, **Cart**, **Wishlist**, **Compare** and **My Account** elements, and **Links** its other links.
+2. The row's colors, on the row's Style tab. **Menu Links** colors the row's **Menu**, **Language Switcher**, **Dark Mode**, **Cart**, **Wishlist**, **Compare** and **My Account** elements, and **Links** its other links.
 3. The header's **Links** and **Text**, on its **Style** tab.
 
 With none of the three set, an element shows its default. A **Menu**'s links start at the site's headings color, with the link hover color for **Hover**.

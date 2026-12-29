@@ -16,7 +16,7 @@ An element is one piece of a layout: a heading, an image, a menu, a list of post
 | Group | What it holds |
 | --- | --- |
 | **Core** | Rows, columns, groups and the general elements most layouts share |
-| **Site** | **Menu**, and in the header, footer and menu panels also **Logo**, **Menu Trigger** and **Language Switcher** |
+| **Site** | **Menu**, and in the header, footer and menu panels also **Logo**, **Menu Trigger**, **Language Switcher** and **Dark Mode** |
 | **Post** | Elements that show a post: its image, title, date, content |
 | **Archive** | Elements of an archive page: its title, description, posts and filter |
 | **Shop** | WooCommerce elements, and **Payment Icons** |
@@ -160,6 +160,7 @@ Screenshot needed: Appearance -> Customize -> Footer -> Global Footer, add Payme
 | **Menu** | A navigation menu, in any layout | [Menu](../general/header/header-layout/menu.md) |
 | **Logo**, **Menu Trigger** | The site's logo, and the button that opens a menu panel | [Header Elements](../general/header/header-layout/elements.md) |
 | **Language Switcher** | Links to the page in each of the site's languages | [Adding a Language Switcher](../translation/adding-a-language-switcher.md) |
+| **Dark Mode** | The switch between the site's light and dark colors | [Dark Mode](../styling/dark-mode.md) |
 | **Breadcrumb** | The trail of links from the home page to the current page | [Breadcrumbs](../other/breadcrumbs.md) |
 | **Social Icons** | One of your social icons groups | [Social Icons](../other/social-icons.md) |
 | **Section** | A Section template part, printed in place | [Inserting a Section](../template-parts/creating-template-parts/creating-a-section/inserting-a-section.md) |

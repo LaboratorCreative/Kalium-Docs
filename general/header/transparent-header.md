@@ -82,7 +82,7 @@ While the header is transparent, the **Background**, **Border** and **Box Shadow
 Screenshot needed: with Transparent Header on, open the Global Header's Logo element in the dock, Content tab, and open its Transparent Header section. Show: Logo Image with a white logo picked and Logo Width; crop out the preview. Caption: "Logo element, Transparent Header section".
 {% endhint %}
 
-The section shows while the Logo's **Image** is **Site Logo** or **Custom**. On a device the header isn't transparent on, only the normal logo loads.
+The section shows while the Logo's **Image** is **Site Logo** or **Custom**. On a device the header isn't transparent on, only the normal logo loads. With [Dark Mode](../../styling/dark-mode.md#use-another-logo-in-dark-mode) on, you can pick the image's version for dark mode under **Dark Mode Logo**.
 
 ### Transparent and sticky together
 

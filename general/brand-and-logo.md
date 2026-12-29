@@ -28,6 +28,7 @@ The preview shows the logo in your header. While **Site Logo** is off, the heade
 | **Site Title** | Your site's name, the WordPress setting of the same name |
 | **Tagline** | A short description of your site, also WordPress's own |
 | **Site Logo** | The logo image for the whole site |
+| **Dark Mode Logo** (shown once a logo is picked, while [Dark Mode](../styling/dark-mode.md#use-another-logo-in-dark-mode) is on) | The logo's version for dark mode |
 | **Logo Width** (shown while **Site Logo** is on) | The logo's width in pixels, per device. It starts at 150 |
 | **Tab Color** | The color of the browser's tab or toolbar, in browsers that support it. It starts on **Color 1** of your [Style Tokens](../styling/style-tokens/README.md) |
 | **Site Icon** | The small image browsers show in tabs and bookmarks. Use a square image of at least 512 × 512 pixels |

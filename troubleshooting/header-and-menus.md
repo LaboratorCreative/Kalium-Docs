@@ -55,6 +55,8 @@ The element needs something that isn't active yet, and its warning icon says wha
 | **Compare** | **Compare** on in **Kalium** -> **Settings** -> **Shop** |
 | **Language Switcher** | WPML, Polylang or TranslatePress |
 
+**Dark Mode** isn't in the list at all until you turn it on in **Appearance** -> **Customize** -> **Styling**. See [Dark Mode](../styling/dark-mode.md).
+
 See [Elements](../general/header/header-layout/elements.md).
 
 ### The menu doesn't show

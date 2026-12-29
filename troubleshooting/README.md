@@ -63,6 +63,7 @@ If the problem is gone, turn the settings back on one at a time until it returns
 | It looks right on a computer and wrong on a phone | [Mobile and Responsive Problems](mobile-problems.md) |
 | Blurry, cropped, slow or missing images | [Image Problems](image-problems.md) |
 | A font that doesn't show, or a size that's ignored | [Font Problems](font-problems.md) |
+| In dark mode, text that's hard to read, a part that stays light, or a logo you can't see | [Dark Mode](../styling/dark-mode.md#what-changes-and-what-stays) |
 | Add to cart, the mini cart, a store page, the wishlist, swatches, filters | [Shop Problems](shop-problems.md) |
 | A section, popup or header template part that doesn't appear | [Template Part Problems](template-part-problems.md) |
 | A snippet that broke the site or does nothing | [When a Snippet Goes Wrong](../template-parts/creating-template-parts/code-snippets/troubleshooting-snippets.md) |

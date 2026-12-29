@@ -43,7 +43,7 @@ A template replaces the footer's whole layout and leaves its **Fixed Footer** an
 | Group | Elements |
 | --- | --- |
 | **Core** | **Row**, **Group**, **Heading**, **Text**, **Image**, **Button**, **Breadcrumb**, **Social Icons**, **Search**, **Section**, **Widget Area**, **Date** |
-| **Site** | **Logo**, **Menu**, **Language Switcher** |
+| **Site** | **Logo**, **Menu**, **Language Switcher**, and **Dark Mode** while it's on in **Styling** |
 | **Shop** | **Payment Icons**, **My Account**, **Cart Totals**, **Cart**, **Wishlist**, **Compare** |
 
 <figure><img src="../../.gitbook/assets/adding-editing-content-add-list.png" alt="The add list open on a footer column, scrolled to show the last Core elements and the Site and Shop groups, with the column's plus button marked 1"><figcaption><p>Add list on a footer column</p></figcaption></figure>

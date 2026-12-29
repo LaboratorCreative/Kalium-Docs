@@ -33,6 +33,8 @@ The editor has three tabs:
 * **Custom Value**: any CSS value the picker can't make, such as `clamp()`, `calc()` or `var()`, or `cubic-bezier()` for an **Easing** curve.
 * **Settings**: the token's **Name** and its **Variable**. Click the token's name in the row to open this tab directly.
 
+While [Dark Mode](../dark-mode.md) is on, a color has a second value for dark mode, and its circle in the list is split to show both.
+
 A token you changed is marked in the list. A token Kalium ships also gets a **Reset** button beside its name, which returns it to its shipped value.
 
 ### Make a setting follow a token
@@ -118,7 +120,7 @@ Save the current **Colors** list as a palette of your own to come back to it lat
 Screenshot needed: Styling -> Style Tokens -> Colors, change one color so the chooser reads Custom, then click the bookmark button. Show: the Palette chooser, the bookmark button marked, and the popover with the Name field and Save; crop out the color list below. Caption: "Save as palette".
 {% endhint %}
 
-Saved palettes are listed first in the chooser, under **Your Palettes**, and keep every color in the list, the ones you added included. To rename one, click the pencil beside it in the chooser. To delete one, click the bin. Then click **Publish**.
+Saved palettes are listed first in the chooser, under **Your Palettes**, and keep every color in the list, the ones you added and the dark values you picked included. To rename one, click the pencil beside it in the chooser. To delete one, click the bin. Then click **Publish**.
 
 The Customizer's options export carries your tokens and saved palettes to another site. See [Manage Options](../../getting-started/manage-options.md).
 

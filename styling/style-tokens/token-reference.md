@@ -10,16 +10,18 @@ The tokens below are what Kalium ships. You can change any of them and add your 
 
 ### Colors
 
-| Token | Value | Variable |
-| --- | --- | --- |
-| **Color 1** | `#1A73E8` | `--k-color-1` |
-| **Color 2** | `#1964C6` | `--k-color-2` |
-| **Color 3** | `#333333` | `--k-color-3` |
-| **Color 4** | `#222222` | `--k-color-4` |
-| **Color 5** | `#F3F5F7` | `--k-color-5` |
-| **Color 6** | `#F3F5F6` | `--k-color-6` |
-| **Color 7** | `#FFFFFF` | `--k-color-7` |
-| **Color 8** | `#EEEEEE` | `--k-color-8` |
+| Token | Value | Dark value | Variable |
+| --- | --- | --- | --- |
+| **Color 1** | `#1A73E8` | `#62A1F8` | `--k-color-1` |
+| **Color 2** | `#1964C6` | `#8CBBFA` | `--k-color-2` |
+| **Color 3** | `#333333` | `#C6CBD1` | `--k-color-3` |
+| **Color 4** | `#222222` | `#F0F2F4` | `--k-color-4` |
+| **Color 5** | `#F3F5F7` | `#262A2F` | `--k-color-5` |
+| **Color 6** | `#F3F5F6` | `#1B1E21` | `--k-color-6` |
+| **Color 7** | `#FFFFFF` | `#141618` | `--k-color-7` |
+| **Color 8** | `#EEEEEE` | `#2A2E33` | `--k-color-8` |
+
+The dark values count while [Dark Mode](../dark-mode.md) is on. When you change a token's value, Kalium suggests a new dark one to match.
 
 The **Gradients** set holds **Gradient 1** to **Gradient 12**, WordPress's twelve default gradients, as `--k-gradient-1` to `--k-gradient-12`.
 
@@ -173,10 +175,11 @@ add_action( 'after_setup_theme', function () {
 	kalium()->style_tokens->register( 'colors', 'brand', [
 		'name'  => 'Brand',
 		'value' => '#C15627',
+		'dark'  => '#E58F6B',
 	] );
 } );
 ```
 
-The token's variable is its id behind the set's prefix, here `--k-color-brand`. The `kalium_theme_colors_palettes` filter changes the list of built-in palettes, each a `title` and its `colors` by token id.
+The token's variable is its id behind the set's prefix, here `--k-color-brand`. `dark` is a color's value in [Dark Mode](../dark-mode.md), or `same` for one value in both modes. Leave it out and Kalium suggests one. The `kalium_theme_colors_palettes` filter changes the list of built-in palettes, each a `title` and its `colors` by token id.
 
 Once a token of the **Spacing** or **Durations** set is edited or registered, the whole set prints as plain values, and `--k-content-spacing-base` and `--k-transition-speed-factor` no longer drive it.

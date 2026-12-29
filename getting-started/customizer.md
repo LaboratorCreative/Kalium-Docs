@@ -14,7 +14,7 @@ Type a few letters of a section's or a setting's name in the search box. To brow
 
 | Group | Sections |
 | --- | --- |
-| **General Options** | **General** (Brand, Social Icons, Image Placeholder, Media, Lightbox, Custom JavaScript, Scroll to Top, Page Transitions, Maintenance Mode), **Styling** (Style Tokens, Colors, Typography, Links, Buttons, Forms, Layout, Site Frame), **Header**, **Footer** and **Sidebars** |
+| **General Options** | **General** (Brand, Social Icons, Image Placeholder, Media, Lightbox, Custom JavaScript, Scroll to Top, Page Transitions, Maintenance Mode), **Styling** (Style Tokens, Colors, Typography, Links, Buttons, Forms, Layout, Site Frame, Dark Mode), **Header**, **Footer** and **Sidebars** |
 | **Content** | **Pages**, **Blog**, **Portfolio**, **WooCommerce**, **Search Page**, and each custom post type you manage in **Kalium** -> **Settings** -> **Custom Post Types** |
 | **Other** | **Manage Options** and **Documentation** |
 
@@ -35,7 +35,7 @@ Screenshot needed: Appearance -> Customize with the pointer resting on the heade
 Opening a section doesn't change the page in the preview. Two buttons in a section's title bar do:
 
 * **Show Page in Preview** (the eye icon) loads the section's own page, in sections that have one, such as **Product Catalog**, **Cart Page** or **Maintenance Mode**. Click it again to go back.
-* **Preview Style Guide** loads the [Style Guide](../styling/style-guide.md), so your colors, type, buttons and forms are on one page while you change them. It's in **General** -> **Brand** and in every **Styling** section but **Site Frame**.
+* **Preview Style Guide** loads the [Style Guide](../styling/style-guide.md), so your colors, type, buttons and forms are on one page while you change them. It's in **General** -> **Brand** and in every **Styling** section but **Site Frame** and **Dark Mode**.
 
 {% hint style="warning" %}
 Screenshot needed: Appearance -> Customize -> Styling -> Colors. Show: the section's title bar with the Preview Style Guide button, close enough to read its icon; crop out the controls below. Caption: "Preview Style Guide in a section's title bar".

@@ -64,4 +64,6 @@ Elementor's **Global Colors** list and the block editor's color palette show you
 
 Each color token also has a CSS variable, `--k-color-1` and on, for your own CSS. See [Token Reference](style-tokens/token-reference.md).
 
+To give visitors a dark version of your colors, turn on [Dark Mode](dark-mode.md). Keep **Site Background** on a color token then: a color, gradient or image of its own keeps the whole page light.
+
 Next, set the fonts and sizes of your text in [Typography](typography.md).

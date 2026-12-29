@@ -85,6 +85,7 @@
 * [Forms](styling/forms.md)
 * [Layout](styling/layout.md)
 * [Site Frame](styling/site-frame.md)
+* [Dark Mode](styling/dark-mode.md)
 * [Style Guide](styling/style-guide.md)
 
 ## Post Types

@@ -60,7 +60,7 @@ A row is as tall as its **Min Height** (cog -> **Advanced** -> **Size**). In eve
 
 ### The Top Row
 
-The **Top Row** is the header's top bar. Its text is smaller than the rest of the header, a **Button** in it is small, and the icons of **Search**, **Cart**, **Wishlist**, **Compare** and **My Account** take the row's text size unless you set their **Icon Size**.
+The **Top Row** is the header's top bar. Its text is smaller than the rest of the header, a **Button** in it is small, and the icons of **Search**, **Cart**, **Wishlist**, **Compare**, **My Account** and **Dark Mode** take the row's text size unless you set their **Icon Size**.
 
 To fill it, click **+** on its title bar to add a column, then add elements to the column. Or start from the **Top Bar** template. In that template and in **Shop**, the **Top Row** shows on **Desktop** and **Tablet** only. Change that in the row's **Visible On**.
 
@@ -100,7 +100,7 @@ Click the cog on a row's title bar.
 {% endtab %}
 
 {% tab title="Style" %}
-* **Colors**: **Text**, **Headings**, **Links** and **Menu Links**. **Menu Links** colors the row's **Menu**, **Language Switcher**, **Cart**, **Wishlist**, **Compare** and **My Account** elements. [Styling](../styling.md) explains which color wins.
+* **Colors**: **Text**, **Headings**, **Links** and **Menu Links**. **Menu Links** colors the row's **Menu**, **Language Switcher**, **Dark Mode**, **Cart**, **Wishlist**, **Compare** and **My Account** elements. [Styling](../styling.md) explains which color wins.
 * **Background**: a color, gradient or image, per device.
 * **Sticky Header** and **Transparent Header**: the row's look in those states, shown while the header's switch for that state is on. See [Sticky Header](../sticky-header.md) and [Transparent Header](../transparent-header.md).
 {% endtab %}

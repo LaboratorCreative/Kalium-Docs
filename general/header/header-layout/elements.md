@@ -17,7 +17,7 @@ Click **+** on a column to open the list.
 | Group | Elements |
 | --- | --- |
 | **Core** | Row, Group, Heading, Text, Button, Image, Breadcrumb, Social Icons, Search, Section and Date |
-| **Site** | Logo, Menu, Menu Trigger and Language Switcher |
+| **Site** | Logo, Menu, Menu Trigger, Language Switcher, and Dark Mode while it's on in **Styling** |
 | **Shop** | Payment Icons, My Account, Cart Totals, Cart, Wishlist and Compare |
 
 An element that can't work yet is grayed out. Hover its warning icon to read why:
@@ -43,6 +43,7 @@ The site's logo, with the site title and tagline beside it if you turn them on.
 
 * **Image**: **Site Logo** (the default), **Custom** or **None**. **Site Logo** is the logo from **Appearance** -> **Customize** -> **General** -> **Brand**. Until you set one there, the site title shows in its place.
 * **Logo**: the image for **Custom**, picked with **Select Logo**.
+* **Dark Mode Logo**: its version for dark mode, shown once the logo is picked, while [Dark Mode](../../../styling/dark-mode.md#use-another-logo-in-dark-mode) is on. The site logo's is on [Brand and Logo](../../brand-and-logo.md).
 * **Logo Width** (per device): the logo's width in pixels, from 20.
 * **Link**: where the logo links to. Empty, it links to the home page.
 
@@ -59,7 +60,7 @@ The site's logo, with the site title and tagline beside it if you turn them on.
 
 **Sticky Header** and **Transparent Header** sections, each shown while the header has that state switched on:
 
-* **Logo Image**: another logo for that state, such as a white one over a hero image.
+* **Logo Image**: another logo for that state, such as a white one over a hero image. It takes a **Dark Mode Logo** too.
 * **Logo Width**: its width in that state. The transparent width is set per device.
 
 **Responsive** section: **Title Visible On** and **Tagline Visible On** hide the title or the tagline on a device while the image still shows there.
@@ -129,6 +130,10 @@ A panel's settings show in the Customizer only while the header holds a trigger 
 ### Language Switcher
 
 Links to the current page in each of the site's languages, as a dropdown or a line of names, codes or flags. Its options are on [Adding a Language Switcher](../../../translation/adding-a-language-switcher.md).
+
+### Dark Mode
+
+A moon that turns the site dark, then a sun that turns it light again. The list offers it once **Dark Mode** is on in **Appearance** -> **Customize** -> **Styling**. Its options are on [Dark Mode](../../../styling/dark-mode.md).
 
 ### My Account
 

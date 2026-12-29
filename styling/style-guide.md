@@ -37,7 +37,7 @@ Type your site's address followed by `/?style-guide`, for example `https://examp
 
 | Section | Shows |
 | --- | --- |
-| **Colors** | **Palette**, your base colors, and **In Use**, the colors of **Text**, **Links**, **Headings**, **Borders** and **Background** |
+| **Colors** | **Palette**, your base colors, and **In Use**, the colors of **Text**, **Links**, **Headings**, **Borders** and **Background**. With [Dark Mode](dark-mode.md) on, each also names its dark value |
 | **Typography** | **Headings** H1 to H6, **Body** text with bold, italic, a link, inline code, a list and small text, and a **Quote** |
 | **Links** | The same links as **Styled Links** and **Plain Links**: in a paragraph, in a list and in a title |
 | **Buttons** | **Variants** (Primary, Secondary, Outline, Link), **States** (Hover, Active, Focus, Disabled) and **Sizes** (Large, Standard, Small) |
@@ -53,7 +53,7 @@ Each section has a **Customize** link that opens the Customizer at the section t
 Screenshot needed: open /?style-guide=buttons on the site, outside the Customizer. Show: the Buttons section's heading with its Customize link marked, and the Variants, States and Sizes rows below it; crop out the other sections. Caption: "A section's Customize link".
 {% endhint %}
 
-The page shows no header or footer, and its sample form sends nothing.
+The page shows no header or footer, and its sample form sends nothing. With **Dark Mode** on, it opens in the mode you last chose with the switch on your site.
 
 ### Who can see it
 

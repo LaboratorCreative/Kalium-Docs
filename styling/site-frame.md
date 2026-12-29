@@ -24,4 +24,4 @@ To turn it on, go to **Appearance** -> **Customize** -> **Styling** and click th
 
 With [Page Transitions](../other/page-transitions.md) on, the frame stays in place from page to page, and its entrance animation doesn't play again on the next page.
 
-To check everything you set in **Styling** on one page, open the [Style Guide](style-guide.md).
+Next, give your site dark colors that visitors can switch to: [Dark Mode](dark-mode.md).
