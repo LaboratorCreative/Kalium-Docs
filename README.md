@@ -28,10 +28,6 @@ layout:
 
 # Introduction
 
-{% hint style="info" %}
-You are viewing the Kalium 4 documentation. The Kalium 5 documentation is at [kaliumtheme.com/docs](https://kaliumtheme.com/docs/).
-{% endhint %}
-
 Thank you for choosing Kalium!  🎉&#x20;
 
 You’re all set to create a great website, and we’re here to make it easy. Kalium has powered nearly 50,000 websites so far, and we’re excited to add yours to that list. This page will guide you through the basics, so you can get started quickly. Just follow the clear steps, and you’ll be on your way to building an amazing website!
